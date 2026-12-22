@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Steersman Culture Day Photo</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=block&subset=vietnamese" rel="stylesheet">
+<style>
+@font-face{font-family:Bronco;src:url("../4 July/Bronco.ttf")}
+/* Style 2 (ref: Close Kitchen): real photo at low opacity, no blur; centered serif caps + script "Culture" */
+:root{--ink:#0c0805;--white:#FFF8EC}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ink)}
+.sheet{width:1080px;height:1350px;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;
+  background:var(--ink);color:var(--white);text-align:center}
+.story .sheet{height:1920px}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42}
+
+.logo{position:relative;margin-top:96px;width:230px}
+.story .logo{margin-top:200px;width:250px}
+
+.mid{position:relative;margin:auto 0}
+h1{font:400 172px/.9 Bronco;letter-spacing:.02em}
+h1 span{display:block}
+h1 .c{font-style:normal;color:#FED141;margin-right:.25em}
+.sub{margin-top:40px;font:500 29px/1 Montserrat,sans-serif;letter-spacing:.06em}
+.story h1{font-size:190px}.story .sub{font-size:31px}
+
+.hours{position:relative;font:500 25px/1 Montserrat,sans-serif;letter-spacing:.06em}
+.addr{position:relative;margin:22px 0 64px;font:500 19px/1 Montserrat,sans-serif;letter-spacing:.14em;opacity:.8}
+.story .hours{font-size:27px}.story .addr{font-size:21px;margin-bottom:250px}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <img class="bg" id="bg" src="assets/photo-post.jpg" alt="">
+  <img class="logo" src="../Teacher Day 20.11/assets/logo-canvas.svg" alt="Steersman Brewery">
+
+  <div class="mid">
+    <h1><span>HAPPY</span><span>VIETNAMESE</span><span><i class="c">CULTURE</i>DAY</span></h1>
+    <p class="sub">NOVEMBER 24 | WE ARE OPEN</p>
+  </div>
+
+  <p class="hours">OPENING HOUR: 6PM - LATE</p>
+  <p class="addr">84 PHẠM VIẾT CHÁNH, BÌNH THẠNH, HO CHI MINH CITY</p>
+</div>
+
+<script>
+const mode = new URLSearchParams(location.search).get('mode') || 'post';
+document.body.className = mode;
+document.getElementById('bg').src = `assets/photo-${mode}.jpg`;
+</script>
+</body>
+</html>

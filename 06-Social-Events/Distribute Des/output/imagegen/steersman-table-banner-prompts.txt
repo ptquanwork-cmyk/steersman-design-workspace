@@ -1,0 +1,34 @@
+Built-in imagegen prompt set
+
+CONCEPT 01 — CINEMATIC LOW ANGLE
+
+Use case: ads-marketing
+Asset type: print-ready front-of-table banner, physical size 110 cm wide x 65 cm high, landscape ratio 22:13.
+Primary request: Create a premium, vibrant Steersman Brewery event banner featuring exactly three menu products: one Flying Bees keg, one Mango Hard Soda can, and one Peach Hard Soda can.
+Input images: Beer.png is the latest craft beer packaging reference; use only the yellow FLYING BEES label artwork from the left bottle and adapt it faithfully onto a realistic stainless-steel beer keg. Can.png is the latest hard soda packaging reference; reproduce only the MANGO HARD SODA can and PEACH HARD SODA can faithfully. bronco-font-reference.png is the exact Bronco display-font reference. Logomark_Beacon.png is the official yellow Steersman logomark. The supplied Beer United post is event-context inspiration only.
+Scene/backdrop: dark glossy event stage with cinematic haze, sharp colored beams, reflective wet floor, deep navy-black background.
+Subject: a realistic stainless steel Flying Bees keg dominates the middle-rear, seen from a dramatic low three-quarter angle; Mango can and Peach can stand forward at opposing energetic angles, labels facing camera and clearly identifiable. Exactly one keg and exactly two cans, no bottles.
+Style/medium: high-end beverage campaign photography blended with bold graphic-cook visual effects; tactile condensation, metallic specular highlights, crisp label art, energetic honey ribbons, mango wedges, peach slices, tiny stylized bee flight trails, controlled liquid splashes.
+Composition/framing: heroic low-angle wide shot, triangular arrangement, strong depth, all products fully inside frame; central visual energy; safe 5% margin on all edges; nothing critical in bottom 8% because this is a table-front banner.
+Lighting/mood: hard rim lighting in electric cyan and hot magenta with warm golden key light; dramatic, rebellious, celebratory, nightlife energy.
+Color palette: vivid honey yellow, saturated mango magenta, peach orange, electric cyan, deep navy-black.
+Text (verbatim): "STEERSMAN BREWERY" and "FLYING BEES KEG" / "MANGO HARD SODA CAN" / "PEACH HARD SODA CAN". Render each line exactly once, no other promotional copy. Use the Bronco font appearance, bold, large, clean and highly legible.
+Constraints: preserve supplied product identities and package colors; labels face camera; exact menu lineup only; official logo once; print-safe flat banner artwork.
+Avoid: extra products, duplicate cans, bottles, people, hands, generic brands, unreadable text, misspellings, fake logos, watermarks, clutter, tiny type, cropped products.
+Final targeted correction: on the central Flying Bees keg label only, replace the bottle-specific "330 ml" marking with "KEG"; preserve everything else.
+
+CONCEPT 02 — GRAPHIC HIGH ANGLE
+
+Use case: ads-marketing
+Asset type: print-ready front-of-table banner, physical size 110 cm wide x 65 cm high, landscape ratio 22:13.
+Primary request: Create a clearly different Steersman Brewery banner concept featuring exactly the event menu: Flying Bees keg, Mango Hard Soda can, Peach Hard Soda can.
+Input images: Beer.png provides the latest Flying Bees artwork; Can.png provides the latest Mango and Peach can artwork; bronco-font-reference.png provides the exact Bronco display font; Logomark_Beacon.png is the official logo; the Beer United post provides event context only.
+Scene/backdrop: surreal tropical-cosmic graphic world built from three connected color zones: honey-gold, mango-magenta, and peach-orange, over a rich midnight indigo field.
+Subject: one Flying Bees keg placed diagonally across the back plane, with Mango and Peach cans upright in the foreground, labels fully facing camera. Exactly three hero products total: one keg plus two cans, no bottles.
+Style/medium: sophisticated high-energy editorial collage combining photorealistic product photography, screen-print halftone, hand-cut paper edges, radial speed lines, fruit cross-sections, honeycomb geometry, playful stylized bee trails, and glossy 3D liquid ribbons; contemporary youth festival energy.
+Composition/framing: high three-quarter camera with a bold diagonal flow from upper left to lower right; asymmetric but balanced; huge readable type integrated as graphic blocks; safe 5% margin and critical content above the bottom 8%.
+Lighting/mood: crisp top light, colored rim lights, sharp cast shadows, prismatic highlights, energetic art-gallery campaign mood.
+Color palette: luminous yellow, fuchsia, coral orange, ultraviolet, cyan accents, black shadow shapes; saturated and print-friendly.
+Text (verbatim): "STEER YOUR OWN LIFE" and "FLYING BEES KEG" / "MANGO HARD SODA CAN" / "PEACH HARD SODA CAN". Use the Bronco display-font look. Render every phrase exactly once; no other copy.
+Constraints: preserve official product colors and recognizable package illustrations; official logo once; labels clear; flat banner artwork only; strong readability from several meters away.
+Avoid: extra products, bottles, duplicate cans, people, hands, generic packaging, extra slogans, misspellings, watermarks, muddy colors, tiny text, cropped products.

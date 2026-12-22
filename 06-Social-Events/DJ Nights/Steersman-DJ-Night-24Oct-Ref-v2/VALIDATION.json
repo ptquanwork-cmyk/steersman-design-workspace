@@ -1,0 +1,51 @@
+{
+  "copy": [
+    "DJ NIGHT",
+    "DJ CLASZY B",
+    "SAT 24.10",
+    "STARTING 8PM",
+    "STEERSMAN BREWERY",
+    "84 Phạm Viết Chánh, Bình Thạnh"
+  ],
+  "palette": {
+    "yellow": "#FED141",
+    "black": "#101010"
+  },
+  "sourcePhotoSha256": "57b53a15dbdf63daf71117ca1ef1e2d55fe3093ea75e2a4cdd299a3b41e0f235",
+  "sourceLogoSha256": "6d547570200c2eed4756f21ccd6dab82c873510a448f6802242d596f4a7f5a0d",
+  "files": [
+    {
+      "file": "Post-1080x1080.png",
+      "width": 1080,
+      "height": 1080,
+      "sha256": "50f13b70dd762a548689e519eb20ff86722a2ce766859b0a77a3979a7e63af56",
+      "portrait": "Original photograph embedded directly; crop and proportional scale only. No AI portrait or face pixels in final artwork.",
+      "logo": "Exact official round SVG embedded",
+      "grainAdded": false
+    },
+    {
+      "file": "Story-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "sha256": "425fb488b44382f43555881e2e44567c9aae393a5083bc013f9ad1a701e6a8e7",
+      "portrait": "Original photograph embedded directly; crop and proportional scale only. No AI portrait or face pixels in final artwork.",
+      "logo": "Exact official round SVG embedded",
+      "grainAdded": false
+    },
+    {
+      "file": "Facebook-Event-Cover-1920x1005.png",
+      "width": 1920,
+      "height": 1005,
+      "sha256": "649b826f6fb96a2c9b8be4844cb34b7441da43779df4adf1bc2c82c9fecbbd8f",
+      "portrait": "Original photograph embedded directly; crop and proportional scale only. No AI portrait or face pixels in final artwork.",
+      "logo": "Exact official round SVG embedded",
+      "grainAdded": false
+    }
+  ],
+  "allThreeVisuallyInspected": true,
+  "sourcePhotoByteIdenticalToAttachment": true,
+  "sourceLogoByteIdenticalToOfficialRoundSvg": true,
+  "everyFinalSvgEmbedsExactOriginalPhotoAndLogo": true,
+  "allSixRasterDimensionsVerified": true,
+  "allRequiredCopyPresentInAllThreeLayouts": true
+}

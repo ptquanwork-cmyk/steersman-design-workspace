@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Steersman Culture Day</title>
+<style>
+/* ponytail: fonts/products shared from sibling folders, not copied */
+@font-face{font-family:Bronco;src:url("../4 July/Bronco.ttf")}
+@font-face{font-family:Commissioner;font-weight:700;src:url("../Teacher Day 20.11/assets/Commissioner-Bold.ttf")}
+:root{--ink:#000;--beacon:#FED141;--canvas:#F5E1A4;--cream:#FFF1CF;--pink:#F0559A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ink)}
+.sheet{width:1080px;height:1350px;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;background:var(--ink)}
+.story .sheet{height:1920px}
+.grit{filter:url(#grit)}
+
+/* Dong Son drum face, big gold, cropped by the frame */
+.drum{position:absolute;left:50%;top:560px;width:1500px;height:1500px;transform:translateX(-50%) rotate(8deg);opacity:.55}
+.story .drum{top:820px;width:1800px;height:1800px}
+.text .drum{top:300px;width:1700px;height:1700px;opacity:.4}
+.story.text .drum{top:560px;width:1900px;height:1900px}
+
+.logo{position:relative;z-index:3;margin-top:44px;width:128px}
+.story .logo{margin-top:190px;width:150px}
+
+.kicker{position:relative;z-index:3;margin-top:26px;display:flex;align-items:center;gap:22px;color:var(--cream);
+  font:44px/1 Bronco;letter-spacing:.06em}
+.kicker::before,.kicker::after{content:"";width:90px;height:3px;background:var(--beacon)}
+.story .kicker{margin-top:44px;font-size:50px}
+
+h1{position:relative;z-index:3;margin-top:8px;text-align:center;font-family:Bronco;font-weight:400;line-height:.8}
+h1 span{display:block}
+.l1{font-size:310px;color:var(--beacon);text-shadow:10px 10px 0 #5a4300}
+.l2{font-size:340px;color:transparent;-webkit-text-stroke:6px var(--cream);margin-top:-6px;letter-spacing:.02em}
+.story h1{margin-top:20px}
+.story .l1{font-size:350px}.story .l2{font-size:385px}
+
+/* 24.11 stamp slapped across the headline */
+.stamp{position:absolute;right:-215px;top:60px;transform:rotate(-9deg);background:var(--pink);color:var(--ink);
+  font:118px/1 Bronco;padding:14px 26px 4px;box-shadow:8px 8px 0 var(--ink)}
+.stamp small{display:block;font:700 15px/1 Commissioner,sans-serif;letter-spacing:.4em;text-align:center;margin:-4px 0 10px;padding-left:.4em}
+.story .stamp{top:70px;right:-180px;font-size:120px}
+
+.vi{position:relative;z-index:3;margin-top:26px;color:var(--cream);font:700 21px/1 Commissioner,sans-serif;letter-spacing:.34em;padding-left:.34em}
+.story .vi{margin-top:44px;font-size:24px}
+
+/* bottles: big, cropped by the bottom edge */
+.row{position:absolute;z-index:2;left:50%;bottom:-150px;transform:translateX(-50%);display:flex;align-items:flex-end;gap:0}
+.row img{display:block;height:620px;margin:0 -14px;filter:drop-shadow(-14px 0 22px rgba(0,0,0,.85))}
+.row img:nth-child(2),.row img:nth-child(3){height:680px}
+.story .row{bottom:-160px}
+.story .row img{height:760px}
+.story .row img:nth-child(2),.story .row img:nth-child(3){height:830px}
+
+.text .row{display:none}
+.text h1{margin-top:auto}
+.text .vi{margin-bottom:auto}
+.text .l1{font-size:360px}.text .l2{font-size:395px}
+.text .stamp{top:80px;right:-200px}
+.story.text .stamp{right:-150px}
+.story.text .sheet::after{content:"";height:160px;flex:none}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <!-- worn-print texture: rough edges + knocked-out specks, applied per element (bg stays flat) -->
+  <filter id="grit" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="7" result="w"/>
+    <feDisplacementMap in="SourceGraphic" in2="w" scale="5" result="d"/>
+    <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="1" seed="2" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -14 8.6" result="m"/>
+    <feComposite in="d" in2="m" operator="in"/>
+  </filter>
+</svg>
+
+<div class="sheet">
+  <svg class="drum grit" viewBox="-100 -100 200 200" fill="none" stroke="#FED141"></svg>
+
+  <img class="logo" src="../Teacher Day 20.11/assets/mark-canvas.svg" alt="Steersman Brewery">
+  <div class="kicker">HAPPY VIETNAM CULTURE DAY</div>
+
+  <h1 class="grit">
+    <span class="l1">STILL</span>
+    <span class="l2">OPEN</span>
+    <div class="stamp"><small>NOVEMBER</small>24.11</div>
+  </h1>
+
+  <p class="vi">NGÀY VĂN HÓA VIỆT NAM — MỞ CỬA NHƯ THƯỜNG</p>
+
+  <div class="row">
+    <img src="../Teacher Day 20.11/assets/flying-bees.png">
+    <img src="../Teacher Day 20.11/assets/dark-horse.png">
+    <img src="../Teacher Day 20.11/assets/hoppy-monster.png">
+    <img src="../Teacher Day 20.11/assets/space-pirate.png">
+  </div>
+</div>
+
+<script>
+const q = new URLSearchParams(location.search);
+document.body.className = (q.get('mode') || 'post') + (q.has('text') ? ' text' : '');
+const P = (r, a) => [+(r * Math.cos(a)).toFixed(2), +(r * Math.sin(a)).toFixed(2)];
+const T = Math.PI * 2;
+
+// Dong Son drum face: 14-ray star, rings, saw-tooth band, dot bands
+let d = '';
+const star = [];
+for (let i = 0; i < 28; i++) star.push(P(i % 2 ? 6 : 24, i / 28 * T - T / 4).join(' '));
+d += `<path d="M${star.join('L')}Z" fill="#FED141" stroke="none"/>`;
+for (const [r, w] of [[28, 2], [32, .8], [48, .8], [51, 2], [68, 2], [71, .8], [90, .8], [94, 3]]) d += `<circle r="${r}" stroke-width="${w}"/>`;
+for (let i = 0; i < 40; i++) d += `<path d="M${P(51, i / 40 * T)}L${P(68, (i + .5) / 40 * T)}L${P(51, (i + 1) / 40 * T)}" stroke-width="1.3"/>`;
+for (let i = 0; i < 44; i++) { const [x, y] = P(40, i / 44 * T); d += `<circle cx="${x}" cy="${y}" r="1.7" fill="#FED141" stroke="none"/>`; }
+for (let i = 0; i < 56; i++) { const [x, y] = P(80.5, i / 56 * T); d += `<circle cx="${x}" cy="${y}" r="3" stroke-width="1"/><circle cx="${x}" cy="${y}" r=".9" fill="#FED141" stroke="none"/>`; }
+document.querySelector('.drum').innerHTML = d;
+</script>
+</body>
+</html>

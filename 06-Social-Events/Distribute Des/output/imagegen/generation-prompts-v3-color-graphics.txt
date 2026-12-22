@@ -1,0 +1,3 @@
+Built-in image generation, precise-object-edit mode.
+
+Keep the existing A5 catalog layouts, logos, Bronco typography, exact copy, ABV/IBU data, bottle/can shapes and product labels unchanged. Add pale flat-color arcs along outer page edges, retain subtle halftone circles behind products, and add a few small hand-drawn line-art beer or soda glasses plus bubbles in unused margins. Use product colors at low visual strength; never cross text or labels; no gradients, prices or new copy.

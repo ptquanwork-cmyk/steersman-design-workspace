@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Instagram-Post-1080x1080",
+    "source": "C:\\Users\\quanp\\.codex\\generated_images\\01a139d7-062f-75f1-82d8-b2a7ff06ccbc\\exec-78a8d77d-a134-4f9e-83be-113c334e0051.png",
+    "width": 1080,
+    "height": 1080,
+    "logoLeft": 375,
+    "logoTop": 45,
+    "logoWidth": 450
+  },
+  {
+    "name": "Instagram-Story-1080x1920",
+    "source": "C:\\Users\\quanp\\.codex\\generated_images\\01a139d7-062f-75f1-82d8-b2a7ff06ccbc\\exec-dd3587e6-e2da-43cc-a6a0-90d457806da6.png",
+    "width": 1080,
+    "height": 1920,
+    "logoLeft": 235,
+    "logoTop": 205,
+    "logoWidth": 610
+  },
+  {
+    "name": "Facebook-Event-Cover-1920x1005",
+    "source": "C:\\Users\\quanp\\.codex\\generated_images\\01a139d7-062f-75f1-82d8-b2a7ff06ccbc\\exec-3ef6b272-1cfd-43bf-81a8-51bc75861468.png",
+    "width": 1920,
+    "height": 1005,
+    "logoLeft": 100,
+    "logoTop": 82,
+    "logoWidth": 600
+  }
+]

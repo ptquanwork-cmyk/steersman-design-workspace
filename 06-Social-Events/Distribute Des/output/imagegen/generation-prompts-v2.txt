@@ -1,0 +1,7 @@
+Built-in image generation, precise-object-edit mode.
+
+FRONT V2
+Edit the prior A5 craft-beer catalog without changing its logo, bottle cutouts, grid, wording, ABV/IBU data or descriptions. Use the supplied reference sheet rendered directly from Bronco.ttf for the main headline, slogan and four product names. Preserve all other typography and content.
+
+BACK V2
+Edit the prior A5 hard-soda catalog. Replace the tall slim cans with short, broad standard 330 ml cans at approximately 1.70:1 height-to-width. Use the supplied Bronco.ttf reference for display typography. Use the June 2026 PDF artwork in the fixed mapping Tropical Punch, Pink Guava, Mango, Peach with ABV 6.5%, 4.5%, 4.5%, 5.0%. Preserve the catalog grid, copy and top logo. Final label faces were post-processed directly from the PDF renders to prevent AI label drift.

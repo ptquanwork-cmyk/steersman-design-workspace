@@ -1,0 +1,65 @@
+[
+  {
+    "file": "Post-1080x1080.png",
+    "dimensions": [
+      1080,
+      1080
+    ],
+    "unchangedOutsideAuthorizedRegions": true,
+    "authorizedRegions": [
+      [
+        0,
+        0,
+        1079,
+        213
+      ]
+    ],
+    "originalPhotoAndLogoVerified": true
+  },
+  {
+    "file": "Story-1080x1920.png",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "unchangedOutsideAuthorizedRegions": true,
+    "authorizedRegions": [
+      [
+        869,
+        252,
+        1021,
+        404
+      ],
+      [
+        464,
+        15,
+        616,
+        167
+      ]
+    ],
+    "originalPhotoAndLogoVerified": true
+  },
+  {
+    "file": "Facebook-Event-Cover-1920x1005.png",
+    "dimensions": [
+      1920,
+      1005
+    ],
+    "unchangedOutsideAuthorizedRegions": true,
+    "authorizedRegions": [
+      [
+        87,
+        754,
+        231,
+        898
+      ],
+      [
+        888,
+        15,
+        1032,
+        159
+      ]
+    ],
+    "originalPhotoAndLogoVerified": true
+  }
+]

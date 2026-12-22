@@ -1,0 +1,82 @@
+{
+  "copy": [
+    "DJ NIGHT",
+    "DJ CLASZY B",
+    "SAT 24.10",
+    "STARTING 8PM",
+    "STEERSMAN BREWERY",
+    "84 Phạm Viết Chánh, Bình Thạnh"
+  ],
+  "palette": {
+    "yellow": "#FED141",
+    "black": "#101010"
+  },
+  "sourcePhotoSha256": "57b53a15dbdf63daf71117ca1ef1e2d55fe3093ea75e2a4cdd299a3b41e0f235",
+  "sourceLogoSha256": "6d547570200c2eed4756f21ccd6dab82c873510a448f6802242d596f4a7f5a0d",
+  "files": [
+    {
+      "file": "Post-1080x1080.png",
+      "width": 1080,
+      "height": 1080,
+      "sha256": "bb38e322cd24cd352a666d09679bf3583337cd44f4af05fb414a53cf6afc1646",
+      "portrait": "Original photograph embedded directly; crop and proportional scale only. No AI portrait or face pixels in final artwork.",
+      "logo": "Exact official round SVG embedded",
+      "grainAdded": false
+    },
+    {
+      "file": "Story-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "sha256": "13548c69bb1a851e91d241baafe21653460b011a2666d2e9212626798e3c8280",
+      "portrait": "Original photograph embedded directly; crop and proportional scale only. No AI portrait or face pixels in final artwork.",
+      "logo": "Exact official round SVG embedded",
+      "grainAdded": false
+    },
+    {
+      "file": "Facebook-Event-Cover-1920x1005.png",
+      "width": 1920,
+      "height": 1005,
+      "sha256": "e16c042665df51fd5cf2da0034e86abf316fe6f4a68194bfd84ec485be518e66",
+      "portrait": "Original photograph embedded directly; crop and proportional scale only. No AI portrait or face pixels in final artwork.",
+      "logo": "Exact official round SVG embedded",
+      "grainAdded": false
+    }
+  ],
+  "revision": "Story header centered and separated; Post and Facebook cover unchanged from v3.",
+  "storyHeaderLayout": [
+    {
+      "element": "logo",
+      "x": 465,
+      "y": 45,
+      "width": 150,
+      "height": 150
+    },
+    {
+      "element": "DJ NIGHT",
+      "x": 190,
+      "y": 220,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "element": "SAT 24.10",
+      "x": 420,
+      "y": 364,
+      "width": 240,
+      "height": 34
+    },
+    {
+      "element": "STARTING 8PM",
+      "x": 380,
+      "y": 410,
+      "width": 320,
+      "height": 34
+    }
+  ],
+  "allHeaderElementsCenteredOnX": 540,
+  "minimumHeaderElementGapPixels": 12,
+  "storyPhotoAndEverythingBelowY461PixelIdenticalToV3": true,
+  "postAndCoverByteIdenticalToV3": true,
+  "originalPhotoAndLogoEmbedded": true,
+  "rasterDimensionsVerified": true
+}

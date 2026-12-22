@@ -1,0 +1,65 @@
+{
+  "copy": [
+    "DJ Claszy B",
+    "Steersman DJ Night",
+    "20PM - LATE",
+    "Steersman Brewery",
+    "84 Pham Viet Chanh, Binh Thanh Ward"
+  ],
+  "files": [
+    {
+      "file": "Instagram-Post-1080x1080.png",
+      "width": 1080,
+      "height": 1080,
+      "nativeArtwork": {
+        "width": 1254,
+        "height": 1254
+      },
+      "sha256": "abcd2f889f0be42bf0810c67b81d09d1b170fbeca3c0437613c8074bda123ad5",
+      "logoSourceSha256": "2180b61000adc938b40da61613dac649c778f75a2a1272687625daf0f5f9f136",
+      "logoPlacement": {
+        "x": 375,
+        "y": 45,
+        "width": 450,
+        "height": 115
+      },
+      "exactSourceLogoComposite": true
+    },
+    {
+      "file": "Instagram-Story-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "nativeArtwork": {
+        "width": 941,
+        "height": 1672
+      },
+      "sha256": "2a4f28c5d1d485fe9352156131da38506e8b699a6ff3521ad84d4a69b3ff8da4",
+      "logoSourceSha256": "2180b61000adc938b40da61613dac649c778f75a2a1272687625daf0f5f9f136",
+      "logoPlacement": {
+        "x": 235,
+        "y": 205,
+        "width": 610,
+        "height": 156
+      },
+      "exactSourceLogoComposite": true
+    },
+    {
+      "file": "Facebook-Event-Cover-1920x1005.png",
+      "width": 1920,
+      "height": 1005,
+      "nativeArtwork": {
+        "width": 1731,
+        "height": 909
+      },
+      "sha256": "4b63f149bfba48e6aa168da2f0bd5c31a949100b0255563852c9907cfc8b9047",
+      "logoSourceSha256": "2180b61000adc938b40da61613dac649c778f75a2a1272687625daf0f5f9f136",
+      "logoPlacement": {
+        "x": 100,
+        "y": 82,
+        "width": 600,
+        "height": 154
+      },
+      "exactSourceLogoComposite": true
+    }
+  ]
+}
