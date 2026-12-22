@@ -1,0 +1,46 @@
+[
+  {
+    "file": "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\Dis poster\\output\\pdf\\steersman-hard-soda-a5-v3\\Steersman-Hard-Soda-Menu-A5-v3.pdf",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "bleed_mm": 0,
+    "hero": {
+      "pixels": [
+        1536,
+        1024
+      ],
+      "placed_mm": [
+        108.00000000000001,
+        72.0
+      ],
+      "effective_dpi": 361,
+      "transparent": true
+    },
+    "bytes": 4994522,
+    "price_count": 2
+  },
+  {
+    "file": "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\Dis poster\\output\\pdf\\steersman-hard-soda-a5-v3\\Steersman-Hard-Soda-Menu-A5-v3-3mm-Bleed.pdf",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "bleed_mm": 3,
+    "hero": {
+      "pixels": [
+        1536,
+        1024
+      ],
+      "placed_mm": [
+        108.00000000000001,
+        72.0
+      ],
+      "effective_dpi": 361,
+      "transparent": true
+    },
+    "bytes": 4994615,
+    "price_count": 2
+  }
+]

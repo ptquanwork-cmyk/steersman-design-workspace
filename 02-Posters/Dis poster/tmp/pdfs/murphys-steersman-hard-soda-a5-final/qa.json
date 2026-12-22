@@ -1,0 +1,54 @@
+[
+  {
+    "file": "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\Dis poster\\output\\pdf\\murphys-steersman-hard-soda-a5-final\\Murphys-Steersman-Hard-Soda-Menu-A5-Final.pdf",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "bleed_mm": 0,
+    "hero": {
+      "pixels": [
+        1536,
+        1024
+      ],
+      "placed_mm": [
+        90.0,
+        60.0
+      ],
+      "effective_dpi": 433,
+      "transparent": true,
+      "steersman_logo": "vector paths",
+      "murphys_logo_dpi": 1239,
+      "description_pt": 9.5,
+      "abv_pt": 10.5
+    },
+    "bytes": 9690911,
+    "price_count": 2
+  },
+  {
+    "file": "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\Dis poster\\output\\pdf\\murphys-steersman-hard-soda-a5-final\\Murphys-Steersman-Hard-Soda-Menu-A5-Final-3mm-Bleed.pdf",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "bleed_mm": 3,
+    "hero": {
+      "pixels": [
+        1536,
+        1024
+      ],
+      "placed_mm": [
+        90.0,
+        60.0
+      ],
+      "effective_dpi": 433,
+      "transparent": true,
+      "steersman_logo": "vector paths",
+      "murphys_logo_dpi": 1239,
+      "description_pt": 9.5,
+      "abv_pt": 10.5
+    },
+    "bytes": 9690950,
+    "price_count": 2
+  }
+]

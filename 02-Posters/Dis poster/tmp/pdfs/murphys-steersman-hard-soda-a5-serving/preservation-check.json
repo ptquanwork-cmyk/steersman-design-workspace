@@ -1,0 +1,15 @@
+{
+  "text_and_font_positions": "identical",
+  "pixels_outside_product_hero": "identical at 300 dpi",
+  "hero_diff_bbox_px": [
+    201,
+    874,
+    1548,
+    1570
+  ],
+  "600dpi_png": [
+    3497,
+    4961
+  ],
+  "two_glasses": "visually reviewed, each full tall glass beside its can, decor at outer corners"
+}

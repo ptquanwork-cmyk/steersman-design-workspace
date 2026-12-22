@@ -1,0 +1,102 @@
+[
+  {
+    "file": "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\Dis poster\\output\\pdf\\murphys-hard-soda-a5\\Murphys-Hard-Soda-Menu-A5.pdf",
+    "pages": 1,
+    "media_mm": [
+      148.0,
+      210.0
+    ],
+    "trim_mm": [
+      148,
+      210
+    ],
+    "bleed_mm": 0,
+    "assets": {
+      "logo": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "placed_mm": [
+          54.0,
+          54
+        ],
+        "effective_dpi": 963
+      },
+      "mango": {
+        "pixels": [
+          2475,
+          3500
+        ],
+        "placed_mm": [
+          45.25714285714286,
+          64
+        ],
+        "effective_dpi": 1389
+      },
+      "peach": {
+        "pixels": [
+          1860,
+          2622
+        ],
+        "placed_mm": [
+          45.40045766590389,
+          64
+        ],
+        "effective_dpi": 1041
+      }
+    },
+    "text": "Hard Sodas\nSTEERSMAN BREWERY\nMango\nHARD SODA\n80,000₫\nPeach\nHARD SODA\n80,000₫\nMURPHY'S DOWN UNDER",
+    "bytes": 16354583
+  },
+  {
+    "file": "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\Dis poster\\output\\pdf\\murphys-hard-soda-a5\\Murphys-Hard-Soda-Menu-A5-3mm-Bleed.pdf",
+    "pages": 1,
+    "media_mm": [
+      154.0,
+      216.0
+    ],
+    "trim_mm": [
+      148,
+      210
+    ],
+    "bleed_mm": 3,
+    "assets": {
+      "logo": {
+        "pixels": [
+          2048,
+          2048
+        ],
+        "placed_mm": [
+          54.0,
+          54
+        ],
+        "effective_dpi": 963
+      },
+      "mango": {
+        "pixels": [
+          2475,
+          3500
+        ],
+        "placed_mm": [
+          45.25714285714286,
+          64
+        ],
+        "effective_dpi": 1389
+      },
+      "peach": {
+        "pixels": [
+          1860,
+          2622
+        ],
+        "placed_mm": [
+          45.40045766590389,
+          64
+        ],
+        "effective_dpi": 1041
+      }
+    },
+    "text": "Hard Sodas\nSTEERSMAN BREWERY\nMango\nHARD SODA\n80,000₫\nPeach\nHARD SODA\n80,000₫\nMURPHY'S DOWN UNDER",
+    "bytes": 16354622
+  }
+]

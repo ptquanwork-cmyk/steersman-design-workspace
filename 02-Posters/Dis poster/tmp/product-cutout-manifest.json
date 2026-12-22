@@ -1,0 +1,80 @@
+[
+  {
+    "id": "01-Peach-Hard-Soda",
+    "refs": [
+      "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\New Brochures\\output\\hard-soda-can-showcase\\steersman-peach-330ml-v3.png",
+      "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\New Brochures\\output\\hard-soda-can-showcase\\label-source-1.png"
+    ],
+    "prompt": "Use case: background-extraction. Edit target image 1: exactly this Steersman Peach Hard Soda 330 ml silver aluminum can. Supporting reference image 2: exact latest approved flat label. Create a single high-resolution professional catalog cutout, portrait canvas ideally 2048x3072 pixels. Remove ALL white background and ground shadow to true transparent alpha, no checkerboard painted into pixels, no floor, no reflection beneath. Center ONE whole upright front-facing can, occupying 88% of canvas height, generous transparent padding around every rim. Keep the can shape and proportions, silver shoulder and rims, red label, fruit and cowboy skeleton artwork, original logo, label geometry, colors and lettering exactly as references. Enhance crispness and material clarity without redesigning artwork. Exact visible text STEERSMAN, BREWERY, PEACH, HARD SODA, 5.5% ABV (330 ML), Real Fruit Juice. No props, no additional text, no duplicated cans. Sharp smooth anti-aliased edges without any white fringe. Preserve realistic silver highlights.",
+    "generated_path": "C:\\Users\\quanp\\.codex\\generated_images\\01a10cff-0a7b-7c11-8cca-57ff3264eda4\\exec-ed42d648-40f8-4352-b484-e40eaca1aaec.png",
+    "output_file": "01-Peach-Hard-Soda.png"
+  },
+  {
+    "id": "02-Tropical-Punch-Hard-Soda",
+    "refs": [
+      "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\New Brochures\\output\\hard-soda-can-showcase\\steersman-tropical-punch-330ml-v2.png",
+      "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\New Brochures\\output\\hard-soda-can-showcase\\label-source-2.png"
+    ],
+    "prompt": "Use case: background-extraction. Image 1 is the exact edit target can, image 2 is the corresponding latest approved flat label. Produce ONE complete upright can, centered, front-facing, portrait PNG. True transparent alpha background, no floor, no ground shadow or props. Maintain original can dimensions and proportions, silver aluminum shoulder, top and bottom rims, exact front label design and all artwork. Smooth clean edges; remove all original white background. Make artwork and metal crisp, clear, detailed for a product catalog. Keep text, logo, characters and colors faithful; no redesign. Whole can intact with 6% padding top/bottom. Request largest available native portrait resolution. Navy blue label with cyan accents, bright fruit and skeleton in turquoise shirt. Exact visible words STEERSMAN, BREWERY, TROPICAL PUNCH, HARD SODA, 6.9% ABV (330 ML), Real Fruit Juice. Preserve fruit/skeleton illustration exactly and all authentic brand typography.",
+    "generated_path": "C:\\Users\\quanp\\.codex\\generated_images\\01a10cff-0a7b-7c11-8cca-57ff3264eda4\\exec-038aa7a2-385c-44f8-9737-c732acafdd92.png",
+    "output_file": "02-Tropical-Punch-Hard-Soda.png"
+  },
+  {
+    "id": "03-Mango-Hard-Soda",
+    "refs": [
+      "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\New Brochures\\output\\hard-soda-can-showcase\\steersman-mango-330ml-v3.png",
+      "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\New Brochures\\output\\hard-soda-can-showcase\\label-source-3.png"
+    ],
+    "prompt": "Use case: background-extraction. Image 1 is the exact edit target can, image 2 is the corresponding latest approved flat label. Produce ONE complete upright can, centered, front-facing, portrait PNG. True transparent alpha background, no floor, no ground shadow or props. Maintain original can dimensions and proportions, silver aluminum shoulder, top and bottom rims, exact front label design and all artwork. Smooth clean edges; remove all original white background. Make artwork and metal crisp, clear, detailed for a product catalog. Keep text, logo, characters and colors faithful; no redesign. Whole can intact with 6% padding top/bottom. Request largest available native portrait resolution. Deep green label with mango yellow accents, skeleton wearing pink shirt and bucket hat skateboarding on a pink board amid mango fruit and green leaves. Exact visible text STEERSMAN, BREWERY, MANGO, HARD SODA, 4.9% ABV (330 ML), Real Fruit Juice. No yellow shapes added along outer label sides, preserve illustration and branding.",
+    "generated_path": "C:\\Users\\quanp\\.codex\\generated_images\\01a10cff-0a7b-7c11-8cca-57ff3264eda4\\exec-204e2578-9266-4475-b086-b5710a9fecf1.png",
+    "output_file": "03-Mango-Hard-Soda.png"
+  },
+  {
+    "id": "04-Pink-Guava-Hard-Soda",
+    "refs": [
+      "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\New Brochures\\output\\hard-soda-can-showcase\\steersman-pink-guava-330ml-v3.png",
+      "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\New Brochures\\output\\hard-soda-can-showcase\\label-source-4.png"
+    ],
+    "prompt": "Use case: background-extraction. Image 1 is the exact edit target can, image 2 is the corresponding latest approved flat label. Produce ONE complete upright can, centered, front-facing, portrait PNG. True transparent alpha background, no floor, no ground shadow or props. Maintain original can dimensions and proportions, silver aluminum shoulder, top and bottom rims, exact front label design and all artwork. Smooth clean edges; remove all original white background. Make artwork and metal crisp, clear, detailed for a product catalog. Keep text, logo, characters and colors faithful; no redesign. Whole can intact with 6% padding top/bottom. Request largest available native portrait resolution. Pink/magenta label with dark purple accents, green whole guava and pink guava halves behind pirate skeleton. Exact visible words STEERSMAN, BREWERY, PINK GUAVA, HARD SODA, 4.9% ABV (330 ML), Real Fruit Juice. Keep exact front artwork, proportions and typography.",
+    "generated_path": "C:\\Users\\quanp\\.codex\\generated_images\\01a10cff-0a7b-7c11-8cca-57ff3264eda4\\exec-de0dc982-969b-4bae-b735-1033d94e4856.png",
+    "output_file": "04-Pink-Guava-Hard-Soda.png"
+  },
+  {
+    "id": "05-Flying-Bees-Craft-Beer",
+    "refs": [
+      "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\Package to understand Steerman\\Products\\Craft Beer\\Flying Bees.png"
+    ],
+    "prompt": "Use case: background-extraction. Edit target: supplied Steersman Flying Bees beer bottle. Make a sharp, detailed high-resolution catalog cutout, portrait canvas ideally 2048x3072 pixels. ONE full upright bottle front-facing, centered at 88% of image height, intact black crown cap and whole base with transparent padding on all sides. Background must be genuine transparent alpha. Remove all ragged white flecks, old white cutout fringe and all ground shadow around bottle without removing authentic glass highlights. Enhance clarity of original yellow label and dark amber glass. Preserve original bottle proportions, black cap, Steersman circular S brewery logo, cartoon captain holding honeycomb, surrounding bees, all label artwork and type. Exact name FLYING BEES and subtitle Brewed with Premium Honey. Left bottom label 4.9%, right bottom 330 ml, as original; no invented additional copy. Maintain original product and approved label, no redesign, no stylization, no new logo. Smooth clean alpha edge, no opaque background, no checkerboard, no floor, no props, no extra bottles.",
+    "generated_path": "C:\\Users\\quanp\\.codex\\generated_images\\01a10cff-0a7b-7c11-8cca-57ff3264eda4\\exec-c9d7bccd-375b-4951-ac32-9443d8bab44f.png",
+    "output_file": "05-Flying-Bees-Craft-Beer.png"
+  },
+  {
+    "id": "06-Dark-Horse-Craft-Beer",
+    "refs": [
+      "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\Package to understand Steerman\\Products\\Craft Beer\\Dark Horse.png"
+    ],
+    "prompt": "Use case: background-extraction. Supplied bottle image is the exact edit target and approved packaging reference. Produce ONE full upright front-facing bottle, centered, high-resolution portrait PNG, true transparent alpha background. Preserve bottle proportions, amber glass, crown cap and all exact label artwork/colors and lettering. Enhance sharpness, clarity and fine material detail without redesigning packaging. Clean all stray cutout specks, all ragged white fringe and ground shadow around the product; preserve genuine glass highlights. Smooth anti-aliased alpha edges, intact cap and whole base with transparent padding on every side, occupy 90% image height. No extra text, props, no floor or ground shadow, no additional bottles. Request largest available native portrait resolution. Dark amber beer bottle with BLACK crown cap. Orange label and circular yellow Steersman brewery S seal. Exact illustration captain in white cap and blue striped shirt riding black horse, holding carrots in left hand and tray of three dark beer glasses in right hand. Main title DARK HORSE, subtitle Brown Ale, 4.5% at lower left and 330 ml lower right. Keep all front label artwork exactly as original. Sharpen fine edges and label print.",
+    "generated_path": "C:\\Users\\quanp\\.codex\\generated_images\\01a10cff-0a7b-7c11-8cca-57ff3264eda4\\exec-e50746f7-3b30-41d8-9f28-06a46126bc1f.png",
+    "output_file": "06-Dark-Horse-Craft-Beer.png",
+    "revision_prompt": "Use case: background-extraction. This PNG already shows the exact product and approved label. Clean the cutout alpha edge only: remove every tiny colored fleck or wispy fragment outside the physical bottle outline. There are orange/red dots protruding beside the lower label at left and right edges. All pixels outside the smooth straight bottle side outline must be completely transparent. Preserve the entire main bottle unchanged including all glass highlights, original logo, sharp exact label artwork, color and readable product text. Preserve cap and base completely. No new lighting, no redesign, no new graphics or text. Return only ONE full complete sharp bottle on TRUE transparent alpha background with small transparent padding, high native resolution portrait PNG. No shadow beneath, no opaque background, no checkerboard pixels."
+  },
+  {
+    "id": "07-Hoppy-Monster-Craft-Beer",
+    "refs": [
+      "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\Package to understand Steerman\\Products\\Craft Beer\\Hoppy Monster.png"
+    ],
+    "prompt": "Use case: background-extraction. Supplied bottle image is the exact edit target and approved packaging reference. Produce ONE full upright front-facing bottle, centered, high-resolution portrait PNG, true transparent alpha background. Preserve bottle proportions, amber glass, crown cap and all exact label artwork/colors and lettering. Enhance sharpness, clarity and fine material detail without redesigning packaging. Clean all stray cutout specks, all ragged white fringe and ground shadow around the product; preserve genuine glass highlights. Smooth anti-aliased alpha edges, intact cap and whole base with transparent padding on every side, occupy 90% image height. No extra text, props, no floor or ground shadow, no additional bottles. Request largest available native portrait resolution. Amber bottle with metallic GOLD crown cap. Bright GREEN label, circular yellow Steersman Brewery S seal. Exact green horned cartoon monster and captain with white cap, blue striped shirt, red bandana, stirring wooden brewing tub with hops. Main title HOPPY MONSTER, subtitle Session Ale. Preserve every label element and wording as input, do not invent or add an ABV number if it is not visible.",
+    "generated_path": "C:\\Users\\quanp\\.codex\\generated_images\\01a10cff-0a7b-7c11-8cca-57ff3264eda4\\exec-b3d60941-6df7-40a8-9306-0c017974c6c9.png",
+    "output_file": "07-Hoppy-Monster-Craft-Beer.png",
+    "revision_prompt": "Use case: background-extraction. This PNG already shows the exact product and approved label. Clean the cutout alpha edge only: remove every tiny colored fleck or wispy fragment outside the physical bottle outline. There are bright green flecks protruding beside the lower label at left and right edges. All pixels outside the smooth straight bottle side outline must be completely transparent. Preserve the entire main bottle unchanged including all glass highlights, original logo, sharp exact label artwork, color and readable product text. Preserve cap and base completely. No new lighting, no redesign, no new graphics or text. Return only ONE full complete sharp bottle on TRUE transparent alpha background with small transparent padding, high native resolution portrait PNG. No shadow beneath, no opaque background, no checkerboard pixels."
+  },
+  {
+    "id": "08-Space-Pirate-Craft-Beer",
+    "refs": [
+      "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\Package to understand Steerman\\Products\\Craft Beer\\Space Pirate.png"
+    ],
+    "prompt": "Use case: background-extraction. Supplied bottle image is the exact edit target and approved packaging reference. Produce ONE full upright front-facing bottle, centered, high-resolution portrait PNG, true transparent alpha background. Preserve bottle proportions, amber glass, crown cap and all exact label artwork/colors and lettering. Enhance sharpness, clarity and fine material detail without redesigning packaging. Clean all stray cutout specks, all ragged white fringe and ground shadow around the product; preserve genuine glass highlights. Smooth anti-aliased alpha edges, intact cap and whole base with transparent padding on every side, occupy 90% image height. No extra text, props, no floor or ground shadow, no additional bottles. Request largest available native portrait resolution. Amber beer bottle with GOLD crown cap. Purple label, circular yellow Steersman Brewery S seal, exact cartoon pirate with red bandana, skull and crossbones, black eyepatch, moustache, blue striped shirt and colorful parrot amid hop illustrations. Exact title SPACE PIRATE and subtitle Galaxy Hopped Lager. Preserve exact label design and text without adding an ABV number not shown in reference.",
+    "generated_path": "C:\\Users\\quanp\\.codex\\generated_images\\01a10cff-0a7b-7c11-8cca-57ff3264eda4\\exec-ac20da50-9543-4ad8-a639-2b4ee5a60dd2.png",
+    "output_file": "08-Space-Pirate-Craft-Beer.png"
+  }
+]

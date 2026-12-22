@@ -1,0 +1,9 @@
+TROPICAL PUNCH / WEAVERS / 75k
+Finished size: A5, 148 x 210 mm, portrait.
+Print the standard PDF at Actual size / 100%.
+Commercial printer: use the 3 mm bleed PDF, media 154 x 216 mm, trim 148 x 210 mm.
+Official Steersman SVG rendered as vector paths, 76 mm wide, aligned beside the full-resolution Weavers logo. Original small STEERSMAN BREWERY header moved to this top-row logo.
+Supplied Weavers logo retained unchanged: 1015 x 699 px at 42 mm wide, about 614 ppi, no downsampling or JPEG recompression. No sharper original was found in supplied folders.
+Original can, fruit, other copy and vector fonts preserved. Price 75k is vector text.
+PNG: 3497 x 4961 pixels, 600 dpi. Native raster detail remains limited by the original source.
+Colors: RGB. Ask the printer to convert through their chosen print profile.

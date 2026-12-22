@@ -1,0 +1,2 @@
+Final edit specification: preserve the complete original Tropical Punch poster and its proportions; append a 25 mm navy footer containing the supplied Weavers logo and exact price 75k. Output A5 148 x 210 mm.
+Method: native PDF composition and Poppler render. No generative repainting was needed because the editable PDF source was available.

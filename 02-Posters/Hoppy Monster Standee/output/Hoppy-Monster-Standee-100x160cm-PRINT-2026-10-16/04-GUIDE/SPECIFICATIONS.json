@@ -1,0 +1,31 @@
+{
+  "finished_width_mm": 1000,
+  "finished_height_mm": 1600,
+  "outer_bounds_mm": [
+    0.0,
+    0.0,
+    1000.0,
+    1600
+  ],
+  "mouth_bounds_mm": [
+    150.0,
+    416.0,
+    850.0,
+    1351
+  ],
+  "mouth_max_width_mm": 700.0,
+  "mouth_max_height_mm": 935.0,
+  "mouth_top_above_floor_mm": 1184.0,
+  "mouth_bottom_above_floor_mm": 249,
+  "clear_shoulder_box_mm": {
+    "width": 560,
+    "height": 300,
+    "x": 220,
+    "y_from_top": 700
+  },
+  "print_bleed_mm": 3,
+  "cut_line_pt": 0.25,
+  "user_dimension_source": "User specified approx 160 cm high and 100 cm wide; no site ruler photo supplied.",
+  "usage": "Seated on a low stool / crouching behind frame. Not an upright walk-through doorway.",
+  "artwork": "Native vector adaptation of approved open-mouth Hoppy concept; not a raster enlargement or an unmodified original mascot."
+}

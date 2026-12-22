@@ -1,0 +1,132 @@
+[
+  {
+    "file": "01-PRINT-PDF/01-PRINT-TRIM-CMYK-800x1700mm.pdf",
+    "bytes": 358548,
+    "sha256": "e33aa7eace3873ae314aa2a23aabad7387495340f0d9fe8fe455bece959c2b0a"
+  },
+  {
+    "file": "01-PRINT-PDF/02-PRINT-BLEED3mm-CMYK-800x1700mm.pdf",
+    "bytes": 358613,
+    "sha256": "1ed0c5ec453eaa419e5019c8dacffa498c8b220b39cdc14a719d697fab427bfd"
+  },
+  {
+    "file": "01-PRINT-PDF/03-CUT-ONLY-800x1700mm.pdf",
+    "bytes": 11735,
+    "sha256": "dc1eab34ff350a726a3a8d6793981361d48991e85bdb49b740e359fe4b4c0d8b"
+  },
+  {
+    "file": "02-VECTOR-CUT/Hoppy-ARTWORK-800x1700mm.svg",
+    "bytes": 323345,
+    "sha256": "a9ce364031308af89fd22837c52eaa6bcfebd47de4fd40de8e08eea6ddd6bea9"
+  },
+  {
+    "file": "02-VECTOR-CUT/Hoppy-CUT-ONLY-800x1700mm.svg",
+    "bytes": 15327,
+    "sha256": "a91b4184e67385612603e71ef5c617aba7f3551dce5ac3f6884b7690ffa03ede"
+  },
+  {
+    "file": "02-VECTOR-CUT/Hoppy-LAYERED-ART-AND-CUT-800x1700mm.svg",
+    "bytes": 338572,
+    "sha256": "6c2c0159e58bd46e01621e34e39c7748550794fd2e1ca40fabbb178a56dab133"
+  },
+  {
+    "file": "03-PREVIEWS/CMYK-Print-Preview.png",
+    "bytes": 240534,
+    "sha256": "267b6d2eecb674f8196548e21a4b09ad1c5f863ab968a95b644df87a14d8953d"
+  },
+  {
+    "file": "03-PREVIEWS/Guide-A3-Preview.png",
+    "bytes": 142427,
+    "sha256": "e91b68528ae7d6d250e8cad0940e348683d4966a294f29bcc9ec4e6227e6e3b4"
+  },
+  {
+    "file": "03-PREVIEWS/Hoppy-80x170cm-300dpi-RGBA.png",
+    "bytes": 18210360,
+    "sha256": "c634f69571bcf4c003bd90c0f3799b03bbd33a36e041d189569b186845aadbb6"
+  },
+  {
+    "file": "03-PREVIEWS/Hoppy-Front-Preview-1600x3400.png",
+    "bytes": 1622802,
+    "sha256": "3df800ea905d67febc7ce9731463edbf596c3efdabeb8935e5c984724983a4b2"
+  },
+  {
+    "file": "04-GUIDE/04-Kich-thuoc-80x170cm-A3.pdf",
+    "bytes": 411166,
+    "sha256": "655c866bec5e56f9962255cacd1af10529136ea73bba54af675ee3fc929da2e3"
+  },
+  {
+    "file": "04-GUIDE/BRAND-SOURCE-AUDIT.json",
+    "bytes": 3251,
+    "sha256": "a23f9b3c13ee197b60ff57dd39255f925e73710a6b82b44db3126792ed19ea46"
+  },
+  {
+    "file": "04-GUIDE/SOURCE-IDENTITY.json",
+    "bytes": 351,
+    "sha256": "06a4804685dbaa1db842a023a3784086b8be26c862708b98bcf13f00498f5935"
+  },
+  {
+    "file": "04-GUIDE/SPECIFICATIONS.json",
+    "bytes": 719,
+    "sha256": "da4b4bc9423ce4690636b3ef896c6e2e506618f743fe82a567b2627ebd81cfff"
+  },
+  {
+    "file": "04-GUIDE/VALIDATION.json",
+    "bytes": 1586,
+    "sha256": "330d9ce551e286ca9f2d051bbb42804d015aa5708debaa5b9696eff586ce9ee6"
+  },
+  {
+    "file": "05-SOURCE/build_hoppy_standee_100x160.py",
+    "bytes": 20203,
+    "sha256": "00ff6220ed92ea2121d241a2d188f8b6c128c3b128061135ddeb6f6a291a736a"
+  },
+  {
+    "file": "05-SOURCE/build_hoppy_standee_110x160.py",
+    "bytes": 15250,
+    "sha256": "23e27794d2fd987bf80426e159572938e6c0276ef37f13b97a1879eabdd43c3e"
+  },
+  {
+    "file": "05-SOURCE/build_hoppy_standee_v3.py",
+    "bytes": 11303,
+    "sha256": "5c3525aee8fe8f42d427ac1b7e3ca5bb2b98d9b77d209df2bb6846b89eb04d1e"
+  },
+  {
+    "file": "05-SOURCE/build_hoppy_standee_v4.py",
+    "bytes": 3853,
+    "sha256": "3b7b4d08300a966221ac795bfce66c8c686b94664fd154d52566317622406db2"
+  },
+  {
+    "file": "05-SOURCE/build_hoppy_standee_v5.py",
+    "bytes": 3723,
+    "sha256": "06baa418a465623eee7613f36adb4609a13d7a597a73c46f0be5d00988cf8ae5"
+  },
+  {
+    "file": "05-SOURCE/build_hoppy_standee_v6.py",
+    "bytes": 9948,
+    "sha256": "84cd8ccaf3bab62b91c738e364a320d5ef7cfca61d1f07defcc5a8ac83a33228"
+  },
+  {
+    "file": "05-SOURCE/finalize_hoppy_80x170_v7.py",
+    "bytes": 8349,
+    "sha256": "2e78f651393b9905c39b3e749b1021455c4491ab9c838fe23a71b69d429f0551"
+  },
+  {
+    "file": "05-SOURCE/Hoppy-Original-Vector.svg",
+    "bytes": 2898473,
+    "sha256": "04677771e03bc5ea6467468d34c8e6cf292addf2914af394838f838453b3ee47"
+  },
+  {
+    "file": "05-SOURCE/render_hoppy_80x170_v7.cjs",
+    "bytes": 787,
+    "sha256": "7863823491b02e94553c41a546f5b7f781e237dfd4b2e3c866f9469edd0579e6"
+  },
+  {
+    "file": "05-SOURCE/resize_hoppy_80x170_v7.py",
+    "bytes": 11149,
+    "sha256": "32015b2bb511f94da82a4a3edc36b4f3be81189363ba2270da361ffbf5be88c5"
+  },
+  {
+    "file": "README-GUI-NHA-IN.md",
+    "bytes": 2704,
+    "sha256": "ca8a732976e052f8d44d78e14946846928d03759ef1cd6214f3628179274f0b7"
+  }
+]

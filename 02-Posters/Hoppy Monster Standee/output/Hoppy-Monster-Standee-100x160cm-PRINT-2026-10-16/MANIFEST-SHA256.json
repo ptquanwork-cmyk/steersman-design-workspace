@@ -1,0 +1,122 @@
+[
+  {
+    "file": "01-PRINT-PDF/01-PRINT-TRIM-CMYK-1000x1600mm.pdf",
+    "bytes": 5783,
+    "sha256": "5f161b913a686949ba2942a689c5e9bd4cf25e0f59ee9664c2de0e6494bb2f7c"
+  },
+  {
+    "file": "01-PRINT-PDF/02-PRINT-BLEED3mm-CMYK-1000x1600mm.pdf",
+    "bytes": 5856,
+    "sha256": "7647ec372258ab92403f562f92759255cb770ca66affe57f034a6967b389239d"
+  },
+  {
+    "file": "01-PRINT-PDF/03-PRINT-WITH-SPOT-CUT-BLEED3mm.pdf",
+    "bytes": 6594,
+    "sha256": "915e2d127fdd3a99f18db1dcb37035198a9c4f7abfe1620ce0e4fffdd21ad88b"
+  },
+  {
+    "file": "01-PRINT-PDF/04-CUT-ONLY-1000x1600mm.pdf",
+    "bytes": 3545,
+    "sha256": "3a3155564fd1071a7ce78150a87155e6a903ce2b5383bea1f6df04328251fb58"
+  },
+  {
+    "file": "02-VECTOR-CUT/Hoppy-ARTWORK-1000x1600mm.svg",
+    "bytes": 11727,
+    "sha256": "46f8fc324d46df389f688bf3d1945080626914363a4e5fa7cfe59fd09d1076c2"
+  },
+  {
+    "file": "02-VECTOR-CUT/Hoppy-CUT-ONLY-1000x1600mm.svg",
+    "bytes": 2308,
+    "sha256": "e9c4fac97e6674fdd63ff175ad55d746a80b0b2b301a7d285e669590b46cc351"
+  },
+  {
+    "file": "02-VECTOR-CUT/Hoppy-LAYERED-ART-AND-CUT-1000x1600mm.svg",
+    "bytes": 13864,
+    "sha256": "6617e8ca91be2d221c74e5dcbd24fecc3ffbe3e1cfc987b7d783e98cc2266e8d"
+  },
+  {
+    "file": "03-PREVIEWS/01-PRINT-TRIM-CMYK-1000x1600mm.png",
+    "bytes": 163483,
+    "sha256": "3495ac4fb49d97a221f0a31c45b0f20017e9e64009d572c10cb8a92d5b0c83c9"
+  },
+  {
+    "file": "03-PREVIEWS/02-PRINT-BLEED3mm-CMYK-1000x1600mm.png",
+    "bytes": 166235,
+    "sha256": "4d4008a70a498ac50953408a65a85b6b56f1460e1743fa53efdfdf2845fc9ed6"
+  },
+  {
+    "file": "03-PREVIEWS/03-PRINT-WITH-SPOT-CUT-BLEED3mm.png",
+    "bytes": 180375,
+    "sha256": "a5ed3b0066c410a5dfd7688c7fe452d732763365400f9e3d9581b0187d604939"
+  },
+  {
+    "file": "03-PREVIEWS/04-CUT-ONLY-1000x1600mm.png",
+    "bytes": 38989,
+    "sha256": "e5e0b4a66e580483a6bcb4233e79b46f7ce6c048c608e27d5020e802f4ea4843"
+  },
+  {
+    "file": "03-PREVIEWS/Guide-A3-Preview.png",
+    "bytes": 235685,
+    "sha256": "bc519642d11567be2a8ba7ff77504740941f7e67066d481f95b4ed9b0e5fc75e"
+  },
+  {
+    "file": "03-PREVIEWS/Hoppy-100x160cm-300dpi-RGBA.png",
+    "bytes": 3955776,
+    "sha256": "2f59f227a53704d8162bc8dd8497f1b72bfb45ceefa7adaa0b4e0d47527d1d62"
+  },
+  {
+    "file": "03-PREVIEWS/Hoppy-Front-Preview-2000x3200.png",
+    "bytes": 441773,
+    "sha256": "a04bcf4d73c7c2e96bbabfe67580212a0d40b68265cb69224af0c0e598323036"
+  },
+  {
+    "file": "03-PREVIEWS/Ruler-A4-Preview.png",
+    "bytes": 35568,
+    "sha256": "885b96237b50db506fb66a746f6ff136b83568f1615fb3d0a429acb8de6ab53e"
+  },
+  {
+    "file": "04-GUIDE/05-Kich-thuoc-va-huong-dan-A3.pdf",
+    "bytes": 53473,
+    "sha256": "8f7d8979b47e92337e7ad572e00eb56482c29f39fe2179856fa9a426f7ece643"
+  },
+  {
+    "file": "04-GUIDE/06-Thuoc-kiem-tra-100mm-A4.pdf",
+    "bytes": 44811,
+    "sha256": "bfc170a0eab16bf81959ddab09e636ae1377b2c5b19832b86622e7e55bd7d68f"
+  },
+  {
+    "file": "04-GUIDE/RASTER-VALIDATION.json",
+    "bytes": 228,
+    "sha256": "2792187eb576cb36bc8feac1fdc52d60bd5535b22e0bc5b1a9e3edb9eb3fbb34"
+  },
+  {
+    "file": "04-GUIDE/SPECIFICATIONS.json",
+    "bytes": 868,
+    "sha256": "46db514c450256e1073d4fbba24103e6ebb27f6da2d5ef5175027abc51f39ba0"
+  },
+  {
+    "file": "04-GUIDE/VALIDATION.json",
+    "bytes": 2043,
+    "sha256": "22017d5b30c9d55bdf2618aa02d751577402ada61a677d4f06fe0624047cf456"
+  },
+  {
+    "file": "05-SOURCE/build_hoppy_standee_100x160.py",
+    "bytes": 20203,
+    "sha256": "00ff6220ed92ea2121d241a2d188f8b6c128c3b128061135ddeb6f6a291a736a"
+  },
+  {
+    "file": "05-SOURCE/render_hoppy_standee.cjs",
+    "bytes": 1683,
+    "sha256": "00e48c7db7bc5f4da147096e9385f4f362b9b35d43577cda7f3a1217dcee4bb2"
+  },
+  {
+    "file": "05-SOURCE/validate_hoppy_standee.py",
+    "bytes": 6058,
+    "sha256": "954cfafb2471ccb37302123b8dd3a292325e45c271c208bb42eb4b7d291f17a0"
+  },
+  {
+    "file": "README-GUI-NHA-IN.md",
+    "bytes": 3903,
+    "sha256": "486a3554c82f17f01b3cea725614604a442498c2d3111ced3e056d8dddf1dea2"
+  }
+]

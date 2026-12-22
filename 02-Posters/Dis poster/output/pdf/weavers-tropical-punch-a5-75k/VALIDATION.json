@@ -1,0 +1,43 @@
+{
+  "outputs": [
+    {
+      "file": "Weavers-Tropical-Punch-75k-A5.pdf",
+      "media_mm": [
+        148.0,
+        210.0
+      ],
+      "trim_mm": [
+        148,
+        210
+      ],
+      "bleed_mm": 0,
+      "text_verified": true
+    },
+    {
+      "file": "Weavers-Tropical-Punch-75k-A5-3mm-Bleed.pdf",
+      "media_mm": [
+        154.0,
+        216.0
+      ],
+      "trim_mm": [
+        148,
+        210
+      ],
+      "bleed_mm": 3,
+      "text_verified": true
+    }
+  ],
+  "png_px": [
+    3497,
+    4961
+  ],
+  "png_dpi": [
+    600,
+    600
+  ],
+  "source_pdf": "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\Dis poster\\output\\pdf\\hard-soda-new-label-posters-2026-10-04\\PDF\\Steersman-Tropical-Punch-Hard-Soda.pdf",
+  "source_image_streams_preserved": true,
+  "logo_bytes_preserved": true,
+  "layout": "Original 4:5 poster scaled proportionally to 148 x 185 mm above a 25 mm navy footer. No original elements cropped, repainted or removed.",
+  "image_quality_note": "Original raster artwork is 1122 x 1402 px, about 193 ppi at the preserved A5 placement. Exporting at 600 dpi preserves sharp vector typography but does not invent raster detail. Logo uses the supplied 1015 x 699 px source unchanged."
+}

@@ -1,0 +1,83 @@
+{
+  "status": "passed",
+  "artwork": "Native CMYK vector, zero embedded raster images",
+  "dimensions": [
+    {
+      "file": "01-PRINT-TRIM-CMYK-1000x1600mm.pdf",
+      "page_mm": [
+        1000.0001166666666,
+        1599.9999749999997
+      ],
+      "trim_mm": [
+        1000.0000002499999,
+        1599.9999996944443
+      ],
+      "embedded_raster_images": 0,
+      "spot_plates": []
+    },
+    {
+      "file": "02-PRINT-BLEED3mm-CMYK-1000x1600mm.pdf",
+      "page_mm": [
+        1006.000161111111,
+        1606.0000194444442
+      ],
+      "trim_mm": [
+        1000.0000013048054,
+        1600.0000007492497
+      ],
+      "embedded_raster_images": 0,
+      "spot_plates": []
+    },
+    {
+      "file": "03-PRINT-WITH-SPOT-CUT-BLEED3mm.pdf",
+      "page_mm": [
+        1006.000161111111,
+        1606.0000194444442
+      ],
+      "trim_mm": [
+        1000.0000013048054,
+        1600.0000007492497
+      ],
+      "embedded_raster_images": 0,
+      "spot_plates": [
+        "/CutContour",
+        "/CutMouth"
+      ]
+    },
+    {
+      "file": "04-CUT-ONLY-1000x1600mm.pdf",
+      "page_mm": [
+        1000.0001166666666,
+        1599.9999749999997
+      ],
+      "trim_mm": [
+        1000.0000002499999,
+        1599.9999996944443
+      ],
+      "embedded_raster_images": 0,
+      "spot_plates": [
+        "/CutContour",
+        "/CutMouth"
+      ]
+    }
+  ],
+  "cut_svg_closed_paths": 2,
+  "png": {
+    "width": 11811,
+    "height": 18898,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "mode": "RGBA",
+    "full_stream_crc_and_decode": "passed",
+    "decoded_bytes": 892836010,
+    "transparent_center_and_corner": "passed"
+  },
+  "visual_QA": "Artwork, spot overlay, A3 instructions and A4 ruler rendered and inspected.",
+  "limitations": [
+    "Dimensions are user-specified, not an on-site survey.",
+    "A 160 cm frame requires seated/crouching adult pose.",
+    "Support structure, substrate and printer ICC are chosen by fabricator."
+  ]
+}

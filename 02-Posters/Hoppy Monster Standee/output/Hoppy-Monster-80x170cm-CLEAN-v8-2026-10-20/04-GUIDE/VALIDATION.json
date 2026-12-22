@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "pdf_checks": [
+    {
+      "file": "01-PRINT-TRIM-CMYK-800x1700mm.pdf",
+      "page_mm": [
+        800.0001638888889,
+        1700.0001277777776
+      ],
+      "trim_mm": [
+        800.000001611111,
+        1700.0000007777776
+      ],
+      "raster_images": 0,
+      "spots": []
+    },
+    {
+      "file": "02-PRINT-BLEED3mm-CMYK-800x1700mm.pdf",
+      "page_mm": [
+        805.9998555555555,
+        1706.000172222222
+      ],
+      "trim_mm": [
+        799.999999138139,
+        1699.9999983048053
+      ],
+      "raster_images": 0,
+      "spots": []
+    },
+    {
+      "file": "03-CUT-ONLY-800x1700mm.pdf",
+      "page_mm": [
+        800.0001638888889,
+        1700.0001277777776
+      ],
+      "trim_mm": [
+        800.000001611111,
+        1700.0000007777776
+      ],
+      "raster_images": 0,
+      "spots": [
+        "/CutContour",
+        "/CutMouth"
+      ]
+    }
+  ],
+  "PNG_300dpi": {
+    "pixels": [
+      9449,
+      20079
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "mode": "RGBA",
+    "full_stream_crc_and_decode": "passed"
+  },
+  "finished_mm": [
+    800,
+    1700
+  ],
+  "face_horns_teeth_uniform_scale": true,
+  "fur_strands": 67,
+  "texture_dots": 703,
+  "mouth_transparent": true,
+  "cut_paths": 2,
+  "source_identity_verified": true,
+  "approved_reference_style": "V5 clean flat artwork",
+  "modeled_gradients": 0,
+  "visual_review": "Correct flat V5 style compared with the user photo; front artwork, CMYK PDF and A3 sheet reviewed.",
+  "limits": [
+    "Physical fit and rear support not site-verified.",
+    "Adult poses low/crouched behind the aperture."
+  ]
+}

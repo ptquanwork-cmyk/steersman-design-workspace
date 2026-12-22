@@ -1,0 +1,46 @@
+[
+  {
+    "file": "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\Dis poster\\output\\pdf\\murphys-hard-soda-a5-v2\\Murphys-Hard-Soda-Menu-A5-v2.pdf",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "bleed_mm": 0,
+    "hero": {
+      "pixels": [
+        1536,
+        1024
+      ],
+      "placed_mm": [
+        127.5,
+        85.0
+      ],
+      "effective_dpi": 306,
+      "transparent": true
+    },
+    "bytes": 9685303,
+    "price_count": 2
+  },
+  {
+    "file": "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\Dis poster\\output\\pdf\\murphys-hard-soda-a5-v2\\Murphys-Hard-Soda-Menu-A5-v2-3mm-Bleed.pdf",
+    "trim_mm": [
+      148,
+      210
+    ],
+    "bleed_mm": 3,
+    "hero": {
+      "pixels": [
+        1536,
+        1024
+      ],
+      "placed_mm": [
+        127.5,
+        85.0
+      ],
+      "effective_dpi": 306,
+      "transparent": true
+    },
+    "bytes": 9685404,
+    "price_count": 2
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "finished_width_mm": 800,
+  "finished_height_mm": 1700,
+  "bleed_mm": 3,
+  "mouth_width_mm": 465.455,
+  "mouth_height_mm": 1186.465,
+  "mouth_top_above_floor_mm": 1345.455,
+  "mouth_bottom_above_floor_mm": 158.99,
+  "cheek_width_at_midbody_mm": 152.727,
+  "fur_strands": 67,
+  "texture_dots": 703,
+  "PNG_300dpi_pixels": [
+    9449,
+    20079
+  ],
+  "source_version": "SHADOW-v6-2026-10-19",
+  "method": "Uniform scaling of face, horns, teeth, fur and dots; vector middle section extended.",
+  "source_width_mm": 1100,
+  "source_height_mm": 1600,
+  "uniform_feature_scale": 0.7272727272727273,
+  "middle_extension_mm": 536.3636363636363,
+  "source_middle_band_mm": [
+    700,
+    1150
+  ]
+}

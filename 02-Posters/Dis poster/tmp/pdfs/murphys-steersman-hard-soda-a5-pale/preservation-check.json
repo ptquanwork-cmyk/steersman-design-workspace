@@ -1,0 +1,15 @@
+{
+  "text_and_font_positions": "identical",
+  "pixels_outside_product_hero": "identical at 300 dpi",
+  "hero_diff_bbox_px": [
+    201,
+    881,
+    1548,
+    1571
+  ],
+  "600dpi_png": [
+    3497,
+    4961
+  ],
+  "liquid": "visually reviewed: very pale straw Mango and very pale blush Peach"
+}

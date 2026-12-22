@@ -1,0 +1,54 @@
+{
+  "outputs": [
+    {
+      "file": "Weavers-Tropical-Punch-75k-A5-v4.pdf",
+      "media_mm": [
+        148.0,
+        210.0
+      ],
+      "trim_mm": [
+        148,
+        210
+      ],
+      "bleed_mm": 0,
+      "text_verified": true
+    },
+    {
+      "file": "Weavers-Tropical-Punch-75k-A5-v4-3mm-Bleed.pdf",
+      "media_mm": [
+        154.0,
+        216.0
+      ],
+      "trim_mm": [
+        148,
+        210
+      ],
+      "bleed_mm": 3,
+      "text_verified": true
+    }
+  ],
+  "png_px": [
+    3497,
+    4961
+  ],
+  "png_dpi": [
+    600,
+    600
+  ],
+  "source_pdf": "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\Dis poster\\output\\pdf\\hard-soda-new-label-posters-2026-10-04\\PDF\\Steersman-Tropical-Punch-Hard-Soda.pdf",
+  "source_image_streams_preserved": true,
+  "logo_bytes_preserved": true,
+  "steersman_svg_vector": true,
+  "small_steersman_header_moved": true,
+  "steersman_center_y_mm": 198,
+  "weavers_top_y_mm": 207.75,
+  "weavers_scale_increase_percent": 44.8,
+  "weavers_placed_width_mm": 42,
+  "weavers_source_px": [
+    1015,
+    699
+  ],
+  "weavers_effective_ppi": 613.8,
+  "layout": "Large official Steersman vector logo on the top row beside the full-resolution Weavers logo, Weavers enlarged to 42 mm wide and top-aligned with Steersman. Original small STEERSMAN BREWERY header removed. 75k inside the existing navy box next to PUNCH. All other original text, can and fruit retained.",
+  "image_quality_note": "Original raster artwork is 1122 x 1402 px, about 193 ppi at the preserved A5 placement. Exporting at 600 dpi preserves sharp vector typography but does not invent raster detail. Weavers logo uses the supplied 1015 x 699 px source unchanged at about 614 ppi. No higher-quality Weavers source found in the supplied folders; existing source softness cannot be recovered by pixel enlargement."
+}

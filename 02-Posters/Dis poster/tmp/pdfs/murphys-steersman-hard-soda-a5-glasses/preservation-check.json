@@ -1,0 +1,15 @@
+{
+  "text_and_font_positions": "identical",
+  "pixels_outside_product_hero": "identical at 300 dpi",
+  "hero_diff_bbox_px": [
+    342,
+    862,
+    1406,
+    1555
+  ],
+  "600dpi_png": [
+    3497,
+    4961
+  ],
+  "two_glasses": "visually reviewed, left Mango and right Peach"
+}
