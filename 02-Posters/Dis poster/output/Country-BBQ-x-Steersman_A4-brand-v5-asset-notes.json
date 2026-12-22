@@ -1,0 +1,32 @@
+{
+  "format": "A4 portrait, 210 x 297 mm trim, 3 mm bleed",
+  "palette": {
+    "texas_orange": "#CB6015",
+    "charcoal": "#211C19",
+    "warm_ivory": "#F5EBDD",
+    "bbq_brown": "#6B321A",
+    "texas_sand": "#D2B38A",
+    "light_orange": "#E69A5E",
+    "light_text": "#FFF9F2"
+  },
+  "fonts": {
+    "headline": "Kairos Pro Bold",
+    "body": "SVN-Gotham Book / Bold",
+    "currency_symbol_only": "Commissioner Bold: missing U+20AB in both supplied brand font families"
+  },
+  "font_sources": [
+    "https://exfont.com/kairos-pro-bold.font",
+    "https://hyra.network/id/media-kit",
+    "https://www.myfonts.com/collections/kairos-font-monotype-imaging/"
+  ],
+  "font_license_note": "Downloaded font files do not confer a commercial license. Country BBQ should use its existing Kairos/Gotham licenses or supplied licensed files for production. No font software is embedded in the exported SVG/PDF; text is outlined.",
+  "food_sources": [
+    "https://pcuisine.com/wp-content/uploads/2026/01/04.-Family-Platter-1700gr.webp",
+    "https://pcuisine.com/wp-content/uploads/2026/01/03.-Austin-Platter-1200gr.webp"
+  ],
+  "food_treatment": "Original clean official menu pixels clipped and rotated with native SVG paths. No AI-generated food, no texture hallucination.",
+  "food_resolution_note": "Official menu photos are 600x600 px, around 128-136 effective DPI in v5 (158-167 in v4). PDF typography is vector and canvas is 300 DPI. Canvas DPI does not add original photographic detail; full 300-DPI food photography requires larger originals.",
+  "products": "AI assisted retouch of original 3 bottle references; Dark Horse ABV corrected to original 5.5%. Main labels visually checked.",
+  "layout": "Approved previous A4 geometry, product scale/angles, copy, 129,000 VND per bottle and partner logos preserved.",
+  "refinement": "v5 brings the two actual platters inward, increases coverage and reduces their rotation. Brand font outlines are scaled uniformly, never distorted horizontally."
+}
