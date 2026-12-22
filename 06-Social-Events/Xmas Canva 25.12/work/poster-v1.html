@@ -1,0 +1,248 @@
+<!doctype html>
+<!-- 3 Xmas pages after the client's refs. ?p=1|2|3. Every [data-layer] = one Canva image layer, every .txt = live Canva text.
+     Layer order in Canva = DOM order. data-pad = extra px around the element for baked shadows. -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Bronco;src:url(fonts/Bronco.ttf)}
+@font-face{font-family:Brico;src:url(fonts/BricolageGrotesque-ExtraBold.ttf);font-weight:800}
+@font-face{font-family:Brico;src:url(fonts/BricolageGrotesque-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Brico;src:url(fonts/BricolageGrotesque-Regular.ttf);font-weight:400}
+@font-face{font-family:Script;src:url(fonts/Yellowtail-Regular.ttf)}
+:root{--horizon:#003C71;--anchor:#051C2C;--beacon:#FED141;--canvas:#F5E1A4}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#fff}
+main{position:absolute;inset:0;width:1080px;height:1350px;overflow:hidden;display:none}
+main.on{display:block}
+html:has(body.solo),body.solo,body.solo main{background:transparent!important}
+body.solo [data-layer],body.solo .txt{visibility:hidden}
+body.solo .solo-on,body.solo .solo-on *{visibility:visible!important}
+main>*,.abs{position:absolute}
+img{display:block}
+.txt{white-space:pre;line-height:1}
+.sh{filter:drop-shadow(0 8px 8px rgba(5,28,44,.35))}
+/* ---------- page 1: book tree ---------- */
+#p1{background:var(--horizon)}
+.book{position:absolute;width:820px;transform-origin:100% 0;border-radius:4px 10px 10px 4px;box-shadow:0 10px 16px rgba(5,28,44,.42)}
+.book .cover{position:absolute;inset:0;border-radius:inherit}
+.book .edge{position:absolute;top:7px;right:7px;width:34px;bottom:7px;border-radius:3px;
+  background:repeating-linear-gradient(0deg,#FFF8E2 0 4px,#E4D09A 4px 5px);box-shadow:inset 4px 0 6px rgba(0,0,0,.18)}
+.book .thick{position:absolute;left:0;right:48px;bottom:7px;height:20px;
+  background:repeating-linear-gradient(90deg,#FFF8E2 0 5px,#E4D09A 5px 6px);box-shadow:inset 0 4px 5px rgba(0,0,0,.16)}
+.book.r{transform-origin:0 0;border-radius:10px 4px 4px 10px}
+.book.r .edge{left:7px;right:auto;box-shadow:inset -4px 0 6px rgba(0,0,0,.18)}.book.r .thick{left:48px;right:0}
+.c-b .cover{background:linear-gradient(#FFDC5E,#F7C934)}
+.c-c .cover{background:linear-gradient(#F8E8B6,#EFD592)}
+.c-g .cover{background:linear-gradient(#F2BE3C,#E2A522)}
+.deco{position:absolute;color:#fff;opacity:.9;font:700 30px/1 'Segoe UI Symbol'}
+/* ---------- page 2: advent calendar ---------- */
+#p2{background:var(--canvas)}
+.tile{border-radius:52px;background:linear-gradient(150deg,#0A4C88,#04386A);
+  box-shadow:0 14px 26px rgba(1,22,44,.55),inset 0 2px 0 rgba(255,255,255,.12)}
+.tile::after{content:'';position:absolute;inset:20px;border-radius:38px;border:6px dashed rgba(255,255,255,.92)}
+.tile.y{background:linear-gradient(150deg,#FFDB55,#F6C431);box-shadow:0 16px 30px rgba(1,22,44,.6),inset 0 2px 0 rgba(255,255,255,.5)}
+.tile.y::after{border-color:#fff}
+.flap{border-radius:48px 10px 10px 48px;
+  background:linear-gradient(90deg,#F2BE36 0%,#FED141 30%,#FFE58A 82%,#E9B42C 100%);box-shadow:-10px 14px 24px rgba(1,22,44,.5)}
+/* ---------- page 3: wood calendar + open gift box ---------- */
+#p3{background:var(--horizon)}
+.lbl{font:600 34px/1.12 Brico;color:#D6DFEA;text-align:right}
+.sh3{filter:drop-shadow(0 22px 26px rgba(0,8,20,.6))}
+.clip{width:70px;height:34px;background:linear-gradient(#fff,#EDEDED);border-radius:6px;box-shadow:0 4px 5px rgba(5,28,44,.35)}
+</style></head>
+<body>
+
+<!-- ================= PAGE 1 (ref: book-stack tree + character stickers) ================= -->
+<main id="p1">
+  <svg id="glitter" data-layer viewBox="0 0 1080 1350" style="left:0;top:0;width:1080px;height:1350px"></svg>
+  <div id="books" style="left:0;top:0"></div>
+  <img id="bauble-l" data-layer data-pad="20" class="sh" src="el/bauble-navy.png" style="left:52px;top:-22px;height:135px;transform:rotate(12deg)">
+  <img id="bauble-r" data-layer data-pad="20" class="sh" src="el/bauble-gold.png" style="left:838px;top:-30px;height:130px;transform:rotate(-10deg)">
+  <img id="lamp" data-layer data-pad="20" class="sh" src="el/lamp.png" style="left:930px;top:110px;height:300px;transform:rotate(6deg)">
+  <img id="cane-top" data-layer data-pad="20" class="sh" src="el/candycane.png" style="left:672px;top:250px;height:150px;transform:rotate(24deg)">
+  <img id="cone-1" data-layer data-pad="20" class="sh" src="el/pinecone.png" style="left:262px;top:420px;height:120px;transform:rotate(-14deg)">
+  <svg id="lights" data-layer data-pad="40" viewBox="0 0 1080 1350" style="left:0;top:0;width:1080px;height:1350px;overflow:visible"></svg>
+  <img id="bells" data-layer data-pad="20" class="sh" src="el/bells.png" style="left:345px;top:92px;width:390px">
+  <img id="logo" data-layer src="el/logo-horizon.svg" style="left:400px;top:26px;width:280px">
+  <svg id="star1" data-layer viewBox="-50 -50 100 100" style="left:508px;top:530px;width:64px;height:64px">
+    <path d="M0-44 9-9 44 0 9 9 0 44-9 9-44 0-9-9Z" fill="none" stroke="#FED141" stroke-width="5" stroke-linejoin="round"/>
+    <g stroke="#FED141" stroke-width="4" stroke-linecap="round"><path d="M-30-30-22-22M30-30 22-22M-30 30-22 22M30 30 22 22"/></g></svg>
+  <div class="txt" id="t1-head" style="left:290px;top:612px;width:500px;text-align:center;font:84px/1.04 Bronco;color:var(--beacon)">MERRY
+CHRISTMAS</div>
+  <div class="txt" id="t1-vn" style="left:300px;top:872px;width:480px;text-align:center;font:600 24px/1.42 Brico;color:var(--canvas)">Mỗi lon, mỗi chai đều giấu
+một niềm vui Giáng Sinh.
+Chúc bạn bình an &amp; vui vẻ!</div>
+  <div class="txt" id="t1-sub" style="left:340px;top:1132px;width:400px;text-align:center;font:600 20px/1.5 Brico;letter-spacing:.08em;color:var(--canvas)">MERRY CHRISTMAS
+&amp; HAPPY NEW YEAR</div>
+  <div class="txt" id="t1-date" style="left:390px;top:1212px;width:300px;text-align:center;font:600 20px/1 Brico;letter-spacing:.12em;color:var(--beacon)">25.12.2026</div>
+  <div id="stickers" style="left:0;top:0"></div>
+  <img id="bauble-b" data-layer data-pad="20" class="sh" src="el/bauble-gold.png" style="left:612px;top:1010px;height:100px;transform:rotate(14deg)">
+  <img id="cone-2" data-layer data-pad="20" class="sh" src="el/pinecone.png" style="left:650px;top:1170px;height:150px;transform:rotate(28deg)">
+  <img id="cane-b" data-layer data-pad="20" class="sh" src="el/candycane.png" style="left:10px;top:1175px;height:170px;transform:rotate(-28deg)">
+  <svg id="flakes" data-layer viewBox="0 0 1080 1350" style="left:0;top:0;width:1080px;height:1350px"></svg>
+</main>
+
+<!-- ================= PAGE 2 (ref: advent calendar tiles + Santa peeking) ================= -->
+<main id="p2">
+  <svg id="hang" data-layer viewBox="0 0 200 260" style="left:872px;top:0;width:200px;height:260px"></svg>
+  <img id="logo2" data-layer src="el/logo-horizon.svg" style="left:390px;top:34px;width:300px">
+  <div class="txt" id="t2-greet" style="left:560px;top:150px;width:440px;font:600 30px/1.36 Brico;color:var(--horizon)">Chúc bạn một Giáng Sinh
+thật ấm áp và đầy niềm vui
+bên người thân.</div>
+  <img id="sleigh" data-layer src="el/sleigh.png" style="left:700px;top:300px;width:360px;transform:rotate(-8deg)">
+  <img id="santa" data-layer data-pad="16" src="el/santa.png" style="left:672px;top:372px;height:430px">
+  <svg id="panel" data-layer data-shape viewBox="0 0 1080 1350" style="left:0;top:0;width:1080px;height:1350px"><path d="M0 0H262L1080 830V1350H0Z" fill="#003C71"/></svg>
+  <div id="tiles" style="left:0;top:0"></div>
+  <div id="prods2" style="left:0;top:0"></div>
+  <svg id="snow2" data-layer viewBox="0 0 1080 1350" style="left:0;top:0;width:1080px;height:1350px"></svg>
+</main>
+
+<!-- ================= PAGE 3 (ref: wood calendar, lid off, open box on day 25) ================= -->
+<main id="p3">
+  <img id="wood" data-layer src="el/wood-horizon.png" style="left:0;top:0;width:1080px;height:1350px">
+  <svg id="grid" data-layer viewBox="0 0 1080 1350" style="left:0;top:0;width:1080px;height:1350px"><g stroke="#FFFFFF" stroke-opacity=".3" stroke-width="2.2" fill="none">
+    <path d="M198 0L374 1350M601 0L777 1350M1012 0L1188 1350M0 550L1080 498M0 1050L1080 998"/></g></svg>
+  <div id="light" data-layer style="left:0;top:0;width:1080px;height:1350px;background:radial-gradient(ellipse 360px 500px at 548px 800px,rgba(120,180,240,.40),rgba(120,180,240,.2) 58%,rgba(120,180,240,0) 100%)"></div>
+  <div id="vignette" data-layer style="left:0;top:0;width:1080px;height:1350px;background:radial-gradient(ellipse 640px 820px at 548px 780px,rgba(0,10,24,0) 38%,rgba(0,10,24,.55) 72%,rgba(0,10,24,.82) 100%)"></div>
+  <div id="lbls" style="left:0;top:0"></div>
+  <img id="logo3" data-layer src="el/logo-canvas.svg" style="left:375px;top:96px;width:330px">
+  <img id="box" data-layer data-pad="60" class="sh3" src="el/box-open-tall.png" style="left:352px;top:536px;width:390px;height:528px;transform:rotate(-2deg)">
+  <div class="txt" id="t3-script" style="left:372px;top:612px;width:350px;height:132px;text-align:center;font:72px/62px Script;color:#FFF1C9;opacity:.62;transform:rotate(-6deg)" data-rot="-6">Merry
+Christmas</div>
+  <div id="prods3" style="left:0;top:0"></div>
+  <div id="lid" data-layer data-pad="60" class="sh3" style="left:-14px;top:528px;width:411px;height:528px;transform:rotate(2deg);overflow:hidden;border-radius:6px;
+    background:linear-gradient(rgba(90,150,220,.30),rgba(40,100,180,.16)),url(el/wood-horizon.png) 0 0/1080px 1350px;box-shadow:inset 0 0 0 3px rgba(255,255,255,.06),inset -6px -8px 14px rgba(0,0,0,.35)">
+    <img src="el/lid-gold.png" class="abs" style="left:0;top:58px;width:411px;height:330px"></div>
+  <div class="txt lbl" id="t3-fri" style="left:96px;top:906px;width:260px;height:40px;font-size:36px;transform:rotate(2deg)" data-rot="2">Friday</div>
+  <div class="txt" id="t3-25" style="left:156px;top:952px;width:200px;height:70px;text-align:right;font:600 70px/70px Brico;color:#FED141;transform:rotate(2deg)" data-rot="2">25</div>
+  <img id="bauble3-gold" data-layer data-pad="40" class="sh3" src="el/bauble-glitter.png" style="left:985px;top:92px;height:185px;transform:rotate(-14deg)">
+  <img id="bauble3-red" data-layer data-pad="40" class="sh3" src="el/bauble-red.png" style="left:-30px;top:1118px;height:140px;transform:rotate(-20deg)">
+  <img id="cane3" data-layer data-pad="40" class="sh3" src="el/candycane-photo.png" style="left:760px;top:752px;height:170px;transform:rotate(4deg)">
+  <img id="ribbon3-a" data-layer data-pad="30" class="sh3" src="el/ribbon-3.png" style="left:298px;top:494px;height:60px;transform:rotate(30deg)">
+  <img id="ribbon3-b" data-layer data-pad="30" class="sh3" src="el/ribbon-1.png" style="left:768px;top:618px;height:70px;transform:rotate(78deg)">
+  <img id="ribbon3-c" data-layer data-pad="30" class="sh3" src="el/ribbon-2.png" style="left:176px;top:1138px;height:95px;transform:rotate(18deg)">
+</main>
+
+<script>
+const q =new URLSearchParams(location.search), P = q.get('p') || '1';
+document.getElementById('p' + P).classList.add('on');
+document.body.className = 'p' + P;
+const NS = 'http://www.w3.org/2000/svg', $ = id => document.getElementById(id);
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const svgEl = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; };
+// 6-arm snowflake path at (x,y) radius r
+const flake = (x, y, r) => { let d = ''; for (let i = 0; i < 6; i++) { const a = i * Math.PI / 3, c = Math.cos(a), s = Math.sin(a);
+  d += `M${x} ${y}L${x + c * r} ${y + s * r}`;
+  for (const t of [.45, .7]) { const bx = x + c * r * t, by = y + s * r * t, l = r * (t === .45 ? .3 : .22);
+    for (const sg of [-1, 1]) { const b = a + sg * Math.PI / 4; d += `M${bx} ${by}L${bx + Math.cos(b) * l} ${by + Math.sin(b) * l}`; } } } return d; };
+
+if (P === '1') {
+  const g = $('glitter');
+  for (let i = 0; i < 1100; i++) svgEl('circle', {cx: rnd() * 1080, cy: rnd() * 1350, r: rnd() < .9 ? .8 + rnd() * 1.2 : 2.4,
+    fill: rnd() < .7 ? '#FFFFFF' : '#FED141', opacity: .2 + rnd() * .55}, g);
+  const APEX = 175, K = .30, treeL = y => 540 - K * (y - APEX), treeR = y => 540 + K * (y - APEX);
+  // [side, y of inner top corner, height, colour, rotation]; the two top books cross the centre to close the tree's tip
+  const B = [
+    ['l', -70, 250, 'c', 16, 700], ['l', 150, 230, 'b', 19], ['l', 352, 236, 'g', 17], ['l', 560, 240, 'c', 20],
+    ['l', 772, 236, 'b', 17], ['l', 985, 246, 'g', 19], ['l', 1200, 240, 'c', 17],
+    ['r', -50, 250, 'b', -17, 380], ['r', 196, 226, 'g', -19], ['r', 398, 240, 'c', -17], ['r', 610, 232, 'b', -20],
+    ['r', 822, 240, 'g', -17], ['r', 1035, 236, 'c', -19], ['r', 1250, 230, 'b', -17],
+  ];
+  B.forEach(([s, y, h, c, rot, x0], i) => {
+    const d = document.createElement('div'); d.className = `book c-${c}` + (s === 'r' ? ' r' : '');
+    d.id = `book-${s}${i % 7 + 1}`; d.dataset.layer = ''; d.dataset.pad = '30';
+    d.innerHTML = '<div class=cover></div><div class=edge></div><div class=thick></div>';
+    const x = x0 ?? (s === 'l' ? treeL(y) : treeR(y));
+    Object.assign(d.style, {height: h + 'px', top: y + 'px', left: (s === 'l' ? x - 820 : x) + 'px', transform: `rotate(${rot}deg)`});
+    const n = 2 + (i % 2);
+    for (let k = 0; k < n; k++) { const e = document.createElement('div'); e.className = 'deco'; e.textContent = (k + i) % 2 ? '✦' : '❄';
+      Object.assign(e.style, {left: (s === 'l' ? 600 - k * 150 : 90 + k * 150) + 'px', top: (28 + ((k + i) % 2) * 120) + 'px', fontSize: (20 + ((k + i) % 3) * 7) + 'px'});
+      d.appendChild(e); }
+    $('books').appendChild(d);
+  });
+  // string lights: wire + bulbs (bulbs = glow + core)
+  const L = $('lights');
+  const wires = ['M-20 250C120 300 260 330 380 345S700 400 830 440 1000 520 1100 560',
+                 'M1100 700C960 760 800 800 640 812S330 830 180 880-40 960-60 980',
+                 'M-40 1010C140 1040 330 1062 520 1060S860 1060 1100 1130'];
+  const defs = svgEl('defs', {}, L), rg = svgEl('radialGradient', {id: 'glow'}, defs);
+  [[0, '#FFFBEA', 1], [.25, '#FFF3C4', .9], [.6, '#FED141', .25], [1, '#FED141', 0]].forEach(([o, c, a]) => svgEl('stop', {offset: o, 'stop-color': c, 'stop-opacity': a}, rg));
+  wires.forEach(w => { const p = svgEl('path', {d: w, fill: 'none', stroke: '#FFF8E2', 'stroke-width': 2.4, opacity: .9}, L);
+    const len = p.getTotalLength();
+    for (let t = 70; t < len; t += 150) { const pt = p.getPointAtLength(t);
+      svgEl('circle', {cx: pt.x, cy: pt.y, r: 30, fill: 'url(#glow)'}, L); svgEl('circle', {cx: pt.x, cy: pt.y, r: 8, fill: '#FFFDF4'}, L); } });
+  // product stickers [product, centre x, centre y, height, rot, hat?]
+  const S = [['peach', 150, 330, 250, -8, 1], ['dark-horse', 128, 640, 310, 7, 0], ['mango', 150, 960, 250, -6, 1],
+             ['tropical-punch', 930, 560, 250, 8, 1], ['flying-bees', 905, 870, 310, -7, 0], ['pink-guava', 945, 1195, 240, 6, 1]];
+  S.forEach(([p, cx, cy, h, rot, hat]) => {
+    const im = new Image(); im.src = `el/sticker-${p}.png`; im.id = `stk-${p}`; im.dataset.layer = ''; im.dataset.pad = '24'; im.className = 'abs sh';
+    im.onload = () => { const w = h * im.naturalWidth / im.naturalHeight;
+      Object.assign(im.style, {left: cx - w / 2 + 'px', top: cy - h / 2 + 'px', height: h + 'px', transform: `rotate(${rot}deg)`});
+      const cl = document.createElement('div'); cl.className = 'abs clip'; cl.id = `clip-${p}`; cl.dataset.layer = ''; cl.dataset.pad = '12';
+      Object.assign(cl.style, {left: cx - 35 + Math.sin(rot * Math.PI / 180) * -h * .46 + 'px', top: cy + h * .46 - 14 + 'px', transform: `rotate(${rot}deg)`});
+      $('stickers').appendChild(cl);
+      if (hat) { const ht = new Image(); ht.src = 'el/santahat.png'; ht.id = `hat-${p}`; ht.dataset.layer = ''; ht.dataset.pad = '20'; ht.className = 'abs sh';
+        const hw = w * 1.05, top = cy - h / 2 - hw * .36;
+        Object.assign(ht.style, {width: hw + 'px', left: cx - hw / 2 + Math.sin(rot * Math.PI / 180) * h * .5 + 'px', top: top + 'px', transform: `rotate(${rot - 6}deg)`});
+        $('stickers').appendChild(ht); } };
+    $('stickers').appendChild(im);
+  });
+  const F = $('flakes');
+  [[48, 520, 34], [575, 340, 26], [372, 1050, 30], [770, 1290, 36], [215, 760, 16], [1030, 700, 22], [478, 1300, 18]].forEach(([x, y, r]) =>
+    svgEl('path', {d: flake(x, y, r), stroke: '#FFFFFF', 'stroke-width': Math.max(2.5, r / 7), 'stroke-linecap': 'round', fill: 'none', opacity: .95}, F));
+  [[470, 470, 10], [655, 690, 8], [330, 1210, 9], [760, 960, 8], [240, 260, 9], [825, 290, 8]].forEach(([x, y, r]) =>
+    svgEl('path', {d: `M${x} ${y - r * 1.6}L${x + r * .45} ${y - r * .45}L${x + r * 1.6} ${y}L${x + r * .45} ${y + r * .45}L${x} ${y + r * 1.6}L${x - r * .45} ${y + r * .45}L${x - r * 1.6} ${y}L${x - r * .45} ${y - r * .45}Z`, fill: '#FED141'}, F));
+}
+if (P === '2') {
+  const hg = $('hang');  // hanging gold snowflakes, top right like the ref
+  [[30, 150, 26], [100, 205, 34], [168, 110, 22]].forEach(([x, y, r]) => {
+    svgEl('path', {d: `M${x} 0V${y - r}`, stroke: '#D9A82E', 'stroke-width': 2}, hg);
+    svgEl('path', {d: flake(x, y, r), stroke: '#D9A82E', 'stroke-width': r / 6, 'stroke-linecap': 'round', fill: 'none'}, hg); });
+  const T = $('tiles'), ROT = -11, S = 340, rad = ROT * Math.PI / 180;
+  const at = (cx, cy, dx, dy) => [cx + dx * Math.cos(rad) - dy * Math.sin(rad), cy + dx * Math.sin(rad) + dy * Math.cos(rad)];
+  const txt = (id, cx, cy, w, h, css, text, rot = ROT) => { const d = document.createElement('div'); d.className = 'txt abs'; d.id = id;
+    d.style.cssText = `left:${cx - w / 2}px;top:${cy - h / 2}px;width:${w}px;height:${h}px;text-align:center;transform:rotate(${rot}deg);${css}`;
+    d.dataset.rot = rot; d.textContent = text; T.appendChild(d); };
+  const tile = (day, cx, cy, yellow) => { const d = document.createElement('div'); d.id = `tile${day}`; d.className = 'abs tile' + (yellow ? ' y' : '');
+    d.dataset.layer = ''; d.dataset.pad = '50';
+    d.style.cssText = `left:${cx - S / 2}px;top:${cy - S / 2}px;width:${S}px;height:${S}px;transform:rotate(${ROT}deg)`; T.appendChild(d);
+    const ink = yellow ? '#003C71' : '#FED141';
+    txt(`t${day}-m`, ...at(cx, cy, 0, -112), 300, 40, `font:600 38px/40px Brico;color:${ink}`, 'Tháng 12');
+    txt(`t${day}-d`, ...at(cx, cy, 0, 6), 320, 190, `font:800 190px/190px Brico;color:${ink};letter-spacing:-.02em`, String(day));
+    if (yellow) txt(`t${day}-x`, ...at(cx, cy, 0, 122), 300, 36, `font:600 32px/36px Brico;color:${ink}`, 'Merry Christmas'); };
+  // flap (opened door) left of 25
+  const fl = document.createElement('div'); fl.id = 'flap'; fl.className = 'abs flap'; fl.dataset.layer = ''; fl.dataset.pad = '50';
+  fl.style.cssText = `left:-34px;top:540px;width:300px;height:320px;transform:perspective(1000px) rotateY(-24deg) rotate(${ROT + 3}deg)`;
+  tile(22, 150, 200, 0); tile(27, 140, 1210, 0); tile(28, 560, 1100, 0); T.appendChild(fl);
+  T.insertAdjacentHTML('beforeend', `<svg id="flap-tree" data-layer class="abs" viewBox="0 0 120 170" style="left:46px;top:574px;width:96px;height:136px;transform:rotate(${ROT + 3}deg)">
+    <g fill="none" stroke="#003C71" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 22C52 40 40 44 34 52 52 50 64 46 74 40 64 62 44 70 28 80 50 80 74 74 90 64 76 92 48 104 20 114 52 116 86 108 104 98 86 126 52 138 16 146 58 148 98 142 114 132"/><path d="M60 146V164"/></g>
+    <path d="M60 2 64 13 75 13 66 20 70 31 60 24 50 31 54 20 45 13 56 13Z" fill="#003C71"/></svg>`);
+  txt('t2-script', 112, 768, 250, 110, 'font:60px/52px Script;color:#003C71', 'Merry\nChristmas', ROT + 3);
+  tile(25, 430, 680, 1);
+  T.insertAdjacentHTML('beforeend', `<img id="hat25" data-layer data-pad="16" class="abs" src="el/santahat.png" style="left:494px;top:600px;width:110px;transform:rotate(14deg)">`);
+  // product group on the bottom edge [product, centre x, height]
+  [["dark-horse", 760, 420], ["peach", 868, 270], ["tropical-punch", 990, 270]].forEach(([p, cx, h]) => {
+    const im = new Image(); im.src = `el/prod-${p}.png`; im.id = `p2-${p}`; im.dataset.layer = ''; im.dataset.pad = '30'; im.className = 'abs sh';
+    im.onload = () => { const w = h * im.naturalWidth / im.naturalHeight; Object.assign(im.style, {left: cx - w / 2 + 'px', top: 1322 - h + 'px', height: h + 'px'}); };
+    $('prods2').appendChild(im); });
+  const sn = $('snow2'), f = svgEl('filter', {id: 'blur'}, svgEl('defs', {}, sn)); svgEl('feGaussianBlur', {stdDeviation: 3}, f);
+  for (let i = 0; i < 46; i++) svgEl('circle', {cx: rnd() * 1080, cy: 120 + rnd() * 1230, r: 3 + rnd() * 9, fill: '#FFFFFF', opacity: .18 + rnd() * .3, filter: 'url(#blur)'}, sn);
+}
+if (P === '3') {
+  // calendar labels after the ref positions: [id, right edge x, top y, day name, number]
+  const LB = [['16', 165, 40, '', '16'], ['17', 560, -22, '', '17'], ['20', 226, 440, 'Sunday', '20'], ['21', 624, 384, 'Monday', '21'],
+              ['22', 1030, 326, 'Tuesday', '22'], ['26', 1100, 806, 'Saturday', '26'], ['28', 752, 1236, 'Monday', '28'], ['29', 1100, 1196, 'Tuesday', '29']];
+  const lbl = (id, x, y, size, text) => { const d = document.createElement('div'); d.className = 'txt abs lbl'; d.id = id; d.dataset.rot = -4;
+    d.style.cssText = `left:${x}px;top:${y}px;width:300px;height:${size * 1.12}px;font-size:${size}px;transform:rotate(-4deg)`; d.textContent = text; $('lbls').appendChild(d); };
+  LB.forEach(([id, r, y, day, n]) => { if (day) lbl(`t3-${id}-day`, r - 300, y, 34, day); lbl(`t3-${id}`, r - 300 + (day ? -3 : 0), day ? y + 38 : y, 58, n); });
+  // products standing in the box [product, centre x, bottom y, height]
+  [['dark-horse', 520, 1002, 315], ['flying-bees', 598, 998, 312], ['peach', 462, 1014, 200], ['pink-guava', 652, 1014, 200]].forEach(([p, cx, by, h]) => {
+    const im = new Image(); im.src = `el/prod-${p}.png`; im.id = `p3-${p}`; im.dataset.layer = ''; im.dataset.pad = '30'; im.className = 'abs';
+    im.style.filter = 'drop-shadow(0 10px 10px rgba(60,40,0,.45))';
+    im.onload = () => { const w = h * im.naturalWidth / im.naturalHeight; Object.assign(im.style, {left: cx - w / 2 + 'px', top: by - h + 'px', height: h + 'px'}); };
+    $('prods3').appendChild(im); });
+}
+Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode().catch(() => 0))])
+  .then(() => setTimeout(() => document.body.dataset.ready = 1, 300));
+</script>
+</body></html>

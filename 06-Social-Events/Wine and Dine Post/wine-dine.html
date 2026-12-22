@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Steersman - Wednesday Wine & Dine</title>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&family=Playfair+Display:ital,wght@1,700&family=Mrs+Saint+Delafield&display=block" rel="stylesheet">
+<style>
+/* layout after the "Our Signature Selection" ref: curtain + table set, arched title, boxed labels
+   ?f=post (1080x1350) | story (1080x1920)
+   &layer=scene  -> photo layers only (graded afterwards by build.py)
+   &layer=text&bg=out/x.png -> graded scene + type on top */
+@font-face{font-family:Bronco;src:url("../4 July/Bronco.ttf")}
+:root{--horizon:#003C71;--cream:#FFF8EC;--gold:#FED141}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000}
+.sheet{width:1080px;position:relative;overflow:hidden;color:var(--cream)}
+.post .sheet{height:1350px}
+.story .sheet{height:1920px}
+.layer-scene .t,.layer-text .scene{display:none}
+.bgimg{position:absolute;inset:0;width:100%;height:100%;display:none}
+.layer-text .bgimg{display:block}
+
+/* ---------- scene ---------- */
+.scene,.scene *{position:absolute}
+.scene{inset:0}
+.scene img{display:block}
+.set{inset:0;width:100%;height:100%}
+/* cast shadows: sun low from the left, shadows fall right and back across the table */
+.shad{inset:0;mix-blend-mode:multiply;opacity:.8;filter:blur(4px)}
+.shad img{transform-origin:50% 100%;transform:matrix(1,0,-.95,.17,0,0);-webkit-mask-image:linear-gradient(to top,#000 4%,rgba(0,0,0,.28))}
+.shad .b{filter:brightness(0)}
+.cs{border-radius:50%;background:radial-gradient(closest-side,rgba(20,8,0,.75),rgba(20,8,0,0));mix-blend-mode:multiply}
+/* trays: low rim, so a short soft shadow to the right/back plus a tight contact line */
+#fd{filter:drop-shadow(14px -4px 9px rgba(30,10,0,.55)) drop-shadow(2px 2px 2px rgba(30,10,0,.6))}
+/* window light: two soft warm streaks raking across the table (and whatever stands on it) */
+.sun{inset:0;mix-blend-mode:soft-light;background:linear-gradient(170deg,transparent var(--s1),rgba(255,196,120,.85) calc(var(--s1) + 4%),rgba(255,196,120,.85) calc(var(--s1) + 9%),transparent calc(var(--s1) + 13%),transparent var(--s2),rgba(255,190,110,.7) calc(var(--s2) + 3%),rgba(255,190,110,.7) calc(var(--s2) + 6%),transparent calc(var(--s2) + 9%));-webkit-mask-image:linear-gradient(transparent var(--m0),#000 var(--m1));mask-image:linear-gradient(transparent var(--m0),#000 var(--m1))}
+.T{mix-blend-mode:multiply}
+.R{mix-blend-mode:screen}
+
+/* ---------- type ---------- */
+.logo{position:absolute;left:50%;transform:translateX(-50%)}
+svg.title{position:absolute;left:0;top:0;overflow:visible}
+.sub{position:absolute;left:0;right:0;text-align:center;font:500 var(--sub)/1.35 Quicksand,sans-serif;letter-spacing:.01em;text-shadow:0 2px 10px rgba(0,10,25,.8)}
+.sub b{font-weight:700;color:var(--gold)}
+.lab{position:absolute;display:flex;flex-direction:column;align-items:flex-start;filter:drop-shadow(0 3px 6px rgba(0,8,20,.45))}
+.lab.r{align-items:flex-end}
+.lab small{font:400 var(--cat)/1 Quicksand,sans-serif;margin:0 0 7px 4px;text-shadow:0 1px 6px rgba(0,8,20,.9)}
+.lab.r small{margin:0 4px 7px 0}
+.lab b{font:700 var(--name)/1 Quicksand,sans-serif;color:var(--horizon);background:var(--gold);padding:.36em .62em .4em;border-radius:.22em}
+.foot{position:absolute;left:0;right:0;text-align:center;font:400 var(--foot)/1 Quicksand,sans-serif;text-shadow:0 2px 8px rgba(0,0,0,.9)}
+.foot span{font:400 calc(var(--foot)*2.3)/0 "Mrs Saint Delafield",cursive;color:var(--gold);margin-left:.2em;position:relative;top:.16em}
+
+/* ======== POST 1080x1350 ======== */
+.post{--sub:27px;--cat:24px;--name:28px;--foot:20px}
+.post .logo{top:22px;width:168px}
+.post .sub{top:398px}
+.post{--s1:56%;--s2:74%;--m0:54%;--m1:62%}
+/* the four stand side by side at the back, like the two drinks in the ref */
+.post #bt{left:352px;top:447px;height:498px}
+.post .gr{left:452px;top:600px;height:360px}
+.post #bv{left:594px;top:460px;height:480px}
+.post .gw{left:692px;top:600px;height:360px}
+.post #fd{left:-50px;top:838px;width:1120px}
+.post .foot{text-align:right;right:24px;left:auto}
+.post .foot{top:1312px}
+
+/* ======== STORY 1080x1920 ======== */
+.story{--sub:31px;--cat:27px;--name:32px;--foot:24px}
+.story .logo{top:118px;width:210px}
+.story .sub{top:646px}
+.story .br{display:block}
+.story{--s1:59%;--s2:75%;--m0:55%;--m1:62%}
+.story #bt{left:310px;top:860px;height:560px}
+.story .gr{left:426px;top:1035px;height:405px}
+.story #bv{left:580px;top:870px;height:540px}
+.story .gw{left:692px;top:1035px;height:405px}
+.story #fd{left:-50px;top:1320px;width:1160px}
+.story .foot{top:1852px}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="scene">
+    <img class="set" id="set" src="assets/set-post.jpg" alt="">
+    <div class="shad">
+      <img class="b" id="sbt" src="assets/bottle-tempranillo-lit.png" alt=""><img class="b" id="sbv" src="assets/bottle-verdejo-lit.png" alt="">
+      <img id="sgr" src="assets/glass-red-T.png" alt=""><img id="sgw" src="assets/glass-white-T.png" alt="">
+    </div>
+    <div id="contacts"></div>
+    <img id="bt" src="assets/bottle-tempranillo-lit.png" alt="">
+    <img id="bv" src="assets/bottle-verdejo-lit.png" alt="">
+    <!-- glasses: backlight through the wine (screen) + real transmission (multiply) + real highlights (screen) -->
+    <img class="gr R" src="assets/glass-red-W.png" alt=""><img class="gr T" src="assets/glass-red-T.png" alt=""><img class="gr R" src="assets/glass-red-R.png" alt="">
+    <img class="gw R" src="assets/glass-white-W.png" alt=""><img class="gw T" src="assets/glass-white-T.png" alt=""><img class="gw R" src="assets/glass-white-R.png" alt="">
+    <!-- both trays as photographed on a table (same ~25 deg camera as the set) -->
+    <img id="fd" src="assets/boards-table-lit.png" alt="">
+    <div class="sun"></div>
+  </div>
+
+  <img class="logo t" src="../Teacher Day 20.11/assets/logo-canvas.svg" alt="Steersman Brewery">
+  <div class="t" id="title"></div>
+  <div class="sub t"><b>200K OFF</b> when you order <span class="br">Wine &amp; Cold Cut / Cheese Platter combo</span></div>
+  <div class="t" id="labels"></div>
+  <div class="foot t">the wines of<span>Bodegas Celaya</span></div>
+</div>
+<script>
+const q = new URLSearchParams(location.search);
+const f = q.get("f") || "post";
+document.body.className = f + " layer-" + (q.get("layer") || "all");
+if (q.get("bg")) document.querySelector(".sheet").insertAdjacentHTML("afterbegin", `<img class="bgimg" src="${q.get("bg")}" alt="">`);
+document.getElementById("set").src = `assets/set-${f}.jpg`;
+
+const C = {
+  post: {
+    // arched lines: [text, size, y at the ends, sag, half-width]
+    lines: [["WEDNESDAY", 58, 176, 30, 226], ["WINE & DINE", 142, 372, 86, 438]],
+    stars: [[132, 262, 20], [948, 254, 24], [272, 146, 12], [816, 140, 14], [84, 362, 11], [1004, 370, 12], [204, 206, 8]],
+    labs: [["Red Wine", "Bayanegra Tempranillo", 24, 470, "l"], ["White Wine", "Bayanegra Verdejo", 18, 762, "r"],
+           ["To Share", "Cold Cut Platter", 24, 870, "l"], ["To Share", "Cheese Platter", 18, 1186, "r"]],
+  },
+  story: {
+    lines: [["WEDNESDAY", 76, 372, 40, 290], ["WINE & DINE", 176, 610, 110, 500]],
+    stars: [[110, 500, 26], [972, 490, 30], [250, 330, 15], [838, 322, 17], [64, 640, 14], [1022, 648, 15], [176, 400, 10]],
+    labs: [["Red Wine", "Bayanegra Tempranillo", 28, 772, "l"], ["White Wine", "Bayanegra Verdejo", 28, 925, "r"],
+           ["To Share", "Cold Cut Platter", 28, 1420, "l"], ["To Share", "Cheese Platter", 28, 1700, "r"]],
+  }
+}[f];
+const H = f === "post" ? 1350 : 1920;
+
+// shadows + contact shadows copy each object's box
+for (const [s, o] of [["sbt", "#bt"], ["sbv", "#bv"], ["sgr", ".gr"], ["sgw", ".gw"]]) {
+  const r = getComputedStyle(document.querySelector(o));
+  Object.assign(document.getElementById(s).style, {left: r.left, top: r.top, height: r.height});
+}
+window.addEventListener("load", () => {
+  for (const sel of ["#bt", "#bv", ".gr", ".gw"]) {
+    const b = document.querySelector(sel).getBoundingClientRect(), w = b.width * 1.5;
+    document.getElementById("contacts").insertAdjacentHTML("beforeend",
+      `<div class="cs" style="left:${b.left + b.width / 2 - w / 2 + 8}px;top:${b.bottom - w * .09}px;width:${w}px;height:${w * .18}px"></div>`);
+  }
+});
+
+// arched title: shadow, gold extrude, gold outline, cream face, worn by a speckle mask
+const amp = s => s.replace("&", `<tspan font-family="Playfair Display" font-style="italic" font-weight="700" font-size="82%">&amp;</tspan>`);
+let defs = "", art = "";
+C.lines.forEach(([t, size, y, sag, hw], i) => {
+  defs += `<path id="arc${i}" d="M${540 - hw} ${y} Q540 ${y - 2 * sag} ${540 + hw} ${y}"/>` +
+          `<text id="tx${i}" font-family="Bronco" font-size="${size}" letter-spacing="${size * .03}" text-anchor="middle"><textPath href="#arc${i}" startOffset="50%">${amp(t)}</textPath></text>`;
+  const sw = size * .085, depth = Math.round(size * .11);
+  art += `<use href="#tx${i}" transform="translate(${size * .02} ${depth + size * .05})" fill="#00142a" stroke="#00142a" stroke-width="${sw * 1.6}" stroke-linejoin="round" opacity=".55" filter="url(#soft)"/>`;
+  for (let d = depth; d > 0; d--) art += `<use href="#tx${i}" transform="translate(0 ${d})" fill="#7a4f04" stroke="${d === depth ? "#2e1c00" : "#94660a"}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+  art += `<use href="#tx${i}" fill="none" stroke="#2a1a00" stroke-width="${sw + 3}" stroke-linejoin="round"/>` +
+         `<use href="#tx${i}" fill="none" stroke="var(--gold)" stroke-width="${sw}" stroke-linejoin="round"/>` +
+         `<use href="#tx${i}" fill="var(--cream)"/>`;
+});
+const star = ([x, y, r]) => `<path transform="translate(${x} ${y}) scale(${r})" d="M0-1C.12-.12.12-.12 1 0 .12.12.12.12 0 1-.12.12-.12.12-1 0-.12-.12-.12-.12 0-1Z"/>`;
+document.getElementById("title").innerHTML =
+  `<svg class="title" width="1080" height="${H}" viewBox="0 0 1080 ${H}"><defs>${defs}
+    <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="speck" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="3" seed="11"/>
+      <feColorMatrix values="-44 0 0 0 33.4  -44 0 0 0 33.4  -44 0 0 0 33.4  0 0 0 0 1"/></filter>
+    <mask id="worn" maskUnits="userSpaceOnUse" x="0" y="0" width="1080" height="${H}"><rect width="1080" height="${H}" fill="#fff" filter="url(#speck)"/></mask>
+  </defs><g mask="url(#worn)">${art}</g>
+  <g fill="var(--cream)" style="filter:drop-shadow(0 0 6px rgba(254,209,65,.7))">${C.stars.map(star).join("")}</g></svg>`;
+
+const box = document.getElementById("labels");
+for (const [cat, name, x, y, a] of C.labs) {
+  box.insertAdjacentHTML("beforeend",
+    `<div class="lab ${a}" style="${a === "r" ? "right" : "left"}:${x}px;top:${y}px"><small>${cat}</small><b>${name}</b></div>`);
+}
+</script>
+</body>
+</html>

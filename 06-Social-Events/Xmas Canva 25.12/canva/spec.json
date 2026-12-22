@@ -1,0 +1,1707 @@
+{
+ "1": [
+  {
+   "kind": "image",
+   "id": "glitter",
+   "box": [
+    163.0,
+    115.0,
+    754.0,
+    1235.0
+   ],
+   "file": "1-glitter.png"
+  },
+  {
+   "kind": "image",
+   "id": "book-l1",
+   "box": [
+    0.0,
+    0.0,
+    540.0,
+    196.5
+   ],
+   "file": "1-book-l1.png"
+  },
+  {
+   "kind": "image",
+   "id": "book-l2",
+   "box": [
+    0.0,
+    0.0,
+    552.0,
+    412.0
+   ],
+   "file": "1-book-l2.png"
+  },
+  {
+   "kind": "image",
+   "id": "book-l3",
+   "box": [
+    0.0,
+    205.6,
+    490.0,
+    421.5
+   ],
+   "file": "1-book-l3.png"
+  },
+  {
+   "kind": "image",
+   "id": "book-l4",
+   "box": [
+    0.0,
+    443.1,
+    421.0,
+    399.0
+   ],
+   "file": "1-book-l4.png"
+  },
+  {
+   "kind": "image",
+   "id": "book-l5",
+   "box": [
+    0.0,
+    680.6,
+    352.0,
+    376.0
+   ],
+   "file": "1-book-l5.png"
+  },
+  {
+   "kind": "image",
+   "id": "book-l6",
+   "box": [
+    0.0,
+    917.6,
+    283.0,
+    354.5
+   ],
+   "file": "1-book-l6.png"
+  },
+  {
+   "kind": "image",
+   "id": "book-l7",
+   "box": [
+    0.0,
+    1155.1,
+    214.0,
+    194.5
+   ],
+   "file": "1-book-l7.png"
+  },
+  {
+   "kind": "image",
+   "id": "book-r1",
+   "box": [
+    528.0,
+    0.0,
+    552.0,
+    303.0
+   ],
+   "file": "1-book-r1.png"
+  },
+  {
+   "kind": "image",
+   "id": "book-r2",
+   "box": [
+    556.0,
+    85.5,
+    523.5,
+    432.5
+   ],
+   "file": "1-book-r2.png"
+  },
+  {
+   "kind": "image",
+   "id": "book-r3",
+   "box": [
+    623.8,
+    323.1,
+    455.5,
+    409.0
+   ],
+   "file": "1-book-r3.png"
+  },
+  {
+   "kind": "image",
+   "id": "book-r4",
+   "box": [
+    693.1,
+    560.1,
+    386.0,
+    387.0
+   ],
+   "file": "1-book-r4.png"
+  },
+  {
+   "kind": "image",
+   "id": "book-r5",
+   "box": [
+    761.9,
+    797.6,
+    318.0,
+    365.5
+   ],
+   "file": "1-book-r5.png"
+  },
+  {
+   "kind": "image",
+   "id": "book-r6",
+   "box": [
+    831.2,
+    1034.6,
+    248.5,
+    315.0
+   ],
+   "file": "1-book-r6.png"
+  },
+  {
+   "kind": "image",
+   "id": "book-r7",
+   "box": [
+    901.0,
+    1272.6,
+    178.5,
+    77.0
+   ],
+   "file": "1-book-r7.png"
+  },
+  {
+   "kind": "image",
+   "id": "bauble-l",
+   "box": [
+    29.1,
+    0.0,
+    144.0,
+    139.5
+   ],
+   "file": "1-bauble-l.png"
+  },
+  {
+   "kind": "image",
+   "id": "bauble-r",
+   "box": [
+    823.0,
+    0.0,
+    140.0,
+    126.5
+   ],
+   "file": "1-bauble-r.png"
+  },
+  {
+   "kind": "image",
+   "id": "lamp",
+   "box": [
+    939.6,
+    75.0,
+    103.0,
+    276.5
+   ],
+   "file": "1-lamp.png"
+  },
+  {
+   "kind": "image",
+   "id": "cane-top",
+   "box": [
+    627.3,
+    246.6,
+    153.5,
+    160.5
+   ],
+   "file": "1-cane-top.png"
+  },
+  {
+   "kind": "image",
+   "id": "cone-1",
+   "box": [
+    249.3,
+    411.8,
+    126.5,
+    153.0
+   ],
+   "file": "1-cone-1.png"
+  },
+  {
+   "kind": "image",
+   "id": "lights",
+   "box": [
+    0.0,
+    291.5,
+    1080.0,
+    910.0
+   ],
+   "file": "1-lights.png"
+  },
+  {
+   "kind": "image",
+   "id": "bells",
+   "box": [
+    344.5,
+    86.0,
+    391.0,
+    362.0
+   ],
+   "file": "1-bells.png"
+  },
+  {
+   "kind": "image",
+   "id": "logo",
+   "box": [
+    400.0,
+    26.0,
+    280.0,
+    71.0
+   ],
+   "file": "1-logo.png"
+  },
+  {
+   "kind": "image",
+   "id": "star1",
+   "box": [
+    510.0,
+    532.0,
+    60.0,
+    60.0
+   ],
+   "file": "1-star1.png"
+  },
+  {
+   "kind": "text",
+   "id": "t1-head",
+   "text": "MERRY\nCHRISTMAS",
+   "x": 290,
+   "y": 612,
+   "w": 500,
+   "h": 175,
+   "size": 84,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1.04,
+   "rot": 0,
+   "font": "Bronco",
+   "weight": "400",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t1-vn",
+   "text": "Mỗi lon, mỗi chai đều giấu\nmột niềm vui Giáng Sinh.\nChúc bạn bình an & vui vẻ!",
+   "x": 300,
+   "y": 872,
+   "w": 480,
+   "h": 102,
+   "size": 24,
+   "color": "#F5E1A4",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1.42,
+   "rot": 0,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t1-sub",
+   "text": "MERRY CHRISTMAS\n& HAPPY NEW YEAR",
+   "x": 340,
+   "y": 1132,
+   "w": 400,
+   "h": 60,
+   "size": 20,
+   "color": "#F5E1A4",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1.5,
+   "rot": 0,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 80
+  },
+  {
+   "kind": "text",
+   "id": "t1-date",
+   "text": "25.12.2026",
+   "x": 390,
+   "y": 1212,
+   "w": 300,
+   "h": 20,
+   "size": 20,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1,
+   "rot": 0,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 120
+  },
+  {
+   "kind": "image",
+   "id": "stk-peach",
+   "box": [
+    54.4,
+    191.9,
+    193.5,
+    291.5
+   ],
+   "file": "1-stk-peach.png"
+  },
+  {
+   "kind": "image",
+   "id": "stk-dark-horse",
+   "box": [
+    74.5,
+    499.1,
+    140.0,
+    337.5
+   ],
+   "file": "1-stk-dark-horse.png"
+  },
+  {
+   "kind": "image",
+   "id": "stk-mango",
+   "box": [
+    55.0,
+    851.9,
+    192.0,
+    291.0
+   ],
+   "file": "1-stk-mango.png"
+  },
+  {
+   "kind": "image",
+   "id": "stk-tropical-punch",
+   "box": [
+    831.9,
+    382.4,
+    194.0,
+    291.5
+   ],
+   "file": "1-stk-tropical-punch.png"
+  },
+  {
+   "kind": "image",
+   "id": "stk-flying-bees",
+   "box": [
+    865.5,
+    689.1,
+    139.0,
+    337.5
+   ],
+   "file": "1-stk-flying-bees.png"
+  },
+  {
+   "kind": "image",
+   "id": "stk-pink-guava",
+   "box": [
+    833.0,
+    1042.4,
+    191.5,
+    290.5
+   ],
+   "file": "1-stk-pink-guava.png"
+  },
+  {
+   "kind": "image",
+   "id": "clip-dark-horse",
+   "box": [
+    96.1,
+    780.0,
+    83.5,
+    50.0
+   ],
+   "file": "1-clip-dark-horse.png"
+  },
+  {
+   "kind": "image",
+   "id": "clip-flying-bees",
+   "box": [
+    900.7,
+    970.0,
+    83.5,
+    50.5
+   ],
+   "file": "1-clip-flying-bees.png"
+  },
+  {
+   "kind": "image",
+   "id": "clip-peach",
+   "box": [
+    120.9,
+    426.4,
+    83.0,
+    51.5
+   ],
+   "file": "1-clip-peach.png"
+  },
+  {
+   "kind": "image",
+   "id": "hat-peach",
+   "box": [
+    52.9,
+    141.7,
+    180.5,
+    149.0
+   ],
+   "file": "1-hat-peach.png"
+  },
+  {
+   "kind": "image",
+   "id": "clip-mango",
+   "box": [
+    118.7,
+    1087.0,
+    83.5,
+    50.0
+   ],
+   "file": "1-clip-mango.png"
+  },
+  {
+   "kind": "image",
+   "id": "hat-mango",
+   "box": [
+    54.3,
+    801.7,
+    181.0,
+    150.0
+   ],
+   "file": "1-hat-mango.png"
+  },
+  {
+   "kind": "image",
+   "id": "clip-tropical-punch",
+   "box": [
+    875.9,
+    616.4,
+    83.0,
+    51.0
+   ],
+   "file": "1-clip-tropical-punch.png"
+  },
+  {
+   "kind": "image",
+   "id": "hat-tropical-punch",
+   "box": [
+    852.7,
+    331.2,
+    180.0,
+    148.0
+   ],
+   "file": "1-hat-tropical-punch.png"
+  },
+  {
+   "kind": "image",
+   "id": "clip-pink-guava",
+   "box": [
+    878.1,
+    1277.0,
+    83.5,
+    50.0
+   ],
+   "file": "1-clip-pink-guava.png"
+  },
+  {
+   "kind": "image",
+   "id": "hat-pink-guava",
+   "box": [
+    851.0,
+    991.9,
+    181.5,
+    149.0
+   ],
+   "file": "1-hat-pink-guava.png"
+  },
+  {
+   "kind": "image",
+   "id": "bauble-b",
+   "box": [
+    589.1,
+    1004.4,
+    116.0,
+    131.0
+   ],
+   "file": "1-bauble-b.png"
+  },
+  {
+   "kind": "image",
+   "id": "cone-2",
+   "box": [
+    620.4,
+    1167.1,
+    157.5,
+    176.0
+   ],
+   "file": "1-cone-2.png"
+  },
+  {
+   "kind": "image",
+   "id": "cane-b",
+   "box": [
+    0.0,
+    1164.4,
+    93.0,
+    185.5
+   ],
+   "file": "1-cane-b.png"
+  },
+  {
+   "kind": "image",
+   "id": "flakes",
+   "box": [
+    36.0,
+    465.5,
+    1025.5,
+    856.5
+   ],
+   "file": "1-flakes.png"
+  }
+ ],
+ "2": [
+  {
+   "kind": "image",
+   "id": "hang",
+   "box": [
+    873.5,
+    0.0,
+    190.5,
+    237.5
+   ],
+   "file": "2-hang.png"
+  },
+  {
+   "kind": "image",
+   "id": "logo2",
+   "box": [
+    390.0,
+    34.0,
+    300.0,
+    76.0
+   ],
+   "file": "2-logo2.png"
+  },
+  {
+   "kind": "text",
+   "id": "t2-greet",
+   "text": "Chúc bạn một Giáng Sinh\nthật ấm áp và đầy niềm vui\nbên người thân.",
+   "x": 540,
+   "y": 150,
+   "w": 440,
+   "h": 122,
+   "size": 30,
+   "color": "#003C71",
+   "opacity": 1,
+   "align": "start",
+   "lh": 1.36,
+   "rot": 0,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "image",
+   "id": "sleigh",
+   "box": [
+    777.4,
+    312.5,
+    277.5,
+    162.5
+   ],
+   "file": "2-sleigh.png"
+  },
+  {
+   "kind": "image",
+   "id": "santa",
+   "box": [
+    668.0,
+    470.0,
+    224.0,
+    360.0
+   ],
+   "file": "2-santa.png"
+  },
+  {
+   "kind": "shape",
+   "id": "panel",
+   "path": "M0 0H300L1080 1150V1350H0Z",
+   "vb": [
+    1080,
+    1350
+   ],
+   "box": [
+    0,
+    0,
+    1080,
+    1350
+   ],
+   "color": "#003C71"
+  },
+  {
+   "kind": "image",
+   "id": "tile19",
+   "box": [
+    0.0,
+    0.0,
+    307.5,
+    343.5
+   ],
+   "file": "2-tile19.png"
+  },
+  {
+   "kind": "text",
+   "id": "t19-m",
+   "text": "Tháng 12",
+   "x": -33.6,
+   "y": 26.7,
+   "w": 260,
+   "h": 36,
+   "size": 32,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1.125,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t19-d",
+   "text": "19",
+   "x": -25.9,
+   "y": 62.6,
+   "w": 280,
+   "h": 165,
+   "size": 165,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "800",
+   "ls": -20
+  },
+  {
+   "kind": "image",
+   "id": "tile21",
+   "box": [
+    0.0,
+    297.4,
+    175.5,
+    372.5
+   ],
+   "file": "2-tile21.png"
+  },
+  {
+   "kind": "text",
+   "id": "t21-m",
+   "text": "Tháng 12",
+   "x": -167.7,
+   "y": 365.4,
+   "w": 260,
+   "h": 36,
+   "size": 32,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1.125,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t21-d",
+   "text": "21",
+   "x": -160,
+   "y": 401.3,
+   "w": 280,
+   "h": 165,
+   "size": 165,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "800",
+   "ls": -20
+  },
+  {
+   "kind": "image",
+   "id": "tile22",
+   "box": [
+    113.6,
+    240.1,
+    387.0,
+    385.0
+   ],
+   "file": "2-tile22.png"
+  },
+  {
+   "kind": "text",
+   "id": "t22-m",
+   "text": "Tháng 12",
+   "x": 157.3,
+   "y": 308,
+   "w": 260,
+   "h": 36,
+   "size": 32,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1.125,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t22-d",
+   "text": "22",
+   "x": 165,
+   "y": 344,
+   "w": 280,
+   "h": 165,
+   "size": 165,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "800",
+   "ls": -20
+  },
+  {
+   "kind": "image",
+   "id": "tile24",
+   "box": [
+    0.0,
+    578.3,
+    363.5,
+    384.5
+   ],
+   "file": "2-tile24.png"
+  },
+  {
+   "kind": "text",
+   "id": "t24-m",
+   "text": "Tháng 12",
+   "x": 23.1,
+   "y": 646.7,
+   "w": 260,
+   "h": 36,
+   "size": 32,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1.125,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t24-d",
+   "text": "24",
+   "x": 30.9,
+   "y": 682.7,
+   "w": 280,
+   "h": 165,
+   "size": 165,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "800",
+   "ls": -20
+  },
+  {
+   "kind": "image",
+   "id": "tile26",
+   "box": [
+    0.0,
+    917.0,
+    229.5,
+    381.5
+   ],
+   "file": "2-tile26.png"
+  },
+  {
+   "kind": "text",
+   "id": "t26-m",
+   "text": "Tháng 12",
+   "x": -111,
+   "y": 985.4,
+   "w": 260,
+   "h": 36,
+   "size": 32,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1.125,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t26-d",
+   "text": "26",
+   "x": -103.3,
+   "y": 1021.4,
+   "w": 280,
+   "h": 165,
+   "size": 165,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "800",
+   "ls": -20
+  },
+  {
+   "kind": "image",
+   "id": "tile27",
+   "box": [
+    169.8,
+    860.7,
+    385.0,
+    385.0
+   ],
+   "file": "2-tile27.png"
+  },
+  {
+   "kind": "text",
+   "id": "t27-m",
+   "text": "Tháng 12",
+   "x": 214,
+   "y": 928.1,
+   "w": 260,
+   "h": 36,
+   "size": 32,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1.125,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t27-d",
+   "text": "27",
+   "x": 221.7,
+   "y": 964.1,
+   "w": 280,
+   "h": 165,
+   "size": 165,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "800",
+   "ls": -20
+  },
+  {
+   "kind": "image",
+   "id": "tile28",
+   "box": [
+    494.8,
+    802.4,
+    384.5,
+    385.0
+   ],
+   "file": "2-tile28.png"
+  },
+  {
+   "kind": "text",
+   "id": "t28-m",
+   "text": "Tháng 12",
+   "x": 539,
+   "y": 870.8,
+   "w": 260,
+   "h": 36,
+   "size": 32,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1.125,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t28-d",
+   "text": "28",
+   "x": 546.7,
+   "y": 906.8,
+   "w": 280,
+   "h": 165,
+   "size": 165,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "800",
+   "ls": -20
+  },
+  {
+   "kind": "image",
+   "id": "tile29",
+   "box": [
+    36.2,
+    1198.4,
+    366.5,
+    151.0
+   ],
+   "file": "2-tile29.png"
+  },
+  {
+   "kind": "text",
+   "id": "t29-m",
+   "text": "Tháng 12",
+   "x": 79.9,
+   "y": 1266.8,
+   "w": 260,
+   "h": 36,
+   "size": 32,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1.125,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t29-d",
+   "text": "29",
+   "x": 87.6,
+   "y": 1302.8,
+   "w": 280,
+   "h": 165,
+   "size": 165,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "800",
+   "ls": -20
+  },
+  {
+   "kind": "image",
+   "id": "tile30",
+   "box": [
+    360.7,
+    1141.6,
+    378.5,
+    207.5
+   ],
+   "file": "2-tile30.png"
+  },
+  {
+   "kind": "text",
+   "id": "t30-m",
+   "text": "Tháng 12",
+   "x": 404.8,
+   "y": 1209.5,
+   "w": 260,
+   "h": 36,
+   "size": 32,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1.125,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t30-d",
+   "text": "30",
+   "x": 412.6,
+   "y": 1245.5,
+   "w": 280,
+   "h": 165,
+   "size": 165,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "800",
+   "ls": -20
+  },
+  {
+   "kind": "image",
+   "id": "flap",
+   "box": [
+    24.1,
+    575.3,
+    372.0,
+    384.0
+   ],
+   "file": "2-flap.png"
+  },
+  {
+   "kind": "text",
+   "id": "t2-script",
+   "text": "Merry\nChristmas",
+   "x": 120.7,
+   "y": 752.5,
+   "w": 230,
+   "h": 104,
+   "size": 54,
+   "color": "#003C71",
+   "opacity": 1,
+   "align": "center",
+   "lh": 0.9259999999999999,
+   "rot": -10,
+   "font": "Script",
+   "weight": "400",
+   "ls": 0
+  },
+  {
+   "kind": "image",
+   "id": "tile25",
+   "box": [
+    301.0,
+    516.0,
+    393.0,
+    398.0
+   ],
+   "file": "2-tile25.png"
+  },
+  {
+   "kind": "text",
+   "id": "t25-m",
+   "text": "Tháng 12",
+   "x": 348.1,
+   "y": 589.4,
+   "w": 260,
+   "h": 36,
+   "size": 32,
+   "color": "#003C71",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1.125,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t25-d",
+   "text": "25",
+   "x": 355.8,
+   "y": 625.4,
+   "w": 280,
+   "h": 165,
+   "size": 165,
+   "color": "#003C71",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "800",
+   "ls": -20
+  },
+  {
+   "kind": "text",
+   "id": "t25-x",
+   "text": "Merry Christmas",
+   "x": 382.5,
+   "y": 786.4,
+   "w": 260,
+   "h": 32,
+   "size": 28,
+   "color": "#003C71",
+   "opacity": 1,
+   "align": "center",
+   "lh": 1.143,
+   "rot": -10,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "image",
+   "id": "hat25",
+   "box": [
+    511.6,
+    599.7,
+    98.0,
+    82.0
+   ],
+   "file": "2-hat25.png"
+  },
+  {
+   "kind": "image",
+   "id": "p2-dark-horse",
+   "box": [
+    833.4,
+    934.5,
+    143.0,
+    415.5
+   ],
+   "file": "2-p2-dark-horse.png"
+  },
+  {
+   "kind": "image",
+   "id": "p2-peach",
+   "box": [
+    718.6,
+    1095.0,
+    163.0,
+    255.0
+   ],
+   "file": "2-p2-peach.png"
+  },
+  {
+   "kind": "image",
+   "id": "p2-tropical-punch",
+   "box": [
+    926.6,
+    1095.0,
+    152.5,
+    255.0
+   ],
+   "file": "2-p2-tropical-punch.png"
+  },
+  {
+   "kind": "image",
+   "id": "snow2",
+   "box": [
+    0.0,
+    112.0,
+    1080.0,
+    1209.0
+   ],
+   "file": "2-snow2.png"
+  }
+ ],
+ "3": [
+  {
+   "kind": "image",
+   "id": "wood",
+   "box": [
+    0.0,
+    0.0,
+    1080.0,
+    1350.0
+   ],
+   "file": "3-wood.png"
+  },
+  {
+   "kind": "image",
+   "id": "grid",
+   "box": [
+    0.0,
+    0.0,
+    1080.0,
+    1350.0
+   ],
+   "file": "3-grid.png"
+  },
+  {
+   "kind": "image",
+   "id": "light",
+   "box": [
+    189.5,
+    302.0,
+    717.0,
+    996.0
+   ],
+   "file": "3-light.png"
+  },
+  {
+   "kind": "image",
+   "id": "vignette",
+   "box": [
+    0.0,
+    0.0,
+    1080.0,
+    1350.0
+   ],
+   "file": "3-vignette.png"
+  },
+  {
+   "kind": "text",
+   "id": "t3-16",
+   "text": "16",
+   "x": -135,
+   "y": 40,
+   "w": 300,
+   "h": 65,
+   "size": 58,
+   "color": "#D6DFEA",
+   "opacity": 1,
+   "align": "end",
+   "lh": 1.12,
+   "rot": -4,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t3-17",
+   "text": "17",
+   "x": 260,
+   "y": -22,
+   "w": 300,
+   "h": 65,
+   "size": 58,
+   "color": "#D6DFEA",
+   "opacity": 1,
+   "align": "end",
+   "lh": 1.12,
+   "rot": -4,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t3-20-day",
+   "text": "Sunday",
+   "x": -74,
+   "y": 440,
+   "w": 300,
+   "h": 38,
+   "size": 34,
+   "color": "#D6DFEA",
+   "opacity": 1,
+   "align": "end",
+   "lh": 1.12,
+   "rot": -4,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t3-20",
+   "text": "20",
+   "x": -77,
+   "y": 478,
+   "w": 300,
+   "h": 65,
+   "size": 58,
+   "color": "#D6DFEA",
+   "opacity": 1,
+   "align": "end",
+   "lh": 1.12,
+   "rot": -4,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t3-21-day",
+   "text": "Monday",
+   "x": 324,
+   "y": 384,
+   "w": 300,
+   "h": 38,
+   "size": 34,
+   "color": "#D6DFEA",
+   "opacity": 1,
+   "align": "end",
+   "lh": 1.12,
+   "rot": -4,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t3-21",
+   "text": "21",
+   "x": 321,
+   "y": 422,
+   "w": 300,
+   "h": 65,
+   "size": 58,
+   "color": "#D6DFEA",
+   "opacity": 1,
+   "align": "end",
+   "lh": 1.12,
+   "rot": -4,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t3-22-day",
+   "text": "Tuesday",
+   "x": 730,
+   "y": 326,
+   "w": 300,
+   "h": 38,
+   "size": 34,
+   "color": "#D6DFEA",
+   "opacity": 1,
+   "align": "end",
+   "lh": 1.12,
+   "rot": -4,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t3-22",
+   "text": "22",
+   "x": 727,
+   "y": 364,
+   "w": 300,
+   "h": 65,
+   "size": 58,
+   "color": "#D6DFEA",
+   "opacity": 1,
+   "align": "end",
+   "lh": 1.12,
+   "rot": -4,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t3-26-day",
+   "text": "Saturday",
+   "x": 800,
+   "y": 806,
+   "w": 300,
+   "h": 38,
+   "size": 34,
+   "color": "#D6DFEA",
+   "opacity": 1,
+   "align": "end",
+   "lh": 1.12,
+   "rot": -4,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t3-26",
+   "text": "26",
+   "x": 797,
+   "y": 844,
+   "w": 300,
+   "h": 65,
+   "size": 58,
+   "color": "#D6DFEA",
+   "opacity": 1,
+   "align": "end",
+   "lh": 1.12,
+   "rot": -4,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t3-28-day",
+   "text": "Monday",
+   "x": 452,
+   "y": 1236,
+   "w": 300,
+   "h": 38,
+   "size": 34,
+   "color": "#D6DFEA",
+   "opacity": 1,
+   "align": "end",
+   "lh": 1.12,
+   "rot": -4,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t3-28",
+   "text": "28",
+   "x": 449,
+   "y": 1274,
+   "w": 300,
+   "h": 65,
+   "size": 58,
+   "color": "#D6DFEA",
+   "opacity": 1,
+   "align": "end",
+   "lh": 1.12,
+   "rot": -4,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t3-29-day",
+   "text": "Tuesday",
+   "x": 800,
+   "y": 1196,
+   "w": 300,
+   "h": 38,
+   "size": 34,
+   "color": "#D6DFEA",
+   "opacity": 1,
+   "align": "end",
+   "lh": 1.12,
+   "rot": -4,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t3-29",
+   "text": "29",
+   "x": 797,
+   "y": 1234,
+   "w": 300,
+   "h": 65,
+   "size": 58,
+   "color": "#D6DFEA",
+   "opacity": 1,
+   "align": "end",
+   "lh": 1.12,
+   "rot": -4,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "image",
+   "id": "logo3",
+   "box": [
+    375.0,
+    96.0,
+    330.0,
+    84.0
+   ],
+   "file": "3-logo3.png"
+  },
+  {
+   "kind": "image",
+   "id": "box",
+   "box": [
+    282.9,
+    485.4,
+    528.0,
+    645.0
+   ],
+   "file": "3-box.png"
+  },
+  {
+   "kind": "text",
+   "id": "t3-script",
+   "text": "Merry\nChristmas",
+   "x": 372,
+   "y": 612,
+   "w": 350,
+   "h": 132,
+   "size": 72,
+   "color": "#FFF1C9",
+   "opacity": 0.62,
+   "align": "center",
+   "lh": 0.861,
+   "rot": -6,
+   "font": "Script",
+   "weight": "400",
+   "ls": 0
+  },
+  {
+   "kind": "image",
+   "id": "p3-dark-horse",
+   "box": [
+    452.7,
+    674.0,
+    134.0,
+    358.0
+   ],
+   "file": "3-p3-dark-horse.png"
+  },
+  {
+   "kind": "image",
+   "id": "p3-flying-bees",
+   "box": [
+    531.0,
+    673.5,
+    134.0,
+    354.5
+   ],
+   "file": "3-p3-flying-bees.png"
+  },
+  {
+   "kind": "image",
+   "id": "p3-peach",
+   "box": [
+    386.6,
+    801.0,
+    152.0,
+    243.0
+   ],
+   "file": "3-p3-peach.png"
+  },
+  {
+   "kind": "image",
+   "id": "p3-pink-guava",
+   "box": [
+    576.6,
+    801.0,
+    152.0,
+    243.0
+   ],
+   "file": "3-p3-pink-guava.png"
+  },
+  {
+   "kind": "image",
+   "id": "lid",
+   "box": [
+    0.0,
+    474.0,
+    466.0,
+    649.0
+   ],
+   "file": "3-lid.png"
+  },
+  {
+   "kind": "text",
+   "id": "t3-fri",
+   "text": "Friday",
+   "x": 96,
+   "y": 906,
+   "w": 260,
+   "h": 40,
+   "size": 36,
+   "color": "#D6DFEA",
+   "opacity": 1,
+   "align": "end",
+   "lh": 1.12,
+   "rot": 2,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "text",
+   "id": "t3-25",
+   "text": "25",
+   "x": 156,
+   "y": 952,
+   "w": 200,
+   "h": 70,
+   "size": 70,
+   "color": "#FED141",
+   "opacity": 1,
+   "align": "end",
+   "lh": 1,
+   "rot": 2,
+   "font": "Brico",
+   "weight": "600",
+   "ls": 0
+  },
+  {
+   "kind": "image",
+   "id": "bauble3-gold",
+   "box": [
+    926.5,
+    68.4,
+    152.5,
+    265.0
+   ],
+   "file": "3-bauble3-gold.png"
+  },
+  {
+   "kind": "image",
+   "id": "bauble3-red",
+   "box": [
+    0.0,
+    1075.7,
+    150.0,
+    238.0
+   ],
+   "file": "3-bauble3-red.png"
+  },
+  {
+   "kind": "image",
+   "id": "cane3",
+   "box": [
+    714.2,
+    707.9,
+    214.0,
+    258.0
+   ],
+   "file": "3-cane3.png"
+  },
+  {
+   "kind": "image",
+   "id": "ribbon3-a",
+   "box": [
+    256.3,
+    455.5,
+    133.0,
+    136.0
+   ],
+   "file": "3-ribbon3-a.png"
+  },
+  {
+   "kind": "image",
+   "id": "ribbon3-b",
+   "box": [
+    725.6,
+    588.8,
+    135.0,
+    128.0
+   ],
+   "file": "3-ribbon3-b.png"
+  },
+  {
+   "kind": "image",
+   "id": "ribbon3-c",
+   "box": [
+    133.2,
+    1098.4,
+    155.0,
+    174.0
+   ],
+   "file": "3-ribbon3-c.png"
+  }
+ ]
+}
