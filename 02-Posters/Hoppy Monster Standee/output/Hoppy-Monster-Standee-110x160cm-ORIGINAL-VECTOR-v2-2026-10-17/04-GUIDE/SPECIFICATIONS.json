@@ -1,0 +1,31 @@
+{
+  "finished_width_mm": 1100,
+  "finished_height_mm": 1600,
+  "outer_bbox_mm": [
+    0.0,
+    4.476141679532475e-13,
+    1100.0,
+    1600.0
+  ],
+  "mouth_width_mm": 700,
+  "mouth_height_mm": 935,
+  "mouth_top_above_floor_mm": 1184,
+  "mouth_bottom_above_floor_mm": 249,
+  "cheek_width_at_midbody_mm": 125,
+  "previous_cheek_width_at_midbody_mm": 75,
+  "bleed_mm": 3,
+  "aperture_clear_box_mm": {
+    "x": 270,
+    "y": 700,
+    "width": 560,
+    "height": 300
+  },
+  "max_cut_curve_approximation_error_mm": 0.026,
+  "native_art_vector": true,
+  "source_features_preserved": [
+    "eyes",
+    "horns",
+    "nostrils"
+  ],
+  "usage": "Adult seated/crouched behind opening, not upright walk-through."
+}

@@ -1,0 +1,47 @@
+{
+  "finished_width_mm": 1100,
+  "finished_height_mm": 1600,
+  "outer_bbox_mm": [
+    0.0,
+    2.338684801372892e-13,
+    1100.0,
+    1600.0
+  ],
+  "mouth_width_mm": 640.0,
+  "mouth_height_mm": 893.889,
+  "mouth_top_above_floor_mm": 1112.5,
+  "mouth_bottom_above_floor_mm": 218.611,
+  "cheek_widths_at_midbody_mm": [
+    210.0,
+    210.0
+  ],
+  "previous_cheek_widths_mm": [
+    125,
+    125
+  ],
+  "bleed_mm": 3,
+  "clearances_mm": {
+    "left_eye_to_mouth_mm": 67.29721784467527,
+    "right_eye_to_mouth_mm": 67.33874976612591,
+    "nose_to_mouth_mm": 55.708432069902194,
+    "left_horn_to_eye_mm": 91.1415964045882,
+    "right_horn_to_eye_mm": 104.8538271738295
+  },
+  "native_source_feature_paths": 24,
+  "usage": "Adult seated/crouched behind opening. Physical support/substrate by fabricator.",
+  "detail_texture": {
+    "type": "native vector tonal shapes and sparse stipple",
+    "vector_dots": 703,
+    "geometry_unchanged_from": "SOLID-v3",
+    "artwork_print_effects_only": true,
+    "hand_drawn_fur_strands": 67,
+    "fur_type": "closed tapered vector ink marks"
+  },
+  "surface_shading": {
+    "type": "native CMYK vector gradients and vector soft shadows",
+    "light_direction": "upper left",
+    "same_cut_geometry_as_v5": true,
+    "soft_shadow_raster_filters": 0,
+    "operations": 813
+  }
+}

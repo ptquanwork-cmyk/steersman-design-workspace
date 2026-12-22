@@ -1,0 +1,137 @@
+{
+  "source_vector_sha256": "04677771e03bc5ea6467468d34c8e6cf292addf2914af394838f838453b3ee47",
+  "source": "Hoppy-Original-Vector.svg, official supplied sticker vector",
+  "features": {
+    "horns": [
+      {
+        "source_path_index": 3983,
+        "fill": "#fbe221",
+        "source_d_sha256": "b003adb3c94954d8f17bfe097514d62436e84fa5e364ef389ebc8a5394db1d77"
+      },
+      {
+        "source_path_index": 3984,
+        "fill": "#030505",
+        "source_d_sha256": "9061f09bc78adde6a4661fbdf60df4eee2ac22d028cd10d02d2155d9d619ec79"
+      },
+      {
+        "source_path_index": 3985,
+        "fill": "#030505",
+        "source_d_sha256": "484b9da1ad380bdb142d9e75943a1bc8445d406c834678cf5e878fe50a5a9df9"
+      },
+      {
+        "source_path_index": 3986,
+        "fill": "#fbe221",
+        "source_d_sha256": "2c631e29d499865b26379750c898024e27aebf78bc343aa82931d99518bfd8d1"
+      },
+      {
+        "source_path_index": 3987,
+        "fill": "#030505",
+        "source_d_sha256": "923cb7cd6624f3b888bf01323e53309babcfd52ef99b1084bfb1da85749bb6d4"
+      },
+      {
+        "source_path_index": 3988,
+        "fill": "#3c50a2",
+        "source_d_sha256": "c88ba281ac5e6406458082e2ebc491b8c394defda7a7eb40d20c1f60f24a6c58"
+      },
+      {
+        "source_path_index": 3989,
+        "fill": "#030505",
+        "source_d_sha256": "789426c4d05791c85dfc9b01b021f96ea6883ee85d4c7fffdb3ad9483fba0a05"
+      },
+      {
+        "source_path_index": 4010,
+        "fill": "#3c50a2",
+        "source_d_sha256": "2bbfcd09cbcf8122cd1a0b3ec35496edc7ae9ad32ddc3fc744376c31e1708b7e"
+      },
+      {
+        "source_path_index": 4011,
+        "fill": "#3c50a2",
+        "source_d_sha256": "e84790e396d3d326fc3e9a32c512291fbb38de8e5f81444be4bed0d83181e73d"
+      },
+      {
+        "source_path_index": 4012,
+        "fill": "#3c50a2",
+        "source_d_sha256": "6560bbe7a215140b99315e5fd1b572b18b4c8b2331fda61ce646fcb47129b960"
+      },
+      {
+        "source_path_index": 4013,
+        "fill": "#3c50a2",
+        "source_d_sha256": "4f6173cc5d6776eb953c0daac44f0f09fa6f12566d0bd1de8f8da361e505499f"
+      }
+    ],
+    "left_eye": [
+      {
+        "source_path_index": 4000,
+        "fill": "#ffffff",
+        "source_d_sha256": "ee620f0ed36340b090258a316fc9e08ee8558ddcd2ec92178de000d4dac06e8d"
+      },
+      {
+        "source_path_index": 4001,
+        "fill": "#030505",
+        "source_d_sha256": "85524d0c1ebc0da3a7db9e732408c391b2f42d26384c8f305add0d6047ae9fcd"
+      },
+      {
+        "source_path_index": 4002,
+        "fill": "#030404",
+        "source_d_sha256": "154951f3e0265692fa59694e2a8cfb4daad41e0d7fcf8873956039c22deedbda"
+      },
+      {
+        "source_path_index": 4003,
+        "fill": "#d02645",
+        "source_d_sha256": "6bd7b3817262b3e89eadf1805a789842ba5e98f2ed44b2158aa7eefbda919ec1"
+      },
+      {
+        "source_path_index": 4017,
+        "fill": "#030505",
+        "source_d_sha256": "d7bd636ffc34a0bb04cf4eec192ee541c11f38c4a19ed37d6628458d8e954ad9"
+      }
+    ],
+    "right_eye": [
+      {
+        "source_path_index": 4004,
+        "fill": "#ffffff",
+        "source_d_sha256": "c39198f4a21378fe966a38588343fb88c16869a5141cbdade825885f8ab6e6dd"
+      },
+      {
+        "source_path_index": 4005,
+        "fill": "#030505",
+        "source_d_sha256": "1599a52c39742e1a19b1d4fc6f39f655b24e159f3bbf8b3898cce71cbf50047b"
+      },
+      {
+        "source_path_index": 4006,
+        "fill": "#030404",
+        "source_d_sha256": "646652486d0a08e23e69bd8a1ae19f9c01ad2d1687e6a4c2783aa012612a35a5"
+      },
+      {
+        "source_path_index": 4007,
+        "fill": "#d02645",
+        "source_d_sha256": "8ef30a6329deec480d676bf77d60fb70069b0bf81a5f3c5e388b0cdf2e1ce10d"
+      },
+      {
+        "source_path_index": 4018,
+        "fill": "#030505",
+        "source_d_sha256": "ca19f12b9fc35dcc97e745b607538c1ff754ff79407f82cf106f93775583c5bf"
+      }
+    ],
+    "nostrils": [
+      {
+        "source_path_index": 4008,
+        "fill": "#030505",
+        "source_d_sha256": "2c3b5f84b91c8931da0b4d061fa86c81dd30b731b383ca7190f9afe79ecb3f00"
+      },
+      {
+        "source_path_index": 4009,
+        "fill": "#030505",
+        "source_d_sha256": "4735a47639b00d5f8be1bfdbc8bb2637d3c204ae2d9f891510420831f4379a37"
+      }
+    ],
+    "body_mark": [
+      {
+        "source_path_index": 3995,
+        "fill": "#bbddaa",
+        "source_d_sha256": "3774a5c405b845eb884146e2fecaf7b5173e5639e03d00b8ddc982263037cc67"
+      }
+    ]
+  },
+  "method": "Original native path commands converted with affine transformations only; eyes, horns, nostrils not redrawn. Mouth/cheeks adapted for photo cut-out."
+}

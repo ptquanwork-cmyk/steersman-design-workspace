@@ -1,0 +1,11 @@
+{
+  "operations": 813,
+  "gradients": 27,
+  "soft_shadows": 13,
+  "native_vector_shadows": true,
+  "embedded_raster_artwork": false,
+  "source_feature_contours_unchanged": true,
+  "cut_geometry_unchanged": true,
+  "outer_path_sha256": "dbe7158c1425b692252ab54640c32ca46464c1b0c9aa82475e64c1836fce2551",
+  "mouth_path_sha256": "76bbb0e7189fbd6dc2ad7bb2bc10e316dbb2040852a1db72cc2c2ae9515c82ad"
+}

@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "pdf_checks": [
+    {
+      "file": "01-PRINT-TRIM-CMYK-1100x1600mm.pdf",
+      "page_mm": [
+        1099.9999166666666,
+        1599.9999749999997
+      ],
+      "trim_mm": [
+        1100.000001333333,
+        1599.9999996944443
+      ],
+      "embedded_images": 0,
+      "spot_plates": []
+    },
+    {
+      "file": "02-PRINT-BLEED3mm-CMYK-1100x1600mm.pdf",
+      "page_mm": [
+        1105.999961111111,
+        1606.0000194444442
+      ],
+      "trim_mm": [
+        1099.999998860361,
+        1600.0000007492497
+      ],
+      "embedded_images": 0,
+      "spot_plates": []
+    },
+    {
+      "file": "03-CUT-ONLY-1100x1600mm.pdf",
+      "page_mm": [
+        1099.9999166666666,
+        1599.9999749999997
+      ],
+      "trim_mm": [
+        1100.000001333333,
+        1599.9999996944443
+      ],
+      "embedded_images": 0,
+      "spot_plates": [
+        "/CutContour",
+        "/CutMouth"
+      ]
+    }
+  ],
+  "PNG_300dpi": {
+    "pixels": [
+      12992,
+      18898
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "mode": "RGBA",
+    "crc_and_full_decode": "passed",
+    "decoded_bytes": 982110162,
+    "transparent_mouth_and_outside": "passed"
+  },
+  "closed_cut_paths": 2,
+  "middle_cheek_widths_mm": [
+    125.0,
+    125.0
+  ],
+  "native_source_paths_verified": 24,
+  "source_geometry_sha256_check": "passed",
+  "outer_and_aperture_geometry_valid": true,
+  "artwork_native_vector": true,
+  "visual_QA": "RGB artwork, CMYK print and A3 cut/dimension guide reviewed.",
+  "limitations": [
+    "Not an on-site survey.",
+    "Adults use a seated/crouched pose at 160 cm total height.",
+    "Printer sets physical substrate, supports and ICC/RIP."
+  ]
+}

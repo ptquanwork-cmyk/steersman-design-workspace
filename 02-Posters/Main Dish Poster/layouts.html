@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Steersman Long Menu Layouts</title>
+<style>
+/* Long Menu, 3 layout options. 1rem = 1 mm on the 600 x 1200 mm print. ?v=1|2|3  ?px=W renders W px wide. */
+@font-face{font-family:Bronco;src:url(assets/fonts/Bronco.ttf)}
+@font-face{font-family:Commissioner;font-weight:400;src:url(assets/fonts/Commissioner-Regular.ttf)}
+@font-face{font-family:Commissioner;font-weight:600;src:url(assets/fonts/Commissioner-SemiBold.ttf)}
+@page{size:600mm 1200mm;margin:0}
+:root{--anchor:#051C2C;--beacon:#FED141;--canvas:#F5E1A4}
+html{font-size:1mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+*{box-sizing:border-box;margin:0;padding:0}
+img{display:block}
+[hidden]{display:none!important}  /* .burst sets display:grid, which beat the hidden attribute */
+.sheet{width:600rem;height:1200rem;position:relative;overflow:hidden}
+.sheet>*{position:absolute}
+.bg{inset:0;width:600rem;height:1200rem}
+.c{left:50%;transform:translateX(-50%)}
+
+.h{font-family:Bronco;font-weight:400;line-height:1;white-space:nowrap}
+.h span{display:block}
+.big{line-height:.84}
+
+.dish{z-index:2}
+.dish .hs{position:absolute;inset:0;width:100%;transform:translate(9rem,12rem)}
+.dish .food{position:relative;width:100%}
+
+.burst{z-index:3;display:grid;place-items:center;text-align:center;font-family:Bronco;line-height:.9}
+.burst svg{position:absolute;inset:0;width:100%;height:100%}
+.burst div{position:relative}
+.burst b{display:block;font-weight:400}
+
+.tags{list-style:none;display:flex;z-index:3}
+.flavors li{width:132rem;border-radius:12rem;padding:9rem 4rem 10rem;text-align:center}
+.flavors b{display:block;font:400 23.5rem/1 Bronco;letter-spacing:.02em;white-space:nowrap}
+.flavors span{display:block;font:400 10.5rem/1.15 Commissioner;margin-top:5rem;white-space:nowrap}
+.kinds li{display:flex;align-items:center;gap:8rem;border-radius:40rem;padding:5rem 16rem 5rem 5rem}
+.kinds img{width:46rem;height:46rem;border-radius:50%;object-fit:cover}
+.kinds b{display:block;font:400 21rem/1 Bronco;letter-spacing:.02em}
+.kinds span{display:block;font:600 9.6rem/1.15 Commissioner;margin-top:3rem;white-space:nowrap}
+.tags li:nth-child(1){transform:rotate(-3deg)}
+.tags li:nth-child(2){transform:rotate(2deg)}
+.tags li:nth-child(3){transform:rotate(-2deg)}
+.tags li:nth-child(4){transform:rotate(3deg)}
+.pick{font-size:19rem;letter-spacing:.12em;display:flex;align-items:center;gap:10rem}
+.pick i{width:34rem;height:1.5rem;background:currentColor}
+
+.tape{font:400 33rem/1 Bronco;letter-spacing:.03em;white-space:nowrap;padding:10rem 34rem 9rem;z-index:3;
+  clip-path:polygon(0 0,100% 0,97% 25%,100% 50%,97% 75%,100% 100%,0 100%,3% 75%,0 50%,3% 25%)}
+.badge{font:400 64rem/1 Bronco;padding:8rem 22rem 6rem;border-radius:10rem;z-index:3}
+.spark{z-index:3}
+.crumb{position:absolute;z-index:4}
+.cjv{font-size:30rem;line-height:1.02;z-index:3}
+.v1 .cjv{left:34rem;top:84rem}
+.v2 .cjv,.v3 .cjv{display:none}
+
+/* palette helpers: Y = yellow-on-navy items, N = navy-on-yellow items */
+.N{background:var(--anchor);color:var(--beacon)}
+.N span{color:var(--canvas)}
+.Y{background:var(--beacon);color:var(--anchor)}
+.kinds .Y img,.kinds li img{box-shadow:0 0 0 2.4rem var(--anchor)}
+
+/* =========== V1  zig-zag sticker board (refs: burger grand-opening, hot-dog torn paper) =========== */
+.v1 .sheet{background:var(--beacon);color:var(--anchor)}
+.v1 .logo{top:24rem;width:150rem}
+.v1 .kh{right:34rem;top:76rem;text-align:right}
+.v1 .k1{font-size:42rem;margin-bottom:6rem}
+.v1 .k2a,.v1 .k2b{font-size:116rem}
+.v1 .kd{left:10rem;top:373rem;width:420rem;transform:rotate(-8deg)}
+.v1 .kb{left:34rem;top:196rem;width:122rem;height:122rem;color:var(--beacon);transform:rotate(-12deg)}
+.v1 .kb b{font-size:62rem}.v1 .kb span{font-size:20rem}
+.v1 .pick{right:34rem;top:332rem}
+.v1 .pick i:first-child{display:none}
+.v1 .flavors{right:34rem;top:362rem;flex-direction:column;gap:10rem}
+.v1 .sh{left:34rem;top:668rem}
+.v1 .s1,.v1 .s2{font-size:116rem}
+.v1 .s1+.s2{display:block}
+.v1 .sd{left:185rem;top:912rem;width:420rem;transform:rotate(7deg)}
+.v1 .sb{left:440rem;top:672rem;width:128rem;height:128rem;color:var(--beacon);transform:rotate(10deg)}
+.v1 .sb b{font-size:22rem}
+.v1 .kinds{left:30rem;top:893rem;flex-direction:column;gap:10rem}
+.v1 .tape{top:1132rem}
+
+/* =========== V2  giant type pop-out (refs: teriyaki chopsticks, ramen, one-bite-away) =========== */
+.v2 .sheet{background:var(--beacon);color:var(--anchor)}
+.v2 .logo{top:24rem;width:150rem}
+.v2 .kh{left:0;right:0;top:70rem;text-align:center}
+.v2 .k1{font-size:52rem;margin-bottom:2rem}
+.v2 .k2a{font-size:206rem}
+.v2 .k2b{display:none}
+.v2 .kbadge{left:24rem;top:280rem;transform:rotate(-7deg)}
+.v2 .kd{left:50%;top:236rem;width:590rem;transform:translateX(-50%) rotate(-5deg)}
+.v2 .kb{right:16rem;top:30rem;width:116rem;height:116rem;color:var(--beacon);transform:rotate(-12deg)}
+.v2 .kb b{font-size:58rem}.v2 .kb span{font-size:19rem}
+.v2 .pick{display:none}
+.v2 .flavors{top:582rem;gap:10rem}
+.v2 .sh{left:0;right:0;top:664rem;text-align:center;color:var(--beacon)}
+.v2 .s1{font-size:212rem}
+.v2 .s2{display:none}
+.v2 .sbadge{right:24rem;top:812rem;transform:rotate(6deg)}
+.v2 .sd{left:50%;top:812rem;width:590rem;transform:translateX(-50%) rotate(4deg)}
+.v2 .kinds{top:1074rem;left:30rem;right:30rem;justify-content:space-between}
+.v2 .tape{top:1138rem}
+.v2 .lines{z-index:3}
+
+/* =========== V3  centre stack + ribbon (refs: noodle menu ribbon, hot-dog stack, fried-chicken promo) =========== */
+.v3 .sheet{background:var(--anchor);color:var(--beacon)}
+.v3 .logo{top:24rem;width:150rem}
+.v3 .kh{left:0;right:0;top:70rem;text-align:center}
+.v3 .k1{font-size:46rem;color:var(--canvas);margin-bottom:4rem}
+.v3 .k2a,.v3 .k2b{display:inline!important;font-size:100rem}
+.v3 .k2b,.v3 .s2{margin-left:.22em}
+.v3 .pick{top:222rem;color:var(--canvas)}
+.v3 .flavors{top:250rem;gap:10rem}
+.v3 .kd{left:50%;top:380rem;width:520rem;transform:translateX(-50%) rotate(-7deg)}
+.v3 .kb{left:10rem;top:352rem;width:112rem;height:112rem;color:var(--anchor);transform:rotate(-12deg)}
+.v3 .kb b{font-size:56rem}.v3 .kb span{font-size:18rem}
+.v3 .sd{left:50%;top:676rem;width:530rem;transform:translateX(-50%) rotate(6deg)}
+.v3 .sb{right:8rem;top:850rem;width:122rem;height:122rem;color:var(--anchor);transform:rotate(10deg)}
+.v3 .sb b{font-size:21rem}
+.v3 .kinds{top:1096rem;left:30rem;right:30rem;justify-content:space-between}
+.v3 .sh{left:0;right:0;top:996rem;text-align:center}
+.v3 .s1,.v3 .s2{display:inline!important;font-size:98rem}
+.v3 .tape{display:none}
+
+/* shared extras for 4-6 */
+.x{position:absolute}
+.band{left:-20rem;right:-20rem;z-index:3;overflow:hidden;white-space:nowrap;font:400 26rem/1 Bronco;letter-spacing:.04em;padding:12rem 0 10rem}
+.card{z-index:1;border-radius:28rem}
+.bottle{z-index:2}
+.bottle .hs{position:absolute;inset:0;width:100%;transform:translate(7rem,9rem)}
+.bottle .food{position:relative;width:100%}
+.ico{display:block;width:64rem;height:64rem;border-radius:50%;margin:0 auto 7rem;padding:11rem}
+.ico svg{width:100%;height:100%;display:block}
+
+/* =========== V4  crunch: giant cream type, action rays, crumbs, platter popping out of a card =========== */
+.v4 .sheet{background:var(--anchor);color:var(--canvas)}
+.v4 .logo{top:24rem;width:150rem}
+.v4 .kh{left:30rem;top:74rem;text-align:left;z-index:1}
+.v4 .k1{font-size:44rem;color:var(--beacon);margin-bottom:4rem}
+.v4 .k2a,.v4 .k2b{font-size:184rem}
+.v4 .kd{left:200rem;top:405rem;width:430rem;transform:rotate(-10deg)}
+.v4 .kb,.v4 .cjv{display:none}
+.v4 .pick{left:30rem;top:470rem;font-size:17rem;color:var(--beacon);transform:none}
+.v4 .pick i:first-child{display:none}
+.v4 .flavors{left:30rem;top:500rem;flex-direction:column;gap:9rem}
+.v4 .flavors li{width:auto;padding:0;text-align:left;background:none;transform:none!important}
+.v4 .flavors b{font-size:24rem;color:var(--beacon)}
+.v4 .flavors span{font-size:11rem;color:var(--canvas);margin-top:3rem}
+.v4 .sh{left:52rem;top:802rem;text-align:left;color:var(--anchor);z-index:2}
+.v4 .s1,.v4 .s2{display:inline!important;font-size:78rem}
+.v4 .s2{margin-left:.22em}
+.v4 .sd{left:50%;top:872rem;width:530rem;transform:translateX(-50%) rotate(4deg)}
+.v4 .sb{right:4rem;top:752rem;width:118rem;height:118rem;transform:rotate(12deg)}
+.v4 .sb b{font-size:21rem}
+.v4 .kinds{top:1112rem;left:44rem;right:44rem;justify-content:space-between}
+.v4 .tape{display:none}
+
+/* =========== V5  diner table: navy wall, yellow gingham table, beers, speech bubbles =========== */
+.v5 .sheet{background:var(--anchor);color:var(--beacon)}
+.v5 .logo{top:24rem;width:150rem}
+.v5 .kh{left:0;right:0;top:70rem;text-align:center}
+.v5 .k1{font-size:42rem;color:var(--canvas);margin-bottom:4rem}
+.v5 .k2a,.v5 .k2b{display:inline!important;font-size:100rem}
+.v5 .k2b,.v5 .s2{margin-left:.22em}
+.v5 .pick,.v5 .cjv{display:none}
+.v5 .flavors{top:212rem;left:30rem;right:30rem;justify-content:space-between}
+.v5 .sh{left:0;right:0;top:292rem;text-align:center}
+.v5 .s1,.v5 .s2{display:inline!important;font-size:92rem}
+.v5 .kinds{top:384rem;left:30rem;right:30rem;justify-content:space-between}
+.v5 .kd{left:-8rem;top:520rem;width:500rem;transform:rotate(-7deg)}
+.v5 .kb{left:4rem;top:478rem;width:104rem;height:104rem;transform:rotate(-12deg)}
+.v5 .kb b{font-size:52rem}.v5 .kb span{font-size:17rem}
+.v5 .sd{left:112rem;top:834rem;width:510rem;transform:rotate(5deg)}
+.v5 .tape{top:1118rem;transform:translateX(-50%) rotate(-2deg)}
+
+/* =========== V6  retail promo: frame, ribbons, illustrated flavour icons, halftone =========== */
+.v6 .sheet{background:var(--beacon);color:var(--beacon)}
+.v6 .logo{top:26rem;width:150rem}
+.v6 .kh{left:0;right:0;top:188rem;text-align:center;color:var(--canvas)}
+.v6 .k1{display:none!important}
+.v6 .k2a,.v6 .k2b{display:inline!important;font-size:104rem}
+.v6 .k2b{margin-left:.22em}
+.v6 .kd{left:50%;top:294rem;width:520rem;transform:translateX(-50%) rotate(-5deg)}
+.v6 .kb{left:24rem;top:286rem;width:106rem;height:106rem;color:var(--anchor);transform:rotate(-12deg)}
+.v6 .kb b{font-size:54rem}.v6 .kb span{font-size:17rem}
+.v6 .pick,.v6 .cjv{display:none}
+.v6 .flavors{top:606rem;left:36rem;right:36rem;justify-content:space-between}
+.v6 .flavors li{width:128rem;padding:0;background:none}
+.v6 .flavors b{color:var(--beacon);font-size:21rem}
+.v6 .flavors span{color:var(--canvas)}
+.v6 .sh{display:none}
+.v6 .sd{left:50%;top:826rem;width:520rem;transform:translateX(-50%) rotate(4deg)}
+.v6 .sb{right:24rem;top:968rem;width:112rem;height:112rem;transform:rotate(12deg)}
+.v6 .sb b{font-size:20rem}
+.v6 .kinds{top:1078rem;left:40rem;right:40rem;justify-content:space-between}
+.v6 .tape{display:none}
+
+/* =========== V7 / V8  flying food (client round 4: subject not flat, real cut-out pieces, TVC grade) =========== */
+.fx{z-index:4}
+.v7 .kd,.v7 .sd,.v8 .kd,.v8 .sd,.v7 .kb,.v8 .kb,.v7 .cjv,.v8 .cjv,.v7 .pick,.v8 .pick,.v7 .tape{display:none}
+.v7 .logo,.v8 .logo{top:24rem;width:150rem}
+.v7 .flavors{top:694rem}
+.v7 .flavors,.v8 .flavors{left:30rem;right:30rem;top:682rem;justify-content:space-between}
+.v7 .s1,.v7 .s2,.v8 .s1,.v8 .s2{display:inline!important;font-size:80rem}
+.v7 .s2,.v8 .s2{margin-left:.22em}
+.v7 .kinds,.v8 .kinds{top:1124rem;left:30rem;right:30rem;justify-content:space-between}
+/* V7  everything bursts out of the tray */
+.v7 .sheet{background:var(--anchor);color:var(--canvas)}
+.v7 .kh{left:0;right:0;top:76rem;text-align:center;z-index:1}
+.v7 .k1{font-size:44rem;color:var(--beacon);margin-bottom:6rem}
+.v7 .k2a,.v7 .k2b{font-size:186rem}
+.v7 .sh{left:0;right:0;top:832rem;text-align:center;color:var(--beacon);z-index:1}
+/* V8  pieces rocket up to the sky */
+.v8 .sheet{background:var(--beacon);color:var(--anchor)}
+.v8 .kh{left:32rem;top:80rem;text-align:left;z-index:1}
+.v8 .k1{font-size:40rem;margin-bottom:6rem}
+.v8 .k2a,.v8 .k2b{font-size:160rem}
+.v8 .sh{left:32rem;top:840rem;color:var(--beacon);z-index:1}
+.v8 .s1,.v8 .s2{font-size:70rem}
+.v8 .tape{left:24rem;top:748rem;transform:rotate(-2deg)}
+
+/* =========== V9 / V10  clean flying food (round 5: no food over text, flat backgrounds, calmer layout) =========== */
+.v9 .kd,.v9 .sd,.v10 .kd,.v10 .sd,.v9 .kb,.v10 .kb,.v9 .cjv,.v10 .cjv,.v9 .pick,.v10 .pick{display:none}
+.v9 .logo,.v10 .logo{top:24rem;width:150rem}
+.v9 .tape.Y,.v10 .tape.Y{background:none;color:var(--beacon);clip-path:none;padding:0;font-size:28rem;top:1146rem}
+.v9 .s1,.v9 .s2,.v10 .s1,.v10 .s2{display:inline!important}
+.v9 .s2,.v10 .s2,.v9 .k2b{margin-left:.22em}
+.v9 .kinds,.v10 .kinds{top:1070rem;left:30rem;right:30rem;justify-content:space-between}
+.v9 .flavors,.v10 .flavors{left:30rem;right:30rem;justify-content:space-between}
+.v9 .sheet{background:var(--anchor);color:var(--canvas)}
+.v9 .kh{left:0;right:0;top:84rem;text-align:center;z-index:1}
+.v9 .k1{font-size:40rem;color:var(--beacon);margin-bottom:6rem}
+.v9 .k2a,.v9 .k2b{display:inline!important;font-size:110rem}
+.v9 .flavors{top:628rem}
+.v9 .sh{left:0;right:0;top:742rem;text-align:center;color:var(--beacon);z-index:1}
+.v9 .s1,.v9 .s2{font-size:80rem}
+.v10 .sheet{background:var(--beacon);color:var(--anchor)}
+.v10 .kh{left:34rem;top:84rem;text-align:left;z-index:1}
+.v10 .k1{font-size:40rem;margin-bottom:6rem}
+.v10 .k2a,.v10 .k2b{font-size:128rem}
+.v10 .flavors{top:372rem}
+.v10 .sh{left:34rem;top:760rem;color:var(--beacon);z-index:1}
+.v10 .s1,.v10 .s2{font-size:70rem}
+
+/* =========== F11-F13  layouts 3 / 4 / 5 rebuilt with the real TVC trays + flying pieces (no food over text, no textures) =========== */
+.f11 .kd,.f11 .sd,.f12 .kd,.f12 .sd,.f13 .kd,.f13 .sd{display:none}
+.f12 .sb{top:770rem}
+.f11 .sb,.f13 .kb{z-index:6}  /* badges sit on top of the trays */
+.f11 .sb{top:800rem}  /* client: star clear of the CRAFT BEER ribbon */
+</style>
+</head>
+<body>
+<main class="sheet">
+  <svg class="bg" viewBox="0 0 600 1200" preserveAspectRatio="none"></svg>
+  <img class="logo c" src="assets/logo/logotype-anchor.svg" alt="Steersman Brewery">
+
+  <div class="h kh"><span class="k1">CAPTAIN'S FRIED</span><span class="big k2a">CHICKEN</span><span class="big k2b">BITES</span></div>
+  <div class="h badge kbadge N" hidden>BITES</div>
+  <div class="dish kd"><img class="hs" src="assets/karaage-hard-shadow-anchor.png" alt=""><img class="food" src="assets/karaage-sticker.png" alt="Captain's Fried Chicken Bites"></div>
+  <div class="burst kb"><svg viewBox="0 0 100 100"><polygon class="star"/></svg><div><b>4</b><span>FLAVORS!</span></div></div>
+  <div class="h cjv">CRISPY.<br>JUICY.<br>ADDICTIVE!</div>
+  <div class="h pick c"><i></i>PICK YOUR FLAVOR<i></i></div>
+  <ul class="tags flavors">
+    <li><b>HABANERO</b><span>Spicy &amp; Hot</span></li>
+    <li><b>BUFFALO</b><span>Tangy &amp; Vinegary</span></li>
+    <li><b>CAJUN</b><span>Smoky &amp; Peppery</span></li>
+    <li><b>LEMON PEPPER</b><span>Zesty &amp; Umami</span></li>
+  </ul>
+
+  <div class="h sh"><span class="big s1">SAUSAGE</span> <span class="big s2">PLATTER</span></div>
+  <div class="h badge sbadge Y" hidden>PLATTER</div>
+  <div class="dish sd"><img class="hs" src="assets/platter-hard-shadow-beacon.png" alt=""><img class="food" src="assets/platter-sticker.png" alt="Sausage Platter"></div>
+  <div class="burst sb" hidden><svg viewBox="0 0 100 100"><polygon class="star"/></svg><div><b>SHARE<br>WITH THE<br>CREW!</b></div></div>
+  <ul class="tags kinds">
+    <li><img src="assets/traditional.jpg" alt=""><div><b>TRADITIONAL</b><span>Xúc Xích Đức</span></div></li>
+    <li><img src="assets/spiced.jpg" alt=""><div><b>SPICED</b><span>Xúc Xích Cay Châu Phi</span></div></li>
+    <li><img src="assets/smoked.jpg" alt=""><div><b>SMOKED</b><span>Xúc Xích Xông Khói</span></div></li>
+  </ul>
+  <div class="tape c">PERFECT WITH OUR CRAFT BEER!</div>
+</main>
+<script>
+const q = new URLSearchParams(location.search), V0 = q.get('v') || '1';
+const V = {11: '3', 12: '4', 13: '5'}[V0] || V0, F = V !== V0;  // 11-13 reuse layouts 3-5 (class v3 + f11 ...)
+document.body.className = 'v' + V + (F ? ' f' + V0 : '');
+if (q.get('px')) document.documentElement.style.fontSize = (q.get('px') / 600) + 'px';
+const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+const A = '#051C2C', B = '#FED141';
+
+// per-layout look: logo colour, shadows, which tag/burst colours
+const L = {
+  1: {logo: 'anchor', ksh: null, ssh: null, flav: 'N', kind: 'N', burst: A, tape: 'N', show: ['.sb']},
+  2: {logo: 'anchor', ksh: 'anchor', ssh: 'beacon', flav: 'N', kind: 'Y', burst: A, tape: 'Y', show: ['.kbadge', '.sbadge']},
+  3: {logo: 'beacon', ksh: 'beacon', ssh: 'beacon', flav: 'Y', kind: 'Y', burst: B, tape: 'Y', show: ['.sb']},
+  4: {logo: 'beacon', ksh: 'beacon', ssh: 'anchor', flav: 'Y', kind: 'N', burst: A, tape: 'Y', show: ['.sb']},
+  5: {logo: 'beacon', ksh: 'anchor', ssh: 'anchor', flav: 'Y', kind: 'Y', burst: A, tape: 'N', show: []},
+  6: {logo: 'anchor', ksh: 'beacon', ssh: 'beacon', flav: 'Y', kind: 'Y', burst: B, tape: 'Y', show: ['.sb']},
+  7: {logo: 'beacon', ksh: null, ssh: null, flav: 'Y', kind: 'Y', burst: B, tape: 'Y', show: []},
+  8: {logo: 'anchor', ksh: null, ssh: null, flav: 'N', kind: 'Y', burst: A, tape: 'N', show: []},
+  9: {logo: 'beacon', ksh: null, ssh: null, flav: 'Y', kind: 'Y', burst: B, tape: 'Y', show: []},
+  10: {logo: 'anchor', ksh: null, ssh: null, flav: 'N', kind: 'Y', burst: A, tape: 'Y', show: []},
+}[V];
+$('.logo').src = `assets/logo/logotype-${L.logo}.svg`;
+[['.kd .hs', 'karaage', L.ksh], ['.sd .hs', 'platter', L.ssh]].forEach(([s, n, c]) => {
+  if (c) $(s).src = `assets/${n}-hard-shadow-${c}.png`; else $(s).remove();
+});
+$$('.flavors li').forEach(li => li.classList.add(L.flav));
+$$('.kinds li').forEach(li => li.classList.add(L.kind));
+$('.tape').classList.add(L.tape);
+L.show.forEach(s => $(s).hidden = false);
+$$('.star').forEach(p => p.setAttribute('fill', L.burst));
+$('.sb').style.color = L.burst === A ? B : A;
+
+// 18-point starburst
+const pts = [];
+for (let k = 0; k < 36; k++) { const r = k % 2 ? 41 : 50, a = Math.PI * k / 18; pts.push((50 + r * Math.sin(a)).toFixed(2) + ',' + (50 - r * Math.cos(a)).toFixed(2)); }
+$$('.star').forEach(p => p.setAttribute('points', pts.join(' ')));
+
+// seeded random so the torn edges are identical on every render
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+function torn(cx, cy, rx, ry, rot, fill) {  // rounded-rect blob with a torn-paper edge
+  const n = 180, p = [], ph = rnd() * 6;
+  for (let i = 0; i < n; i++) {
+    const t = 2 * Math.PI * i / n, c = Math.cos(t), s = Math.sin(t);
+    const k = 1 + .035 * Math.sin(3 * t + ph) + .02 * Math.sin(7 * t + ph * 2) + (rnd() - .5) * .03;
+    let x = rx * Math.sign(c) * Math.abs(c) ** .45 * k, y = ry * Math.sign(s) * Math.abs(s) ** .45 * k;
+    const a = rot * Math.PI / 180;
+    p.push((cx + x * Math.cos(a) - y * Math.sin(a)).toFixed(1) + ',' + (cy + x * Math.sin(a) + y * Math.cos(a)).toFixed(1));
+  }
+  return `<polygon fill="${fill}" points="${p.join(' ')}"/>`;
+}
+const bg = $('.bg');
+if (V === '1') bg.innerHTML = torn(220, 486, 244, 150, -6, A) + torn(398, 1002, 238, 135, 5, A);
+if (V === '2') bg.innerHTML = `<rect y="612" width="600" height="588" fill="${A}"/>`;
+if (V === '3') {
+  // ribbon band with the brand line running along it
+  // two waving ribbons frame the food stack; both run left->right so the text reads upright
+  const R = [['M -20 352 C 120 316, 200 378, 300 348 S 470 316, 620 342', 'CRISPY. JUICY. ADDICTIVE!'],
+             ['M -20 948 C 120 984, 200 924, 300 954 S 470 986, 620 950', 'PERFECT WITH OUR CRAFT BEER!']];
+  const dot = '<tspan font-family="Commissioner" dx="7" dy="0">•</tspan> ';
+  bg.innerHTML = R.map(([d, t], i) => `<path id="r${i}" d="${d}" fill="none" stroke="${B}" stroke-width="38"/>
+    <text font-family="Bronco" font-size="22" fill="${A}" dy="7.5" letter-spacing="1"><textPath href="#r${i}" startOffset="${i ? 0 : 6}">${Array(5).fill(t).join(dot)}</textPath></text>`).join('');
+}
+
+// sparkles [left, top, size] rem
+const SP = {1: [[505, 330, 26], [540, 372, 14], [40, 640, 20], [28, 1060, 22]],
+            2: [[548, 210, 26], [34, 560, 20], [550, 1040, 24]],
+            3: [[540, 214, 24], [30, 660, 22], [566, 640, 14], [30, 1000, 20], [556, 1010, 16]],
+            4: [[548, 250, 28], [520, 296, 14], [36, 740, 22]],
+            5: [[548, 180, 24], [30, 300, 20], [560, 420, 14]],
+            6: [[556, 268, 20], [30, 708, 16], [554, 708, 16]],
+            7: [[548, 64, 22], [30, 640, 18], [560, 820, 16]],
+            8: [[30, 24, 20], [560, 600, 18], [36, 1080, 16]], 9: [], 10: []}[V];
+const sc = {1: A, 2: A, 3: B, 4: B, 5: B, 6: B, 7: B, 8: A, 9: B, 10: A}[V];
+for (const [x, y, s] of SP) $('.sheet').insertAdjacentHTML('beforeend',
+  `<svg class="spark" style="left:${x}rem;top:${y}rem;width:${s}rem" viewBox="0 0 100 100"><path fill="${V === '2' && y > 612 ? B : sc}" d="M50 0C54 36 64 46 100 50C64 54 54 64 50 100C46 64 36 54 0 50C36 46 46 36 50 0Z"/></svg>`);
+
+// flying crumbs cut from the real crust: [crumb #, left, top, width, rotate] rem/deg
+const CR = {1: [[0, 200, 306, 30, 15], [1, 296, 330, 20, -30], [2, 140, 332, 22, 40], [3, 372, 318, 24, 10], [4, 388, 470, 18, -20], [1, 250, 290, 14, 60]],
+            2: [[0, 284, 196, 32, 10], [1, 388, 222, 22, -25], [2, 222, 232, 20, 40], [3, 470, 250, 18, 15], [4, 560, 446, 24, 0], [1, 552, 366, 18, 30]],
+            3: [[0, 322, 364, 26, 10], [1, 420, 362, 18, -25], [2, 244, 384, 18, 40], [3, 562, 436, 24, 0], [4, 566, 548, 18, 30], [1, 40, 650, 16, 60]],
+            4: [[0, 420, 372, 34, 15], [1, 520, 404, 24, -30], [2, 352, 392, 20, 40], [3, 560, 500, 28, 0], [4, 300, 380, 16, 60], [0, 474, 340, 18, 120], [2, 572, 600, 20, -10], [1, 396, 334, 14, 80]],
+            5: [[0, 230, 500, 24, 15], [1, 300, 512, 16, -30], [2, 170, 516, 16, 40], [3, 420, 520, 18, 10]],
+            6: [[0, 300, 284, 24, 15], [1, 380, 296, 16, -30], [2, 224, 300, 16, 40], [3, 560, 400, 20, 0]],
+            7: [], 8: [], 9: [], 10: []}[V];  // 7-8 use small real pieces instead (see pieces())
+for (const [i, x, y, w, r] of (F ? [] : CR)) $('.sheet').insertAdjacentHTML('beforeend',
+  `<img class="crumb" src="assets/crumb-${i}.png" alt="" style="left:${x}rem;top:${y}rem;width:${w}rem;transform:rotate(${r}deg)">`);
+
+// ======================= options 4-6: illustration helpers =======================
+const sheet = $('.sheet');
+const C = '#F5E1A4';
+function svgAt(x, y, w, h, inner, z = 3, rot = 0) {  // absolutely placed svg, user units = rem
+  sheet.insertAdjacentHTML('beforeend', `<svg class="x" style="left:${x}rem;top:${y}rem;width:${w}rem;height:${h}rem;z-index:${z};transform:rotate(${rot}deg);overflow:visible" viewBox="0 0 ${w} ${h}">${inner}</svg>`);
+}
+function rays(cx, cy, n, r0, r1, deg, fill) {  // comic action lines
+  let s = '';
+  for (let k = 0; k < n; k++) {
+    const a = 2 * Math.PI * k / n, d = deg * Math.PI / 360;
+    const P = (r, t) => `${(cx + r * Math.cos(t)).toFixed(1)},${(cy + r * Math.sin(t)).toFixed(1)}`;
+    s += `<polygon fill="${fill}" points="${P(r0, a)} ${P(r1, a - d)} ${P(r1, a + d)}"/>`;
+  }
+  return s;
+}
+function halftone(x0, y0, w, h, step, rmax, fill, fx, fy) {  // dots shrink away from corner (fx, fy)
+  let s = '';
+  for (let y = y0; y < y0 + h; y += step) for (let x = x0; x < x0 + w; x += step) {
+    const d = Math.hypot((x - fx) / w, (y - fy) / h), r = rmax * (1 - d);
+    if (r > .6) s += `<circle cx="${x}" cy="${y}" r="${r.toFixed(2)}" fill="${fill}"/>`;
+  }
+  return s;
+}
+function bubble(x, y, w, h, text, rot, fill, ink, tail) {  // speech bubble, tail tip [tx, ty] in local rem
+  const [tx, ty] = tail;
+  svgAt(x, y, w, h, `<path d="M${w * .3} ${h - 4} L${tx} ${ty} L${w * .5} ${h - 4}Z" fill="${fill}" stroke="${ink}" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="1.5" y="1.5" width="${w - 3}" height="${h - 3}" rx="${(h - 3) / 2}" fill="${fill}" stroke="${ink}" stroke-width="3"/>
+    <rect x="${w * .3 + 3}" y="${h - 7}" width="${w * .2 - 6}" height="6" fill="${fill}"/>
+    <text x="${w / 2}" y="${h / 2 + h * .17}" text-anchor="middle" font-family="Bronco" font-size="${h * .5}" fill="${ink}" letter-spacing="1">${text}</text>`, 5, rot);
+}
+function ribbon(y, w, h, text, fill, ink) {  // banner with folded tails
+  const x = (600 - w) / 2, t = h * .55, L0 = t * 1.6;
+  svgAt(x - L0, y, w + 2 * L0, h + 10, `
+    <polygon fill="${fill}" stroke="${ink}" stroke-width="2.5" points="0,10 ${L0},10 ${L0},${h + 10} 0,${h + 10} ${t * .7},${h / 2 + 10}"/>
+    <polygon fill="${fill}" stroke="${ink}" stroke-width="2.5" points="${w + 2 * L0},10 ${w + L0},10 ${w + L0},${h + 10} ${w + 2 * L0},${h + 10} ${w + 2 * L0 - t * .7},${h / 2 + 10}"/>
+    <polygon fill="${ink}" points="${L0},${h} ${L0 + 14},${h} ${L0},${h + 10}"/>
+    <polygon fill="${ink}" points="${w + L0},${h} ${w + L0 - 14},${h} ${w + L0},${h + 10}"/>
+    <rect x="${L0}" y="0" width="${w}" height="${h}" fill="${fill}" stroke="${ink}" stroke-width="2.5"/>
+    <text x="${w / 2 + L0}" y="${h * .74}" text-anchor="middle" font-family="Bronco" font-size="${h * .66}" fill="${ink}" letter-spacing="2">${text}</text>`, 3);
+}
+const ICON = {  // flat illustrations, 0..100 box, navy ink
+  chili: `<path fill="${A}" d="M34 36C20 48 18 70 32 84C44 96 68 97 86 88C68 84 56 74 52 58C50 48 50 41 50 36Z"/><path fill="${A}" d="M27 38C31 27 53 25 58 36C50 41 38 42 27 38Z"/><path d="M45 29C45 19 51 11 62 9" stroke="${A}" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M32 54C30 64 34 74 42 81" stroke="${B}" stroke-width="5" stroke-linecap="round" fill="none"/>`,
+  drop: `<path fill="${A}" d="M50 6C50 6 18 46 18 64C18 82 32 94 50 94C68 94 82 82 82 64C82 46 50 6 50 6Z"/><path d="M35 64C35 55 39 48 45 42" stroke="${B}" stroke-width="6" stroke-linecap="round" fill="none"/>`,
+  smoke: `<g fill="none" stroke="${A}" stroke-width="8" stroke-linecap="round"><path d="M28 90C16 74 40 66 28 50C18 36 38 28 30 10"/><path d="M52 92C40 76 64 68 52 52C42 38 62 30 54 14"/><path d="M76 90C64 74 88 66 76 50C66 36 86 28 78 12"/></g>`,
+  lemon: `<circle cx="50" cy="50" r="44" fill="${A}"/><circle cx="50" cy="50" r="35" fill="${C}"/>` +
+    [0, 1, 2, 3, 4, 5, 6, 7].map(k => `<line x1="50" y1="50" x2="${(50 + 35 * Math.cos(k * Math.PI / 4)).toFixed(1)}" y2="${(50 + 35 * Math.sin(k * Math.PI / 4)).toFixed(1)}" stroke="${A}" stroke-width="4"/>`).join('') +
+    `<circle cx="50" cy="50" r="6" fill="${A}"/>`,
+};
+function bottle(name, x, y, w, rot) {
+  sheet.insertAdjacentHTML('beforeend', `<div class="bottle x" style="left:${x}rem;top:${y}rem;width:${w}rem;transform:rotate(${rot}deg)"><img class="hs" src="assets/${name}-hard-shadow-anchor.png" alt=""><img class="food" src="assets/${name}-sticker.png" alt=""></div>`);
+}
+function marquee(y, rot, text, bgc, ink) {  // zig-zag edged band with repeating line
+  const zig = (y0, dir) => Array.from({length: 61}, (_, i) => `${i * 10 - 10},${y0 + (i % 2 ? dir * 8 : 0)}`).join(' ');
+  svgAt(-10, y, 620, 60, `<polygon fill="${bgc}" points="${zig(8, -1)} 610,52 ${zig(52, 1).split(' ').reverse().join(' ')}"/>
+    <text x="300" y="39" text-anchor="middle" font-family="Bronco" font-size="25" letter-spacing="1.5" fill="${ink}">${Array(4).fill(text).join(' <tspan font-family="Commissioner">•</tspan> ')}</text>`, 3, rot);
+}
+
+if (V === '4' && !F) {
+  bg.innerHTML = `<clipPath id="ct"><rect x="205" y="318" width="400" height="372"/></clipPath><g clip-path="url(#ct)">${rays(420, 505, 24, 120, 560, 2.6, B)}</g>`;
+  marquee(688, -3, 'PERFECT WITH OUR CRAFT BEER!', B, A);
+  sheet.insertAdjacentHTML('beforeend', `<div class="card x" style="background:${B};left:26rem;top:776rem;width:548rem;height:404rem;transform:rotate(-1.5deg)"></div>`);
+  bubble(452, 292, 128, 62, 'CRISPY!', 8, C, A, [26, 96]);
+}
+if (V === '5' && !F) {
+  let g = `<rect y="470" width="600" height="730" fill="${C}"/>`;
+  for (let x = 0; x < 600; x += 44) g += `<rect x="${x}" y="470" width="22" height="730" fill="${B}" fill-opacity=".72"/>`;
+  for (let y = 470; y < 1200; y += 44) g += `<rect y="${y}" width="600" height="22" fill="${B}" fill-opacity=".72"/>`;
+  bg.innerHTML = g + `<rect y="458" width="600" height="14" fill="${A}"/><rect y="472" width="600" height="10" fill="${A}" fill-opacity=".25"/>`;
+  bottle('beer-flying-bees', 488, 470, 92, 4);
+  bottle('beer-dark-horse', 18, 832, 92, -4);
+  bubble(318, 470, 132, 60, 'CRISPY!', -6, B, A, [26, 96]);
+  bubble(446, 1040, 132, 60, 'JUICY!', 6, B, A, [40, -34]);
+}
+if (V === '6') {
+  bg.innerHTML = `<rect x="16" y="96" width="568" height="1054" rx="26" fill="${A}"/>` +
+    halftone(380, 110, 200, 200, 13, 5.2, B, 584, 96) + halftone(20, 960, 200, 186, 13, 5.2, B, 16, 1150) +
+    `<polyline fill="none" stroke="${B}" stroke-width="3" points="${Array.from({length: 27}, (_, i) => `${40 + i * 20},${i % 2 ? 732 : 722}`).join(' ')}"/>`;
+  ribbon(116, 440, 58, "CAPTAIN'S FRIED", B, A);
+  ribbon(746, 470, 62, 'SAUSAGE PLATTER', B, A);
+  ['chili', 'drop', 'smoke', 'lemon'].forEach((k, i) => $$('.flavors li')[i].insertAdjacentHTML('afterbegin', `<i class="ico" style="background:${B}"><svg viewBox="0 0 100 100">${ICON[k]}</svg></i>`));
+  sheet.insertAdjacentHTML('beforeend', `<div class="h x" style="left:0;right:0;top:1158rem;text-align:center;font-size:30rem;color:${A};z-index:3">PERFECT WITH OUR CRAFT BEER!</div>`);
+}
+
+// ======================= options 7-8: flying real food =======================
+// pad / width of the baked drop-shadow (-ds) images, from make_flying.py
+const PAD = {karaage: .0839, platter: .0839, bf0: .1383, bf1: .1456, lp0: .1528, lp1: .1476, lp2: .1415, fork: .1924,
+             drop0: .1548, drop1: .1277, sausage: .1298, pickle0: .2261, pickle1: .2281, slices: .1292};
+const ASPECT = {karaage: 2120 / 4137, platter: 2001 / 4830, bf0: 1068 / 998, bf1: 1062 / 948, lp0: 884 / 746, lp1: 860 / 754,
+                lp2: 826 / 756, fork: 2024 / 1362, drop0: 104 / 86, drop1: 86 / 96, sausage: 998 / 1472, pickle0: 552 / 316,
+                pickle1: 568 / 320, slices: 732 / 1068};
+function fly(n, x, y, w, rot = 0, z = 4, v = '', flip = false) {  // v: '' sharp | 'far' defocused | 'ds' drop shadow
+  const r = v === 'ds' ? PAD[n] : 0, sfx = v ? '-' + v : '';
+  const src = n === 'karaage' || n === 'platter' ? `assets/${n}-tvc${sfx}.png` : `assets/ai/fx-${n}${sfx}.png`;
+  sheet.insertAdjacentHTML('beforeend', `<img class="fx" data-r="${r}" src="${src}" alt="" style="left:${(x - w * r).toFixed(1)}rem;top:${(y - w * r).toFixed(1)}rem;width:${(w * (1 + 2 * r)).toFixed(1)}rem;z-index:${z};transform:rotate(${rot}deg)${flip ? ' scaleX(-1)' : ''}">`);
+}
+function streaks(cx, cy, ang, n, len, spread, wid, fill, back) {  // tapered speed lines trailing a piece that moves toward ang (deg)
+  const a = ang * Math.PI / 180, dx = Math.cos(a), dy = Math.sin(a), px = -dy, py = dx, f = v => v.toFixed(1);
+  let s = '';
+  for (let i = 0; i < n; i++) {
+    const o = (i - (n - 1) / 2) * spread, L = len * (.6 + .4 * rnd()), b = back + (i % 2) * 10;
+    const x0 = cx - dx * b + px * o, y0 = cy - dy * b + py * o;
+    s += `<polygon fill="${fill}" points="${f(x0 + px * wid)},${f(y0 + py * wid)} ${f(x0 - px * wid)},${f(y0 - py * wid)} ${f(x0 - dx * L)},${f(y0 - dy * L)}"/>`;
+  }
+  return s;
+}
+function whoosh(cx, cy, n, len, spread, wid, ink, back) {  // rounded vertical motion lines under a rising piece
+  let s = '';
+  for (let i = 0; i < n; i++) {
+    const x = (cx + (i - (n - 1) / 2) * spread).toFixed(1), y0 = cy + back + (i % 2) * 12, L = len * (.55 + .45 * rnd());
+    s += `<line x1="${x}" y1="${y0.toFixed(1)}" x2="${x}" y2="${(y0 + L).toFixed(1)}" stroke="${ink}" stroke-width="${wid.toFixed(1)}" stroke-linecap="round"/>`;
+  }
+  return s;
+}
+// place pieces; `from` = [x, y] the piece flies away from, or 'up' (null: no speed lines)
+function pieces(list, from, ink) {
+  let s = '';
+  for (const [n, x, y, w, rot, z, v, flip] of list) {
+    fly(n, x, y, w, rot, z, v, flip);
+    if (!from || v === 'far' || n.startsWith('drop') || w < 40) continue;
+    const cx = x + w / 2, cy = y + w * ASPECT[n] / 2;
+    if (from === 'up') { s += whoosh(cx, cy, 3, w * .5, w * .22, Math.max(2.2, w * .022), ink, w * ASPECT[n] * .42); continue; }
+    const ang = Math.atan2(cy - from[1], cx - from[0]) * 180 / Math.PI;
+    s += streaks(cx, cy, ang, 3, w * .75, w * .2, Math.max(2.4, w * .028), ink, w * .3);
+  }
+  bg.insertAdjacentHTML('beforeend', s);
+}
+
+if (V === '7') {
+  bg.innerHTML = `<clipPath id="c7"><rect width="600" height="742"/></clipPath><g clip-path="url(#c7)">${rays(300, 520, 30, 40, 900, 5, '#003C71')}</g>`;
+  fly('karaage', 65, 420, 470, -5, 3);
+  pieces([
+    ['lp2', 66, 150, 82, 60, 0, 'far'], ['bf1', 470, 116, 72, -30, 0, 'far'], ['lp1', 512, 524, 64, 20, 2, 'far'], ['bf0', 20, 470, 58, 0, 2, 'far'],
+    ['lp0', -62, 268, 172, -25, 5], ['bf0', 470, 226, 152, 22, 5], ['bf1', 14, 556, 120, 15, 5], ['fork', 420, 404, 146, 14, 5],
+    ['drop0', 110, 236, 18, 0, 5], ['drop1', 500, 400, 16, 30, 5], ['drop0', 525, 470, 14, 60, 5], ['drop1', 122, 520, 12, 0, 5],
+    ['lp2', 146, 416, 28, 15, 5], ['bf1', 556, 622, 26, 0, 5], ['lp0', 88, 650, 20, 60, 5], ['bf0', 236, 452, 18, 0, 5], ['lp1', 486, 520, 22, 10, 5],
+  ], [300, 520], B);
+  marquee(756, -2, 'PERFECT WITH OUR CRAFT BEER!', B, A);
+  fly('platter', 75, 916, 450, 4, 3);
+  pieces([
+    ['sausage', 404, 906, 206, -30, 5], ['slices', -30, 884, 146, 12, 5], ['pickle0', 34, 1052, 44, 50, 5], ['pickle1', 528, 1034, 46, -40, 5],
+  ], [300, 1000], B);
+}
+if (V === '8') {
+  bg.innerHTML = torn(300, 1064, 380, 262, -2, A);
+  fly('karaage', 24, 400, 530, -4, 3, 'ds');
+  pieces([
+    ['bf0', 40, 20, 50, -20, 0, 'far'], ['lp2', 360, 160, 66, 30, 0, 'far'], ['bf1', 402, 22, 64, 20, 0, 'far'],
+    ['fork', 330, 268, 136, 6, 5, 'ds'], ['bf0', 436, 236, 150, 18, 5, 'ds'], ['lp0', 466, 92, 118, -20, 5, 'ds'], ['lp1', -26, 352, 132, -14, 5, 'ds'],
+    ['drop0', 300, 210, 18, 0, 5], ['drop1', 520, 40, 14, 30, 5], ['drop0', 560, 260, 12, 0, 5],
+    ['lp2', 262, 326, 26, 15, 5, 'ds'], ['bf1', 410, 170, 22, -30, 5, 'ds'], ['lp0', 380, 66, 18, 0, 5, 'ds'], ['bf0', 150, 372, 20, 60, 5, 'ds'], ['lp1', 556, 176, 18, 0, 5, 'ds'],
+  ], 'up', A);
+  fly('platter', 110, 905, 470, -3, 3);
+  pieces([
+    ['sausage', 448, 790, 172, -62, 5], ['slices', 12, 960, 124, 8, 5], ['pickle0', 540, 900, 40, 20, 5], ['pickle1', 470, 1040, 42, -30, 5],
+  ], 'up', B);
+}
+
+// options 9-10: same real pieces, but only in empty space (never over text), flat backgrounds, no lines
+if (V === '9') {
+  fly('karaage', 40, 322, 520, -4, 3);
+  pieces([['lp0', 22, 250, 136, -18, 5], ['lp1', 268, 232, 84, 30, 4], ['bf0', 446, 236, 136, 20, 5],
+          ['drop0', 196, 262, 16, 0, 5], ['drop1', 404, 300, 14, 30, 5]], null);
+  fly('platter', 60, 846, 480, 3, 3);
+  pieces([['sausage', 400, 850, 180, -24, 5], ['slices', 14, 842, 120, 10, 5], ['pickle1', 30, 1000, 36, -30, 5], ['pickle0', 548, 1010, 34, 30, 5]], null);
+}
+if (V === '10') {
+  bg.innerHTML = `<rect y="724" width="600" height="476" fill="${A}"/>`;
+  fly('karaage', 30, 440, 520, -3, 3, 'ds');
+  pieces([['lp2', 540, 30, 50, 30, 0, 'far'], ['lp0', 430, 64, 120, -20, 5, 'ds'], ['bf0', 400, 196, 150, 16, 5, 'ds'],
+          ['fork', 384, 446, 110, 8, 5, 'ds'], ['drop0', 560, 200, 14, 0, 5]], null);
+  fly('platter', 40, 850, 480, -2, 3);
+  pieces([['sausage', 430, 770, 150, -50, 5], ['slices', 10, 980, 110, -8, 5]], null);
+}
+
+// options 11-13: layouts 3 / 4 / 5 with real trays + flying pieces, never over text
+if (V0 === '11') {
+  fly('karaage', 65, 402, 470, -7, 3);
+  pieces([['lp0', 474, 398, 108, 20, 5], ['bf0', -26, 548, 104, -15, 5],
+          ['drop0', 440, 410, 14, 0, 5], ['drop1', 120, 640, 12, 30, 5]], null);
+  fly('platter', 65, 712, 470, 6, 3);
+  pieces([['sausage', 452, 650, 140, -28, 5], ['slices', -20, 700, 100, 10, 5], ['pickle0', 26, 830, 30, 30, 5]], null);
+}
+if (V0 === '12') {
+  marquee(688, -3, 'PERFECT WITH OUR CRAFT BEER!', B, A);
+  sheet.insertAdjacentHTML('beforeend', `<div class="card x" style="background:${B};left:26rem;top:776rem;width:548rem;height:404rem;transform:rotate(-1.5deg)"></div>`);
+  fly('karaage', 214, 436, 410, -10, 3);
+  pieces([['bf0', 424, 288, 126, 18, 5], ['lp0', 536, 38, 58, -20, 5], ['fork', 374, 420, 94, 8, 5],
+          ['drop0', 574, 236, 14, 0, 5], ['drop1', 570, 250, 12, 30, 5]], null);
+  fly('platter', 40, 884, 460, 4, 3, 'ds');
+  pieces([['sausage', 440, 900, 140, -30, 5, 'ds'], ['pickle0', 30, 1036, 30, 30, 5, 'ds']], null);
+}
+if (V0 === '13') {
+  bg.innerHTML = `<rect y="470" width="600" height="730" fill="${B}"/>`;
+  bottle('beer-flying-bees', 488, 470, 92, 4);
+  bottle('beer-dark-horse', 18, 832, 92, -4);
+  fly('karaage', -8, 540, 470, -7, 3, 'ds');
+  pieces([['bf0', 176, 452, 100, -12, 5, 'ds'], ['lp0', 330, 548, 92, 20, 5, 'ds'], ['drop0', 300, 486, 14, 0, 5]], null);
+  bubble(318, 470, 132, 60, 'CRISPY!', -6, C, A, [26, 96]);
+  fly('platter', 116, 852, 480, 5, 3, 'ds');
+  pieces([['sausage', 420, 790, 130, -30, 5, 'ds'], ['pickle1', 150, 1060, 30, -20, 5, 'ds']], null);
+  bubble(446, 1040, 132, 60, 'JUICY!', 6, C, A, [40, -34]);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+[
+  {
+    "file": "01-PRINT-PDF/01-PRINT-TRIM-CMYK-1100x1600mm.pdf",
+    "bytes": 35854,
+    "sha256": "491ee17c197f56b7b3bf111c7acd332c0f070e85202998eab0acd718d15f98f8"
+  },
+  {
+    "file": "01-PRINT-PDF/02-PRINT-BLEED3mm-CMYK-1100x1600mm.pdf",
+    "bytes": 35830,
+    "sha256": "6f5ba57bc31d0dfc016ade26cff22ccfeaa49e71abacb56bc8d7eef8791702a2"
+  },
+  {
+    "file": "01-PRINT-PDF/03-CUT-ONLY-1100x1600mm.pdf",
+    "bytes": 11301,
+    "sha256": "abce9911ce5831e54bc455954ecdb5949443a0ae9f0f40f2df8ef84115de685b"
+  },
+  {
+    "file": "02-VECTOR-CUT/Hoppy-ARTWORK-1100x1600mm.svg",
+    "bytes": 69804,
+    "sha256": "3ea4e807541ff26f888b4ded16d3f80586cfe4e38cccf3f54a39adeeeb6effbe"
+  },
+  {
+    "file": "02-VECTOR-CUT/Hoppy-CUT-ONLY-1100x1600mm.svg",
+    "bytes": 14102,
+    "sha256": "33fdc1ba9379af7a66d2e7cf421e4213c30f11036b70a92812b575aa1a24ad1b"
+  },
+  {
+    "file": "02-VECTOR-CUT/Hoppy-LAYERED-ART-AND-CUT-1100x1600mm.svg",
+    "bytes": 83782,
+    "sha256": "95bb5c0abcc0a868c0a68d1fc220049e8ac659b2a10d4058549a99c989f9e5fe"
+  },
+  {
+    "file": "03-PREVIEWS/CMYK-Print-Preview.png",
+    "bytes": 175826,
+    "sha256": "b041e4cec7bd88eb74637c7f402f93a6f596b4e1d0be58ce4377bf9f0d345c19"
+  },
+  {
+    "file": "03-PREVIEWS/Guide-A3-Preview.png",
+    "bytes": 200556,
+    "sha256": "e0cdfe988b4470cf3b87285cf68715d19da895f7e4b3599a5234c35a805acbb1"
+  },
+  {
+    "file": "03-PREVIEWS/Hoppy-110x160cm-300dpi-RGBA.png",
+    "bytes": 3312017,
+    "sha256": "1c3aacc52f31314c35d13a141bf6e0ef69d22b39c2e7c3fbce98ee4d054eec1c"
+  },
+  {
+    "file": "03-PREVIEWS/Hoppy-Front-Preview-2200x3200.png",
+    "bytes": 383080,
+    "sha256": "d1939f947e61360e07231a2f563f29325b50935002e0fd65d6e2adaff472c6dc"
+  },
+  {
+    "file": "03-PREVIEWS/Physical-Material-Mockup-Illustrative.png",
+    "bytes": 2270207,
+    "sha256": "30ab7f207610f0fabc4a19142370f6be6f68f988ebc34d6d09b70563f401c357"
+  },
+  {
+    "file": "04-GUIDE/04-Kich-thuoc-in-va-cat-A3.pdf",
+    "bytes": 82630,
+    "sha256": "6b09f78bef3e0d1ef015e628966db9c01b3240db989e2f62af72ab666d8fe706"
+  },
+  {
+    "file": "04-GUIDE/BRAND-SOURCE-AUDIT.json",
+    "bytes": 3251,
+    "sha256": "a23f9b3c13ee197b60ff57dd39255f925e73710a6b82b44db3126792ed19ea46"
+  },
+  {
+    "file": "04-GUIDE/PROMPT-Mockup.md",
+    "bytes": 3348,
+    "sha256": "495593ad2442892777c7d73afb494a8c470f17956765bea9422e122e2a7ea514"
+  },
+  {
+    "file": "04-GUIDE/SPECIFICATIONS.json",
+    "bytes": 832,
+    "sha256": "e45b133ff1c1e8334e2dcc0629b6a91ec548a4fdafc4bf5087b420b194e8f776"
+  },
+  {
+    "file": "04-GUIDE/VALIDATION.json",
+    "bytes": 2017,
+    "sha256": "370f0ca75fca67543ecf25d5d26c48773de8d29f14f409ff7e2e824b4576d081"
+  },
+  {
+    "file": "05-SOURCE/build_hoppy_standee_100x160.py",
+    "bytes": 20203,
+    "sha256": "00ff6220ed92ea2121d241a2d188f8b6c128c3b128061135ddeb6f6a291a736a"
+  },
+  {
+    "file": "05-SOURCE/build_hoppy_standee_110x160.py",
+    "bytes": 15250,
+    "sha256": "23e27794d2fd987bf80426e159572938e6c0276ef37f13b97a1879eabdd43c3e"
+  },
+  {
+    "file": "05-SOURCE/build_hoppy_standee_v3.py",
+    "bytes": 11239,
+    "sha256": "05c35fab61616b5b7213292902ae24ce8f7933c07c194dd0f184ead702e338fb"
+  },
+  {
+    "file": "05-SOURCE/render_hoppy_standee_v3.cjs",
+    "bytes": 1231,
+    "sha256": "058597fc60fe42f0a04bfb87b66875dda57f9c40430a5d4d760b9f91c2515cbd"
+  },
+  {
+    "file": "05-SOURCE/validate_hoppy_standee_v3.py",
+    "bytes": 6255,
+    "sha256": "51ab346e82362a03d2fb526c512e7b4ba3db42613c209d19c563b98b49ba2e47"
+  },
+  {
+    "file": "README-GUI-NHA-IN.md",
+    "bytes": 3427,
+    "sha256": "c3acaa1ce623b66262c3f7c973bbbc17ed6c9ed2664eda18f065ab45eda880f1"
+  }
+]

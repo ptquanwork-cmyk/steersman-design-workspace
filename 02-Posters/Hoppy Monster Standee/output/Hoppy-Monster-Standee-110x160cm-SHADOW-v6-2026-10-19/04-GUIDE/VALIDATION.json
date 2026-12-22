@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "pdf_checks": [
+    {
+      "file": "01-PRINT-TRIM-CMYK-1100x1600mm.pdf",
+      "page_mm": [
+        1099.9999166666666,
+        1599.9999749999997
+      ],
+      "trim_mm": [
+        1100.000001333333,
+        1599.9999996944443
+      ],
+      "embedded_images": 0,
+      "spot_plates": []
+    },
+    {
+      "file": "02-PRINT-BLEED3mm-CMYK-1100x1600mm.pdf",
+      "page_mm": [
+        1105.999961111111,
+        1606.0000194444442
+      ],
+      "trim_mm": [
+        1099.999998860361,
+        1600.0000007492497
+      ],
+      "embedded_images": 0,
+      "spot_plates": []
+    },
+    {
+      "file": "03-CUT-ONLY-1100x1600mm.pdf",
+      "page_mm": [
+        1099.9999166666666,
+        1599.9999749999997
+      ],
+      "trim_mm": [
+        1100.000001333333,
+        1599.9999996944443
+      ],
+      "embedded_images": 0,
+      "spot_plates": [
+        "/CutContour",
+        "/CutMouth"
+      ]
+    }
+  ],
+  "PNG_300dpi": {
+    "pixels": [
+      12992,
+      18898
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "mode": "RGBA",
+    "full_stream_crc_and_decode": "passed"
+  },
+  "native_source_paths_verified": 24,
+  "cheek_widths_mm": [
+    210.0,
+    210.0
+  ],
+  "clearances_mm": {
+    "left_eye_to_mouth_mm": 67.29721784467527,
+    "right_eye_to_mouth_mm": 67.33874976612591,
+    "nose_to_mouth_mm": 55.708432069902194,
+    "left_horn_to_eye_mm": 91.1415964045882,
+    "right_horn_to_eye_mm": 104.8538271738295
+  },
+  "cut_paths": 2,
+  "geometry_valid": true,
+  "upper_and_lower_tooth_material_connected": true,
+  "stray_tooth_fragments": 0,
+  "visual_review": "V6 shade artwork, CMYK print render, A3 dimension sheet and material mockup reviewed.",
+  "CMYK_vector_gradients": 27,
+  "vector_soft_shadows": 13,
+  "same_cut_file_as_v5": true,
+  "fur_vector_strands": 67,
+  "fur_avoids_protected_features": true,
+  "texture_vector_dots": 703,
+  "same_cut_file_as_v3": true,
+  "new_texture_avoids_face_features": true,
+  "physical_mockup": "Illustrative imagegen preview, not production art or structural approval.",
+  "limits": [
+    "Material and rear support chosen by fabricator.",
+    "Adults pose seated/crouched.",
+    "Location not surveyed."
+  ]
+}
