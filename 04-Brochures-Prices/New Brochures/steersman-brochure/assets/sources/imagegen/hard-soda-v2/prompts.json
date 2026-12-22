@@ -1,0 +1,35 @@
+{
+  "manifestVersion": 2,
+  "mode": "Codex built-in Image Gen; one separate call per flavor; no API key or CLI",
+  "labelAuthority": "Package to understand Steerman/Hard Soda_Sticker Label.pdf",
+  "postprocess": "Built-in chroma source -> official remove_chroma_key.py -> exact rendered PDF label -> cylindrical asin projection -> transparent PNG/WebP",
+  "calls": [
+    {
+      "flavor": "Peach",
+      "reference": "../../hard-soda-labels/label-1.png",
+      "source": "peach-chroma.png",
+      "prompt": "Create one physically accurate photorealistic perfectly upright straight-on standard 330 ml aluminum beverage can, natural height-to-diameter ratio, centered with no tilt/yaw/roll or perspective distortion. Use the authoritative Peach label only for burgundy color direction because exact art is composited later. Premium brushed aluminum, clean silver lid/base, controlled softbox highlights. Perfectly flat #00FF00 chroma background; no floor, shadow, reflection, condensation, extra objects, watermark, fake text, squat/wide/stretched geometry."
+    },
+    {
+      "flavor": "Tropical Punch",
+      "reference": "../../hard-soda-labels/label-2.png",
+      "silhouetteAnchor": "peach-chroma.png",
+      "source": "tropical-punch-chroma.png",
+      "prompt": "Recreate the approved Peach can silhouette/composition/lighting exactly and change only the body color to the authoritative Tropical Punch label's dark navy. Keep one physically accurate photorealistic perfectly upright straight-on standard 330 ml aluminum can with identical footprint, natural ratio, clean silver lid/base and no tilt/yaw/roll or perspective distortion. Perfectly flat #00FF00 chroma background; no floor, shadow, reflection, condensation, extra objects, watermark, fake text, squat/wide/stretched geometry."
+    },
+    {
+      "flavor": "Mango",
+      "reference": "../../hard-soda-labels/label-3.png",
+      "silhouetteAnchor": "peach-chroma.png",
+      "source": "mango-chroma.png",
+      "prompt": "Recreate the approved Peach can silhouette/composition/lighting exactly and change only the body color to the authoritative Mango label's deep forest green. Keep one physically accurate photorealistic perfectly upright straight-on standard 330 ml aluminum can with identical footprint, natural ratio, clean silver lid/base and no tilt/yaw/roll or perspective distortion. Perfectly flat #FF00FF chroma background; no floor, shadow, reflection, condensation, extra objects, watermark, fake text, squat/wide/stretched geometry."
+    },
+    {
+      "flavor": "Pink Guava",
+      "reference": "../../hard-soda-labels/label-4.png",
+      "silhouetteAnchor": "peach-chroma.png",
+      "source": "pink-guava-chroma.png",
+      "prompt": "Recreate the approved Peach can silhouette/composition/lighting exactly and change only the body color to the authoritative Pink Guava label's deep plum-purple. Keep one physically accurate photorealistic perfectly upright straight-on standard 330 ml aluminum can with identical footprint, natural ratio, clean silver lid/base and no tilt/yaw/roll or perspective distortion. Perfectly flat #00FF00 chroma background; no floor, shadow, reflection, condensation, extra objects, watermark, fake text, squat/wide/stretched geometry."
+    }
+  ]
+}

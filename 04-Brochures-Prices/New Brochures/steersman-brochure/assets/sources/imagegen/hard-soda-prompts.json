@@ -1,0 +1,31 @@
+{
+  "mode": "Codex built-in Image Gen; one call per flavor",
+  "labelAuthority": "Package to understand Steerman/Hard Soda_Sticker Label.pdf",
+  "postprocess": "Render the named PDF page, composite it deterministically over the generated can, remove chroma, and export transparent PNG/WebP.",
+  "calls": [
+    {
+      "flavor": "Peach",
+      "input": "assets/sources/hard-soda-labels/label-1.png (PDF page 1 render)",
+      "output": "assets/sources/imagegen/hard-soda/peach-chroma.png",
+      "prompt": "Create one straight-on, centered, full-height photorealistic slim 330 ml aluminum hard-soda can on a perfectly flat #00FF00 chroma background. Use the referenced Peach label only for can proportions and color direction; preserve a clean cylindrical silhouette, silver top and bottom, crisp studio highlights, generous padding, no floor, shadow, reflection, extra objects, watermark or added copy. The exact label will be composited from the source PDF after generation; do not redesign it."
+    },
+    {
+      "flavor": "Tropical Punch",
+      "input": "assets/sources/hard-soda-labels/label-2.png (PDF page 2 render)",
+      "output": "assets/sources/imagegen/hard-soda/tropical-punch-chroma.png",
+      "prompt": "Create one straight-on, centered, full-height photorealistic slim 330 ml aluminum hard-soda can on a perfectly flat #00FF00 chroma background. Use the referenced Tropical Punch label only for can proportions and color direction; preserve a clean cylindrical silhouette, silver top and bottom, crisp studio highlights, generous padding, no floor, shadow, reflection, extra objects, watermark or added copy. The exact label will be composited from the source PDF after generation; do not redesign it."
+    },
+    {
+      "flavor": "Mango",
+      "input": "assets/sources/hard-soda-labels/label-3.png (PDF page 3 render)",
+      "output": "assets/sources/imagegen/hard-soda/mango-chroma.png",
+      "prompt": "Create one straight-on, centered, full-height photorealistic slim 330 ml aluminum hard-soda can on a perfectly flat #00FF00 chroma background. Use the referenced Mango label only for can proportions and color direction; preserve a clean cylindrical silhouette, silver top and bottom, crisp studio highlights, generous padding, no floor, shadow, reflection, extra objects, watermark or added copy. The exact label will be composited from the source PDF after generation; do not redesign it."
+    },
+    {
+      "flavor": "Pink Guava",
+      "input": "assets/sources/hard-soda-labels/label-4.png (PDF page 4 render)",
+      "output": "assets/sources/imagegen/hard-soda/pink-guava-chroma.png",
+      "prompt": "Create one straight-on, centered, full-height photorealistic slim 330 ml aluminum hard-soda can on a perfectly flat #00FF00 chroma background. Use the referenced Pink Guava label only for can proportions and color direction; preserve a clean cylindrical silhouette, silver top and bottom, crisp studio highlights, generous padding, no floor, shadow, reflection, extra objects, watermark or added copy. The exact label will be composited from the source PDF after generation; do not redesign it."
+    }
+  ]
+}
