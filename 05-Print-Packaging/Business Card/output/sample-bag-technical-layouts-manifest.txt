@@ -1,0 +1,15 @@
+Steersman sample bag technical layouts
+
+- output\pdf\steersman-sample-bag-v01-heritage-carrier.pdf
+- output\pdf\steersman-sample-bag-v02-modern-black-panel.pdf
+- output\pdf\steersman-sample-bag-v03-clean-retail-sample.pdf
+- output\previews\steersman-sample-bag-v01-heritage-carrier-page-1.png
+- output\previews\steersman-sample-bag-v01-heritage-carrier-page-2.png
+- output\previews\steersman-sample-bag-v01-heritage-carrier-page-3.png
+- output\previews\steersman-sample-bag-v02-modern-black-panel-page-1.png
+- output\previews\steersman-sample-bag-v02-modern-black-panel-page-2.png
+- output\previews\steersman-sample-bag-v02-modern-black-panel-page-3.png
+- output\previews\steersman-sample-bag-v03-clean-retail-sample-page-1.png
+- output\previews\steersman-sample-bag-v03-clean-retail-sample-page-2.png
+- output\previews\steersman-sample-bag-v03-clean-retail-sample-page-3.png
+- output\previews\sample-bag-technical-layouts-contact-sheet.png

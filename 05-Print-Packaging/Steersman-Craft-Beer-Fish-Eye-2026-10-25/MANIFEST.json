@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Flying-Bees",
+    "filename": "PNG\\Flying-Bees-Fish-Eye.png",
+    "native_pixels": [
+      1254,
+      1254
+    ],
+    "outside_alpha": 0,
+    "background": "alpha transparency"
+  },
+  {
+    "name": "Dark-Horse",
+    "filename": "PNG\\Dark-Horse-Fish-Eye.png",
+    "native_pixels": [
+      1254,
+      1254
+    ],
+    "outside_alpha": 0,
+    "background": "alpha transparency"
+  },
+  {
+    "name": "Hoppy-Monster",
+    "filename": "PNG\\Hoppy-Monster-Fish-Eye.png",
+    "native_pixels": [
+      1254,
+      1254
+    ],
+    "outside_alpha": 255,
+    "background": "white canvas"
+  },
+  {
+    "name": "Space-Pirate",
+    "filename": "PNG\\Space-Pirate-Fish-Eye.png",
+    "native_pixels": [
+      1254,
+      1254
+    ],
+    "outside_alpha": 0,
+    "background": "alpha transparency"
+  }
+]

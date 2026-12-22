@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Steersman Kegerator Wrap 3D</title>
+<style>
+  :root { --anchor:#051C2C; --beacon:#FED141; --canvas:#F5E1A4; }
+  html, body { margin:0; height:100%; overflow:hidden; background:#0c151d; color:var(--canvas); font-family:system-ui, sans-serif; }
+  canvas { display:block; touch-action:none; }
+  #title { position:fixed; top:14px; left:16px; right:16px; font:700 15px system-ui; letter-spacing:.08em; color:var(--beacon); pointer-events:none; }
+  #title small { display:block; margin-top:3px; color:var(--canvas); font-weight:400; letter-spacing:0; opacity:.8; }
+  #ui { position:fixed; left:16px; right:16px; bottom:16px; display:flex; flex-wrap:wrap; gap:8px; justify-content:center; }
+  button { font:600 14px system-ui; padding:10px 15px; border-radius:999px; border:1px solid #fed14166; background:#051C2Ccc; color:var(--canvas); cursor:pointer; }
+  button.on { background:var(--beacon); color:var(--anchor); }
+  #msg { position:fixed; inset:0; display:grid; place-items:center; font:15px system-ui; }
+</style>
+</head>
+<body>
+<div id="title">STEERSMAN · KEGERATOR WRAP<small id="sub"></small></div>
+<div id="msg">Đang tải 3D…</div>
+<div id="ui">
+  <button id="door">Mở cửa</button>
+  <button data-view="front">Trước</button><button data-view="left">Trái</button>
+  <button data-view="right">Phải</button><button data-view="back">Sau</button>
+  <button id="dims" class="on">Kích thước</button><button id="spin">Tự xoay</button>
+</div>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+               "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const C = __DATA__;   // cm; textures are the print files, hardware painted where the wrap is cut
+const { W, D, H, SLAB, KICK, TOWER, FRAME, GAP } = C;
+const B = H - SLAB - KICK, T = 2;                       // cabinet face height, wall thickness
+document.getElementById('sub').textContent = `${W} × ${D} × ${H} cm + tháp vòi ${TOWER} cm · kéo để xoay` + (self !== top ? '' : ', cuộn để zoom');
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.prepend(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#0c151d');
+scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+const camera = new THREE.PerspectiveCamera(35, 1, 1, 3000);
+camera.position.set(-215, 165, 285);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(0, 72, 0);
+controls.enableDamping = true;
+controls.maxPolarAngle = Math.PI * 0.49;
+controls.minDistance = 90; controls.maxDistance = 700;
+const embedded = self !== top;                         // inside the review page: wheel scrolls the page, not the model
+if (embedded) controls.enableZoom = false;
+
+const sun = new THREE.DirectionalLight('#ffffff', 1.6);
+sun.position.set(-120, 260, 180);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -160, right: 160, top: 160, bottom: -160, far: 700 });
+const fill = new THREE.DirectionalLight('#dfe9ff', 1.9);
+fill.position.set(160, 180, -220);
+scene.add(sun, fill, new THREE.HemisphereLight('#dfe9f2', '#1a1410', 0.5));
+
+const floor = new THREE.Mesh(new THREE.CircleGeometry(420, 64), new THREE.MeshStandardMaterial({ color: '#17222c', roughness: .95 }));
+floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
+
+// ---- materials ------------------------------------------------------------------------------------------
+const load = src => new Promise(r => new THREE.TextureLoader().load(src, t => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = renderer.capabilities.getMaxAnisotropy(); r(t); }));
+const tex = Object.fromEntries(await Promise.all(Object.entries(C.tex).map(async ([k, v]) => [k, await load(v)])));
+// part of a panel: u across the panel (0..1), y = cm from the panel's top
+function wrap(key, u0, u1, y0, y1) {
+  const t = tex[key].clone();
+  t.repeat.set(u1 - u0, (y1 - y0) / H);
+  t.offset.set(u0, (H - y1) / H);
+  t.needsUpdate = true;
+  return new THREE.MeshStandardMaterial({ map: t, roughness: .5, metalness: 0 });
+}
+const face = (key, u0 = 0, u1 = 1) => wrap(key, u0, u1, SLAB, SLAB + B);
+const edge = key => wrap(key, 0, 1, 0, SLAB);
+const M = (color, roughness = .6, metalness = 0) => new THREE.MeshStandardMaterial({ color, roughness, metalness });
+const liner = M('#dfe4e8', .5), dark = M('#0b0f12', .8), steel = M('#c3cad0', .32, .75), chrome = M('#e6ebef', .14, .9), black = M('#101214', .35);
+[steel, chrome].forEach(m => m.envMapIntensity = 1.6);
+
+function mesh(geo, mat, x, y, z, parent = scene) {
+  const m = new THREE.Mesh(geo, mat);
+  m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; parent.add(m); return m;
+}
+const box = (w, h, d, mats, x, y, z, parent) => mesh(new THREE.BoxGeometry(w, h, d), mats, x, y, z, parent);
+// BoxGeometry material order: +x, -x, +y, -y, +z (front), -z (back)
+const yc = KICK + B / 2;
+
+// ---- cabinet (front faces +z) ---------------------------------------------------------------------------
+box(T, B, D - T, [liner, face('2-LEFT'), liner, liner, dark, dark], -W / 2 + T / 2, yc, T / 2);
+box(T, B, D - T, [face('3-RIGHT'), liner, liner, liner, dark, dark], W / 2 - T / 2, yc, T / 2);
+box(W, B, T, [dark, dark, liner, liner, liner, face('4-BACK')], 0, yc, -D / 2 + T / 2);
+box(W - 2 * T, T, D - T, liner, 0, KICK + T / 2, T / 2);
+const xL = -W / 2;                                         // front-panel u -> x
+const ux = u => xL + u * W;
+box(T, B, D - T, liner, ux(GAP[0]) + T / 2, yc, T / 2);   // partition: cold room | compressor
+// fixed front parts, 2 cm proud of the walls
+const F = D / 2 + 1;
+box(FRAME * W, B, 2, [liner, dark, liner, liner, face('1-FRONT', 0, FRAME), dark], ux(FRAME / 2), yc, F);
+box((1 - GAP[1]) * W, B, 2, [dark, dark, liner, liner, face('1-FRONT', GAP[1], 1), dark], ux((GAP[1] + 1) / 2), yc, F);
+box((GAP[1] - GAP[0]) * W, B, 1, dark, ux((GAP[0] + GAP[1]) / 2), yc, D / 2 + .5);
+// door: hinge on the left edge (front corner), opens outward
+const hinge = new THREE.Group();
+hinge.position.set(ux(FRAME), yc, D / 2 + 2);
+scene.add(hinge);
+const dw = (GAP[0] - FRAME) * W;
+box(dw, B, 2, [liner, liner, liner, liner, face('1-FRONT', FRAME, GAP[0]), M('#e9edf0', .45)], dw / 2, 0, -1, hinge);
+box(dw - 6, B - 6, 1.2, M('#cfd5da', .5), dw / 2, 0, -2.6, hinge);   // inner door liner / gasket
+// keg inside
+const kr = Math.min(17, dw * .4);                       // keg must fit the cold room behind a narrow door
+const keg = mesh(new THREE.CylinderGeometry(kr, kr, 58, 48), steel, ux((FRAME + GAP[0]) / 2), KICK + T + 29, -2);
+[-25, 25].forEach(dy => mesh(new THREE.TorusGeometry(kr, 1.1, 12, 48), steel, 0, dy, 0, keg).rotation.x = Math.PI / 2);
+mesh(new THREE.CylinderGeometry(3, 3, 3, 24), chrome, 0, 30.5, 0, keg);
+
+// ---- stainless top: the yellow band of each panel wraps its edge -------------------------------------
+box(W + 2, SLAB, D + 2, [edge('3-RIGHT'), edge('2-LEFT'), steel, steel, edge('1-FRONT'), edge('4-BACK')], 0, H - SLAB / 2, 1);
+// casters
+for (const sx of [-1, 1]) for (const sz of [-1, 1])
+  mesh(new THREE.CylinderGeometry(1.6, 1.6, KICK, 20), black, sx * (W / 2 - 6), KICK / 2, sz * (D / 2 - 6));
+
+// ---- tap tower (two faucets) --------------------------------------------------------------------------
+const tower = new THREE.Group();
+tower.position.set(-W * .1, H, D * .08);
+scene.add(tower);
+mesh(new THREE.CylinderGeometry(5.5, 6.5, 1.2, 40), chrome, 0, .6, 0, tower);
+mesh(new THREE.CylinderGeometry(3, 4.2, 38, 40), chrome, 0, 20, 0, tower);
+const bar = mesh(new THREE.CylinderGeometry(2.8, 2.8, 20, 32), chrome, 0, 40, 0, tower);
+bar.rotation.z = Math.PI / 2;
+for (const sx of [-1, 1]) {
+  const x = sx * 6;
+  mesh(new THREE.SphereGeometry(2.8, 24, 16), chrome, sx * 10, 40, 0, tower);
+  const body = mesh(new THREE.CylinderGeometry(1.4, 1.4, 8, 24), chrome, x, 40, 4, tower);
+  body.rotation.x = Math.PI / 2;
+  mesh(new THREE.CylinderGeometry(.9, .7, 4.5, 20), chrome, x, 37.5, 7.4, tower);          // spout
+  mesh(new THREE.CylinderGeometry(1.1, 1.6, 11, 24), black, x, 47, 6, tower);              // tap handle
+  const medal = mesh(new THREE.CylinderGeometry(5.4, 5.4, 1.4, 40), chrome, x, TOWER - 5.4, -1, tower);
+  medal.rotation.x = Math.PI / 2;
+}
+
+// ---- dimension lines ----------------------------------------------------------------------------------
+const dims = new THREE.Group(); scene.add(dims);
+const lineMat = new THREE.LineBasicMaterial({ color: '#FED141', depthTest: false });
+function label(text, pos) {
+  const c = document.createElement('canvas'); c.width = 512; c.height = 160;
+  const g = c.getContext('2d');
+  g.fillStyle = '#051C2Cdd'; g.beginPath(); g.roundRect(8, 24, 496, 112, 56); g.fill();
+  g.fillStyle = '#FED141'; g.font = '700 76px system-ui'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.fillText(text, 256, 82);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
+  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: t, depthTest: false }));
+  s.scale.set(26, 8.1, 1); s.position.copy(pos); s.renderOrder = 10; dims.add(s);
+}
+function dim(a, b, tick, text) {
+  const A = new THREE.Vector3(...a), Bv = new THREE.Vector3(...b), k = new THREE.Vector3(...tick);
+  const pts = [A, Bv, A.clone().add(k), A.clone().sub(k), Bv.clone().add(k), Bv.clone().sub(k)];
+  const l = new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints([pts[0], pts[1], pts[2], pts[3], pts[4], pts[5]]), lineMat);
+  l.renderOrder = 9; dims.add(l);
+  label(text, A.clone().lerp(Bv, .5));
+}
+dim([-W / 2, 1, D / 2 + 16], [W / 2, 1, D / 2 + 16], [0, 0, 3], `${W} cm`);
+dim([-W / 2 - 16, 1, -D / 2], [-W / 2 - 16, 1, D / 2 + 1], [3, 0, 0], `${D} cm`);
+dim([-W / 2 - 12, 0, D / 2 + 12], [-W / 2 - 12, H, D / 2 + 12], [3, 0, 0], `${H} cm`);
+dim([tower.position.x - 16, H, tower.position.z], [tower.position.x - 16, H + TOWER, tower.position.z], [3, 0, 0], `${TOWER} cm`);
+
+// ---- UI -----------------------------------------------------------------------------------------------
+let doorTarget = 0, camTo = null;
+const views = { front: [0, 90, 330], left: [-330, 90, 0], right: [330, 90, 0], back: [0, 90, -330] };
+const doorBtn = document.getElementById('door');
+doorBtn.onclick = () => { doorTarget = doorTarget ? 0 : -1.85; doorBtn.textContent = doorTarget ? 'Đóng cửa' : 'Mở cửa'; doorBtn.classList.toggle('on', !!doorTarget); };
+document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => { camTo = new THREE.Vector3(...views[b.dataset.view]); controls.autoRotate = false; spin.classList.remove('on'); });
+const dimsBtn = document.getElementById('dims');
+dimsBtn.onclick = () => { dims.visible = !dims.visible; dimsBtn.classList.toggle('on', dims.visible); };
+const spin = document.getElementById('spin');
+spin.onclick = () => { controls.autoRotate = !controls.autoRotate; spin.classList.toggle('on', controls.autoRotate); };
+controls.addEventListener('start', () => { camTo = null; });
+
+function resize() {
+  renderer.setSize(innerWidth, innerHeight);
+  camera.aspect = innerWidth / innerHeight;
+  camera.fov = camera.aspect < .8 ? 52 : 35;               // phones: wider lens so the whole unit fits
+  camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize); resize();
+document.getElementById('msg').remove();
+renderer.setAnimationLoop(() => {
+  hinge.rotation.y += (doorTarget - hinge.rotation.y) * .08;
+  if (camTo) { camera.position.lerp(camTo, .08); if (camera.position.distanceTo(camTo) < .5) camTo = null; }
+  controls.update();
+  renderer.render(scene, camera);
+});
+window.__ready = true;
+</script>
+</body>
+</html>

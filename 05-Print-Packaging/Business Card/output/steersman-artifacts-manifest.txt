@@ -1,0 +1,50 @@
+Steersman print artifact package
+
+Business card size: 96 x 60mm PDF page including 3mm bleed for 90 x 54mm trim.
+QR placeholder target: https://steersman-brewery.com/brochure-no-price
+Bag size: 280W x 350H x 120mm bottom gusset, reinforced die-cut handle.
+
+Files:
+- output\pdf\steersman-brochure-no-price.pdf
+- output\pdf\steersman-business-card-concepts.pdf
+- output\pdf\steersman-business-card-01-classic.pdf
+- output\pdf\steersman-business-card-02-modern-sync.pdf
+- output\pdf\steersman-business-card-03-product-story.pdf
+- output\pdf\steersman-sample-bag-artwork.pdf
+- output\pdf\steersman-sample-bag-dieline-spec.pdf
+- output\previews\brochure-no-price-page-01.png
+- output\previews\brochure-no-price-page-02.png
+- output\previews\brochure-no-price-page-03.png
+- output\previews\brochure-no-price-page-04.png
+- output\previews\brochure-no-price-page-05.png
+- output\previews\brochure-no-price-page-06.png
+- output\previews\brochure-no-price-page-07.png
+- output\previews\brochure-no-price-page-08.png
+- output\previews\brochure-no-price-page-09.png
+- output\previews\brochure-no-price-page-10.png
+- output\previews\brochure-no-price-page-11.png
+- output\previews\brochure-no-price-page-12.png
+- output\previews\brochure-no-price-page-13.png
+- output\previews\brochure-no-price-page-14.png
+- output\previews\brochure-no-price-page-15.png
+- output\previews\brochure-no-price-page-16.png
+- output\previews\brochure-no-price-page-17.png
+- output\previews\brochure-no-price-page-18.png
+- output\previews\brochure-no-price-page-19.png
+- output\previews\steersman-business-card-concepts-page-1.png
+- output\previews\steersman-business-card-concepts-page-2.png
+- output\previews\steersman-business-card-concepts-page-3.png
+- output\previews\steersman-business-card-concepts-page-4.png
+- output\previews\steersman-business-card-concepts-page-5.png
+- output\previews\steersman-business-card-concepts-page-6.png
+- output\previews\steersman-business-card-01-classic-page-1.png
+- output\previews\steersman-business-card-01-classic-page-2.png
+- output\previews\steersman-business-card-02-modern-sync-page-1.png
+- output\previews\steersman-business-card-02-modern-sync-page-2.png
+- output\previews\steersman-business-card-03-product-story-page-1.png
+- output\previews\steersman-business-card-03-product-story-page-2.png
+- output\previews\steersman-sample-bag-artwork-page-1.png
+- output\previews\steersman-sample-bag-artwork-page-2.png
+- output\previews\steersman-sample-bag-dieline-spec-page-1.png
+- output\previews\steersman-sample-bag-dieline-spec-page-2.png
+- output\assets\logo-black-only.png

@@ -1,0 +1,18 @@
+STEERSMAN – SHELF WOBBLER (tem gắn mép kệ) – 8 sản phẩm – 17/11/2026
+
+01-File-In/
+  Steersman-Shelf-Wobblers-100x150mm.pdf          <- FILE IN CHÍNH: khổ trang đúng 100 x 150 mm
+  Steersman-Shelf-Wobblers-100x150mm-bleed3mm.pdf <- chỉ gửi khi nhà in yêu cầu bleed (106 x 156 mm)
+  8 trang, mỗi trang 1 sản phẩm, in 1 mặt. Artwork 600 dpi.
+  Lon/chai lấn ra ngoài vòng tròn nhưng vẫn nằm trong khổ 100 x 150 mm.
+  Layer "Dieline - KHONG IN": viền hồng = đường bế. Bế theo hình chữ T + vòng tròn + dáng lon/chai.
+  Tắt layer này khi in.
+
+  Cách gắn: thanh chữ T trên cùng (92 x 30 mm) cài vào rãnh bảng giá ở mép kệ
+  (rãnh chuẩn 30–39 mm) hoặc dán băng keo 2 mặt; hình tròn rủ xuống phía trước kệ.
+
+  Đề xuất giấy: couché / ivory 350 gsm hoặc PP/formex 0.5 mm (cứng, không cong), cán màng mờ, bế theo dieline.
+  Nên in thử 1 tấm, gắn thử lên kệ mini-mart trước khi in số lượng.
+
+02-Mockup-3D-Tren-Ke/   ảnh 3D minh hoạ trên kệ (không dùng để in)
+03-Preview/             PNG từng tem đã bế theo hình (để duyệt / gửi khách)

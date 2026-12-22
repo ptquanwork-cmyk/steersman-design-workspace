@@ -1,0 +1,40 @@
+<!doctype html><meta charset=utf-8><title>Steersman kegerator wrap 1-FRONT</title>
+<style>@page{size:54cm 97cm;margin:0}
+@font-face{font-family:Bronco;src:url(file:///C:/Users/quanp/Downloads/CODEX%20WORKSPACE/Steerman/01-Elements/Package%20to%20understand%20Steerman/Steersman-Marketing-Brand-Kit-2026-10-06/09-Fonts-and-Logos/Fonts/Legacy/Bronco.ttf)}
+@font-face{font-family:Comm;src:url(file:///C:/Users/quanp/Downloads/CODEX%20WORKSPACE/Steerman/01-Elements/Package%20to%20understand%20Steerman/Steersman-Marketing-Brand-Kit-2026-10-06/09-Fonts-and-Logos/Fonts/Core/Commissioner-SemiBold.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.panel{position:relative;overflow:hidden;font-family:Bronco;color:#F5E1A4;background:#051C2C}  /* flat brand hex, no glow (client rule 2026-11-20) */
+.band{position:absolute;left:0;top:0;right:0;height:6cm;background:#FED141;color:#051C2C;white-space:nowrap;
+  display:flex;align-items:center;justify-content:space-evenly;font-size:3.1cm;line-height:1;letter-spacing:.06em;overflow:hidden}
+.band span{padding-top:.35cm} .band b{flex:none;width:.9cm;height:.9cm;background:#051C2C;transform:rotate(45deg)}
+.kick{position:absolute;left:0;right:0;bottom:0;height:2.5cm;background:#051C2C}
+.mark,.wm{position:absolute;display:block} .wm{opacity:.045}
+.fitbox{position:absolute;text-align:center;white-space:nowrap}
+.big{display:inline-block;font-size:10cm;line-height:.82;letter-spacing:.02em}
+.cv{color:#F5E1A4} .bc{color:#FED141}
+.vert{position:absolute;transform:translate(-50%,-50%) rotate(-90deg);white-space:nowrap}
+.tag{position:absolute;display:flex;align-items:center;justify-content:center;gap:1.2cm;letter-spacing:.16em;color:#F5E1A4;line-height:1}
+.tag b{width:.8cm;height:.8cm;background:#FED141;transform:rotate(45deg)}
+.tag::before,.tag::after{content:"";width:var(--rule);height:.18cm;background:#FED141}
+.sea{position:absolute;left:0}
+</style>
+<div class="panel" style="width:54cm;height:97cm">
+<img class="mark" src="file:///C:/Users/quanp/Downloads/CODEX%20WORKSPACE/Steerman/01-Elements/Package%20to%20understand%20Steerman/Steersman-Marketing-Brand-Kit-2026-10-06/09-Fonts-and-Logos/Logos/Logomark/SVG/4.Logomark_Beacon.svg" style="left:6.18624cm;top:11cm;width:25.10352cm">
+<div class="fitbox" style="left:4.89888cm;top:40.10352cm;width:27.67824cm"><span class="big cv" data-w="27.67824" data-max="12" >CRAFT<br>BEER</span></div>
+<div class="fitbox" style="left:4.89888cm;top:61.10352cm;width:27.67824cm"><span class="big bc" data-w="27.67824" data-max="12" >ON TAP</span></div>
+<p class="tag" style="left:2.646cm;top:75.5cm;width:32.184cm;font-size:1.5cm;--rule:2.5cm">STEER YOUR OWN WAY</p>
+<div class="vert" style="left:44.82cm;top:41.4885cm">
+  <span class="big bc" data-w="43.153" data-max="11.3832">ICE COLD</span></div>
+<svg class="sea" viewBox="0 0 54 11.0" preserveAspectRatio="none" style="top:83.5cm;width:54cm;height:11.0cm">
+  <path d="M-3 2.2 Q0.50 1.10 4.00 2.20 T11.00 2.20 Q14.50 1.10 18.00 2.20 T25.00 2.20 Q28.50 1.10 32.00 2.20 T39.00 2.20 Q42.50 1.10 46.00 2.20 T53.00 2.20 Q56.50 1.10 60.00 2.20 T67.00 2.20 Q70.50 1.10 74.00 2.20 T81.00 2.20 V12.0 H-3 Z" fill="#0A2E4F"/>
+  <path d="M-9 4.6 Q-4.50 3.30 0.00 4.60 T9.00 4.60 Q13.50 3.30 18.00 4.60 T27.00 4.60 Q31.50 3.30 36.00 4.60 T45.00 4.60 Q49.50 3.30 54.00 4.60 T63.00 4.60 Q67.50 3.30 72.00 4.60 T81.00 4.60 V12.0 H-9 Z" fill="#003C71"/>
+  <path d="M-9 4.6 Q-4.50 3.30 0.00 4.60 T9.00 4.60 Q13.50 3.30 18.00 4.60 T27.00 4.60 Q31.50 3.30 36.00 4.60 T45.00 4.60 Q49.50 3.30 54.00 4.60 T63.00 4.60 Q67.50 3.30 72.00 4.60 T81.00 4.60" fill="none" stroke="#FED141" stroke-width=".22"/>
+</svg><div class="band" style="font-size:2.7cm"><span>STEERSMAN BREWERY</span><b></b><span>CRAFT BEER ON TAP</span></div><div class="kick"></div></div><script>
+document.fonts.ready.then(()=>{
+  for (const e of document.querySelectorAll('[data-w]')) {
+    const cm = 37.7953, max = parseFloat(e.dataset.max) * cm, fs = parseFloat(getComputedStyle(e).fontSize);
+    e.style.fontSize = Math.min(max, fs * parseFloat(e.dataset.w) * cm / e.scrollWidth) + 'px';
+  }
+});
+</script>

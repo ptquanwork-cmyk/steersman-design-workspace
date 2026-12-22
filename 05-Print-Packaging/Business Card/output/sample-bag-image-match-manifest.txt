@@ -1,0 +1,9 @@
+Image-match sample bag PDFs
+
+- output\pdf\steersman-sample-bag-v01-heritage-carrier.pdf
+- output\pdf\steersman-sample-bag-v02-modern-black-panel.pdf
+- output\pdf\steersman-sample-bag-v03-clean-retail-sample.pdf
+- output\previews\steersman-sample-bag-v01-heritage-carrier-image-match.png
+- output\previews\steersman-sample-bag-v02-modern-black-panel-image-match.png
+- output\previews\steersman-sample-bag-v03-clean-retail-sample-image-match.png
+- output\previews\sample-bag-image-match-contact-sheet.png
