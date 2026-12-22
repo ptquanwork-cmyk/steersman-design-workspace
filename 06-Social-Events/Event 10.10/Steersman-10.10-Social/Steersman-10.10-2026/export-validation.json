@@ -1,0 +1,82 @@
+[
+  {
+    "file": "ready-to-post\\Steersman-10.10-feed-1080x1350.png",
+    "width": 1080,
+    "height": 1350,
+    "colorSpace": "srgb",
+    "sourceWidth": 1122,
+    "sourceHeight": 1402,
+    "enlarged": false,
+    "decodePassed": true
+  },
+  {
+    "file": "large-export\\Steersman-10.10-feed-2160x2700.png",
+    "width": 2160,
+    "height": 2700,
+    "colorSpace": "srgb",
+    "sourceWidth": 1122,
+    "sourceHeight": 1402,
+    "enlarged": true,
+    "decodePassed": true
+  },
+  {
+    "file": "ready-to-post\\Steersman-10.10-story-1080x1920.png",
+    "width": 1080,
+    "height": 1920,
+    "colorSpace": "srgb",
+    "sourceWidth": 941,
+    "sourceHeight": 1672,
+    "enlarged": true,
+    "decodePassed": true
+  },
+  {
+    "file": "large-export\\Steersman-10.10-story-2160x3840.png",
+    "width": 2160,
+    "height": 3840,
+    "colorSpace": "srgb",
+    "sourceWidth": 941,
+    "sourceHeight": 1672,
+    "enlarged": true,
+    "decodePassed": true
+  },
+  {
+    "file": "ready-to-post\\Steersman-10.10-cover-1640x624.png",
+    "width": 1640,
+    "height": 624,
+    "colorSpace": "srgb",
+    "sourceWidth": 2032,
+    "sourceHeight": 774,
+    "enlarged": false,
+    "decodePassed": true
+  },
+  {
+    "file": "large-export\\Steersman-10.10-cover-3280x1248.png",
+    "width": 3280,
+    "height": 1248,
+    "colorSpace": "srgb",
+    "sourceWidth": 2032,
+    "sourceHeight": 774,
+    "enlarged": true,
+    "decodePassed": true
+  },
+  {
+    "file": "ready-to-post\\Steersman-10.10-square-1080x1080.png",
+    "width": 1080,
+    "height": 1080,
+    "colorSpace": "srgb",
+    "sourceWidth": 1254,
+    "sourceHeight": 1254,
+    "enlarged": false,
+    "decodePassed": true
+  },
+  {
+    "file": "large-export\\Steersman-10.10-square-2160x2160.png",
+    "width": 2160,
+    "height": 2160,
+    "colorSpace": "srgb",
+    "sourceWidth": 1254,
+    "sourceHeight": 1254,
+    "enlarged": true,
+    "decodePassed": true
+  }
+]
