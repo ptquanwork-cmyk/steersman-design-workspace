@@ -1,0 +1,112 @@
+# Personal files and secrets: never uploaded
+_LOCAL-ONLY/
+.env
+.env.*
+!.env.example
+06-Social-Events/Wine Wednesday/canva/urls*.txt
+
+# Tools, caches, installed libraries
+node_modules/
+__pycache__/
+*.pyc
+.vercel/
+.impeccable/
+.claude/settings.local.json
+tool-deps/
+font-tools/
+hoppy-vector-deps/
+chrome-print*/
+chrome-profile/
+chrome-desktop/
+chrome-mobile/
+chrome-screen/
+desktop.ini
+Thumbs.db
+~$*
+
+# Staging copies of the brochure sites (finals are in output/)
+/04-Brochures-Prices/New Brochures/tmp/
+/04-Brochures-Prices/New Brochures/steersman-brochure/tmp/
+
+# Zip packages over 5 MB whose contents are already in the folder next to them (checked by CRC)
+/01-Elements/Glass Lineup/Steersman-Glass-Lineup.zip
+/01-Elements/Package to understand Steerman/New Logo and Font/Typeface/Commissioner.zip
+/01-Elements/Package to understand Steerman/Steersman-Marketing-Brand-Kit-2026-10-06/09-Fonts-and-Logos/Fonts/Original-Archives/Commissioner.zip
+/01-Elements/Package to understand Steerman/Steersman-Marketing-Brand-Kit-2026-10-06/Steersman-Marketing-Brand-Kit-2026-10-06.zip
+/02-Posters/Dis poster/Package to understand Steerman/New Logo and Font/Typeface/Commissioner.zip
+/02-Posters/Dis poster/output/Country-BBQ-v7-Panoma/Country-BBQ-x-Steersman-v7.zip
+/02-Posters/Dis poster/output/Products.zip
+/02-Posters/Dis poster/output/Steersman-Combo-Assets-v2.zip
+/02-Posters/Dis poster/output/Steersman-HoReCa-5-Contacts-English-Vietnamese.zip
+/02-Posters/Dis poster/output/Steersman-HoReCa-Canva-Upload-Package.zip
+/02-Posters/Dis poster/output/Steersman-Menu-High-Resolution-Package.zip
+/02-Posters/Dis poster/output/combo-current-snacks-real-beers/Steersman-Combo-Real-Beers-A5-Package.zip
+/02-Posters/Dis poster/output/combo-menu/Steersman-Combo-Menu-Package.zip
+/02-Posters/Dis poster/output/combo-premium-glasses-a5/Steersman-Premium-Combo-A5-Package.zip
+/02-Posters/Dis poster/output/menu-october-2026-onepage/Steersman-October-One-Page-A5-Package.zip
+/02-Posters/Dis poster/output/menu-october-2026-watermark/Steersman-October-A5-Watermark-Package.zip
+/02-Posters/Dis poster/output/menu-october-2026/Steersman-October-2026-A5-Package.zip
+/02-Posters/Dis poster/output/pdf/Moto-Garden-Hard-Soda-A5-2026-11-01-v2/Moto-Garden-Hard-Soda-A5-v2-Print-Pack.zip
+/02-Posters/Dis poster/output/pdf/Moto-Garden-Hard-Soda-A5-2026-11-01-v3/Moto-Garden-Hard-Soda-A5-v3-Print-Pack.zip
+/02-Posters/Dis poster/output/pdf/Moto-Garden-Hard-Soda-A5-2026-11-01/Moto-Garden-Hard-Soda-A5-Print-Pack.zip
+/02-Posters/Dis poster/output/pdf/Steersman-Hard-Soda-Fish-Eye-80mm-Full-Kit.zip
+/02-Posters/Dis poster/output/pdf/Steersman-New-Hard-Soda-Fish-Eye-80mm-Full-Kit.zip
+/02-Posters/Dis poster/output/pdf/craft-beer-posters-2026-10-05/Steersman-4-Craft-Beer-Posters-PNG-PDF.zip
+/02-Posters/Dis poster/output/pdf/hard-soda-new-label-posters-2026-10-04/Steersman-4-Hard-Soda-Posters-PNG-PDF.zip
+/02-Posters/Dis poster/output/pdf/weavers-tropical-punch-a5-75k-v2/Weavers-Tropical-Punch-75k-A5-v2-Pack.zip
+/02-Posters/Dis poster/output/pdf/weavers-tropical-punch-a5-75k-v3/Weavers-Tropical-Punch-75k-A5-v3-Pack.zip
+/02-Posters/Dis poster/output/pdf/weavers-tropical-punch-a5-75k-v4/Weavers-Tropical-Punch-75k-A5-v4-Pack.zip
+/02-Posters/Dis poster/output/pdf/weavers-tropical-punch-a5-75k/Weavers-Tropical-Punch-75k-A5-Pack.zip
+/02-Posters/Hoppy Monster Standee/output/Hoppy-Monster-80x170cm-CLEAN-v8-2026-10-20.zip
+/02-Posters/Hoppy Monster Standee/output/Hoppy-Monster-80x170cm-V7-2026-10-20.zip
+/02-Posters/Hoppy Monster Standee/output/Hoppy-Monster-Standee-110x160cm-FUR-v5-2026-10-17.zip
+/02-Posters/Hoppy Monster Standee/output/Hoppy-Monster-Standee-110x160cm-SHADOW-v6-2026-10-19.zip
+/02-Posters/Hoppy Monster Standee/output/Hoppy-Monster-Standee-110x160cm-SOLID-v3-2026-10-17.zip
+/02-Posters/Mart Combo Posters/Steersman Mart Posters.zip
+/02-Posters/Steersman-On-Tap-Posters-2026-11-07/Steersman-On-Tap-PDF-in-A3.zip
+/04-Brochures-Prices/HoReCa 2027/Steersman-HoReCa-2027.zip
+/04-Brochures-Prices/New Brochures/Package to understand Steerman/New Logo and Font/Typeface/Commissioner.zip
+/04-Brochures-Prices/New Brochures/output/pdf/STEERSMAN-Regional-Short-2026-10-23.zip
+/05-Print-Packaging/Steersman-Craft-Beer-Fish-Eye-2026-10-25.zip
+/05-Print-Packaging/Steersman-Fridge-Decal-2026-11-06/B-The-Crew-Print-Pack.zip
+/05-Print-Packaging/Union Jacks Label/UJ-Geordie-Brown-Ale-4-Options.zip
+/05-Print-Packaging/Union Jacks Label/UJ-Geordie-Brown-Ale-Option3-4.zip
+/05-Print-Packaging/Union Jacks Label/UJ-Geordie-Brown-Ale-Option3-CapnJacks-68x93.5mm.zip
+/05-Print-Packaging/Union Jacks Label/UJ-Geordie-Brown-Ale-Option3-CapnJacks.zip
+/05-Print-Packaging/Union Jacks Label/UJ-Geordie-Brown-Ale-Option5.zip
+/06-Social-Events/DJ Nights/Steersman-DJ-Night-24Oct-Balanced-v4.zip
+/06-Social-Events/DJ Nights/Steersman-DJ-Night-24Oct-Logo-Top-v3.zip
+/06-Social-Events/DJ Nights/Steersman-DJ-Night-24Oct-Ref-v2.zip
+/06-Social-Events/DJ Nights/Steersman-DJ-Night-Claszy-B.zip
+/06-Social-Events/Event 10.10/Steersman-10.10-Social/Steersman-10.10-2026-Social-Pack.zip
+/06-Social-Events/Event 10.10/Steersman-10.10-Social/Steersman-10.10-2026-v2-Social-Pack.zip
+/06-Social-Events/Event 10.10/Steersman-10.10-Social/Steersman-10.10-2026-v3-Social-Pack.zip
+/06-Social-Events/Event 10.10/Steersman-10.10-Social/Steersman-10.10-2026-v5-Social-Pack.zip
+/06-Social-Events/Event 10.10/Yeshi-Wayne/Wayne-Poster/Wayne-10.10-Poster-Pack.zip
+/06-Social-Events/Event 10.10/Yeshi-Wayne/Wayne-Poster/Wayne-10.10-V2-Poster-Pack.zip
+/06-Social-Events/Event 10.10/Yeshi-Wayne/Wayne-Poster/Wayne-10.10-V3-Poster-Pack.zip
+/06-Social-Events/Event 10.10/Yeshi-Wayne/Wayne-Poster/Wayne-10.10-V4-Blue-Original-Bottles-Pack.zip
+/06-Social-Events/Event 10.10/Yeshi-Wayne/Wayne-Poster/Wayne-10.10-V5-Original-Photo-Rebuild.zip
+/06-Social-Events/Event 10.10/Yeshi-Wayne/Wayne-Poster/Wayne-10.10-V6-Smooth-Cutouts.zip
+/06-Social-Events/Event 10.10/Yeshi-Wayne/Wayne-Poster/Wayne-10.10-V7-Reference-Hero.zip
+/06-Social-Events/Event 10.10/Yeshi-Wayne/Wayne-Poster/Wayne-10.10-V8-Light-and-Clarity.zip
+/06-Social-Events/Event 10.10/Yeshi-Wayne/Wayne-Poster/Wayne-V8-PRINT-54.5x74.5cm-PACK.zip
+/06-Social-Events/Event 10.10/Yeshi-Wayne/YESHI-x-STEERSMAN-10.10-Social-Pack.zip
+/06-Social-Events/Event 10.10/Yeshi-Wayne/YESHI-x-STEERSMAN-10.10-Yellow-v2-Social-Pack.zip
+/06-Social-Events/Halloween 2026/Steersman-Halloween-Carousel-2026-10-26-v2.zip
+/06-Social-Events/Halloween 2026/Steersman-Halloween-Carousel-2026-10-26-v3.zip
+/06-Social-Events/Halloween 2026/Steersman-Halloween-Carousel-2026-10-26.zip
+/06-Social-Events/Halloween 2026/Steersman-Halloween-Facebook-Covers-DJ-Claszy-B-2026-10-27.zip
+/06-Social-Events/Halloween 2026/Steersman-Halloween-Facebook-Event-Cover-1920x1005.zip
+/06-Social-Events/Halloween 2026/Steersman-Halloween-Instagram-Pack.zip
+/06-Social-Events/Halloween 2026/Steersman-Halloween-Skull-Hoppy-Pack.zip
+/06-Social-Events/Halloween 2026/Steersman-Halloween-Sponsor-Nine-Lives-2026-10-28.zip
+/06-Social-Events/Halloween 2026/Steersman-Halloween-Sponsor-Nine-Lives-v2-Collab.zip
+/06-Social-Events/Halloween 2026/Steersman-Halloween-v2-Original-Hoppy-Logo.zip
+/06-Social-Events/Halloween 2026/Steersman-Halloween-v3-Face-Restored.zip
+/06-Social-Events/Halloween 2026/Steersman-Halloween-v4-No-Steersmans.zip
+/06-Social-Events/Halloween 2026/Steersman-Halloween-v5-Updated-Layout.zip
+/06-Social-Events/Halloween 2026/Steersman-Halloween-v6-Spacious-Layout.zip
+/06-Social-Events/Halloween 2026/Steersman-Halloween-v7-Final-Type.zip
+/06-Social-Events/Halloween 2026/Steersman-Taproom-Halloween-Concept-2026-10-13.zip
+/06-Social-Events/LetsNHAU Des/steersman-booth-site/outputs/Steersman-Lets-Nhau-ImageGen-Designs.zip

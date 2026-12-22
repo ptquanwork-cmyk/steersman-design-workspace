@@ -1,0 +1,41 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "wrap-3d",
+      "runtimeExecutable": "py",
+      "runtimeArgs": [
+        "-3.12",
+        "-m",
+        "http.server",
+        "8765",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "05-Print-Packaging/Kegerator Wrap/output"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "wrap-site",
+      "runtimeExecutable": "py",
+      "runtimeArgs": [
+        "-3.12",
+        "-m",
+        "http.server",
+        "8766",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "05-Print-Packaging/Kegerator Wrap/steersman-kegerator-wrap"
+      ],
+      "port": 8766
+    },
+    {
+      "name": "brochure-sg",
+      "runtimeExecutable": "py",
+      "runtimeArgs": ["-3.12", "-m", "http.server", "8767", "--bind", "127.0.0.1", "--directory", "04-Brochures-Prices/New Brochures/steersman-brochure-saigon-prices"],
+      "port": 8767
+    }
+  ]
+}
