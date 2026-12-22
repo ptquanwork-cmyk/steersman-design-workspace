@@ -1,0 +1,14 @@
+Use case: ads-marketing. Create one finished flat print menu design for Corner Village, landscape A5 ratio 210:148, extremely sharp highest resolution. No mockup, no table or stand, no perspective. Full-bleed artwork.
+Inputs: Corner Village exact venue logo; new Steersman Brewery horizontal wordmark; four actual beer bottle references in order Dark Horse, Flying Bees, Space Pirate, Hoppy Monster; two ORIGINAL soda can label references Mango and Tropical Punch. Preserve product label illustrations faithfully. Preserve Corner Village logo shapes. Use NEW Steersman wordmark on menu header, old round logos on product packaging remain as in supplied old labels.
+Design: sophisticated cheerful neighborhood bar menu. Deep charcoal #191f1e, burnt orange #c25329 and warm ivory. Strong Bricolage Grotesque bold headings with Commissioner clean sans body. Generous margins, impeccable legibility at A5, no tiny unnecessary copy. Header across top: Corner Village logo left, small new Steersman wordmark right, restrained heading "GOOD COMPANY. GREAT DRINKS." beneath. Main area: left two-thirds four beer bottles in an evenly spaced row with individual names, style and price below; right third an ivory panel with two soda cans side by side and their names, ABV and prices below. A clear vertical partition. Large category heading "CRAFT BEER" and "HARD SODA". All six products visible, each exactly once. Beer bottles taller than soda cans, realistic clean studio product photography. Restrained orange rules, elegant typesetting. Footer "Find your favourite. Stay for another."
+Exact menu text for four beers:
+"Dark Horse" / "Brown Ale · Bottle" / "135,000₫"
+"Flying Bees" / "Honey Ale · Bottle" / "135,000₫"
+"Space Pirates" / "Lager · Bottle" / "135,000₫"
+"Hoppy Monster" / "Session Ale · Bottle" / "135,000₫"
+Exact soda text:
+"Mango" / "Hard Soda · Can" / "4.9% ABV" / "95,000₫"
+"Tropical Punch" / "Hard Soda · Can" / "6.9% ABV" / "95,000₫"
+CRITICAL ABV: Mango can label reads 4.9% ABV, Tropical Punch can label reads 6.9% ABV. Any ABV at top AND bottom of each can MUST match: Mango 4.9%, Tropical Punch 6.9%. No invented ABV. Keep original red/purple mango label and blue tropical punch label with skeleton fruit illustrations, do not redesign. Ensure all price digits perfect. Brand new typography Bricolage Grotesque and Commissioner, not western Bronco. Do not add QR codes, promotions or extra products. Output only finished menu artwork.
+
+Revision: Replace the top-right generic wordmark with the supplied new Steersman Brewery single-line wordmark in ivory, preserving its sculpted letterforms and star counter; keep all remaining design unchanged.

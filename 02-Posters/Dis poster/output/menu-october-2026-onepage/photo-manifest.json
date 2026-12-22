@@ -1,0 +1,331 @@
+{
+  "source_folder": "C:\\Users\\quanp\\Downloads\\Menu - 2026 October\\Menu - 2026 October",
+  "product_count": 18,
+  "page_count": 1,
+  "placements": [
+    {
+      "source": "Main - Fried Karaage - Teaser.png",
+      "visible_pixels": [
+        2033,
+        1397
+      ],
+      "display_mm": [
+        34.926,
+        24.0
+      ],
+      "effective_ppi": 1478.5,
+      "source_alpha_bounds": [
+        1036,
+        384,
+        3069,
+        1781
+      ]
+    },
+    {
+      "source": "Main - Fried Karaage - Feaster.png",
+      "visible_pixels": [
+        2758,
+        1413
+      ],
+      "display_mm": [
+        46.845,
+        24.0
+      ],
+      "effective_ppi": 1495.4,
+      "source_alpha_bounds": [
+        659,
+        373,
+        3417,
+        1786
+      ]
+    },
+    {
+      "source": "Main - Sausage Platter.png",
+      "visible_pixels": [
+        3450,
+        1429
+      ],
+      "display_mm": [
+        29.5,
+        12.219
+      ],
+      "effective_ppi": 2970.5,
+      "source_alpha_bounds": [
+        366,
+        369,
+        3816,
+        1798
+      ]
+    },
+    {
+      "source": "Main - Traditional Sausage.png",
+      "visible_pixels": [
+        2917,
+        1411
+      ],
+      "display_mm": [
+        29.5,
+        14.27
+      ],
+      "effective_ppi": 2511.6,
+      "source_alpha_bounds": [
+        617,
+        380,
+        3534,
+        1791
+      ]
+    },
+    {
+      "source": "Main - Smoked Sausages.png",
+      "visible_pixels": [
+        2667,
+        1420
+      ],
+      "display_mm": [
+        29.5,
+        15.707
+      ],
+      "effective_ppi": 2296.3,
+      "source_alpha_bounds": [
+        719,
+        372,
+        3386,
+        1792
+      ]
+    },
+    {
+      "source": "Main - Spiced Sausages.png",
+      "visible_pixels": [
+        2803,
+        1423
+      ],
+      "display_mm": [
+        29.5,
+        14.976
+      ],
+      "effective_ppi": 2413.4,
+      "source_alpha_bounds": [
+        651,
+        368,
+        3454,
+        1791
+      ]
+    },
+    {
+      "source": "Main - Smashed Taco - Banh Mi.png",
+      "visible_pixels": [
+        2099,
+        1416
+      ],
+      "display_mm": [
+        26.682,
+        18.0
+      ],
+      "effective_ppi": 1998.1,
+      "source_alpha_bounds": [
+        1031,
+        363,
+        3130,
+        1779
+      ]
+    },
+    {
+      "source": "Main - Smashed Taco - Cheeseburger.png",
+      "visible_pixels": [
+        2090,
+        1396
+      ],
+      "display_mm": [
+        26.948,
+        18.0
+      ],
+      "effective_ppi": 1969.9,
+      "source_alpha_bounds": [
+        1023,
+        390,
+        3113,
+        1786
+      ]
+    },
+    {
+      "source": "Main - Smashed Taco - Mexi-Cali Blend.png",
+      "visible_pixels": [
+        2094,
+        1399
+      ],
+      "display_mm": [
+        26.942,
+        18.0
+      ],
+      "effective_ppi": 1974.1,
+      "source_alpha_bounds": [
+        1025,
+        390,
+        3119,
+        1789
+      ]
+    },
+    {
+      "source": "Main - Smashed Taco - Mozzarella Marinara.png",
+      "visible_pixels": [
+        2064,
+        1392
+      ],
+      "display_mm": [
+        26.69,
+        18.0
+      ],
+      "effective_ppi": 1964.3,
+      "source_alpha_bounds": [
+        1014,
+        385,
+        3078,
+        1777
+      ]
+    },
+    {
+      "source": "Snack - Edamame.png",
+      "visible_pixels": [
+        2054,
+        1402
+      ],
+      "display_mm": [
+        24.906,
+        17.0
+      ],
+      "effective_ppi": 2094.8,
+      "source_alpha_bounds": [
+        1042,
+        382,
+        3096,
+        1784
+      ]
+    },
+    {
+      "source": "Snack - Elote Corn Ribs.png",
+      "visible_pixels": [
+        2051,
+        1423
+      ],
+      "display_mm": [
+        24.502,
+        17.0
+      ],
+      "effective_ppi": 2126.1,
+      "source_alpha_bounds": [
+        1030,
+        363,
+        3081,
+        1786
+      ]
+    },
+    {
+      "source": "Snack - Hummus & Vegetables.png",
+      "visible_pixels": [
+        2009,
+        1426
+      ],
+      "display_mm": [
+        23.95,
+        17.0
+      ],
+      "effective_ppi": 2130.6,
+      "source_alpha_bounds": [
+        1059,
+        373,
+        3068,
+        1799
+      ]
+    },
+    {
+      "source": "Snack - Mozzarella Sticks.png",
+      "visible_pixels": [
+        1779,
+        1409
+      ],
+      "display_mm": [
+        21.464,
+        17.0
+      ],
+      "effective_ppi": 2105.2,
+      "source_alpha_bounds": [
+        1151,
+        373,
+        2930,
+        1782
+      ]
+    },
+    {
+      "source": "Snack - Potato Fries.png",
+      "visible_pixels": [
+        2027,
+        1438
+      ],
+      "display_mm": [
+        23.963,
+        17.0
+      ],
+      "effective_ppi": 2148.5,
+      "source_alpha_bounds": [
+        997,
+        362,
+        3024,
+        1800
+      ]
+    },
+    {
+      "source": "Snack - Salsa & Chips.png",
+      "visible_pixels": [
+        1899,
+        1425
+      ],
+      "display_mm": [
+        22.655,
+        17.0
+      ],
+      "effective_ppi": 2129.1,
+      "source_alpha_bounds": [
+        1121,
+        361,
+        3020,
+        1786
+      ]
+    },
+    {
+      "source": "Snack - Smoked String Cheese.png",
+      "visible_pixels": [
+        2058,
+        1408
+      ],
+      "display_mm": [
+        24.848,
+        17.0
+      ],
+      "effective_ppi": 2103.7,
+      "source_alpha_bounds": [
+        989,
+        384,
+        3047,
+        1792
+      ]
+    },
+    {
+      "source": "Snack - Tater Tots.png",
+      "visible_pixels": [
+        2122,
+        1460
+      ],
+      "display_mm": [
+        24.708,
+        17.0
+      ],
+      "effective_ppi": 2181.4,
+      "source_alpha_bounds": [
+        964,
+        352,
+        3086,
+        1812
+      ]
+    }
+  ]
+}

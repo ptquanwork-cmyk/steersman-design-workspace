@@ -1,0 +1,11 @@
+MOTO GARDEN CAFE - A5 HARD SODA MENU
+Trim size: 148 x 210 mm, portrait, one face.
+Regular PDF: exact A5. Print Actual Size / 100%.
+Bleed PDF: 154 x 216 mm MediaBox; 148 x 210 mm TrimBox; 3 mm bleed each edge.
+PNG: rendered at 600 dpi; vector menu text is preserved in both PDFs.
+Photographic layer: native 1053 x 1493 px (about 181 ppi at A5); PNG export dpi does not add native photographic detail.
+Logo: unchanged original screenshot pixels, clipped at PDF placement.
+Steersman: current official Canvas vertical logotype, high-resolution original PNG; SVG source retained.
+Photo layer: ImageGen-built scene using supplied local Steersman can artwork.
+Color: RGB, no printer-specific ICC conversion.
+Prices: Peach Hard Soda 79,000 VND; Tropical Punch Hard Soda 85,000 VND.

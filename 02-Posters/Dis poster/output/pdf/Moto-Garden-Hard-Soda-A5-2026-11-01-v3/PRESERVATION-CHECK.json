@@ -1,0 +1,11 @@
+{
+  "only_change": "Remove the horizontal rule above MOTO GARDEN CAFE",
+  "changed_pixels": 865,
+  "changed_bounds_px": [
+    92,
+    259,
+    957,
+    260
+  ],
+  "all_other_pixels_identical": true
+}

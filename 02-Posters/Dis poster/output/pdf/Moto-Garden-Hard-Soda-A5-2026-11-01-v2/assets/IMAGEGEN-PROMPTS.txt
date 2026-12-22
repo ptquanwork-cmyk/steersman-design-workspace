@@ -1,0 +1,7 @@
+Tool: built-in ImageGen.
+
+Photographic layer brief: A5 portrait premium photorealistic beer-garden advertisement. Match the two supplied Steersman cans: crimson Peach Hard Soda with cowboy mascot and navy Tropical Punch Hard Soda with surfer mascot. Preserve brand wordmarks and label identity. Upright front-facing cold cans with condensation on a wet warm wood table. Real peach slices and stone on the left; passionfruit, strawberries and peeled lychee on the right; small mint leaves and ice. Pale sparkling drink glass behind cans. Dark green garden with warm defocused light points. Upper 32 percent quiet dark green for later logo and menu heading placement; bottom 20 percent quiet table for a later cream pricing panel. No added typography, price, border, mockup or stand.
+
+Resolution enhancement brief: Re-render the same photographic artwork at 2480 x 3516 pixels for A5 printing. Preserve exact object positions, product identities, label artwork, lighting, fruit, ice and background. Enhance optical detail and resolution only. No added objects, text, logos, filters or sharpening halos.
+
+Final PDF layout: Place the untouched supplied Moto Garden badge and official current Steersman Canvas vertical SVG side by side with a multiplication sign. Heading MOTO GARDEN CAFE and HARD SODA. Cream price panel: Peach Hard Soda 79.000d, Tropical Punch Hard Soda 85.000d, with the actual Vietnamese dong glyph in PDF. Original fonts embedded; all menu copy and prices remain vector.

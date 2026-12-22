@@ -1,0 +1,11 @@
+{
+  "only_change": "Join the two header rule segments into one continuous horizontal rule",
+  "changed_pixels": 404,
+  "changed_bounds_px": [
+    322,
+    259,
+    726,
+    260
+  ],
+  "all_other_pixels_identical": true
+}

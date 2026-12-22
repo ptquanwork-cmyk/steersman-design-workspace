@@ -1,0 +1,28 @@
+[
+  {
+    "file": "Moto-Garden-Hard-Soda-A5-v2.pdf",
+    "pages": 1,
+    "page_mm": [
+      148.00001444444442,
+      210.00000333333332
+    ],
+    "trim_mm": [
+      148,
+      210
+    ],
+    "text_checked": true
+  },
+  {
+    "file": "Moto-Garden-Hard-Soda-A5-v2-3mm-Bleed.pdf",
+    "pages": 1,
+    "page_mm": [
+      153.9999883333333,
+      216.00001249999997
+    ],
+    "trim_mm": [
+      148,
+      210
+    ],
+    "text_checked": true
+  }
+]

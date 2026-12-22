@@ -1,0 +1,1 @@
+Same single-page A5 menu with official 124 mm Steersman logomark added behind the content at 5% opacity. Foreground text, image positions, photographs and layout unchanged. 600 dpi PNG and vector PDF.

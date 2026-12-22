@@ -1,0 +1,123 @@
+[
+  {
+    "combo": 0,
+    "kind": "gold",
+    "position_mm": [
+      51,
+      42
+    ],
+    "height_mm": 28,
+    "width_mm": 18.67902051621443,
+    "effective_ppi": 1370.692857142857
+  },
+  {
+    "combo": 1,
+    "kind": "gold",
+    "position_mm": [
+      108,
+      42
+    ],
+    "height_mm": 26,
+    "width_mm": 17.344804765056253,
+    "effective_ppi": 1476.1307692307694
+  },
+  {
+    "combo": 1,
+    "kind": "peach",
+    "position_mm": [
+      123.5,
+      42
+    ],
+    "height_mm": 26,
+    "width_mm": 16.520475561426686,
+    "effective_ppi": 1479.0615384615385
+  },
+  {
+    "combo": 2,
+    "kind": "gold",
+    "position_mm": [
+      10.0,
+      96
+    ],
+    "height_mm": 25,
+    "width_mm": 16.67769688947717,
+    "effective_ppi": 1535.176
+  },
+  {
+    "combo": 2,
+    "kind": "peach",
+    "position_mm": [
+      25.2,
+      96
+    ],
+    "height_mm": 25,
+    "width_mm": 15.885072655217966,
+    "effective_ppi": 1538.224
+  },
+  {
+    "combo": 2,
+    "kind": "gold",
+    "position_mm": [
+      40.4,
+      96
+    ],
+    "height_mm": 25,
+    "width_mm": 16.67769688947717,
+    "effective_ppi": 1535.176
+  },
+  {
+    "combo": 2,
+    "kind": "peach",
+    "position_mm": [
+      55.599999999999994,
+      96
+    ],
+    "height_mm": 25,
+    "width_mm": 15.885072655217966,
+    "effective_ppi": 1538.224
+  },
+  {
+    "combo": 3,
+    "kind": "gold",
+    "position_mm": [
+      77.0,
+      96
+    ],
+    "height_mm": 25,
+    "width_mm": 16.67769688947717,
+    "effective_ppi": 1535.176
+  },
+  {
+    "combo": 3,
+    "kind": "peach",
+    "position_mm": [
+      92.2,
+      96
+    ],
+    "height_mm": 25,
+    "width_mm": 15.885072655217966,
+    "effective_ppi": 1538.224
+  },
+  {
+    "combo": 3,
+    "kind": "gold",
+    "position_mm": [
+      107.4,
+      96
+    ],
+    "height_mm": 25,
+    "width_mm": 16.67769688947717,
+    "effective_ppi": 1535.176
+  },
+  {
+    "combo": 3,
+    "kind": "peach",
+    "position_mm": [
+      122.6,
+      96
+    ],
+    "height_mm": 25,
+    "width_mm": 15.885072655217966,
+    "effective_ppi": 1538.224
+  }
+]
