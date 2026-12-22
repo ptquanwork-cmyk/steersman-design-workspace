@@ -1,0 +1,50 @@
+{
+  "approvedSourceUnchanged": true,
+  "rasterDPI": [
+    299.9994,
+    299.9994
+  ],
+  "rasterSize": [
+    6437,
+    8799
+  ],
+  "approvedImageFullyContained": true,
+  "crop": false,
+  "retouch": false,
+  "artworkPlacementMM": {
+    "x": 0,
+    "y": 31.875,
+    "width": 545,
+    "height": 681.25
+  },
+  "pdfChecks": [
+    {
+      "file": "Wayne-V8-PRINT-54.5x74.5cm.pdf",
+      "mediaSizeMM": [
+        545.0000388888889,
+        744.9999916666667
+      ],
+      "trimBoxMM": [
+        0.0,
+        0.0,
+        545.0000000833334,
+        744.9999987222222
+      ],
+      "embeddedApprovedImagePixelsUnchanged": true
+    },
+    {
+      "file": "Wayne-V8-PRINT-54.5x74.5cm-BLEED-3mm.pdf",
+      "mediaSizeMM": [
+        551.0000833333334,
+        751.0000361111111
+      ],
+      "trimBoxMM": [
+        3.0000000007499996,
+        3.0000000007499996,
+        548.0000011388888,
+        747.9999997777778
+      ],
+      "embeddedApprovedImagePixelsUnchanged": true
+    }
+  ]
+}

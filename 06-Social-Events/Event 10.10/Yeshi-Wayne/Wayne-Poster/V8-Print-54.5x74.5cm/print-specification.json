@@ -1,0 +1,52 @@
+{
+  "approvedSource": "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\1010\\Wayne-Poster\\V8\\Wayne-10.10-V8-Light-and-Clarity-2160x2700.png",
+  "approvedSourceSHA256": "a92270b485407e580c7a29f77edf9e0df8918c743e1068240be9c66eb35a2f51",
+  "finishedSizeMM": [
+    545,
+    745
+  ],
+  "artworkSizeMM": [
+    545,
+    681.25
+  ],
+  "verticalPaddingMM": [
+    31.875,
+    31.875
+  ],
+  "bleedMM": 3,
+  "bleedSheetSizeMM": [
+    551,
+    751
+  ],
+  "rasterDPI": 300,
+  "rasterSize": [
+    6437,
+    8799
+  ],
+  "artworkRasterSize": [
+    6437,
+    8046
+  ],
+  "rasterPadding": [
+    376,
+    377
+  ],
+  "bleedRasterSize": [
+    6508,
+    8870
+  ],
+  "bleedRasterPadding": {
+    "left": 35,
+    "right": 36,
+    "top": 35,
+    "bottom": 36
+  },
+  "resizeKernel": "Lanczos3",
+  "crop": false,
+  "redraw": false,
+  "retouch": false,
+  "sourceColourSpace": "sRGB",
+  "finish": "Matte laminate / no gloss",
+  "printerScale": "Actual size / 100 percent",
+  "originalMasterEffectivePPI": 100.66788990825687
+}
