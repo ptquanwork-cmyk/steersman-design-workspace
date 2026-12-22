@@ -1,0 +1,32 @@
+[
+  {
+    "region": "saigon",
+    "pdf": "https://steersman-brochure-sg.vercel.app/pdf/STEERSMAN_saigon_A6.pdf",
+    "status": 200,
+    "pages": 10,
+    "width_mm": 105,
+    "height_mm": 148,
+    "pdf_sha256": "f73c8c515003fb0d93cfe4f0166db92d2cf4cd50bce391099f9624beb3fb1f8d",
+    "unchanged_existing_files": 32
+  },
+  {
+    "region": "central",
+    "pdf": "https://brochure-central.vercel.app/pdf/STEERSMAN_central_A6.pdf",
+    "status": 200,
+    "pages": 10,
+    "width_mm": 105,
+    "height_mm": 148,
+    "pdf_sha256": "3133b4cc44515e3c73c3d3700af26f271e3e48418a61bc190c8bb530730ff984",
+    "unchanged_existing_files": 32
+  },
+  {
+    "region": "northern",
+    "pdf": "https://brochure-northern-prices.vercel.app/pdf/STEERSMAN_northern_A6.pdf",
+    "status": 200,
+    "pages": 10,
+    "width_mm": 105,
+    "height_mm": 148,
+    "pdf_sha256": "47f3ae9b49af7e77ef46991dda3854c08dfe9354e9d927aa045069290dbb31bd",
+    "unchanged_existing_files": 32
+  }
+]

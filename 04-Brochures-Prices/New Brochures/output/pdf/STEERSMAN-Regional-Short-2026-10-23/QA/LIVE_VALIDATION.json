@@ -1,0 +1,461 @@
+[
+  {
+    "region": "saigon",
+    "url": "https://steersman-brochure-sg.vercel.app/",
+    "status": 200,
+    "verified_public_files": 36,
+    "previous_images_and_prices_preserved": true,
+    "hashes": [
+      {
+        "path": "app.js",
+        "sha256": "d2a8622c8f3e3123ff6c1a2e6e661fa3d946840dacb592bb4f15a7e80f4d9008"
+      },
+      {
+        "path": "assets/fonts/BricolageGrotesque-Variable.woff2",
+        "sha256": "b51a8ebd169637e47cb7db430431ab3e122d2f09b03ee2a03ea06f4cb46f1a8e"
+      },
+      {
+        "path": "assets/fonts/Commissioner-Regular.woff2",
+        "sha256": "8cd4f08b93ac90bbc3f53ab76331b704de2e2075904f4ce22b6d03b63c208686"
+      },
+      {
+        "path": "assets/fonts/Commissioner-SemiBold.woff2",
+        "sha256": "256ac6b7785276629b5a75adfa29cfa9c391a186477370ca459ce35ae44d7e72"
+      },
+      {
+        "path": "assets/fonts/OFL-Bricolage-Grotesque.txt",
+        "sha256": "4b5a7d8f37f5602621c8a8d7358a6a2e71317e6c231c661e15aef0275d3e07ba"
+      },
+      {
+        "path": "assets/fonts/OFL-Commissioner.txt",
+        "sha256": "4a7d88c77b4bc39ff84f2e058ba8f015636c50ce33588a86d9da97defe519933"
+      },
+      {
+        "path": "assets/logo/steersman-logomark-anchor.png",
+        "sha256": "66169325b346535f4a452cf9b898cc5c3b3d59f787186f5b6e5400febe898afa"
+      },
+      {
+        "path": "assets/logo/steersman-logomark-anchor.svg",
+        "sha256": "2896a4087b809fb4859afa5eb9ee02a67b5e20f3de2346b77fff7245c1be9d6e"
+      },
+      {
+        "path": "assets/logo/steersman-logotype-horizontal-anchor.svg",
+        "sha256": "ab346530922827811d85d1c9b0721f9e2b0fddde38e150e02a039da0458d5b0b"
+      },
+      {
+        "path": "assets/packs/pack-order-4-24-v1.png",
+        "sha256": "a33e20589d139a3935b34852334834278d877a39537e8def61ece69647558c31"
+      },
+      {
+        "path": "assets/packs/pack-order-4-24-v2.png",
+        "sha256": "bb34ed45e1f43e63674a4332055ba815e4e6acf28f4ecff809071f9245dc003e"
+      },
+      {
+        "path": "assets/packs/prompt-v1.md",
+        "sha256": "c37515291f1ec9c66180f7660dc797227d0e9a8864ac28dfa092e0bdb2f85491"
+      },
+      {
+        "path": "assets/photos/01-brewery-night.webp",
+        "sha256": "b620d609981130cae83966aba970f436259529ff75906dc92153d4954329e280"
+      },
+      {
+        "path": "assets/photos/02-hard-soda-on-ice.webp",
+        "sha256": "94c71cf8df15eaa6113993a0706fee1f02c9d09a20660d0049dbbce48b494182"
+      },
+      {
+        "path": "assets/photos/03-brewery-community.webp",
+        "sha256": "6ce0bc5b007021ff39ecea10360e7f2068c4e27fe5f876ce7895b730cfdb362d"
+      },
+      {
+        "path": "assets/photos/04-night-at-steersman.webp",
+        "sha256": "8389f8f7ffc190f7a2ddf37b6663d58328b1b4ea4b130a16a854fb5c6ecf2ad8"
+      },
+      {
+        "path": "assets/photos/05-tasting-flight.webp",
+        "sha256": "b02f7dfcf23056e90b3b982931e373dd863e9138fcb0dd5c1cf18be7d335591c"
+      },
+      {
+        "path": "assets/products/web/dark-horse.webp",
+        "sha256": "6ac9534beb3112d151179364f3b0dfdf3ad31b39dced3aab5cfe6173f9838fc4"
+      },
+      {
+        "path": "assets/products/web/flying-bees.webp",
+        "sha256": "d0da52b04b08c3eb51bd9d0e941b57c626455a664e5fa41b45f62caf9bba07d3"
+      },
+      {
+        "path": "assets/products/web/hard-soda-mango.png",
+        "sha256": "266c7fd31948ab14a3eb3f682bf33e1edb00e0d1001303b0fb4b0b4c39f2671a"
+      },
+      {
+        "path": "assets/products/web/hard-soda-mango.webp",
+        "sha256": "d49d38e35871a32d3672584b9ccb91e76928800bace57ebeec7a13715ba095ad"
+      },
+      {
+        "path": "assets/products/web/hard-soda-peach.png",
+        "sha256": "fafd09fcc470963b84de6e8e152f81da7752e33deabb0b49ef46f2c20ae28f32"
+      },
+      {
+        "path": "assets/products/web/hard-soda-peach.webp",
+        "sha256": "bba6e786bfb79cad4cd311e0676b30b08202386ca5f01ba87fae1a0388399869"
+      },
+      {
+        "path": "assets/products/web/hard-soda-pink-guava.png",
+        "sha256": "4f42be16bcbc572053784ab2e7c9166e5ff20c6682f2ea31ed3cd965b0a52493"
+      },
+      {
+        "path": "assets/products/web/hard-soda-pink-guava.webp",
+        "sha256": "149b22f821e6d16634ca1d396a142e347f0e195f5d724b716bc4d70e0a42ecff"
+      },
+      {
+        "path": "assets/products/web/hard-soda-tropical-punch.png",
+        "sha256": "0c1910df91d96a89be2a2b8f66b6fd7bf67208ad3099846b3fa24744c0ad90e6"
+      },
+      {
+        "path": "assets/products/web/hard-soda-tropical-punch.webp",
+        "sha256": "5b61387f4fa546fce5bdf4584ff3a4d579628330a0fa90d42e6eebb0abb0673f"
+      },
+      {
+        "path": "assets/products/web/hoppy-monster.webp",
+        "sha256": "87c3193b6404e5ce5b452edbc681701c9511b008ffac55343f7f907b7a882780"
+      },
+      {
+        "path": "assets/products/web/space-pirate.webp",
+        "sha256": "7c8bee208749333df6ea9ceb558efa5bdacb7c63bb01965a0d818068bac9ed38"
+      },
+      {
+        "path": "content.json",
+        "sha256": "bf2e9f1c1568f5d85d6b09ea55a3e5795ef6f168a665a686b5b071aab5ef9eb8"
+      },
+      {
+        "path": "index.html",
+        "sha256": "dd12a359b0f396aa356eff2d0d3b10b74f2974932e7877831dba6aadac30fb7f"
+      },
+      {
+        "path": "pdf/STEERSMAN_Saigon_Short_A6_EN.pdf",
+        "sha256": "6c48ab10c20d00d249ccb4631948ccca1f62ba8f1ee19278041a4fe6817a4c0f"
+      },
+      {
+        "path": "pdf/STEERSMAN_Saigon_Short_A6_VI.pdf",
+        "sha256": "84e0ffb96c57c2af96a40096cec8bb96a328aea176d2874e83bc926b14b0dbac"
+      },
+      {
+        "path": "pdf/STEERSMAN_saigon_A6.pdf",
+        "sha256": "f73c8c515003fb0d93cfe4f0166db92d2cf4cd50bce391099f9624beb3fb1f8d"
+      },
+      {
+        "path": "pdf/STEERSMAN_saigon_A6_VI.pdf",
+        "sha256": "12dda9fbc0c1843a460b6c6808a8f341ed9fe7c25c5153a05504b86fbba3d510"
+      },
+      {
+        "path": "styles.css",
+        "sha256": "2ea7541f21be4c7451ed82837078508ed7f93ac21abe2f11eac41a3a0968f7a1"
+      }
+    ]
+  },
+  {
+    "region": "central",
+    "url": "https://brochure-central.vercel.app/",
+    "status": 200,
+    "verified_public_files": 36,
+    "previous_images_and_prices_preserved": true,
+    "hashes": [
+      {
+        "path": "app.js",
+        "sha256": "d2a8622c8f3e3123ff6c1a2e6e661fa3d946840dacb592bb4f15a7e80f4d9008"
+      },
+      {
+        "path": "assets/fonts/BricolageGrotesque-Variable.woff2",
+        "sha256": "b51a8ebd169637e47cb7db430431ab3e122d2f09b03ee2a03ea06f4cb46f1a8e"
+      },
+      {
+        "path": "assets/fonts/Commissioner-Regular.woff2",
+        "sha256": "8cd4f08b93ac90bbc3f53ab76331b704de2e2075904f4ce22b6d03b63c208686"
+      },
+      {
+        "path": "assets/fonts/Commissioner-SemiBold.woff2",
+        "sha256": "256ac6b7785276629b5a75adfa29cfa9c391a186477370ca459ce35ae44d7e72"
+      },
+      {
+        "path": "assets/fonts/OFL-Bricolage-Grotesque.txt",
+        "sha256": "4b5a7d8f37f5602621c8a8d7358a6a2e71317e6c231c661e15aef0275d3e07ba"
+      },
+      {
+        "path": "assets/fonts/OFL-Commissioner.txt",
+        "sha256": "4a7d88c77b4bc39ff84f2e058ba8f015636c50ce33588a86d9da97defe519933"
+      },
+      {
+        "path": "assets/logo/steersman-logomark-anchor.png",
+        "sha256": "66169325b346535f4a452cf9b898cc5c3b3d59f787186f5b6e5400febe898afa"
+      },
+      {
+        "path": "assets/logo/steersman-logomark-anchor.svg",
+        "sha256": "2896a4087b809fb4859afa5eb9ee02a67b5e20f3de2346b77fff7245c1be9d6e"
+      },
+      {
+        "path": "assets/logo/steersman-logotype-horizontal-anchor.svg",
+        "sha256": "ab346530922827811d85d1c9b0721f9e2b0fddde38e150e02a039da0458d5b0b"
+      },
+      {
+        "path": "assets/packs/pack-order-4-24-v1.png",
+        "sha256": "a33e20589d139a3935b34852334834278d877a39537e8def61ece69647558c31"
+      },
+      {
+        "path": "assets/packs/pack-order-4-24-v2.png",
+        "sha256": "bb34ed45e1f43e63674a4332055ba815e4e6acf28f4ecff809071f9245dc003e"
+      },
+      {
+        "path": "assets/packs/prompt-v1.md",
+        "sha256": "c37515291f1ec9c66180f7660dc797227d0e9a8864ac28dfa092e0bdb2f85491"
+      },
+      {
+        "path": "assets/photos/01-brewery-night.webp",
+        "sha256": "b620d609981130cae83966aba970f436259529ff75906dc92153d4954329e280"
+      },
+      {
+        "path": "assets/photos/02-hard-soda-on-ice.webp",
+        "sha256": "94c71cf8df15eaa6113993a0706fee1f02c9d09a20660d0049dbbce48b494182"
+      },
+      {
+        "path": "assets/photos/03-brewery-community.webp",
+        "sha256": "6ce0bc5b007021ff39ecea10360e7f2068c4e27fe5f876ce7895b730cfdb362d"
+      },
+      {
+        "path": "assets/photos/04-night-at-steersman.webp",
+        "sha256": "8389f8f7ffc190f7a2ddf37b6663d58328b1b4ea4b130a16a854fb5c6ecf2ad8"
+      },
+      {
+        "path": "assets/photos/05-tasting-flight.webp",
+        "sha256": "b02f7dfcf23056e90b3b982931e373dd863e9138fcb0dd5c1cf18be7d335591c"
+      },
+      {
+        "path": "assets/products/web/dark-horse.webp",
+        "sha256": "6ac9534beb3112d151179364f3b0dfdf3ad31b39dced3aab5cfe6173f9838fc4"
+      },
+      {
+        "path": "assets/products/web/flying-bees.webp",
+        "sha256": "d0da52b04b08c3eb51bd9d0e941b57c626455a664e5fa41b45f62caf9bba07d3"
+      },
+      {
+        "path": "assets/products/web/hard-soda-mango.png",
+        "sha256": "266c7fd31948ab14a3eb3f682bf33e1edb00e0d1001303b0fb4b0b4c39f2671a"
+      },
+      {
+        "path": "assets/products/web/hard-soda-mango.webp",
+        "sha256": "d49d38e35871a32d3672584b9ccb91e76928800bace57ebeec7a13715ba095ad"
+      },
+      {
+        "path": "assets/products/web/hard-soda-peach.png",
+        "sha256": "fafd09fcc470963b84de6e8e152f81da7752e33deabb0b49ef46f2c20ae28f32"
+      },
+      {
+        "path": "assets/products/web/hard-soda-peach.webp",
+        "sha256": "bba6e786bfb79cad4cd311e0676b30b08202386ca5f01ba87fae1a0388399869"
+      },
+      {
+        "path": "assets/products/web/hard-soda-pink-guava.png",
+        "sha256": "4f42be16bcbc572053784ab2e7c9166e5ff20c6682f2ea31ed3cd965b0a52493"
+      },
+      {
+        "path": "assets/products/web/hard-soda-pink-guava.webp",
+        "sha256": "149b22f821e6d16634ca1d396a142e347f0e195f5d724b716bc4d70e0a42ecff"
+      },
+      {
+        "path": "assets/products/web/hard-soda-tropical-punch.png",
+        "sha256": "0c1910df91d96a89be2a2b8f66b6fd7bf67208ad3099846b3fa24744c0ad90e6"
+      },
+      {
+        "path": "assets/products/web/hard-soda-tropical-punch.webp",
+        "sha256": "5b61387f4fa546fce5bdf4584ff3a4d579628330a0fa90d42e6eebb0abb0673f"
+      },
+      {
+        "path": "assets/products/web/hoppy-monster.webp",
+        "sha256": "87c3193b6404e5ce5b452edbc681701c9511b008ffac55343f7f907b7a882780"
+      },
+      {
+        "path": "assets/products/web/space-pirate.webp",
+        "sha256": "7c8bee208749333df6ea9ceb558efa5bdacb7c63bb01965a0d818068bac9ed38"
+      },
+      {
+        "path": "content.json",
+        "sha256": "356b3ddb810ad8628ce27f7cabc74892672ae67c4aa096359a86eb3fa59d4d96"
+      },
+      {
+        "path": "index.html",
+        "sha256": "b27f8784137042c6cb44dd9f28d8863301e6fa010b8396faa2ec64b8a7e27ad5"
+      },
+      {
+        "path": "pdf/STEERSMAN_Central_Short_A6_EN.pdf",
+        "sha256": "160d8e54f39bdc90e4da2a94e54f159598c7f4583410847e02dc63e688f66eac"
+      },
+      {
+        "path": "pdf/STEERSMAN_Central_Short_A6_VI.pdf",
+        "sha256": "53eea7759ee63288f99004b6705d3d46a14a4fc743f0edce5bd06cd3e84a4822"
+      },
+      {
+        "path": "pdf/STEERSMAN_central_A6.pdf",
+        "sha256": "3133b4cc44515e3c73c3d3700af26f271e3e48418a61bc190c8bb530730ff984"
+      },
+      {
+        "path": "pdf/STEERSMAN_central_A6_VI.pdf",
+        "sha256": "22529eb29028a3b9ff594f3e21b1ac7c4e8dfdc4e0f99b8a396e67792db89206"
+      },
+      {
+        "path": "styles.css",
+        "sha256": "2ea7541f21be4c7451ed82837078508ed7f93ac21abe2f11eac41a3a0968f7a1"
+      }
+    ]
+  },
+  {
+    "region": "northern",
+    "url": "https://brochure-northern-prices.vercel.app/",
+    "status": 200,
+    "verified_public_files": 36,
+    "previous_images_and_prices_preserved": true,
+    "hashes": [
+      {
+        "path": "app.js",
+        "sha256": "d2a8622c8f3e3123ff6c1a2e6e661fa3d946840dacb592bb4f15a7e80f4d9008"
+      },
+      {
+        "path": "assets/fonts/BricolageGrotesque-Variable.woff2",
+        "sha256": "b51a8ebd169637e47cb7db430431ab3e122d2f09b03ee2a03ea06f4cb46f1a8e"
+      },
+      {
+        "path": "assets/fonts/Commissioner-Regular.woff2",
+        "sha256": "8cd4f08b93ac90bbc3f53ab76331b704de2e2075904f4ce22b6d03b63c208686"
+      },
+      {
+        "path": "assets/fonts/Commissioner-SemiBold.woff2",
+        "sha256": "256ac6b7785276629b5a75adfa29cfa9c391a186477370ca459ce35ae44d7e72"
+      },
+      {
+        "path": "assets/fonts/OFL-Bricolage-Grotesque.txt",
+        "sha256": "4b5a7d8f37f5602621c8a8d7358a6a2e71317e6c231c661e15aef0275d3e07ba"
+      },
+      {
+        "path": "assets/fonts/OFL-Commissioner.txt",
+        "sha256": "4a7d88c77b4bc39ff84f2e058ba8f015636c50ce33588a86d9da97defe519933"
+      },
+      {
+        "path": "assets/logo/steersman-logomark-anchor.png",
+        "sha256": "66169325b346535f4a452cf9b898cc5c3b3d59f787186f5b6e5400febe898afa"
+      },
+      {
+        "path": "assets/logo/steersman-logomark-anchor.svg",
+        "sha256": "2896a4087b809fb4859afa5eb9ee02a67b5e20f3de2346b77fff7245c1be9d6e"
+      },
+      {
+        "path": "assets/logo/steersman-logotype-horizontal-anchor.svg",
+        "sha256": "ab346530922827811d85d1c9b0721f9e2b0fddde38e150e02a039da0458d5b0b"
+      },
+      {
+        "path": "assets/packs/pack-order-4-24-v1.png",
+        "sha256": "a33e20589d139a3935b34852334834278d877a39537e8def61ece69647558c31"
+      },
+      {
+        "path": "assets/packs/pack-order-4-24-v2.png",
+        "sha256": "bb34ed45e1f43e63674a4332055ba815e4e6acf28f4ecff809071f9245dc003e"
+      },
+      {
+        "path": "assets/packs/prompt-v1.md",
+        "sha256": "c37515291f1ec9c66180f7660dc797227d0e9a8864ac28dfa092e0bdb2f85491"
+      },
+      {
+        "path": "assets/photos/01-brewery-night.webp",
+        "sha256": "b620d609981130cae83966aba970f436259529ff75906dc92153d4954329e280"
+      },
+      {
+        "path": "assets/photos/02-hard-soda-on-ice.webp",
+        "sha256": "94c71cf8df15eaa6113993a0706fee1f02c9d09a20660d0049dbbce48b494182"
+      },
+      {
+        "path": "assets/photos/03-brewery-community.webp",
+        "sha256": "6ce0bc5b007021ff39ecea10360e7f2068c4e27fe5f876ce7895b730cfdb362d"
+      },
+      {
+        "path": "assets/photos/04-night-at-steersman.webp",
+        "sha256": "8389f8f7ffc190f7a2ddf37b6663d58328b1b4ea4b130a16a854fb5c6ecf2ad8"
+      },
+      {
+        "path": "assets/photos/05-tasting-flight.webp",
+        "sha256": "b02f7dfcf23056e90b3b982931e373dd863e9138fcb0dd5c1cf18be7d335591c"
+      },
+      {
+        "path": "assets/products/web/dark-horse.webp",
+        "sha256": "6ac9534beb3112d151179364f3b0dfdf3ad31b39dced3aab5cfe6173f9838fc4"
+      },
+      {
+        "path": "assets/products/web/flying-bees.webp",
+        "sha256": "d0da52b04b08c3eb51bd9d0e941b57c626455a664e5fa41b45f62caf9bba07d3"
+      },
+      {
+        "path": "assets/products/web/hard-soda-mango.png",
+        "sha256": "266c7fd31948ab14a3eb3f682bf33e1edb00e0d1001303b0fb4b0b4c39f2671a"
+      },
+      {
+        "path": "assets/products/web/hard-soda-mango.webp",
+        "sha256": "d49d38e35871a32d3672584b9ccb91e76928800bace57ebeec7a13715ba095ad"
+      },
+      {
+        "path": "assets/products/web/hard-soda-peach.png",
+        "sha256": "fafd09fcc470963b84de6e8e152f81da7752e33deabb0b49ef46f2c20ae28f32"
+      },
+      {
+        "path": "assets/products/web/hard-soda-peach.webp",
+        "sha256": "bba6e786bfb79cad4cd311e0676b30b08202386ca5f01ba87fae1a0388399869"
+      },
+      {
+        "path": "assets/products/web/hard-soda-pink-guava.png",
+        "sha256": "4f42be16bcbc572053784ab2e7c9166e5ff20c6682f2ea31ed3cd965b0a52493"
+      },
+      {
+        "path": "assets/products/web/hard-soda-pink-guava.webp",
+        "sha256": "149b22f821e6d16634ca1d396a142e347f0e195f5d724b716bc4d70e0a42ecff"
+      },
+      {
+        "path": "assets/products/web/hard-soda-tropical-punch.png",
+        "sha256": "0c1910df91d96a89be2a2b8f66b6fd7bf67208ad3099846b3fa24744c0ad90e6"
+      },
+      {
+        "path": "assets/products/web/hard-soda-tropical-punch.webp",
+        "sha256": "5b61387f4fa546fce5bdf4584ff3a4d579628330a0fa90d42e6eebb0abb0673f"
+      },
+      {
+        "path": "assets/products/web/hoppy-monster.webp",
+        "sha256": "87c3193b6404e5ce5b452edbc681701c9511b008ffac55343f7f907b7a882780"
+      },
+      {
+        "path": "assets/products/web/space-pirate.webp",
+        "sha256": "7c8bee208749333df6ea9ceb558efa5bdacb7c63bb01965a0d818068bac9ed38"
+      },
+      {
+        "path": "content.json",
+        "sha256": "e1621d76194a5c7627ffb8b174b22a4ec917486ea6e588d676b193fb351a0ed2"
+      },
+      {
+        "path": "index.html",
+        "sha256": "8a964a32a631e03aa6050af94aac3097a91935231e6d0cfe65a58a77ecc4bc87"
+      },
+      {
+        "path": "pdf/STEERSMAN_Northern_Short_A6_EN.pdf",
+        "sha256": "777228aeaa156599863941b5a2ed91d67c39a74d949432e5706c17dc31308e51"
+      },
+      {
+        "path": "pdf/STEERSMAN_Northern_Short_A6_VI.pdf",
+        "sha256": "92b5ad3292a75811d2f037e11d431e85c1f347291cd032a05f9ca6045c3e1771"
+      },
+      {
+        "path": "pdf/STEERSMAN_northern_A6.pdf",
+        "sha256": "47f3ae9b49af7e77ef46991dda3854c08dfe9354e9d927aa045069290dbb31bd"
+      },
+      {
+        "path": "pdf/STEERSMAN_northern_A6_VI.pdf",
+        "sha256": "701397470aed65da04d84302c9b76c7a68247e748435355c50cc1aa1b6bbaf25"
+      },
+      {
+        "path": "styles.css",
+        "sha256": "2ea7541f21be4c7451ed82837078508ed7f93ac21abe2f11eac41a3a0968f7a1"
+      }
+    ]
+  }
+]

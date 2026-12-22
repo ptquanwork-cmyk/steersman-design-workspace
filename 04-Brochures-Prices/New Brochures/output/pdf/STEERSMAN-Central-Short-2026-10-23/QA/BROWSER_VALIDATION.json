@@ -1,0 +1,134 @@
+[
+  {
+    "region": "saigon",
+    "viewport": "desktop",
+    "language": "en",
+    "product_prices": 24,
+    "origin_count": 8,
+    "vat_count": 8,
+    "retail_removed": true,
+    "filters_passed": true,
+    "errors": []
+  },
+  {
+    "region": "saigon",
+    "viewport": "desktop",
+    "language": "vi",
+    "product_prices": 24,
+    "origin_count": 8,
+    "vat_count": 8,
+    "retail_removed": true,
+    "filters_passed": true,
+    "errors": []
+  },
+  {
+    "region": "saigon",
+    "viewport": "mobile",
+    "language": "en",
+    "product_prices": 24,
+    "origin_count": 8,
+    "vat_count": 8,
+    "retail_removed": true,
+    "filters_passed": true,
+    "errors": []
+  },
+  {
+    "region": "saigon",
+    "viewport": "mobile",
+    "language": "vi",
+    "product_prices": 24,
+    "origin_count": 8,
+    "vat_count": 8,
+    "retail_removed": true,
+    "filters_passed": true,
+    "errors": []
+  },
+  {
+    "region": "central",
+    "viewport": "desktop",
+    "language": "en",
+    "product_prices": 24,
+    "origin_count": 8,
+    "vat_count": 8,
+    "retail_removed": true,
+    "filters_passed": true,
+    "errors": []
+  },
+  {
+    "region": "central",
+    "viewport": "desktop",
+    "language": "vi",
+    "product_prices": 24,
+    "origin_count": 8,
+    "vat_count": 8,
+    "retail_removed": true,
+    "filters_passed": true,
+    "errors": []
+  },
+  {
+    "region": "central",
+    "viewport": "mobile",
+    "language": "en",
+    "product_prices": 24,
+    "origin_count": 8,
+    "vat_count": 8,
+    "retail_removed": true,
+    "filters_passed": true,
+    "errors": []
+  },
+  {
+    "region": "central",
+    "viewport": "mobile",
+    "language": "vi",
+    "product_prices": 24,
+    "origin_count": 8,
+    "vat_count": 8,
+    "retail_removed": true,
+    "filters_passed": true,
+    "errors": []
+  },
+  {
+    "region": "northern",
+    "viewport": "desktop",
+    "language": "en",
+    "product_prices": 24,
+    "origin_count": 8,
+    "vat_count": 8,
+    "retail_removed": true,
+    "filters_passed": true,
+    "errors": []
+  },
+  {
+    "region": "northern",
+    "viewport": "desktop",
+    "language": "vi",
+    "product_prices": 24,
+    "origin_count": 8,
+    "vat_count": 8,
+    "retail_removed": true,
+    "filters_passed": true,
+    "errors": []
+  },
+  {
+    "region": "northern",
+    "viewport": "mobile",
+    "language": "en",
+    "product_prices": 24,
+    "origin_count": 8,
+    "vat_count": 8,
+    "retail_removed": true,
+    "filters_passed": true,
+    "errors": []
+  },
+  {
+    "region": "northern",
+    "viewport": "mobile",
+    "language": "vi",
+    "product_prices": 24,
+    "origin_count": 8,
+    "vat_count": 8,
+    "retail_removed": true,
+    "filters_passed": true,
+    "errors": []
+  }
+]

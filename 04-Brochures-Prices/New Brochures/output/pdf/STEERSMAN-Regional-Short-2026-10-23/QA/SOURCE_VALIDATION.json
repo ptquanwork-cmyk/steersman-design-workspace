@@ -1,0 +1,41 @@
+[
+  {
+    "region": "saigon",
+    "url": "https://steersman-brochure-sg.vercel.app/",
+    "stage": "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\New Brochures\\tmp\\regional-short-downloads-2026-10-23\\deploy-saigon",
+    "public_files": 36,
+    "changed_files": [
+      "index.html",
+      "content.json",
+      "styles.css"
+    ],
+    "other_existing_files_unchanged": 31,
+    "central_short_pdfs_unchanged": false
+  },
+  {
+    "region": "central",
+    "url": "https://brochure-central.vercel.app/",
+    "stage": "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\New Brochures\\tmp\\regional-short-downloads-2026-10-23\\deploy-central",
+    "public_files": 36,
+    "changed_files": [
+      "index.html",
+      "content.json",
+      "styles.css"
+    ],
+    "other_existing_files_unchanged": 33,
+    "central_short_pdfs_unchanged": true
+  },
+  {
+    "region": "northern",
+    "url": "https://brochure-northern-prices.vercel.app/",
+    "stage": "C:\\Users\\quanp\\Downloads\\CODEX WORKSPACE\\Steerman\\New Brochures\\tmp\\regional-short-downloads-2026-10-23\\deploy-northern",
+    "public_files": 36,
+    "changed_files": [
+      "index.html",
+      "content.json",
+      "styles.css"
+    ],
+    "other_existing_files_unchanged": 31,
+    "central_short_pdfs_unchanged": false
+  }
+]

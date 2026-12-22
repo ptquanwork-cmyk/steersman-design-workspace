@@ -1,0 +1,86 @@
+[
+  {
+    "region": "saigon",
+    "language": "EN",
+    "pages": 3,
+    "size_mm": [
+      105,
+      148
+    ],
+    "regional_prices_verified": 24,
+    "bytes": 735729,
+    "origin_and_vat_each_page": true,
+    "sha256": "6c48ab10c20d00d249ccb4631948ccca1f62ba8f1ee19278041a4fe6817a4c0f",
+    "url": "https://steersman-brochure-sg.vercel.app/pdf/STEERSMAN_Saigon_Short_A6_EN.pdf"
+  },
+  {
+    "region": "saigon",
+    "language": "VI",
+    "pages": 3,
+    "size_mm": [
+      105,
+      148
+    ],
+    "regional_prices_verified": 24,
+    "bytes": 743433,
+    "origin_and_vat_each_page": true,
+    "sha256": "84e0ffb96c57c2af96a40096cec8bb96a328aea176d2874e83bc926b14b0dbac",
+    "url": "https://steersman-brochure-sg.vercel.app/pdf/STEERSMAN_Saigon_Short_A6_VI.pdf"
+  },
+  {
+    "region": "central",
+    "language": "EN",
+    "pages": 3,
+    "size_mm": [
+      105,
+      148
+    ],
+    "regional_prices_verified": 24,
+    "bytes": 736434,
+    "origin_and_vat_each_page": true,
+    "sha256": "160d8e54f39bdc90e4da2a94e54f159598c7f4583410847e02dc63e688f66eac",
+    "url": "https://brochure-central.vercel.app/pdf/STEERSMAN_Central_Short_A6_EN.pdf"
+  },
+  {
+    "region": "central",
+    "language": "VI",
+    "pages": 3,
+    "size_mm": [
+      105,
+      148
+    ],
+    "regional_prices_verified": 24,
+    "bytes": 744145,
+    "origin_and_vat_each_page": true,
+    "sha256": "53eea7759ee63288f99004b6705d3d46a14a4fc743f0edce5bd06cd3e84a4822",
+    "url": "https://brochure-central.vercel.app/pdf/STEERSMAN_Central_Short_A6_VI.pdf"
+  },
+  {
+    "region": "northern",
+    "language": "EN",
+    "pages": 3,
+    "size_mm": [
+      105,
+      148
+    ],
+    "regional_prices_verified": 24,
+    "bytes": 736720,
+    "origin_and_vat_each_page": true,
+    "sha256": "777228aeaa156599863941b5a2ed91d67c39a74d949432e5706c17dc31308e51",
+    "url": "https://brochure-northern-prices.vercel.app/pdf/STEERSMAN_Northern_Short_A6_EN.pdf"
+  },
+  {
+    "region": "northern",
+    "language": "VI",
+    "pages": 3,
+    "size_mm": [
+      105,
+      148
+    ],
+    "regional_prices_verified": 24,
+    "bytes": 744406,
+    "origin_and_vat_each_page": true,
+    "sha256": "92b5ad3292a75811d2f037e11d431e85c1f347291cd032a05f9ca6045c3e1771",
+    "url": "https://brochure-northern-prices.vercel.app/pdf/STEERSMAN_Northern_Short_A6_VI.pdf"
+  }
+]

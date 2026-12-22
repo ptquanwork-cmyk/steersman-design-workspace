@@ -1,0 +1,30 @@
+[
+  {
+    "language": "EN",
+    "pages": 3,
+    "size_mm": [
+      105,
+      148
+    ],
+    "product_count": 8,
+    "source_prices_verified": 24,
+    "vat_on_all_pages": true,
+    "origin_on_all_pages": true,
+    "retail_recommendations_removed": true,
+    "sha256": "160d8e54f39bdc90e4da2a94e54f159598c7f4583410847e02dc63e688f66eac"
+  },
+  {
+    "language": "VI",
+    "pages": 3,
+    "size_mm": [
+      105,
+      148
+    ],
+    "product_count": 8,
+    "source_prices_verified": 24,
+    "vat_on_all_pages": true,
+    "origin_on_all_pages": true,
+    "retail_recommendations_removed": true,
+    "sha256": "53eea7759ee63288f99004b6705d3d46a14a4fc743f0edce5bd06cd3e84a4822"
+  }
+]

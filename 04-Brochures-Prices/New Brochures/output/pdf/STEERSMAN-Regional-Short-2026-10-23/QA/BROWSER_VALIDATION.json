@@ -1,0 +1,200 @@
+[
+  {
+    "region": "saigon",
+    "viewport": "desktop",
+    "language": "en",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Saigon_Short_A6_VI.pdf",
+      "STEERSMAN_Saigon_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "saigon",
+    "viewport": "desktop",
+    "language": "vi",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Saigon_Short_A6_VI.pdf",
+      "STEERSMAN_Saigon_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "saigon",
+    "viewport": "tablet",
+    "language": "en",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Saigon_Short_A6_VI.pdf",
+      "STEERSMAN_Saigon_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "saigon",
+    "viewport": "tablet",
+    "language": "vi",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Saigon_Short_A6_VI.pdf",
+      "STEERSMAN_Saigon_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "saigon",
+    "viewport": "mobile",
+    "language": "en",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Saigon_Short_A6_VI.pdf",
+      "STEERSMAN_Saigon_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "saigon",
+    "viewport": "mobile",
+    "language": "vi",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Saigon_Short_A6_VI.pdf",
+      "STEERSMAN_Saigon_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "central",
+    "viewport": "desktop",
+    "language": "en",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Central_Short_A6_VI.pdf",
+      "STEERSMAN_Central_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "central",
+    "viewport": "desktop",
+    "language": "vi",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Central_Short_A6_VI.pdf",
+      "STEERSMAN_Central_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "central",
+    "viewport": "tablet",
+    "language": "en",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Central_Short_A6_VI.pdf",
+      "STEERSMAN_Central_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "central",
+    "viewport": "tablet",
+    "language": "vi",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Central_Short_A6_VI.pdf",
+      "STEERSMAN_Central_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "central",
+    "viewport": "mobile",
+    "language": "en",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Central_Short_A6_VI.pdf",
+      "STEERSMAN_Central_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "central",
+    "viewport": "mobile",
+    "language": "vi",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Central_Short_A6_VI.pdf",
+      "STEERSMAN_Central_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "northern",
+    "viewport": "desktop",
+    "language": "en",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Northern_Short_A6_VI.pdf",
+      "STEERSMAN_Northern_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "northern",
+    "viewport": "desktop",
+    "language": "vi",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Northern_Short_A6_VI.pdf",
+      "STEERSMAN_Northern_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "northern",
+    "viewport": "tablet",
+    "language": "en",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Northern_Short_A6_VI.pdf",
+      "STEERSMAN_Northern_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "northern",
+    "viewport": "tablet",
+    "language": "vi",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Northern_Short_A6_VI.pdf",
+      "STEERSMAN_Northern_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "northern",
+    "viewport": "mobile",
+    "language": "en",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Northern_Short_A6_VI.pdf",
+      "STEERSMAN_Northern_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  },
+  {
+    "region": "northern",
+    "viewport": "mobile",
+    "language": "vi",
+    "downloaded_and_hash_verified": [
+      "STEERSMAN_Northern_Short_A6_VI.pdf",
+      "STEERSMAN_Northern_Short_A6_EN.pdf"
+    ],
+    "other_content_unchanged": true,
+    "errors": []
+  }
+]

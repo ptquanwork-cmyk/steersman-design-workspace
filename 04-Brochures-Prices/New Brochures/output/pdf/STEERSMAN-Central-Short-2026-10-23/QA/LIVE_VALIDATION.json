@@ -1,0 +1,49 @@
+[
+  {
+    "region": "saigon",
+    "url": "https://steersman-brochure-sg.vercel.app/",
+    "status": 200,
+    "verified_files": 34,
+    "existing_assets_and_pdfs_unchanged": 31,
+    "retail_removed": true,
+    "origin_and_vat_bilingual": true
+  },
+  {
+    "region": "central",
+    "url": "https://brochure-central.vercel.app/",
+    "status": 200,
+    "verified_files": 36,
+    "existing_assets_and_pdfs_unchanged": 31,
+    "retail_removed": true,
+    "origin_and_vat_bilingual": true,
+    "short_pdf_links": [
+      "https://brochure-central.vercel.app/pdf/STEERSMAN_Central_Short_A6_EN.pdf",
+      "https://brochure-central.vercel.app/pdf/STEERSMAN_Central_Short_A6_VI.pdf"
+    ],
+    "short_pdf_verification": [
+      {
+        "language": "EN",
+        "url": "https://brochure-central.vercel.app/pdf/STEERSMAN_Central_Short_A6_EN.pdf",
+        "bytes": 736434,
+        "sha256": "160d8e54f39bdc90e4da2a94e54f159598c7f4583410847e02dc63e688f66eac",
+        "status": 200
+      },
+      {
+        "language": "VI",
+        "url": "https://brochure-central.vercel.app/pdf/STEERSMAN_Central_Short_A6_VI.pdf",
+        "bytes": 744145,
+        "sha256": "53eea7759ee63288f99004b6705d3d46a14a4fc743f0edce5bd06cd3e84a4822",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "region": "northern",
+    "url": "https://brochure-northern-prices.vercel.app/",
+    "status": 200,
+    "verified_files": 34,
+    "existing_assets_and_pdfs_unchanged": 31,
+    "retail_removed": true,
+    "origin_and_vat_bilingual": true
+  }
+]

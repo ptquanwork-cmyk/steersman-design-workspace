@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore STEERSMAN craft beer and hard soda. Eight independent drinks, made to steer your own way.">
+  <meta name="theme-color" content="#051c2c">
+  <title>STEERSMAN — Steer Your Own Way</title>
+  <link rel="icon" href="assets/logo/steersman-logomark-anchor.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Commissioner-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="ui.skipToContent">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand-link" href="#story">
+      <img src="assets/logo/steersman-logotype-horizontal-anchor.svg" alt="STEERSMAN" width="214" height="52">
+    </a>
+    <nav class="primary-nav">
+      <a href="#story" data-i18n="ui.navigation.story">Story</a>
+      <a href="#lineup" data-i18n="ui.navigation.lineup">Lineup</a>
+      <a href="#craft-beer" data-i18n="ui.navigation.craftBeer">Craft Beer</a>
+      <a href="#hard-soda" data-i18n="ui.navigation.hardSoda">Hard Soda</a>
+      <a href="#packs" data-i18n="ui.navigation.packs">Packs</a>
+    </nav>
+    <div class="header-actions">
+      <details class="pdf-menu" data-pdf-menu>
+        <summary class="export-pdf">PDF</summary>
+        <div class="pdf-menu-list">
+          <a data-pdf="short" href="pdf/STEERSMAN_Central_Short_A6_EN.pdf" target="_blank" rel="noopener" data-i18n="ui.pdfMenu.short">Short brochure · 3 pages</a>
+          <a data-pdf="full" href="pdf/STEERSMAN_central_A6.pdf" target="_blank" rel="noopener" data-i18n="ui.pdfMenu.full">Full brochure · 10 pages · 7 MB</a>
+        </div>
+      </details>
+      <div class="language-switch" role="group" aria-label="Language" data-i18n-aria-label="ui.language">
+        <button type="button" data-language="en" aria-pressed="true">EN</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-language="vi" aria-pressed="false">VI</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="story" data-nav-section>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow inverse" data-i18n="story.eyebrow">Independent by nature</p>
+        <img class="hero-mark" src="assets/logo/steersman-logomark-anchor.svg" alt="" width="120" height="120">
+        <p class="hero-tagline">Steer Your Own Way</p>
+        <h1 data-i18n="story.title">Since 2019, we have chosen our own course.</h1>
+        <div class="hero-body">
+          <p data-i18n="story.body.0">STEERSMAN began with a genuine passion for craft beer and the courage to follow an independent path. Adventure, curiosity and the freedom to choose your own way remain at the heart of everything we make.</p>
+          <p data-i18n="story.body.1">What started with craft beer has grown into a broader world of drinks: approachable products, new experiences and good times shared with a young, social community.</p>
+        </div>
+        <a class="hero-link" href="#lineup">
+          <span data-i18n="ui.actions.explore">Explore the lineup</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg>
+        </a>
+      </div>
+      <div class="hero-route">
+        <div class="route-head">
+          <p data-i18n="story.route.eyebrow">The STEERSMAN course</p>
+          <span data-i18n="story.route.horizon">2019 — FORWARD</span>
+        </div>
+        <div class="route-chart" aria-hidden="true">
+          <span class="route-ring route-ring--outer"></span>
+          <span class="route-ring route-ring--inner"></span>
+          <span class="route-line"></span>
+          <img src="assets/logo/steersman-logomark-anchor.svg" alt="" width="168" height="168">
+        </div>
+      </div>
+      <p class="hero-closing" data-i18n="story.closing">Stay curious. Find your people. Steer your own way.</p>
+    </section>
+
+    <section class="short-brochure-downloads" id="short-brochure" aria-labelledby="short-brochure-title">
+      <div>
+        <h2 id="short-brochure-title" data-i18n="ui.shortBrochure.title">Download the short brochure</h2>
+        <p data-i18n="ui.shortBrochure.format">PDF / 3 pages / A6</p>
+      </div>
+      <div class="short-brochure-actions">
+        <a href="pdf/STEERSMAN_Central_Short_A6_VI.pdf" target="_blank" rel="noopener" lang="vi" hreflang="vi">Tiếng Việt</a>
+        <a href="pdf/STEERSMAN_Central_Short_A6_EN.pdf" target="_blank" rel="noopener" lang="en" hreflang="en">English</a>
+      </div>
+    </section>
+
+    <section class="lineup-section" id="lineup" data-nav-section>
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="lineup.eyebrow">Eight ways forward</p>
+        <h2 data-i18n="lineup.title">Meet the full lineup.</h2>
+        <p data-i18n="lineup.intro">Four characterful craft beers and four bright hard sodas, made for wherever the good times lead.</p>
+      </div>
+
+      <div class="lineup-toolbar">
+        <p class="filter-label" id="filter-label" data-i18n="ui.filters.label">Filter the lineup</p>
+        <div class="filters" role="group" aria-labelledby="filter-label">
+          <button type="button" data-filter="all" aria-pressed="true" data-i18n="ui.filters.all">All</button>
+          <button type="button" data-filter="craft-beer" aria-pressed="false" data-i18n="ui.filters.craft-beer">Craft Beer</button>
+          <button type="button" data-filter="hard-soda" aria-pressed="false" data-i18n="ui.filters.hard-soda">Hard Soda</button>
+        </div>
+      </div>
+
+      <ul class="lineup-grid">
+        <li data-category="craft-beer">
+          <a class="lineup-item theme-bee" href="#flying-bees-honey-ale">
+            <span class="lineup-index">01</span>
+            <img src="assets/products/web/flying-bees.webp" alt="" width="1024" height="1536">
+            <span class="lineup-name">Flying Bees</span>
+            <span class="lineup-style" data-i18n="products.0.style">Honey Ale</span>
+            <span class="lineup-spec">4.9% ABV · 13 IBU</span>
+          </a>
+        </li>
+        <li data-category="craft-beer">
+          <a class="lineup-item theme-horse" href="#dark-horse-brown-ale">
+            <span class="lineup-index">02</span>
+            <img src="assets/products/web/dark-horse.webp" alt="" width="1024" height="1536" loading="lazy">
+            <span class="lineup-name">Dark Horse</span>
+            <span class="lineup-style" data-i18n="products.1.style">Brown Ale</span>
+            <span class="lineup-spec">5.5% ABV · 25 IBU</span>
+          </a>
+        </li>
+        <li data-category="craft-beer">
+          <a class="lineup-item theme-hoppy" href="#hoppy-monster-session-ipa">
+            <span class="lineup-index">03</span>
+            <img src="assets/products/web/hoppy-monster.webp" alt="" width="1024" height="1536" loading="lazy">
+            <span class="lineup-name">Hoppy Monster</span>
+            <span class="lineup-style" data-i18n="products.2.style">Session IPA</span>
+            <span class="lineup-spec">6.0% ABV · 45 IBU</span>
+          </a>
+        </li>
+        <li data-category="craft-beer">
+          <a class="lineup-item theme-space" href="#space-pirate-lager">
+            <span class="lineup-index">04</span>
+            <img src="assets/products/web/space-pirate.webp" alt="" width="1024" height="1536" loading="lazy">
+            <span class="lineup-name">Space Pirate</span>
+            <span class="lineup-style" data-i18n="products.3.style">Lager</span>
+            <span class="lineup-spec">4.2% ABV · 20 IBU</span>
+          </a>
+        </li>
+        <li data-category="hard-soda">
+          <a class="lineup-item theme-peach" href="#peach-hard-soda">
+            <span class="lineup-index">05</span>
+            <img src="assets/products/web/hard-soda-peach.png" alt="" width="1024" height="1536" loading="lazy">
+            <span class="lineup-name">Peach</span>
+            <span class="lineup-style" data-i18n="products.4.style">Hard Soda</span>
+            <span class="lineup-spec">5.0% ABV · 330 ml</span>
+          </a>
+        </li>
+        <li data-category="hard-soda">
+          <a class="lineup-item theme-tropical" href="#tropical-punch-hard-soda">
+            <span class="lineup-index">06</span>
+            <img src="assets/products/web/hard-soda-tropical-punch.png" alt="" width="1024" height="1536" loading="lazy">
+            <span class="lineup-name">Tropical Punch</span>
+            <span class="lineup-style" data-i18n="products.5.style">Hard Soda</span>
+            <span class="lineup-spec">6.5% ABV · 330 ml</span>
+          </a>
+        </li>
+        <li data-category="hard-soda">
+          <a class="lineup-item theme-mango" href="#mango-hard-soda">
+            <span class="lineup-index">07</span>
+            <img src="assets/products/web/hard-soda-mango.png" alt="" width="1024" height="1536" loading="lazy">
+            <span class="lineup-name">Mango</span>
+            <span class="lineup-style" data-i18n="products.6.style">Hard Soda</span>
+            <span class="lineup-spec">4.9% ABV · 330 ml</span>
+          </a>
+        </li>
+        <li data-category="hard-soda">
+          <a class="lineup-item theme-guava" href="#pink-guava-hard-soda">
+            <span class="lineup-index">08</span>
+            <img src="assets/products/web/hard-soda-pink-guava.png" alt="" width="1024" height="1536" loading="lazy">
+            <span class="lineup-name">Pink Guava</span>
+            <span class="lineup-style" data-i18n="products.7.style">Hard Soda</span>
+            <span class="lineup-spec">4.9% ABV · 330 ml</span>
+          </a>
+        </li>
+      </ul>
+      <p class="sr-only" id="filter-status" aria-live="polite"></p>
+    </section>
+
+    <section class="category-intro category-intro--beer" id="craft-beer" data-nav-section>
+      <span class="category-number">01—04</span>
+      <p class="eyebrow inverse">STEERSMAN Originals</p>
+      <h2 data-i18n="ui.navigation.craftBeer">Craft Beer</h2>
+      <p data-i18n="lineup.intro">Four characterful craft beers and four bright hard sodas, made for wherever the good times lead.</p>
+    </section>
+
+    <section class="product-chapter theme-bee" id="flying-bees-honey-ale" data-product="flying-bees-honey-ale">
+      <div class="product-stage">
+        <div class="product-visual">
+          <span class="product-ghost" aria-hidden="true">FLYING<br>BEES</span>
+          <img src="assets/products/web/flying-bees.webp" alt="" width="1024" height="1536" loading="lazy">
+          <span class="chapter-index">01 / 08</span>
+        </div>
+        <article class="product-copy">
+          <p class="product-category" data-i18n="ui.navigation.craftBeer">Craft Beer</p>
+          <h2>Flying Bees</h2>
+          <p class="product-style" data-i18n="products.0.style">Honey Ale</p>
+          <p class="product-description" data-i18n="products.0.description">A light, highly drinkable honey ale with gentle malt sweetness and a clean honey finish.</p>
+          <dl class="product-specs">
+            <div><dt data-i18n="ui.productLabels.abv">ABV</dt><dd>4.9%</dd></div>
+            <div><dt data-i18n="ui.productLabels.ibu">IBU</dt><dd>13</dd></div>
+            <div><dt data-i18n="ui.productLabels.volume">Volume</dt><dd>330 ml</dd></div>
+          </dl>
+          <dl class="product-specs product-prices">
+            <div><dt data-i18n="products.0.salesUnitLabel">Bottle</dt><dd data-i18n="products.0.bottleCanPrice">47,000 VND</dd></div><div><dt data-i18n="ui.productLabels.boxOf24">Box of 24</dt><dd><span data-i18n="products.0.boxOf24Price">1,128,000 VND</span> <span class="unit-price">(<span data-i18n="products.0.unitPrice">47,000 VND / bottle</span>)</span></dd></div><div><dt data-i18n="ui.productLabels.kegPrice">Keg — 20 liters</dt><dd data-i18n="products.0.kegPrice">1,900,000 VND</dd></div><div><dt data-i18n="ui.productLabels.origin">Country of origin</dt><dd data-i18n="meta.origin">Vietnam</dd></div>
+          </dl>
+          <p class="pricing-note" data-i18n="ui.priceNote">Prices exclude 10% VAT.</p>
+          <div class="sensory-list">
+            <div><h3 data-i18n="ui.productLabels.aroma">Aroma</h3><p data-i18n="products.0.sensory.aroma">Honey with a light fruitiness.</p></div>
+            <div><h3 data-i18n="ui.productLabels.flavor">Flavor</h3><p data-i18n="products.0.sensory.flavor">Gentle malt sweetness up front, followed by a delicious honey finish.</p></div>
+            <div><h3 data-i18n="ui.productLabels.mouthfeel">Mouthfeel</h3><p data-i18n="products.0.sensory.mouthfeel">Low bitterness and high drinkability, with a light body and medium carbonation.</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="product-chapter theme-horse" id="dark-horse-brown-ale" data-product="dark-horse-brown-ale">
+      <div class="product-stage">
+        <div class="product-visual">
+          <span class="product-ghost" aria-hidden="true">DARK<br>HORSE</span>
+          <img src="assets/products/web/dark-horse.webp" alt="" width="1024" height="1536" loading="lazy">
+          <span class="chapter-index">02 / 08</span>
+        </div>
+        <article class="product-copy">
+          <p class="product-category" data-i18n="ui.navigation.craftBeer">Craft Beer</p>
+          <h2>Dark Horse</h2>
+          <p class="product-style" data-i18n="products.1.style">Brown Ale</p>
+          <p class="product-description" data-i18n="products.1.description">A balanced brown ale where caramel malt meets rich toffee and coffee notes.</p>
+          <dl class="product-specs">
+            <div><dt data-i18n="ui.productLabels.abv">ABV</dt><dd>5.5%</dd></div>
+            <div><dt data-i18n="ui.productLabels.ibu">IBU</dt><dd>25</dd></div>
+            <div><dt data-i18n="ui.productLabels.volume">Volume</dt><dd>330 ml</dd></div>
+          </dl>
+          <dl class="product-specs product-prices">
+            <div><dt data-i18n="products.1.salesUnitLabel">Bottle</dt><dd data-i18n="products.1.bottleCanPrice">47,000 VND</dd></div><div><dt data-i18n="ui.productLabels.boxOf24">Box of 24</dt><dd><span data-i18n="products.1.boxOf24Price">1,128,000 VND</span> <span class="unit-price">(<span data-i18n="products.1.unitPrice">47,000 VND / bottle</span>)</span></dd></div><div><dt data-i18n="ui.productLabels.kegPrice">Keg — 20 liters</dt><dd data-i18n="products.1.kegPrice">1,900,000 VND</dd></div><div><dt data-i18n="ui.productLabels.origin">Country of origin</dt><dd data-i18n="meta.origin">Vietnam</dd></div>
+          </dl>
+          <p class="pricing-note" data-i18n="ui.priceNote">Prices exclude 10% VAT.</p>
+          <div class="sensory-list">
+            <div><h3 data-i18n="ui.productLabels.aroma">Aroma</h3><p data-i18n="products.1.sensory.aroma">Caramel malt with fruity hops.</p></div>
+            <div><h3 data-i18n="ui.productLabels.flavor">Flavor</h3><p data-i18n="products.1.sensory.flavor">Delicious toffee and coffee notes balanced by medium-bodied malt.</p></div>
+            <div><h3 data-i18n="ui.productLabels.mouthfeel">Mouthfeel</h3><p data-i18n="products.1.sensory.mouthfeel">A dry finish with medium-low bitterness, medium body and medium carbonation.</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="product-chapter theme-hoppy" id="hoppy-monster-session-ipa" data-product="hoppy-monster-session-ipa">
+      <div class="product-stage">
+        <div class="product-visual">
+          <span class="product-ghost" aria-hidden="true">HOPPY<br>MONSTER</span>
+          <img src="assets/products/web/hoppy-monster.webp" alt="" width="1024" height="1536" loading="lazy">
+          <span class="chapter-index">03 / 08</span>
+        </div>
+        <article class="product-copy">
+          <p class="product-category" data-i18n="ui.navigation.craftBeer">Craft Beer</p>
+          <h2>Hoppy Monster</h2>
+          <p class="product-style" data-i18n="products.2.style">Session IPA</p>
+          <p class="product-description" data-i18n="products.2.description">A hop-forward Session IPA layered with citrus, grapefruit, floral, lime and tropical fruit aromas.</p>
+          <dl class="product-specs">
+            <div><dt data-i18n="ui.productLabels.abv">ABV</dt><dd>6.0%</dd></div>
+            <div><dt data-i18n="ui.productLabels.ibu">IBU</dt><dd>45</dd></div>
+            <div><dt data-i18n="ui.productLabels.volume">Volume</dt><dd>330 ml</dd></div>
+          </dl>
+          <dl class="product-specs product-prices">
+            <div><dt data-i18n="products.2.salesUnitLabel">Bottle</dt><dd data-i18n="products.2.bottleCanPrice">50,000 VND</dd></div><div><dt data-i18n="ui.productLabels.boxOf24">Box of 24</dt><dd><span data-i18n="products.2.boxOf24Price">1,200,000 VND</span> <span class="unit-price">(<span data-i18n="products.2.unitPrice">50,000 VND / bottle</span>)</span></dd></div><div><dt data-i18n="ui.productLabels.kegPrice">Keg — 20 liters</dt><dd data-i18n="products.2.kegPrice">2,100,000 VND</dd></div><div><dt data-i18n="ui.productLabels.origin">Country of origin</dt><dd data-i18n="meta.origin">Vietnam</dd></div>
+          </dl>
+          <p class="pricing-note" data-i18n="ui.priceNote">Prices exclude 10% VAT.</p>
+          <div class="sensory-list">
+            <div><h3 data-i18n="ui.productLabels.aroma">Aroma</h3><p data-i18n="products.2.sensory.aroma">Intense hop aromas of citrus, grapefruit, flowers, lime and tropical fruit.</p></div>
+            <div><h3 data-i18n="ui.productLabels.flavor">Flavor</h3><p data-i18n="products.2.sensory.flavor">High hop flavor with medium bitterness and medium-low malt character, ending clean and dry.</p></div>
+            <div><h3 data-i18n="ui.productLabels.mouthfeel">Mouthfeel</h3><p data-i18n="products.2.sensory.mouthfeel">Medium-light body with a very smooth texture and medium-high carbonation.</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="product-chapter theme-space" id="space-pirate-lager" data-product="space-pirate-lager">
+      <div class="product-stage">
+        <div class="product-visual">
+          <span class="product-ghost" aria-hidden="true">SPACE<br>PIRATE</span>
+          <img src="assets/products/web/space-pirate.webp" alt="" width="1024" height="1536" loading="lazy">
+          <span class="chapter-index">04 / 08</span>
+        </div>
+        <article class="product-copy">
+          <p class="product-category" data-i18n="ui.navigation.craftBeer">Craft Beer</p>
+          <h2>Space Pirate</h2>
+          <p class="product-style" data-i18n="products.3.style">Lager</p>
+          <p class="product-description" data-i18n="products.3.description">A smooth, light-bodied lager led by Galaxy hops, tropical fruit and peach.</p>
+          <dl class="product-specs">
+            <div><dt data-i18n="ui.productLabels.abv">ABV</dt><dd>4.2%</dd></div>
+            <div><dt data-i18n="ui.productLabels.ibu">IBU</dt><dd>20</dd></div>
+            <div><dt data-i18n="ui.productLabels.volume">Volume</dt><dd>330 ml</dd></div>
+          </dl>
+          <dl class="product-specs product-prices">
+            <div><dt data-i18n="products.3.salesUnitLabel">Bottle</dt><dd data-i18n="products.3.bottleCanPrice">50,000 VND</dd></div><div><dt data-i18n="ui.productLabels.boxOf24">Box of 24</dt><dd><span data-i18n="products.3.boxOf24Price">1,200,000 VND</span> <span class="unit-price">(<span data-i18n="products.3.unitPrice">50,000 VND / bottle</span>)</span></dd></div><div><dt data-i18n="ui.productLabels.kegPrice">Keg — 20 liters</dt><dd data-i18n="products.3.kegPrice">2,100,000 VND</dd></div><div><dt data-i18n="ui.productLabels.origin">Country of origin</dt><dd data-i18n="meta.origin">Vietnam</dd></div>
+          </dl>
+          <p class="pricing-note" data-i18n="ui.priceNote">Prices exclude 10% VAT.</p>
+          <div class="sensory-list">
+            <div><h3 data-i18n="ui.productLabels.aroma">Aroma</h3><p data-i18n="products.3.sensory.aroma">Prominent Galaxy hops with a tropical profile and peach notes.</p></div>
+            <div><h3 data-i18n="ui.productLabels.flavor">Flavor</h3><p data-i18n="products.3.sensory.flavor">Low malt character with fruitiness and medium hop bitterness.</p></div>
+            <div><h3 data-i18n="ui.productLabels.mouthfeel">Mouthfeel</h3><p data-i18n="products.3.sensory.mouthfeel">A smooth, light-bodied lager with medium-high carbonation.</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="category-intro category-intro--soda" id="hard-soda" data-nav-section>
+      <span class="category-number">05—08</span>
+      <p class="eyebrow" data-i18n="categories.hard-soda.claims.4">Real Fruit Juice</p>
+      <h2 data-i18n="ui.navigation.hardSoda">Hard Soda</h2>
+      <p data-i18n="lineup.intro">Four characterful craft beers and four bright hard sodas, made for wherever the good times lead.</p>
+    </section>
+
+    <section class="product-chapter theme-peach" id="peach-hard-soda" data-product="peach-hard-soda">
+      <div class="product-stage">
+        <div class="product-visual">
+          <span class="product-ghost" aria-hidden="true">PEACH</span>
+          <img src="assets/products/web/hard-soda-peach.png" alt="" width="1024" height="1536" loading="lazy">
+          <span class="chapter-index">05 / 08</span>
+        </div>
+        <article class="product-copy">
+          <p class="product-category" data-i18n="ui.navigation.hardSoda">Hard Soda</p>
+          <h2>Peach</h2>
+          <p class="product-style" data-i18n="products.4.style">Hard Soda</p>
+          <p class="product-description" data-i18n="products.4.description">Fresh peach and delicate florals meet a crisp, balanced flavor and a smooth, fresh finish.</p>
+          <dl class="product-specs">
+            <div><dt data-i18n="ui.productLabels.abv">ABV</dt><dd>5.0%</dd></div>
+            <div><dt data-i18n="ui.productLabels.volume">Volume</dt><dd>330 ml</dd></div>
+          </dl>
+          <dl class="product-specs product-prices">
+            <div><dt data-i18n="products.4.salesUnitLabel">Can</dt><dd data-i18n="products.4.bottleCanPrice">38,000 VND</dd></div><div><dt data-i18n="ui.productLabels.boxOf24">Box of 24</dt><dd><span data-i18n="products.4.boxOf24Price">912,000 VND</span> <span class="unit-price">(<span data-i18n="products.4.unitPrice">38,000 VND / can</span>)</span></dd></div><div><dt data-i18n="ui.productLabels.kegPrice">Keg — 20 liters</dt><dd data-i18n="products.4.kegPrice">1,750,000 VND</dd></div><div><dt data-i18n="ui.productLabels.origin">Country of origin</dt><dd data-i18n="meta.origin">Vietnam</dd></div>
+          </dl>
+          <p class="pricing-note" data-i18n="ui.priceNote">Prices exclude 10% VAT.</p>
+          <div class="sensory-list">
+            <div><h3 data-i18n="ui.productLabels.aroma">Aroma</h3><p data-i18n="products.4.sensory.aroma">Fresh peach mingles with delicate floral notes.</p></div>
+            <div><h3 data-i18n="ui.productLabels.flavor">Flavor</h3><p data-i18n="products.4.sensory.flavor">Crisp, balanced and easy to drink.</p></div>
+            <div><h3 data-i18n="ui.productLabels.mouthfeel">Mouthfeel</h3><p data-i18n="products.4.sensory.mouthfeel">Medium-light, with refreshing carbonation and a smooth, fresh finish.</p></div>
+            <div class="ingredients"><h3 data-i18n="ui.productLabels.ingredients">Ingredients</h3><p data-i18n="products.4.ingredients">Water, fructose, yeast, concentrated peach juice (9%), potassium sorbate.</p></div>
+          </div>
+          <ul class="claims" aria-label="Product claims">
+            <li data-i18n="categories.hard-soda.claims.0">Real Fruit</li><li data-i18n="categories.hard-soda.claims.1">Good Times</li><li data-i18n="categories.hard-soda.claims.2">Crafted Locally</li><li data-i18n="categories.hard-soda.claims.3">Gluten Free</li><li data-i18n="categories.hard-soda.claims.4">Real Fruit Juice</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="product-chapter theme-tropical" id="tropical-punch-hard-soda" data-product="tropical-punch-hard-soda">
+      <div class="product-stage">
+        <div class="product-visual">
+          <span class="product-ghost" aria-hidden="true">TROPICAL<br>PUNCH</span>
+          <img src="assets/products/web/hard-soda-tropical-punch.png" alt="" width="1024" height="1536" loading="lazy">
+          <span class="chapter-index">06 / 08</span>
+        </div>
+        <article class="product-copy">
+          <p class="product-category" data-i18n="ui.navigation.hardSoda">Hard Soda</p>
+          <h2>Tropical Punch</h2>
+          <p class="product-style" data-i18n="products.5.style">Hard Soda</p>
+          <p class="product-description" data-i18n="products.5.description">Fresh lychee and tropical fruit aromas lead to gentle sweetness, balanced tartness and refreshing carbonation.</p>
+          <dl class="product-specs">
+            <div><dt data-i18n="ui.productLabels.abv">ABV</dt><dd>6.5%</dd></div>
+            <div><dt data-i18n="ui.productLabels.volume">Volume</dt><dd>330 ml</dd></div>
+          </dl>
+          <dl class="product-specs product-prices">
+            <div><dt data-i18n="products.5.salesUnitLabel">Can</dt><dd data-i18n="products.5.bottleCanPrice">41,000 VND</dd></div><div><dt data-i18n="ui.productLabels.boxOf24">Box of 24</dt><dd><span data-i18n="products.5.boxOf24Price">984,000 VND</span> <span class="unit-price">(<span data-i18n="products.5.unitPrice">41,000 VND / can</span>)</span></dd></div><div><dt data-i18n="ui.productLabels.kegPrice">Keg — 20 liters</dt><dd data-i18n="products.5.kegPrice">1,800,000 VND</dd></div><div><dt data-i18n="ui.productLabels.origin">Country of origin</dt><dd data-i18n="meta.origin">Vietnam</dd></div>
+          </dl>
+          <p class="pricing-note" data-i18n="ui.priceNote">Prices exclude 10% VAT.</p>
+          <div class="sensory-list">
+            <div><h3 data-i18n="ui.productLabels.aroma">Aroma</h3><p data-i18n="products.5.sensory.aroma">Fresh lychee mingles with tropical fruit aromas.</p></div>
+            <div><h3 data-i18n="ui.productLabels.flavor">Flavor</h3><p data-i18n="products.5.sensory.flavor">Gently sweet with a touch of balanced tartness.</p></div>
+            <div><h3 data-i18n="ui.productLabels.mouthfeel">Mouthfeel</h3><p data-i18n="products.5.sensory.mouthfeel">Medium-light, fresh and refreshingly carbonated.</p></div>
+            <div class="ingredients"><h3 data-i18n="ui.productLabels.ingredients">Ingredients</h3><p data-i18n="products.5.ingredients">Water, fructose, yeast, concentrated lychee juice (6%), concentrated passion fruit juice (4%), concentrated strawberry juice (2%), potassium sorbate.</p></div>
+          </div>
+          <ul class="claims" aria-label="Product claims">
+            <li data-i18n="categories.hard-soda.claims.0">Real Fruit</li><li data-i18n="categories.hard-soda.claims.1">Good Times</li><li data-i18n="categories.hard-soda.claims.2">Crafted Locally</li><li data-i18n="categories.hard-soda.claims.3">Gluten Free</li><li data-i18n="categories.hard-soda.claims.4">Real Fruit Juice</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="product-chapter theme-mango" id="mango-hard-soda" data-product="mango-hard-soda">
+      <div class="product-stage">
+        <div class="product-visual">
+          <span class="product-ghost" aria-hidden="true">MANGO</span>
+          <img src="assets/products/web/hard-soda-mango.png" alt="" width="1024" height="1536" loading="lazy">
+          <span class="chapter-index">07 / 08</span>
+        </div>
+        <article class="product-copy">
+          <p class="product-category" data-i18n="ui.navigation.hardSoda">Hard Soda</p>
+          <h2>Mango</h2>
+          <p class="product-style" data-i18n="products.6.style">Hard Soda</p>
+          <p class="product-description" data-i18n="products.6.description">Ripe mango meets a bright citrus lift and juicy carbonation, finishing with medium sweetness.</p>
+          <dl class="product-specs">
+            <div><dt data-i18n="ui.productLabels.abv">ABV</dt><dd>4.9%</dd></div>
+            <div><dt data-i18n="ui.productLabels.volume">Volume</dt><dd>330 ml</dd></div>
+          </dl>
+          <dl class="product-specs product-prices">
+            <div><dt data-i18n="products.6.salesUnitLabel">Can</dt><dd data-i18n="products.6.bottleCanPrice">35,000 VND</dd></div><div><dt data-i18n="ui.productLabels.boxOf24">Box of 24</dt><dd><span data-i18n="products.6.boxOf24Price">840,000 VND</span> <span class="unit-price">(<span data-i18n="products.6.unitPrice">35,000 VND / can</span>)</span></dd></div><div><dt data-i18n="ui.productLabels.kegPrice">Keg — 20 liters</dt><dd data-i18n="products.6.kegPrice">1,600,000 VND</dd></div><div><dt data-i18n="ui.productLabels.origin">Country of origin</dt><dd data-i18n="meta.origin">Vietnam</dd></div>
+          </dl>
+          <p class="pricing-note" data-i18n="ui.priceNote">Prices exclude 10% VAT.</p>
+          <div class="sensory-list">
+            <div><h3 data-i18n="ui.productLabels.aroma">Aroma</h3><p data-i18n="products.6.sensory.aroma">Ripe mango mingles with a touch of bright tartness.</p></div>
+            <div><h3 data-i18n="ui.productLabels.flavor">Flavor</h3><p data-i18n="products.6.sensory.flavor">Gently sweet with a subtle citrus note.</p></div>
+            <div><h3 data-i18n="ui.productLabels.mouthfeel">Mouthfeel</h3><p data-i18n="products.6.sensory.mouthfeel">Juicy, with refreshing carbonation and a medium-sweet finish.</p></div>
+            <div class="ingredients"><h3 data-i18n="ui.productLabels.ingredients">Ingredients</h3><p data-i18n="products.6.ingredients">Water, fructose, yeast, concentrated mango juice (9%), potassium sorbate.</p></div>
+          </div>
+          <ul class="claims" aria-label="Product claims">
+            <li data-i18n="categories.hard-soda.claims.0">Real Fruit</li><li data-i18n="categories.hard-soda.claims.1">Good Times</li><li data-i18n="categories.hard-soda.claims.2">Crafted Locally</li><li data-i18n="categories.hard-soda.claims.3">Gluten Free</li><li data-i18n="categories.hard-soda.claims.4">Real Fruit Juice</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="product-chapter theme-guava" id="pink-guava-hard-soda" data-product="pink-guava-hard-soda">
+      <div class="product-stage">
+        <div class="product-visual">
+          <span class="product-ghost" aria-hidden="true">PINK<br>GUAVA</span>
+          <img src="assets/products/web/hard-soda-pink-guava.png" alt="" width="1024" height="1536" loading="lazy">
+          <span class="chapter-index">08 / 08</span>
+        </div>
+        <article class="product-copy">
+          <p class="product-category" data-i18n="ui.navigation.hardSoda">Hard Soda</p>
+          <h2>Pink Guava</h2>
+          <p class="product-style" data-i18n="products.7.style">Hard Soda</p>
+          <p class="product-description" data-i18n="products.7.description">Pink guava and sweet bubblegum aromas meet a balanced, easy-drinking flavor and a smooth finish.</p>
+          <dl class="product-specs">
+            <div><dt data-i18n="ui.productLabels.abv">ABV</dt><dd>4.9%</dd></div>
+            <div><dt data-i18n="ui.productLabels.volume">Volume</dt><dd>330 ml</dd></div>
+          </dl>
+          <dl class="product-specs product-prices">
+            <div><dt data-i18n="products.7.salesUnitLabel">Can</dt><dd data-i18n="products.7.bottleCanPrice">38,000 VND</dd></div><div><dt data-i18n="ui.productLabels.boxOf24">Box of 24</dt><dd><span data-i18n="products.7.boxOf24Price">912,000 VND</span> <span class="unit-price">(<span data-i18n="products.7.unitPrice">38,000 VND / can</span>)</span></dd></div><div><dt data-i18n="ui.productLabels.kegPrice">Keg — 20 liters</dt><dd data-i18n="products.7.kegPrice">1,750,000 VND</dd></div><div><dt data-i18n="ui.productLabels.origin">Country of origin</dt><dd data-i18n="meta.origin">Vietnam</dd></div>
+          </dl>
+          <p class="pricing-note" data-i18n="ui.priceNote">Prices exclude 10% VAT.</p>
+          <div class="sensory-list">
+            <div><h3 data-i18n="ui.productLabels.aroma">Aroma</h3><p data-i18n="products.7.sensory.aroma">Pink guava mingles with sweet bubblegum aromas.</p></div>
+            <div><h3 data-i18n="ui.productLabels.flavor">Flavor</h3><p data-i18n="products.7.sensory.flavor">Gently sweet, balanced and easy to drink.</p></div>
+            <div><h3 data-i18n="ui.productLabels.mouthfeel">Mouthfeel</h3><p data-i18n="products.7.sensory.mouthfeel">Medium-light, with refreshing carbonation and a smooth finish.</p></div>
+            <div class="ingredients"><h3 data-i18n="ui.productLabels.ingredients">Ingredients</h3><p data-i18n="products.7.ingredients">Water, fructose, yeast, concentrated guava juice (9%), potassium sorbate.</p></div>
+          </div>
+          <ul class="claims" aria-label="Product claims">
+            <li data-i18n="categories.hard-soda.claims.0">Real Fruit</li><li data-i18n="categories.hard-soda.claims.1">Good Times</li><li data-i18n="categories.hard-soda.claims.2">Crafted Locally</li><li data-i18n="categories.hard-soda.claims.3">Gluten Free</li><li data-i18n="categories.hard-soda.claims.4">Real Fruit Juice</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="packs-section" id="packs" data-nav-section>
+      <div class="packs-heading">
+        <p class="eyebrow inverse" data-i18n="packs.eyebrow">Choose your course</p>
+        <h2 data-i18n="packs.title">Four for discovery. Twenty-four for the crew.</h2>
+        <p data-i18n="packs.intro">Build a mixed four-pack or choose a full case of one favorite.</p>
+      </div>
+      <div class="packs-content">
+        <div class="pack-groups">
+          <section class="pack-group">
+            <header><span>01</span><h3 data-i18n="ui.navigation.craftBeer">Craft Beer</h3></header>
+            <div class="pack-option">
+              <strong>4</strong>
+              <div><h4 data-i18n="packs.options.0.title">Mixed 4-bottle pack</h4><p data-i18n="packs.options.0.description">Pick any four craft beer bottles from the lineup.</p></div>
+            </div>
+            <div class="pack-option">
+              <strong>24</strong>
+              <div><h4 data-i18n="packs.options.1.title">24-bottle case</h4><p data-i18n="packs.options.1.description">Choose one craft beer for the full 24-bottle case.</p></div>
+            </div>
+          </section>
+          <section class="pack-group pack-group--soda">
+            <header><span>02</span><h3 data-i18n="ui.navigation.hardSoda">Hard Soda</h3></header>
+            <div class="pack-option">
+              <strong>4</strong>
+              <div><h4 data-i18n="packs.options.2.title">Mixed 4-can pack</h4><p data-i18n="packs.options.2.description">Pick any four hard soda cans from the lineup.</p></div>
+            </div>
+            <div class="pack-option">
+              <strong>24</strong>
+              <div><h4 data-i18n="packs.options.3.title">24-can case</h4><p data-i18n="packs.options.3.description">Choose one hard soda for the full 24-can case.</p></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img src="assets/logo/steersman-logomark-anchor.svg" alt="STEERSMAN" width="120" height="120">
+    <div>
+      <p class="footer-label" data-i18n="footer.contactLabel">Find STEERSMAN</p>
+      <a href="https://steersmanbrewery.com">steersmanbrewery.com</a>
+      <a href="https://www.instagram.com/steersmanbrewery/">@steersmanbrewery</a>
+    </div>
+    <div class="footer-signoff">
+      <p>Steer Your Own Way</p>
+      <p data-i18n="footer.responsibleDrinking">For adults 18+ only. Please enjoy responsibly.</p>
+    </div>
+  </footer>
+</body>
+</html>

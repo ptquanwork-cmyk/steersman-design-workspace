@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Steersman Brewery craft beer and hard soda brochure.">
+    <title>Steersman Brewery | Craft Beer & Hard Soda</title>
+    <link rel="preload" href="assets/fonts/bronco.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#products">Skip to products</a>
+
+    <header class="hero">
+      <nav class="topbar" aria-label="Primary">
+        <a class="brand-mark" href="#top" aria-label="Steersman Brewery home">
+          <img src="assets/brand/logo-steersman.png" alt="Steersman Brewery logo">
+        </a>
+        <div class="nav-links">
+          <a href="#story">Story</a>
+          <a href="#products">Products</a>
+          <a href="#visit">Visit</a>
+        </div>
+      </nav>
+
+      <div class="hero-copy" id="top">
+        <p class="eyebrow">Steer your own life</p>
+        <h1>Steersman Brewery</h1>
+        <p class="hero-tagline">Grab, Go, Refresh.</p>
+        <p class="hero-lede">
+          Independent craft beer and hard sodas brewed with adventurous spirit,
+          bright labels, and local fruit character.
+        </p>
+        <a class="hero-action" href="#products">Explore the lineup</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="story-band" id="story" aria-labelledby="story-title">
+        <div class="section-inner story-grid">
+          <div>
+            <p class="eyebrow">The story</p>
+            <h2 id="story-title">Born from a reminder to keep steering.</h2>
+          </div>
+          <div class="story-copy">
+            <p>
+              Steersman began in 2019 with a mother&apos;s gift to the brewmaster:
+              a painting and a reminder that starting a business is like sailing
+              a ship. Remember why you started, and you will always be the
+              captain of your own life.
+            </p>
+            <p>
+              From a small Binh Tan dorm room, the brewery grew into a playful
+              Vietnamese craft lineup: premium beers for the connoisseur and
+              hard sodas for the curious beginner.
+            </p>
+          </div>
+        </div>
+        <div class="sticker-rail" aria-hidden="true">
+          <img src="assets/icons/hops.webp" alt="">
+          <img src="assets/icons/flying-bees.webp" alt="">
+          <img src="assets/icons/hoppy-mascot.webp" alt="">
+          <img src="assets/icons/tropical-punch.webp" alt="">
+          <img src="assets/icons/beer-glass.webp" alt="">
+        </div>
+      </section>
+
+      <section class="photo-strip" aria-label="Steersman taproom and drinks">
+        <img src="assets/photos/cans-on-ice.webp" alt="Steersman hard soda cans on ice">
+        <img src="assets/photos/tasting-flight.webp" alt="Steersman tasting flight and food pairing">
+      </section>
+
+      <section class="products-section" id="products" aria-labelledby="products-title">
+        <div class="section-inner">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">The lineup</p>
+              <h2 id="products-title">Craft Beer & Hard Soda</h2>
+            </div>
+            <div class="controls" aria-label="Product filters">
+              <div class="segmented" role="group" aria-label="Product category">
+                <button type="button" class="is-active" data-category="beer">Craft Beer</button>
+                <button type="button" data-category="soda">Hard Soda</button>
+              </div>
+              <div class="segmented language" role="group" aria-label="Description language">
+                <button type="button" data-lang="en">EN</button>
+                <button type="button" data-lang="vi">VI</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="visit">
+      <div class="section-inner footer-grid">
+        <div>
+          <img class="footer-logo" src="assets/brand/logo-steersman.png" alt="Steersman Brewery logo">
+          <p>Steersman Brewery</p>
+        </div>
+        <address>
+          <span>84 Pham Viet Chanh, Thanh My Tay, Ho Chi Minh City</span>
+          <a href="tel:+84767601869">076 760 1869</a>
+          <a href="mailto:info@steersman-brewery.com">info@steersman-brewery.com</a>
+        </address>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

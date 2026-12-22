@@ -1,0 +1,93 @@
+{
+  "source_image": "C:/Users/quanp/Downloads/CODEX WORKSPACE/Steerman/New Brochures/Can size.jpg",
+  "source_label_pdf": "C:/Users/quanp/Downloads/CODEX WORKSPACE/Steerman/New Brochures/Hard Soda_Sticker Label (1).pdf",
+  "image_analysis": {
+    "canvas_px": {
+      "width": 1200,
+      "height": 675
+    },
+    "can_bbox_px_approx": {
+      "left": 422,
+      "top": 18,
+      "right": 779,
+      "bottom": 657
+    },
+    "can_center_x_px_approx": 600,
+    "visible_can_height_to_max_width_ratio_approx": 1.79,
+    "front_label_bbox_px_approx": {
+      "left": 423,
+      "top": 135,
+      "right": 778,
+      "bottom": 611
+    },
+    "silhouette": "Single upright 330 ml tall cylindrical aluminum beverage can, straight-on at eye level; gently tapered BRIGHT SILVER ALUMINUM shoulder, thin silver top lip, straight-sided labeled body, rounded silver bottom rim.",
+    "camera": "Centered product photograph, frontal view, minimal perspective, full can visible with white breathing room on all sides.",
+    "background": "Pure white seamless studio background, no props, no typography outside the can, no visible horizon.",
+    "lighting": "Broad, soft, even studio light from upper front-left and front-right; bright metallic highlights on exposed silver aluminum, restrained vertical reflections, subtle grounding shadow below can, no harsh colored cast.",
+    "material": "Bright natural silver aluminum on all exposed upper shoulder, neck, lid and lower rim. Printed satin full-wrap label starts exactly at the level horizontal transition from tapered shoulder to straight cylindrical body."
+  },
+  "physical_can_estimate": {
+    "volume_ml": 330,
+    "diameter_mm_approx": 65,
+    "height_mm_approx": 117,
+    "height_to_diameter_ratio_approx": 1.8,
+    "basis": "Visual ratio measured from the photograph and approximate circumference implied by the 204 mm wide full-wrap label PDF. These are image-matching estimates, not manufacturer engineering specifications."
+  },
+  "label_source": {
+    "pdf_page_size_pt": {
+      "width": 578.268,
+      "height": 249.449
+    },
+    "pdf_page_size_mm_approx": {
+      "width": 204.0,
+      "height": 88.0
+    },
+    "placement": "Wrap matching PDF artwork around the straight lower body. Label top edge aligns level with the shoulder-to-body transition; front logo, graphic, flavor name, HARD SODA and ABV/330 ML face the camera. Tropical Punch visible face shows only front graphic, with no side icons, information or vertical side copy.",
+    "pages": [
+      {
+        "page": 1,
+        "flavor": "Peach",
+        "front_text": "PEACH HARD SODA",
+        "abv": "5.5%",
+        "source_png": "label-source-1.png"
+      },
+      {
+        "page": 2,
+        "flavor": "Tropical Punch",
+        "front_text": "TROPICAL PUNCH HARD SODA",
+        "abv": "6.9%",
+        "source_png": "label-source-2.png"
+      },
+      {
+        "page": 3,
+        "flavor": "Mango",
+        "front_text": "MANGO HARD SODA",
+        "abv": "4.9%",
+        "source_png": "label-source-3.png"
+      },
+      {
+        "page": 4,
+        "flavor": "Pink Guava",
+        "front_text": "PINK GUAVA HARD SODA",
+        "abv": "4.9%",
+        "source_png": "label-source-4.png"
+      }
+    ]
+  },
+  "generation_constraints": [
+    "One can only in each finished image.",
+    "Maintain the reference can silhouette, 330 ml scale, centered framing, white backdrop and soft studio lighting across all four images.",
+    "Use the corresponding supplied label artwork and colors without redesigning or inventing graphics or wording.",
+    "No fruit, ice, condensation droplets, hands, glass, pedestal, extra packaging, additional text or watermark outside the can.",
+    "Exposed shoulder, neck, lid and bottom rim are bright natural silver metal, not black.",
+    "Label begins flush at the level shoulder-to-body transition.",
+    "Tropical Punch shows only the centered front design; no side icons, side information or vertical slogan visible."
+  ],
+  "revision": "v2: bright natural silver exposed aluminum, level shoulder-to-body label edge, Tropical Punch front artwork only",
+  "outputs_v2": {
+    "peach": "steersman-peach-330ml-v2.png",
+    "tropical-punch": "steersman-tropical-punch-330ml-v2.png",
+    "mango": "steersman-mango-330ml-v2.png",
+    "pink-guava": "steersman-pink-guava-330ml-v2.png"
+  }
+}

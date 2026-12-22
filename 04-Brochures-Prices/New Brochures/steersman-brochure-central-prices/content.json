@@ -1,0 +1,699 @@
+{
+  "meta": {
+    "brand": "STEERSMAN",
+    "tagline": "Steer Your Own Way",
+    "defaultLanguage": "en",
+    "languages": [
+      "en",
+      "vi"
+    ],
+    "origin": {
+      "en": "Vietnam",
+      "vi": "Việt Nam"
+    }
+  },
+  "ui": {
+    "skipToContent": {
+      "en": "Skip to content",
+      "vi": "Đi đến nội dung"
+    },
+    "language": {
+      "en": "Language",
+      "vi": "Ngôn ngữ"
+    },
+    "navigation": {
+      "story": {
+        "en": "Story",
+        "vi": "Câu chuyện"
+      },
+      "lineup": {
+        "en": "Lineup",
+        "vi": "Bộ sưu tập"
+      },
+      "craftBeer": {
+        "en": "Craft Beer",
+        "vi": "Bia thủ công"
+      },
+      "hardSoda": {
+        "en": "Hard Soda",
+        "vi": "Soda có cồn"
+      },
+      "packs": {
+        "en": "Packs",
+        "vi": "Quy cách"
+      }
+    },
+    "filters": {
+      "label": {
+        "en": "Filter the lineup",
+        "vi": "Lọc bộ sưu tập"
+      },
+      "all": {
+        "en": "All",
+        "vi": "Tất cả"
+      },
+      "craft-beer": {
+        "en": "Craft Beer",
+        "vi": "Bia thủ công"
+      },
+      "hard-soda": {
+        "en": "Hard Soda",
+        "vi": "Soda có cồn"
+      }
+    },
+    "actions": {
+      "explore": {
+        "en": "Explore the lineup",
+        "vi": "Khám phá bộ sưu tập"
+      },
+      "viewProduct": {
+        "en": "View product",
+        "vi": "Xem sản phẩm"
+      }
+    },
+    "productLabels": {
+      "abv": {
+        "en": "ABV",
+        "vi": "Độ cồn"
+      },
+      "ibu": {
+        "en": "IBU",
+        "vi": "IBU"
+      },
+      "volume": {
+        "en": "Volume",
+        "vi": "Dung tích"
+      },
+      "boxOf24": {
+        "en": "Box of 24",
+        "vi": "Thùng 24"
+      },
+      "kegPrice": {
+        "en": "Keg — 20 liters",
+        "vi": "Keg — 20 lít"
+      },
+      "aroma": {
+        "en": "Aroma",
+        "vi": "Hương thơm"
+      },
+      "flavor": {
+        "en": "Flavor",
+        "vi": "Nốt vị"
+      },
+      "mouthfeel": {
+        "en": "Mouthfeel",
+        "vi": "Cảm giác"
+      },
+      "ingredients": {
+        "en": "Ingredients",
+        "vi": "Thành phần"
+      },
+      "origin": {
+        "en": "Country of origin",
+        "vi": "Xuất xứ"
+      }
+    },
+    "priceNote": {
+      "en": "Prices exclude 10% VAT.",
+      "vi": "Giá chưa bao gồm VAT 10%."
+    },
+    "shortBrochure": {
+      "title": {
+        "en": "Download the short brochure",
+        "vi": "Tải brochure bản ngắn"
+      },
+      "format": {
+        "en": "PDF / 3 pages / A6",
+        "vi": "PDF / 3 trang / A6"
+      }
+    },
+    "pdfMenu": {
+      "short": {
+        "en": "Short brochure · 3 pages",
+        "vi": "Bản ngắn · 3 trang"
+      },
+      "full": {
+        "en": "Full brochure · 10 pages · 7 MB",
+        "vi": "Bản đầy đủ · 10 trang · 7 MB"
+      }
+    }
+  },
+  "story": {
+    "eyebrow": {
+      "en": "Independent by nature",
+      "vi": "Tự do trong bản chất"
+    },
+    "title": {
+      "en": "Since 2019, we have chosen our own course.",
+      "vi": "Từ năm 2019, chúng tôi đã chọn hành trình của riêng mình."
+    },
+    "body": [
+      {
+        "en": "STEERSMAN began with a genuine passion for craft beer and the courage to follow an independent path. Adventure, curiosity and the freedom to choose your own way remain at the heart of everything we make.",
+        "vi": "STEERSMAN bắt đầu từ niềm đam mê chân thành dành cho bia thủ công và sự can đảm theo đuổi một lối đi độc lập. Tinh thần phiêu lưu, sự tò mò và tự do lựa chọn con đường riêng vẫn luôn là cốt lõi trong mọi sản phẩm chúng tôi tạo ra."
+      },
+      {
+        "en": "What started with craft beer has grown into a broader world of drinks: approachable products, new experiences and good times shared with a young, social community.",
+        "vi": "Khởi đầu từ bia thủ công, STEERSMAN đã mở rộng thành một thế giới đồ uống đa dạng hơn: những sản phẩm dễ tiếp cận, trải nghiệm mới và những cuộc vui được sẻ chia cùng một cộng đồng trẻ trung, cởi mở."
+      }
+    ],
+    "route": {
+      "eyebrow": {
+        "en": "The STEERSMAN course",
+        "vi": "Hành trình STEERSMAN"
+      },
+      "horizon": {
+        "en": "2019 — FORWARD",
+        "vi": "2019 — HƯỚNG VỀ PHÍA TRƯỚC"
+      },
+      "now": {
+        "en": "NOW",
+        "vi": "HIỆN TẠI"
+      },
+      "stops": [
+        {
+          "title": {
+            "en": "Craft roots",
+            "vi": "Khởi nguồn thủ công"
+          },
+          "body": {
+            "en": "A genuine passion for craft beer.",
+            "vi": "Niềm đam mê chân thành dành cho bia thủ công."
+          }
+        },
+        {
+          "title": {
+            "en": "Choose your course",
+            "vi": "Chọn hành trình riêng"
+          },
+          "body": {
+            "en": "Adventure, curiosity and an independent path.",
+            "vi": "Phiêu lưu, tò mò và một lối đi độc lập."
+          }
+        },
+        {
+          "title": {
+            "en": "Beyond beer",
+            "vi": "Vươn xa hơn bia"
+          },
+          "body": {
+            "en": "An approachable world of new drinks and experiences.",
+            "vi": "Một thế giới đồ uống và trải nghiệm mới, dễ tiếp cận."
+          }
+        },
+        {
+          "title": {
+            "en": "Find your people",
+            "vi": "Tìm người đồng điệu"
+          },
+          "body": {
+            "en": "Young, social and powered by community energy.",
+            "vi": "Trẻ trung, cởi mở và giàu năng lượng cộng đồng."
+          }
+        }
+      ],
+      "note": {
+        "en": "One independent spirit. Eight ways to steer your own way.",
+        "vi": "Một tinh thần độc lập. Tám lựa chọn để tự chèo lái hành trình riêng."
+      }
+    },
+    "closing": {
+      "en": "Stay curious. Find your people. Steer your own way.",
+      "vi": "Luôn tò mò. Tìm những người đồng điệu. Tự chèo lái hành trình của bạn."
+    }
+  },
+  "lineup": {
+    "eyebrow": {
+      "en": "Eight ways forward",
+      "vi": "Tám lựa chọn, một tinh thần"
+    },
+    "title": {
+      "en": "Meet the full lineup.",
+      "vi": "Khám phá trọn bộ sản phẩm."
+    },
+    "intro": {
+      "en": "Four characterful craft beers and four bright hard sodas, made for wherever the good times lead.",
+      "vi": "Bốn dòng bia thủ công giàu cá tính và bốn vị soda có cồn tươi sáng, sẵn sàng đồng hành cùng mọi cuộc vui."
+    }
+  },
+  "categories": {
+    "hard-soda": {
+      "claims": [
+        {
+          "en": "Real Fruit",
+          "vi": "Trái cây thật"
+        },
+        {
+          "en": "Good Times",
+          "vi": "Cuộc vui trọn vẹn"
+        },
+        {
+          "en": "Crafted Locally",
+          "vi": "Sản xuất thủ công tại địa phương"
+        },
+        {
+          "en": "Gluten Free",
+          "vi": "Không chứa gluten"
+        },
+        {
+          "en": "Real Fruit Juice",
+          "vi": "Nước ép trái cây thật"
+        }
+      ]
+    }
+  },
+  "products": [
+    {
+      "slug": "flying-bees-honey-ale",
+      "category": "craft-beer",
+      "name": "Flying Bees",
+      "style": {
+        "en": "Honey Ale",
+        "vi": "Bia ale mật ong"
+      },
+      "description": {
+        "en": "A light, highly drinkable honey ale with gentle malt sweetness and a clean honey finish.",
+        "vi": "Bia ale mật ong nhẹ, dễ uống, mở đầu bằng vị ngọt malt dịu dàng và kết lại với hậu vị mật ong thanh sạch."
+      },
+      "abv": "4.9",
+      "ibu": 13,
+      "volumeMl": 330,
+      "bottleCanPrice": "47,000 VND",
+      "salesUnitLabel": {
+        "en": "Bottle",
+        "vi": "Chai"
+      },
+      "boxOf24Price": "1,128,000 VND",
+      "unitPrice": {
+        "en": "47,000 VND / bottle",
+        "vi": "47,000 VND / chai"
+      },
+      "kegPrice": "1,900,000 VND",
+      "sensory": {
+        "aroma": {
+          "en": "Honey with a light fruitiness.",
+          "vi": "Mật ong, điểm nhẹ hương trái cây."
+        },
+        "flavor": {
+          "en": "Gentle malt sweetness up front, followed by a delicious honey finish.",
+          "vi": "Vị ngọt malt nhẹ nhàng ở đầu vị, tiếp nối bằng hậu vị mật ong ngon miệng."
+        },
+        "mouthfeel": {
+          "en": "Low bitterness and high drinkability, with a light body and medium carbonation.",
+          "vi": "Độ đắng thấp, dễ uống; thân bia nhẹ và độ gas vừa."
+        }
+      }
+    },
+    {
+      "slug": "dark-horse-brown-ale",
+      "category": "craft-beer",
+      "name": "Dark Horse",
+      "style": {
+        "en": "Brown Ale",
+        "vi": "Bia brown ale"
+      },
+      "description": {
+        "en": "A balanced brown ale where caramel malt meets rich toffee and coffee notes.",
+        "vi": "Bia brown ale cân bằng, nơi malt caramel hòa cùng những nốt kẹo bơ và cà phê đậm đà."
+      },
+      "abv": "5.5",
+      "ibu": 25,
+      "volumeMl": 330,
+      "bottleCanPrice": "47,000 VND",
+      "salesUnitLabel": {
+        "en": "Bottle",
+        "vi": "Chai"
+      },
+      "boxOf24Price": "1,128,000 VND",
+      "unitPrice": {
+        "en": "47,000 VND / bottle",
+        "vi": "47,000 VND / chai"
+      },
+      "kegPrice": "1,900,000 VND",
+      "sensory": {
+        "aroma": {
+          "en": "Caramel malt with fruity hops.",
+          "vi": "Malt caramel hòa cùng hương hoa bia trái cây."
+        },
+        "flavor": {
+          "en": "Delicious toffee and coffee notes balanced by medium-bodied malt.",
+          "vi": "Nốt kẹo bơ và cà phê ngon miệng được cân bằng bởi vị malt có độ đậm vừa."
+        },
+        "mouthfeel": {
+          "en": "A dry finish with medium-low bitterness, medium body and medium carbonation.",
+          "vi": "Hậu vị khô, độ đắng thấp đến vừa, thân bia vừa và độ gas vừa."
+        }
+      }
+    },
+    {
+      "slug": "hoppy-monster-session-ipa",
+      "category": "craft-beer",
+      "name": "Hoppy Monster",
+      "style": {
+        "en": "Session IPA",
+        "vi": "Bia session IPA"
+      },
+      "description": {
+        "en": "A hop-forward Session IPA layered with citrus, grapefruit, floral, lime and tropical fruit aromas.",
+        "vi": "Session IPA nổi bật hương hoa bia, xếp lớp cam chanh, bưởi, hương hoa, chanh xanh và trái cây nhiệt đới."
+      },
+      "abv": "6.0",
+      "ibu": 45,
+      "volumeMl": 330,
+      "bottleCanPrice": "50,000 VND",
+      "salesUnitLabel": {
+        "en": "Bottle",
+        "vi": "Chai"
+      },
+      "boxOf24Price": "1,200,000 VND",
+      "unitPrice": {
+        "en": "50,000 VND / bottle",
+        "vi": "50,000 VND / chai"
+      },
+      "kegPrice": "2,100,000 VND",
+      "sensory": {
+        "aroma": {
+          "en": "Intense hop aromas of citrus, grapefruit, flowers, lime and tropical fruit.",
+          "vi": "Hương hoa bia mãnh liệt với cam chanh, bưởi, hương hoa, chanh xanh và trái cây nhiệt đới."
+        },
+        "flavor": {
+          "en": "High hop flavor with medium bitterness and medium-low malt character, ending clean and dry.",
+          "vi": "Vị hoa bia rõ nét, độ đắng vừa và nền malt nhẹ đến vừa, kết thúc sạch và khô."
+        },
+        "mouthfeel": {
+          "en": "Medium-light body with a very smooth texture and medium-high carbonation.",
+          "vi": "Thân bia nhẹ đến vừa, kết cấu rất mượt và độ gas vừa đến cao."
+        }
+      }
+    },
+    {
+      "slug": "space-pirate-lager",
+      "category": "craft-beer",
+      "name": "Space Pirate",
+      "style": {
+        "en": "Lager",
+        "vi": "Bia lager"
+      },
+      "description": {
+        "en": "A smooth, light-bodied lager led by Galaxy hops, tropical fruit and peach.",
+        "vi": "Bia lager thân nhẹ, mượt mà, dẫn lối bởi hoa bia Galaxy, trái cây nhiệt đới và đào."
+      },
+      "abv": "4.2",
+      "ibu": 20,
+      "volumeMl": 330,
+      "bottleCanPrice": "50,000 VND",
+      "salesUnitLabel": {
+        "en": "Bottle",
+        "vi": "Chai"
+      },
+      "boxOf24Price": "1,200,000 VND",
+      "unitPrice": {
+        "en": "50,000 VND / bottle",
+        "vi": "50,000 VND / chai"
+      },
+      "kegPrice": "2,100,000 VND",
+      "sensory": {
+        "aroma": {
+          "en": "Prominent Galaxy hops with a tropical profile and peach notes.",
+          "vi": "Hoa bia Galaxy nổi bật với sắc thái nhiệt đới và nốt đào."
+        },
+        "flavor": {
+          "en": "Low malt character with fruitiness and medium hop bitterness.",
+          "vi": "Nền malt nhẹ, hương vị trái cây và độ đắng hoa bia vừa."
+        },
+        "mouthfeel": {
+          "en": "A smooth, light-bodied lager with medium-high carbonation.",
+          "vi": "Bia lager mượt mà, thân nhẹ và độ gas vừa đến cao."
+        }
+      }
+    },
+    {
+      "slug": "peach-hard-soda",
+      "category": "hard-soda",
+      "name": "Peach",
+      "style": {
+        "en": "Hard Soda",
+        "vi": "Soda đào tươi có cồn"
+      },
+      "description": {
+        "en": "Fresh peach and delicate florals meet a crisp, balanced flavor and a smooth, fresh finish.",
+        "vi": "Đào tươi và hương hoa nhẹ nhàng hòa cùng vị thanh mát, cân bằng, để lại hậu vị mượt và tươi mới."
+      },
+      "abv": "5.0",
+      "volumeMl": 330,
+      "bottleCanPrice": "38,000 VND",
+      "salesUnitLabel": {
+        "en": "Can",
+        "vi": "Lon"
+      },
+      "boxOf24Price": "912,000 VND",
+      "unitPrice": {
+        "en": "38,000 VND / can",
+        "vi": "38,000 VND / lon"
+      },
+      "kegPrice": "1,750,000 VND",
+      "sensory": {
+        "aroma": {
+          "en": "Fresh peach mingles with delicate floral notes.",
+          "vi": "Đào tươi hòa quyện cùng hương hoa nhẹ nhàng."
+        },
+        "flavor": {
+          "en": "Crisp, balanced and easy to drink.",
+          "vi": "Vị thanh mát, cân bằng và dễ uống."
+        },
+        "mouthfeel": {
+          "en": "Medium-light, with refreshing carbonation and a smooth, fresh finish.",
+          "vi": "Nhẹ vừa, gas sảng khoái, hậu vị mượt và tươi mới."
+        }
+      },
+      "ingredients": {
+        "en": "Water, fructose, yeast, concentrated peach juice (9%), potassium sorbate.",
+        "vi": "Nước, đường fructose, men, nước ép đào cô đặc (9%), potassium sorbate."
+      }
+    },
+    {
+      "slug": "tropical-punch-hard-soda",
+      "category": "hard-soda",
+      "name": "Tropical Punch",
+      "style": {
+        "en": "Hard Soda",
+        "vi": "Soda trái cây nhiệt đới có cồn"
+      },
+      "description": {
+        "en": "Fresh lychee and tropical fruit aromas lead to gentle sweetness, balanced tartness and refreshing carbonation.",
+        "vi": "Vải tươi và trái cây nhiệt đới mở ra vị ngọt dịu, chút chua cân bằng cùng độ gas sảng khoái."
+      },
+      "abv": "6.5",
+      "volumeMl": 330,
+      "bottleCanPrice": "41,000 VND",
+      "salesUnitLabel": {
+        "en": "Can",
+        "vi": "Lon"
+      },
+      "boxOf24Price": "984,000 VND",
+      "unitPrice": {
+        "en": "41,000 VND / can",
+        "vi": "41,000 VND / lon"
+      },
+      "kegPrice": "1,800,000 VND",
+      "sensory": {
+        "aroma": {
+          "en": "Fresh lychee mingles with tropical fruit aromas.",
+          "vi": "Vải tươi hòa quyện cùng hương trái cây nhiệt đới."
+        },
+        "flavor": {
+          "en": "Gently sweet with a touch of balanced tartness.",
+          "vi": "Vị ngọt dịu, điểm chút chua nhẹ cân bằng."
+        },
+        "mouthfeel": {
+          "en": "Medium-light, fresh and refreshingly carbonated.",
+          "vi": "Nhẹ vừa, tươi mát và gas sảng khoái."
+        }
+      },
+      "ingredients": {
+        "en": "Water, fructose, yeast, concentrated lychee juice (6%), concentrated passion fruit juice (4%), concentrated strawberry juice (2%), potassium sorbate.",
+        "vi": "Nước, đường fructose, men, nước ép vải cô đặc (6%), nước ép chanh dây cô đặc (4%), nước ép dâu tây cô đặc (2%), potassium sorbate."
+      }
+    },
+    {
+      "slug": "mango-hard-soda",
+      "category": "hard-soda",
+      "name": "Mango",
+      "style": {
+        "en": "Hard Soda",
+        "vi": "Soda xoài chín có cồn"
+      },
+      "description": {
+        "en": "Ripe mango meets a bright citrus lift and juicy carbonation, finishing with medium sweetness.",
+        "vi": "Xoài chín hòa cùng chút chua thanh, vị chanh thoang thoảng và độ gas mọng nước, kết lại với hậu vị ngọt vừa."
+      },
+      "abv": "4.9",
+      "volumeMl": 330,
+      "bottleCanPrice": "35,000 VND",
+      "salesUnitLabel": {
+        "en": "Can",
+        "vi": "Lon"
+      },
+      "boxOf24Price": "840,000 VND",
+      "unitPrice": {
+        "en": "35,000 VND / can",
+        "vi": "35,000 VND / lon"
+      },
+      "kegPrice": "1,600,000 VND",
+      "sensory": {
+        "aroma": {
+          "en": "Ripe mango mingles with a touch of bright tartness.",
+          "vi": "Xoài chín hòa quyện cùng chút hương chua thanh."
+        },
+        "flavor": {
+          "en": "Gently sweet with a subtle citrus note.",
+          "vi": "Vị ngọt dịu, thoang thoảng vị chanh."
+        },
+        "mouthfeel": {
+          "en": "Juicy, with refreshing carbonation and a medium-sweet finish.",
+          "vi": "Mọng nước, gas sảng khoái, hậu vị ngọt vừa."
+        }
+      },
+      "ingredients": {
+        "en": "Water, fructose, yeast, concentrated mango juice (9%), potassium sorbate.",
+        "vi": "Nước, đường fructose, men, nước ép xoài cô đặc (9%), potassium sorbate."
+      }
+    },
+    {
+      "slug": "pink-guava-hard-soda",
+      "category": "hard-soda",
+      "name": "Pink Guava",
+      "style": {
+        "en": "Hard Soda",
+        "vi": "Soda ổi hồng có cồn"
+      },
+      "description": {
+        "en": "Pink guava and sweet bubblegum aromas meet a balanced, easy-drinking flavor and a smooth finish.",
+        "vi": "Ổi hồng và hương kẹo cao su ngọt ngào hòa cùng vị cân bằng, dễ uống và hậu vị mượt mà."
+      },
+      "abv": "4.9",
+      "volumeMl": 330,
+      "bottleCanPrice": "38,000 VND",
+      "salesUnitLabel": {
+        "en": "Can",
+        "vi": "Lon"
+      },
+      "boxOf24Price": "912,000 VND",
+      "unitPrice": {
+        "en": "38,000 VND / can",
+        "vi": "38,000 VND / lon"
+      },
+      "kegPrice": "1,750,000 VND",
+      "sensory": {
+        "aroma": {
+          "en": "Pink guava mingles with sweet bubblegum aromas.",
+          "vi": "Ổi hồng hòa quyện cùng kẹo cao su ngọt ngào."
+        },
+        "flavor": {
+          "en": "Gently sweet, balanced and easy to drink.",
+          "vi": "Vị ngọt dịu, cân bằng và dễ uống."
+        },
+        "mouthfeel": {
+          "en": "Medium-light, with refreshing carbonation and a smooth finish.",
+          "vi": "Nhẹ vừa, gas sảng khoái, hậu vị mượt mà."
+        }
+      },
+      "ingredients": {
+        "en": "Water, fructose, yeast, concentrated guava juice (9%), potassium sorbate.",
+        "vi": "Nước, đường fructose, men, nước ép ổi cô đặc (9%), potassium sorbate."
+      }
+    }
+  ],
+  "packs": {
+    "eyebrow": {
+      "en": "Choose your course",
+      "vi": "Chọn hành trình của bạn"
+    },
+    "title": {
+      "en": "Four for discovery. Twenty-four for the crew.",
+      "vi": "Lốc 4 để khám phá. Thùng 24 để chia sẻ."
+    },
+    "intro": {
+      "en": "Build a mixed four-pack or choose a full case of one favorite.",
+      "vi": "Tự chọn bất kỳ 4 sản phẩm trong cùng dòng cho lốc 4, hoặc chọn nguyên thùng 24 với một vị yêu thích."
+    },
+    "visualAlt": {
+      "en": "STEERSMAN mixed four-pack and 24-unit case",
+      "vi": "Lốc 4 tùy chọn và thùng 24 sản phẩm STEERSMAN"
+    },
+    "options": [
+      {
+        "id": "craft-beer-mixed-4",
+        "category": "craft-beer",
+        "package": "bottle",
+        "count": 4,
+        "mixed": true,
+        "title": {
+          "en": "Mixed 4-bottle pack",
+          "vi": "Lốc 4 chai tùy chọn"
+        },
+        "description": {
+          "en": "Pick any four craft beer bottles from the lineup.",
+          "vi": "Tự chọn bất kỳ 4 chai bia thủ công trong bộ sưu tập."
+        }
+      },
+      {
+        "id": "craft-beer-case-24",
+        "category": "craft-beer",
+        "package": "bottle",
+        "count": 24,
+        "mixed": false,
+        "title": {
+          "en": "24-bottle case",
+          "vi": "Thùng 24 chai"
+        },
+        "description": {
+          "en": "Choose one craft beer for the full 24-bottle case.",
+          "vi": "Chọn một loại bia thủ công cho nguyên thùng 24 chai."
+        }
+      },
+      {
+        "id": "hard-soda-mixed-4",
+        "category": "hard-soda",
+        "package": "can",
+        "count": 4,
+        "mixed": true,
+        "title": {
+          "en": "Mixed 4-can pack",
+          "vi": "Lốc 4 lon tùy chọn"
+        },
+        "description": {
+          "en": "Pick any four hard soda cans from the lineup.",
+          "vi": "Tự chọn bất kỳ 4 lon soda có cồn trong bộ sưu tập."
+        }
+      },
+      {
+        "id": "hard-soda-case-24",
+        "category": "hard-soda",
+        "package": "can",
+        "count": 24,
+        "mixed": false,
+        "title": {
+          "en": "24-can case",
+          "vi": "Thùng 24 lon"
+        },
+        "description": {
+          "en": "Choose one hard soda for the full 24-can case.",
+          "vi": "Chọn một loại soda có cồn cho nguyên thùng 24 lon."
+        }
+      }
+    ]
+  },
+  "footer": {
+    "contactLabel": {
+      "en": "Find STEERSMAN",
+      "vi": "Kết nối với STEERSMAN"
+    },
+    "website": "steersmanbrewery.com",
+    "instagram": "@steersmanbrewery",
+    "responsibleDrinking": {
+      "en": "For adults 18+ only. Please enjoy responsibly.",
+      "vi": "Chỉ dành cho người từ 18 tuổi. Vui lòng thưởng thức có trách nhiệm."
+    }
+  }
+}
