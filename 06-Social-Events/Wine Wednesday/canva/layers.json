@@ -1,0 +1,406 @@
+[
+ {
+  "slide": 1,
+  "layers": [
+   {
+    "name": "photo",
+    "file": "canva/s1/00-photo.jpg",
+    "dup_of": null,
+    "hash": "f525c8bc8b549d2de8103c3aa9036155",
+    "box": [
+     0.0,
+     0.0,
+     1080.0,
+     1350.0
+    ]
+   },
+   {
+    "name": "shade",
+    "file": "canva/s1/01-shade.png",
+    "dup_of": null,
+    "hash": "2ddb985ab793b0943fb13de1ff51f186",
+    "box": [
+     0.0,
+     0.0,
+     1080.0,
+     1350.0
+    ]
+   },
+   {
+    "name": "kicker",
+    "file": "canva/s1/02-kicker.png",
+    "dup_of": null,
+    "hash": "16ea038a2726a2d696175157b08fdad0",
+    "box": [
+     419.5,
+     136.5,
+     241.5,
+     33.5
+    ]
+   },
+   {
+    "name": "title",
+    "file": "canva/s1/03-title.png",
+    "dup_of": null,
+    "hash": "9350141ecc1767d14e0398de6b1d8f62",
+    "box": [
+     227.0,
+     168.5,
+     624.5,
+     156.0
+    ]
+   },
+   {
+    "name": "offer-200k",
+    "file": "canva/s1/04-offer-200k.png",
+    "dup_of": null,
+    "hash": "e8933cef1d30fe103a68be7080d39b66",
+    "box": [
+     193.5,
+     339.0,
+     192.0,
+     43.0
+    ]
+   },
+   {
+    "name": "offer-text",
+    "file": "canva/s1/05-offer-text.png",
+    "dup_of": null,
+    "hash": "79aae78701ef40c9d73e6c831ac4de9b",
+    "box": [
+     404.0,
+     336.5,
+     484.0,
+     49.0
+    ]
+   },
+   {
+    "name": "label-1",
+    "file": "canva/s1/06-label-1.png",
+    "dup_of": null,
+    "hash": "5cd779d53b0d57d35002374476874175",
+    "box": [
+     30.0,
+     436.0,
+     167.5,
+     90.0
+    ]
+   },
+   {
+    "name": "label-2",
+    "file": "canva/s1/07-label-2.png",
+    "dup_of": null,
+    "hash": "f3603e001999ff42c04ca0f9ace74263",
+    "box": [
+     226.0,
+     436.0,
+     188.5,
+     89.5
+    ]
+   },
+   {
+    "name": "label-3",
+    "file": "canva/s1/08-label-3.png",
+    "dup_of": null,
+    "hash": "72626404c037ef8b28a78937c1bedf2b",
+    "box": [
+     26.0,
+     854.0,
+     152.0,
+     51.0
+    ]
+   },
+   {
+    "name": "label-4",
+    "file": "canva/s1/09-label-4.png",
+    "dup_of": null,
+    "hash": "a354dc2abeb425d9b658068942799fe9",
+    "box": [
+     912.0,
+     1116.0,
+     135.5,
+     89.0
+    ]
+   },
+   {
+    "name": "arrow-1",
+    "file": "canva/s1/10-arrow-1.png",
+    "dup_of": null,
+    "hash": "3887251e4f6e0d0cb4c8a1f3e5b48b4e",
+    "box": [
+     101.0,
+     530.5,
+     112.5,
+     143.0
+    ]
+   },
+   {
+    "name": "arrow-2",
+    "file": "canva/s1/11-arrow-2.png",
+    "dup_of": null,
+    "hash": "550309a60b443385aee5f22a7ec68cee",
+    "box": [
+     291.0,
+     532.5,
+     70.5,
+     68.0
+    ]
+   },
+   {
+    "name": "arrow-3",
+    "file": "canva/s1/12-arrow-3.png",
+    "dup_of": null,
+    "hash": "16552c6786f0778c278b851ef41b9db3",
+    "box": [
+     109.5,
+     899.0,
+     151.0,
+     108.0
+    ]
+   },
+   {
+    "name": "arrow-4",
+    "file": "canva/s1/13-arrow-4.png",
+    "dup_of": null,
+    "hash": "fd16157564cec8360744b1a2ccbd71ec",
+    "box": [
+     894.0,
+     1043.0,
+     69.0,
+     78.0
+    ]
+   },
+   {
+    "name": "logo",
+    "file": "canva/s1/14-logo.png",
+    "dup_of": null,
+    "hash": "67024e5d111baa7934011bb5f1f35c7f",
+    "box": [
+     424.0,
+     56.0,
+     232.0,
+     60.0
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 2,
+  "layers": [
+   {
+    "name": "photo",
+    "file": "canva/s2/00-photo.png",
+    "dup_of": null,
+    "hash": "dbbbd3dda94a7b0a19bdcf38f45c7ece",
+    "box": [
+     0.0,
+     527.5,
+     1080.0,
+     822.5
+    ]
+   },
+   {
+    "name": "kicker",
+    "file": "canva/s2/01-kicker.png",
+    "dup_of": null,
+    "hash": "3273347e4886fe441b73dbf250429f5b",
+    "box": [
+     273.0,
+     185.0,
+     533.0,
+     39.0
+    ]
+   },
+   {
+    "name": "title",
+    "file": "canva/s2/02-title.png",
+    "dup_of": null,
+    "hash": "d0a0480023576f02aeb90a34d1b9d729",
+    "box": [
+     297.0,
+     222.5,
+     485.0,
+     157.0
+    ]
+   },
+   {
+    "name": "sub",
+    "file": "canva/s2/03-sub.png",
+    "dup_of": null,
+    "hash": "5d239c4f3352b3aa303e765ac20e47c4",
+    "box": [
+     324.5,
+     387.5,
+     430.5,
+     63.0
+    ]
+   },
+   {
+    "name": "logo",
+    "file": "canva/s2/04-logo.png",
+    "dup_of": "canva/s1/14-logo.png",
+    "hash": "67024e5d111baa7934011bb5f1f35c7f",
+    "box": [
+     424.0,
+     56.0,
+     232.0,
+     60.0
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 3,
+  "layers": [
+   {
+    "name": "photo",
+    "file": "canva/s3/00-photo.png",
+    "dup_of": null,
+    "hash": "75ebbd62e065d2b456601067d714b87c",
+    "box": [
+     0.0,
+     527.5,
+     1080.0,
+     822.5
+    ]
+   },
+   {
+    "name": "kicker",
+    "file": "canva/s3/01-kicker.png",
+    "dup_of": "canva/s2/01-kicker.png",
+    "hash": "3273347e4886fe441b73dbf250429f5b",
+    "box": [
+     273.0,
+     185.0,
+     533.0,
+     39.0
+    ]
+   },
+   {
+    "name": "title",
+    "file": "canva/s3/02-title.png",
+    "dup_of": null,
+    "hash": "18222b285286e7966ba2bf22498b3a35",
+    "box": [
+     133.5,
+     222.5,
+     809.0,
+     157.0
+    ]
+   },
+   {
+    "name": "sub",
+    "file": "canva/s3/03-sub.png",
+    "dup_of": null,
+    "hash": "2b369f1957b4e0fba862bad14d7a93f8",
+    "box": [
+     308.0,
+     387.5,
+     463.0,
+     63.0
+    ]
+   },
+   {
+    "name": "logo",
+    "file": "canva/s3/04-logo.png",
+    "dup_of": "canva/s1/14-logo.png",
+    "hash": "67024e5d111baa7934011bb5f1f35c7f",
+    "box": [
+     424.0,
+     56.0,
+     232.0,
+     60.0
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 4,
+  "layers": [
+   {
+    "name": "photo",
+    "file": "canva/s4/00-photo.png",
+    "dup_of": null,
+    "hash": "5024c21413d1cd47968a58397919860e",
+    "box": [
+     0.0,
+     110.5,
+     1080.0,
+     1239.5
+    ]
+   },
+   {
+    "name": "shade",
+    "file": "canva/s4/01-shade.png",
+    "dup_of": null,
+    "hash": "29a14622c83b12531561508e4102acda",
+    "box": [
+     0.0,
+     0.0,
+     1080.0,
+     429.5
+    ]
+   },
+   {
+    "name": "kicker",
+    "file": "canva/s4/02-kicker.png",
+    "dup_of": "canva/s2/01-kicker.png",
+    "hash": "3273347e4886fe441b73dbf250429f5b",
+    "box": [
+     273.0,
+     137.0,
+     533.0,
+     39.0
+    ]
+   },
+   {
+    "name": "title",
+    "file": "canva/s4/03-title.png",
+    "dup_of": null,
+    "hash": "ea5515d4f5ed14c8f7fbfd07f625f3c6",
+    "box": [
+     221.5,
+     174.5,
+     635.0,
+     156.0
+    ]
+   },
+   {
+    "name": "offer-200k",
+    "file": "canva/s4/04-offer-200k.png",
+    "dup_of": "canva/s1/04-offer-200k.png",
+    "hash": "e8933cef1d30fe103a68be7080d39b66",
+    "box": [
+     193.5,
+     345.0,
+     192.0,
+     43.0
+    ]
+   },
+   {
+    "name": "offer-text",
+    "file": "canva/s4/05-offer-text.png",
+    "dup_of": "canva/s1/05-offer-text.png",
+    "hash": "79aae78701ef40c9d73e6c831ac4de9b",
+    "box": [
+     404.0,
+     342.5,
+     484.0,
+     49.0
+    ]
+   },
+   {
+    "name": "logo",
+    "file": "canva/s4/06-logo.png",
+    "dup_of": "canva/s1/14-logo.png",
+    "hash": "67024e5d111baa7934011bb5f1f35c7f",
+    "box": [
+     424.0,
+     56.0,
+     232.0,
+     60.0
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,112 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Retail Partners IG carousel. ?s=1 = Find Steersman near you, ?s=2 = store list. Render: py -3.12 build.py -->
+<style>
+@font-face{font-family:Bronco;src:url("../4 July/Bronco.ttf")}
+@font-face{font-family:Gotham;font-weight:700;src:url("../../02-Posters/Dis poster/output/assets/fonts/SVN-Gotham-Bold.otf")}
+@font-face{font-family:Gotham;font-weight:500;src:url("../../02-Posters/Dis poster/output/assets/fonts/SVN-Gotham-Medium.otf")}
+@font-face{font-family:Gotham;font-weight:400;src:url("../../02-Posters/Dis poster/output/assets/fonts/SVN-Gotham-Regular.otf")}
+:root{--horizon:#003C71;--beacon:#FED141;--canvas:#F5E1A4;--anchor:#051C2C;--cream:#FFF8EA}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Gotham,sans-serif}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;display:none}
+body.s1 #s1,body.s2 #s2{display:block}
+/* ?s=all: both slides, one per PDF page */
+@page{size:1080px 1350px;margin:0}
+body.sall{height:auto}
+body.sall .slide{display:block;break-after:page}
+.logo{position:absolute;left:50%;transform:translateX(-50%);top:58px;width:330px}
+/* + and other glyphs Bronco lacks fall back to Gotham Bold */
+.bronco{font-family:Bronco,Gotham;font-weight:700;text-transform:uppercase}
+
+/* ---------- slide 1 ---------- */
+#s1{background:url(assets/scene1.png) center/cover}
+#s1::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,45,88,.80) 0%,rgba(0,52,100,.58) 27%,rgba(0,60,113,.22) 45%,rgba(0,60,113,0) 54%)}
+#s1 > *{z-index:1}
+#s1 .logo{filter:drop-shadow(0 3px 10px rgba(0,0,0,.35))}
+.head{position:absolute;top:196px;left:0;right:0;text-align:center;color:var(--cream);line-height:.9;text-shadow:0 6px 22px rgba(0,0,0,.35)}
+.head .l1{font-size:118px;letter-spacing:1px}
+.head .l2{font-size:162px;letter-spacing:2px;position:relative;display:inline-block}
+.swoosh{position:absolute;left:4%;width:92%;bottom:-14px;height:40px;overflow:visible}
+.ticks{position:absolute;width:64px;height:64px;overflow:visible}
+.pill{position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:18px;white-space:nowrap;
+  background:var(--horizon);color:var(--cream);border:4px solid var(--cream);border-radius:999px;box-shadow:0 12px 30px rgba(0,25,50,.35)}
+#s1 .pill{top:575px;padding:14px 40px 12px 22px;font-size:44px;letter-spacing:.5px}
+.pill b{color:var(--beacon);font-weight:inherit;font-size:1.3em;line-height:0;position:relative;top:.04em}
+.pin{width:46px;height:56px;flex:none}
+
+/* ---------- slide 2 ---------- */
+#s2{background:url(ai/bg-ice.png) center/cover}
+#s2 .ice{position:absolute;inset:0;background:url(ai/bg-ice.png) center/cover;z-index:3;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,transparent 1052px,#000 1100px)}
+.card{position:absolute;left:44px;right:44px;top:250px;height:876px;background:rgba(255,250,238,.94);border-radius:44px;
+  box-shadow:0 24px 70px rgba(0,40,80,.20);z-index:2;padding:104px 38px 70px}
+#s2 .pill{top:198px;z-index:4;padding:10px 38px 8px 10px;font-size:46px}
+.store{width:72px;height:72px;border-radius:50%;background:var(--cream);display:grid;place-items:center;flex:none}
+.cols{display:grid;grid-template-columns:1fr 1fr;column-gap:34px;height:100%}
+.col{display:flex;flex-direction:column;justify-content:space-between}
+.row{display:flex;gap:11px;align-items:flex-start;font-size:21.5px;line-height:1.18;color:#24394d;font-weight:400;
+  padding-bottom:9px;border-bottom:1.5px solid rgba(0,60,113,.13)}
+.row:last-child{border-bottom:0}
+.row svg{width:20px;height:25px;flex:none;margin-top:-1px}
+.row strong{color:var(--anchor);font-weight:700}
+.row small{display:block;font-size:19px;color:#52657a}
+.city{align-self:flex-start;background:var(--horizon);color:var(--cream);font-weight:700;font-size:17px;letter-spacing:.08em;
+  text-transform:uppercase;padding:8px 16px 6px;border-radius:999px;margin-bottom:2px}
+.city b{color:var(--beacon)}
+.tick2{position:absolute;z-index:4;width:70px;height:70px;overflow:visible}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="pin" viewBox="0 0 24 30"><path d="M12 0C5.4 0 0 5.2 0 11.7 0 20.2 12 30 12 30s12-9.8 12-18.3C24 5.2 18.6 0 12 0z" fill="currentColor"/><circle cx="12" cy="11.5" r="4.6" fill="#FFF8EA"/></symbol>
+    <symbol id="tick" viewBox="0 0 64 64"><g stroke="#FED141" stroke-width="7" stroke-linecap="round"><path d="M8 40 L22 52"/><path d="M26 10 L30 38"/><path d="M44 18 L36 42"/></g></symbol>
+  </defs>
+</svg>
+
+<section class="slide" id="s1">
+  <img class="logo" src="../../01-Elements/Package to understand Steerman/Steersman-Marketing-Brand-Kit-2026-10-06/09-Fonts-and-Logos/Logos/Logotype/Vertical Version/SVG/2.Logotype_Vertical_White.svg">
+  <div class="head bronco">
+    <div class="l1">Find Steersman</div>
+    <div class="l2">Near You
+      <svg class="swoosh" viewBox="0 0 400 40" preserveAspectRatio="none"><path d="M6 30 C120 8 280 6 394 18" fill="none" stroke="#FED141" stroke-width="11" stroke-linecap="round"/></svg>
+      <svg class="ticks" style="left:-78px;top:-6px;transform:rotate(-20deg)"><use href="#tick"/></svg>
+      <svg class="ticks" style="right:-80px;top:-10px;transform:scaleX(-1) rotate(-20deg)"><use href="#tick"/></svg>
+    </div>
+  </div>
+  <div class="pill bronco"><svg class="pin" style="color:var(--beacon)"><use href="#pin"/></svg><span>Check out our <b>31+</b> retail partners</span></div>
+</section>
+
+<section class="slide" id="s2">
+  <img class="logo" style="z-index:4" src="../../01-Elements/Package to understand Steerman/Steersman-Marketing-Brand-Kit-2026-10-06/09-Fonts-and-Logos/Logos/Logotype/Vertical Version/SVG/5.Logotype_Vertical_Horizon.svg">
+  <div class="pill bronco"><span class="store"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#003C71" stroke-width="2.2" stroke-linejoin="round"><path d="M3 9.5 4.5 4h15L21 9.5"/><path d="M3 9.5c0 1.5 1.2 2.5 2.6 2.5S8.2 11 8.2 9.5c0 1.5 1.2 2.5 2.6 2.5h2.4c1.4 0 2.6-1 2.6-2.5 0 1.5 1.2 2.5 2.6 2.5S21 11 21 9.5"/><path d="M4.5 12v8h15v-8"/><path d="M9.5 20v-5h5v5"/></svg></span><span>Check out our <b>31+</b> retail partners</span></div>
+  <svg class="tick2" style="right:30px;top:140px;transform:scaleX(-1)"><use href="#tick"/></svg>
+  <svg class="tick2" style="left:122px;top:150px"><use href="#tick"/></svg>
+  <div class="card"><div class="cols" id="cols"></div></div>
+  <div class="ice"></div>
+</section>
+
+<script>
+const q = new URLSearchParams(location.search);
+document.body.className = "s" + (q.get("s") || "1");
+// [name, address, note] by city — order + spelling from the client's list (Phúc Hưng, 2026-12-10)
+const CITIES = [
+  ["Đà Nẵng", [
+    ["Stroll In Mart","54 An Thượng 3"],["Here Mart","186 Mai Thúc Lân"],["Nina Mart","75 Phan Tôn"],["Nina Mart","60 An Thượng 1"],
+    ["Nina Mart","45 Ngô Thì Sĩ"],["Nina Mart","114 Võ Nguyên Giáp"],["Nina Mart","11 Lý Thánh Tông"],["Nina Mart","12 Lâm Hoành"],
+    ["Nina Mart","37 Nguyễn Đình Hoàn"],["Nina Mart","04 Hoàng Sa"],["Nina Mart","38 Trần Văn Trứ"],["Hello Mart","48 Võ Nguyên Giáp"],
+    ["Hello Mart","01 Lê Văn Duyệt"],["Hello Mart","206 Bạch Đằng"],["Hello Mart","155 Võ Văn Kiệt"],["Hello Mart","359 Trần Hưng Đạo"],
+    ["Hello Mart","960 Ngô Quyền"],["Good Mart","207 Lê Quang Đạo"],["G Mart","25 Lâm Hoành"],["G Mart","Panoma 1"],
+    ["Ichi Mart","30 Quang Trung"],["Azura Mart","339 Trần Hưng Đạo","Tòa nhà Azura"],["MQ Mart","535 Trần Hưng Đạo","Tòa nhà Monarchy"],
+    ["Hako Mart","72 Hàm Nghi","Chung cư HAGL"],["Cafe Lam","79 Phan Kế Bính"],["Mê Beer","116 Tiểu La"],["One Stop","35 Trần Bạch Đằng"],
+  ]],
+  ["Hội An", [["Hello Mart","18 Đào Duy Từ"],["Hello Mart","66 Đào Duy Từ"],["Vini Mart","37 Nguyễn Phúc Chu"]]],
+  ["Hà Nội", [["Buffalo Mart","14 Nguyễn Trường Tộ"]]],
+];
+const LEFT = 18;  // items in the left column (city tag + 17 rows); the rest flow into the right column
+const row = ([n, a, note]) => `<div class="row"><svg style="color:#003C71"><use href="#pin"/></svg><div><strong>${n}</strong>${a ? " – " + a : ""}${note ? `<small>(${note})</small>` : ""}</div></div>`;
+const items = CITIES.flatMap(([city, list]) => [`<div class="city">${city} · <b>${list.length}</b> điểm bán</div>`, ...list.map(row)]);
+document.getElementById("cols").innerHTML =
+  `<div class="col">${items.slice(0, LEFT).join("")}</div><div class="col">${items.slice(LEFT).join("")}</div>`;
+</script>
+</body></html>

@@ -1,0 +1,18 @@
+{
+  "checks": [
+    {
+      "type": "Post",
+      "width": 1080,
+      "height": 1080,
+      "changedPixelsOutsideEditMask": 0,
+      "originalLogoAndUpperFacePixelsPreserved": true
+    },
+    {
+      "type": "Story",
+      "width": 1080,
+      "height": 1920,
+      "changedPixelsOutsideEditMask": 0,
+      "originalLogoAndUpperFacePixelsPreserved": true
+    }
+  ]
+}

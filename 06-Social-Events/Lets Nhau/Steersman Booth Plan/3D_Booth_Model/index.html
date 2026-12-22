@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Steersman · Let's Nhậu — 3×3m Booth (interactive 3D)</title>
+<style>
+  :root{ --gold:#e8a400; --ink:#161616; --cream:#f6f0e0; }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; height:100%; overflow:hidden; font-family:'Segoe UI',system-ui,Arial,sans-serif; background:#0c1622; color:#fff; }
+  #app{ position:fixed; inset:0; }
+  canvas{ display:block; }
+
+  .panel{ position:absolute; background:rgba(18,20,24,.82); backdrop-filter:blur(8px);
+    border:1px solid rgba(232,164,0,.35); border-radius:14px; box-shadow:0 8px 30px rgba(0,0,0,.45); }
+
+  #title{ top:16px; left:16px; padding:12px 16px; max-width:min(46ch,72vw); }
+  #title h1{ margin:0; font-size:16px; letter-spacing:.3px; }
+  #title h1 b{ color:var(--gold); }
+  #title p{ margin:4px 0 0; font-size:11.5px; color:#c9cdd4; line-height:1.45; }
+  #title .chips{ margin-top:8px; display:flex; gap:6px; flex-wrap:wrap; }
+  .chip{ font-size:10px; padding:3px 8px; border-radius:20px; background:rgba(232,164,0,.14);
+    border:1px solid rgba(232,164,0,.4); color:#ffd980; }
+
+  #controls{ top:16px; right:16px; padding:10px; display:flex; flex-direction:column; gap:7px; width:186px; }
+  #controls .lbl{ font-size:10px; color:#8b93a0; text-transform:uppercase; letter-spacing:.12em; margin:2px 2px 0; }
+  button.btn{ appearance:none; cursor:pointer; border:1px solid rgba(255,255,255,.16);
+    background:linear-gradient(180deg,#2a2e36,#1c2027); color:#f2f4f7; padding:8px 10px; border-radius:9px;
+    font-size:12px; font-weight:600; text-align:left; display:flex; justify-content:space-between; align-items:center; gap:8px; transition:.15s; }
+  button.btn:hover{ border-color:var(--gold); color:#fff; }
+  button.btn .state{ font-size:10px; color:#ffd980; font-weight:700; }
+  button.btn.primary{ background:linear-gradient(180deg,#f0ad10,#d08e00); color:#231a00; border-color:#f0ad10; }
+  button.btn.primary .state{ color:#5a4300; }
+
+  #hint{ bottom:16px; left:50%; transform:translateX(-50%); padding:8px 16px; font-size:11.5px; color:#cfd3da;
+    display:flex; gap:16px; align-items:center; }
+  #hint b{ color:var(--gold); }
+
+  #legend{ bottom:16px; left:16px; padding:11px 13px; width:210px; }
+  #legend h3{ margin:0 0 7px; font-size:11px; text-transform:uppercase; letter-spacing:.1em; color:var(--gold); }
+  #legend .row{ display:flex; align-items:center; gap:8px; font-size:11px; color:#dfe3e8; padding:2px 0; cursor:pointer; }
+  #legend .row:hover{ color:#fff; }
+  #legend .dot{ width:11px; height:11px; border-radius:3px; flex:none; box-shadow:0 0 0 1px rgba(255,255,255,.15) inset; }
+
+  #info{ bottom:16px; right:16px; width:290px; padding:0; overflow:hidden; transform:translateY(14px); opacity:0;
+    pointer-events:none; transition:.22s ease; }
+  #info.show{ transform:translateY(0); opacity:1; pointer-events:auto; }
+  #info .head{ background:linear-gradient(90deg,var(--gold),#f3c24a); color:#231a00; padding:11px 14px; }
+  #info .head .k{ font-size:10px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; opacity:.75; }
+  #info .head .t{ font-size:16px; font-weight:800; margin-top:2px; }
+  #info .body{ padding:12px 14px; font-size:12.5px; color:#e7eaef; line-height:1.5; }
+  #info .body .spec{ color:#c3c8d0; }
+  #info .body .cost{ margin-top:10px; display:inline-block; font-size:12px; font-weight:700; color:#ffd980;
+    border:1px solid rgba(232,164,0,.4); border-radius:8px; padding:5px 10px; background:rgba(232,164,0,.1); }
+  #info .close{ position:absolute; top:8px; right:10px; cursor:pointer; color:#231a00; font-weight:800; font-size:16px; opacity:.7;}
+  #info .close:hover{opacity:1;}
+
+  #loader{ position:fixed; inset:0; display:flex; align-items:center; justify-content:center; flex-direction:column;
+    gap:14px; background:#0c1622; z-index:50; transition:.4s; }
+  #loader .wheel{ width:52px; height:52px; border-radius:50%; border:5px solid rgba(232,164,0,.25);
+    border-top-color:var(--gold); animation:spin 1s linear infinite; }
+  #loader.hide{ opacity:0; pointer-events:none; }
+  @keyframes spin{ to{ transform:rotate(360deg);} }
+  @media (max-width:720px){ #legend,#title{ display:none; } #controls{ width:150px; } #info{ width:230px; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+
+<div id="loader"><div class="wheel"></div><div style="color:#ffd980;font-weight:700;letter-spacing:.1em">STEERSMAN · WELCOME ABOARD</div></div>
+
+<div id="title" class="panel">
+  <h1><b>STEERSMAN</b> BOOTH — Let's Nhậu</h1>
+  <p>Interactive 3D · true 1:1 scale (3 × 3 m tent) · "Harbor Tavern" concept. <b style="color:#ffd980">Click any part</b> to see its spec &amp; budget line.</p>
+  <div class="chips"><span class="chip">Gold × Black × Cream</span><span class="chip">Nautical / adventure</span><span class="chip">31 Jul – 1 Aug 2026</span></div>
+</div>
+
+<div id="controls" class="panel">
+  <div class="lbl">View controls</div>
+  <button class="btn primary" id="btnTime"><span>🌙 Time of day</span><span class="state" id="stTime">DAY</span></button>
+  <button class="btn" id="btnLayout"><span>📐 Layout</span><span class="state" id="stLayout">MID-ROW</span></button>
+  <button class="btn" id="btnLabels"><span>🏷️ Hotspots</span><span class="state" id="stLabels">ON</span></button>
+  <button class="btn" id="btnSpin"><span>🎡 Auto-rotate</span><span class="state" id="stSpin">OFF</span></button>
+  <button class="btn" id="btnReset"><span>↺ Reset view</span><span class="state">HOME</span></button>
+</div>
+
+<div id="legend" class="panel">
+  <h3>Booth elements</h3>
+  <div id="legendRows"></div>
+</div>
+
+<div id="hint" class="panel"><span><b>Drag</b> rotate</span><span><b>Scroll</b> zoom</span><span><b>Right-drag</b> pan</span></div>
+
+<div id="info" class="panel">
+  <div class="head"><span class="close" id="infoClose">×</span><div class="k" id="infoKind">Element</div><div class="t" id="infoTitle">—</div></div>
+  <div class="body"><div class="spec" id="infoSpec">—</div><span class="cost" id="infoCost" style="display:none"></span></div>
+</div>
+
+<script src="js/three.min.js"></script>
+<script src="js/OrbitControls.js"></script>
+<script>
+window.addEventListener('error',e=>{ const d=document.createElement('div');
+  d.style.cssText='position:fixed;left:0;bottom:0;z-index:999;background:#a11;color:#fff;font:13px monospace;padding:8px 12px;max-width:100vw;white-space:pre-wrap';
+  d.textContent='JS ERROR: '+e.message+'  @line '+e.lineno+':'+e.colno; document.body.appendChild(d);
+  const ld=document.getElementById('loader'); if(ld) ld.classList.add('hide'); });
+// ============================================================= palette
+const C = {
+  gold:0xe8a400, goldDeep:0xc98a00, goldLight:0xf3c24a,
+  ink:0x161616, charcoal:0x24272d, cream:0xf6f0e0, white:0xffffff,
+  wood:0x6b4a2b, woodDark:0x4a331d, metal:0x3a3f47, canopy:0xf3f1ea,
+  beer1:0xd98a12, beer2:0x3a230e, beer3:0xe0a52a, foam:0xf7f1df,
+  navy:0x22314f, red:0xd0402f, skin:0xf3c04a, blue:0x2f4d86,
+};
+const VND = n => n.toLocaleString('en-US');
+
+// ============================================================= renderer/scene
+const app = document.getElementById('app');
+const renderer = new THREE.WebGLRenderer({antialias:true, preserveDrawingBuffer:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputEncoding = THREE.sRGBEncoding;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.02;
+app.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+const DAY_BG = new THREE.Color(0x9fc0dc), NIGHT_BG = new THREE.Color(0x0c1220);
+scene.background = DAY_BG.clone();
+scene.fog = new THREE.Fog(DAY_BG.clone(), 16, 46);
+
+const camera = new THREE.PerspectiveCamera(45, innerWidth/innerHeight, 0.1, 200);
+const HOME = new THREE.Vector3(5.0, 3.4, 6.4);
+camera.position.copy(HOME);
+
+const controls = new THREE.OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true; controls.dampingFactor = 0.07;
+controls.target.set(0, 1.15, 0);
+controls.minDistance = 3.2; controls.maxDistance = 20;
+controls.maxPolarAngle = Math.PI*0.495;
+
+// ============================================================= lights
+const hemi = new THREE.HemisphereLight(0xffffff, 0x6b6152, 0.65); scene.add(hemi);
+const ambient = new THREE.AmbientLight(0xffffff, 0.22); scene.add(ambient);
+const sun = new THREE.DirectionalLight(0xfff2d6, 1.35);
+sun.position.set(6, 9, 5); sun.castShadow = true;
+sun.shadow.mapSize.set(2048,2048);
+sun.shadow.camera.near = 1; sun.shadow.camera.far = 40;
+sun.shadow.camera.left=-8; sun.shadow.camera.right=8; sun.shadow.camera.top=8; sun.shadow.camera.bottom=-8;
+sun.shadow.bias = -0.0004;
+scene.add(sun);
+const fill = new THREE.DirectionalLight(0xbcd3ff, 0.35); fill.position.set(-6,4,-3); scene.add(fill);
+
+// ============================================================= helpers
+const interactives = [];
+function registerInfo(obj, info){ obj.userData.info = info; obj.traverse(o=>{ if(o.isMesh) interactives.push(o); }); }
+function tex(canvas){ const t=new THREE.CanvasTexture(canvas); t.anisotropy=8; t.encoding=THREE.sRGBEncoding; t.needsUpdate=true; return t; }
+function CV(w,h){ const c=document.createElement('canvas'); c.width=w; c.height=h; return c; }
+function roundRect(x,g,w,h,r){ x.beginPath(); x.moveTo(g+r,h); }
+
+// -------- ship-wheel + S emblem (procedural, on-brand) ----------
+function drawEmblem(x, cx, cy, R, ink){
+  x.save();
+  x.strokeStyle = ink; x.fillStyle = ink; x.lineWidth = R*0.09; x.lineCap='round';
+  // outer ring
+  x.beginPath(); x.arc(cx,cy,R,0,Math.PI*2); x.stroke();
+  x.beginPath(); x.arc(cx,cy,R*0.66,0,Math.PI*2); x.lineWidth=R*0.16; x.stroke();
+  // spokes + handles
+  x.lineWidth=R*0.10;
+  for(let i=0;i<8;i++){ const a=i*Math.PI/4;
+    const x1=cx+Math.cos(a)*R*0.66, y1=cy+Math.sin(a)*R*0.66;
+    const x2=cx+Math.cos(a)*R*1.14, y2=cy+Math.sin(a)*R*1.14;
+    x.beginPath(); x.moveTo(cx+Math.cos(a)*R*0.2,cy+Math.sin(a)*R*0.2); x.lineTo(x1,y1); x.stroke();
+    x.beginPath(); x.moveTo(x1,y1); x.lineTo(x2,y2); x.lineWidth=R*0.15; x.stroke(); x.lineWidth=R*0.10;
+    x.beginPath(); x.arc(x2,y2,R*0.11,0,Math.PI*2); x.fill();
+  }
+  // center S
+  x.font = `900 ${R*1.15}px Georgia, "Times New Roman", serif`;
+  x.textAlign='center'; x.textBaseline='middle'; x.fillText('S', cx, cy+R*0.04);
+  x.restore();
+}
+
+// -------- header banner texture ----------
+function headerTexture(){
+  const c=CV(2400,400), x=c.getContext('2d');
+  x.fillStyle='#e8a400'; x.fillRect(0,0,2400,400);
+  // subtle top/bottom shade
+  const g=x.createLinearGradient(0,0,0,400); g.addColorStop(0,'rgba(255,255,255,.15)'); g.addColorStop(1,'rgba(0,0,0,.12)');
+  x.fillStyle=g; x.fillRect(0,0,2400,400);
+  x.fillStyle='#161616'; x.fillRect(0,18,2400,8); x.fillRect(0,374,2400,8);
+  drawEmblem(x,215,200,112,'#161616');
+  x.fillStyle='#161616'; x.textBaseline='middle';
+  x.font='900 205px Georgia, serif'; x.textAlign='left';
+  x.fillText('STEERSMAN', 470, 150);
+  x.font='800 80px "Segoe UI", Arial, sans-serif';
+  x.fillText('— STEERS YOUR OWN LIFE —', 474, 300);
+  drawCaptain(x, 2100, 205, 172, false); // mascot on right
+  return tex(c);
+}
+
+// -------- captain mascot (simplified but recognisable) ----------
+function drawCaptain(x, cx, cy, s, fullBody){
+  x.save(); x.translate(cx,cy);
+  const S=s/175;
+  // neckerchief (red)
+  x.fillStyle='#d0402f'; x.beginPath();
+  x.moveTo(-52*S,42*S); x.lineTo(52*S,42*S); x.lineTo(0,120*S); x.closePath(); x.fill();
+  // striped sailor shirt
+  x.fillStyle='#f3f1ea'; x.beginPath(); x.moveTo(-78*S,55*S); x.lineTo(78*S,55*S); x.lineTo(96*S,175*S); x.lineTo(-96*S,175*S); x.closePath(); x.fill();
+  x.fillStyle='#2f4d86';
+  for(let i=0;i<6;i++){ x.fillRect(-96*S, (70+i*18)*S, 192*S, 8*S); }
+  // head (gold skin)
+  x.fillStyle='#f3c04a'; x.beginPath(); x.arc(0,-8*S,60*S,0,Math.PI*2); x.fill();
+  // ears
+  x.beginPath(); x.arc(-58*S,-6*S,12*S,0,Math.PI*2); x.arc(58*S,-6*S,12*S,0,Math.PI*2); x.fill();
+  // face outline
+  x.strokeStyle='#161616'; x.lineWidth=5*S;
+  x.beginPath(); x.arc(0,-8*S,60*S,0,Math.PI*2); x.stroke();
+  // sunglasses / eyes
+  x.fillStyle='#161616';
+  x.fillRect(-42*S,-22*S,32*S,18*S); x.fillRect(10*S,-22*S,32*S,18*S); x.fillRect(-10*S,-16*S,20*S,5*S);
+  // smile
+  x.beginPath(); x.arc(0,6*S,26*S,0.15*Math.PI,0.85*Math.PI); x.lineWidth=6*S; x.stroke();
+  // captain hat
+  x.fillStyle='#f3f1ea'; x.beginPath(); x.ellipse(0,-58*S,70*S,20*S,0,0,Math.PI*2); x.fill(); // brim
+  x.strokeStyle='#161616'; x.lineWidth=4*S; x.stroke();
+  x.fillStyle='#f3f1ea'; x.beginPath();
+  x.moveTo(-58*S,-58*S); x.quadraticCurveTo(0,-118*S,58*S,-58*S); x.closePath(); x.fill(); x.stroke();
+  x.fillStyle='#161616'; x.fillRect(-58*S,-70*S,116*S,16*S); // black band
+  // hat badge
+  x.fillStyle='#e8a400'; x.beginPath(); x.arc(0,-62*S,11*S,0,Math.PI*2); x.fill();
+  x.fillStyle='#161616'; x.font=`900 ${16*S}px Georgia,serif`; x.textAlign='center'; x.textBaseline='middle'; x.fillText('S',0,-61*S);
+  // raised beer mug
+  x.fillStyle='#e8a400'; x.strokeStyle='#161616'; x.lineWidth=4*S;
+  x.fillRect(78*S,-46*S,46*S,58*S); x.strokeRect(78*S,-46*S,46*S,58*S);
+  x.fillStyle='#f7f1df'; x.fillRect(76*S,-58*S,50*S,16*S); // foam
+  x.beginPath(); x.arc(128*S,-18*S,14*S,-0.5*Math.PI,0.5*Math.PI); x.stroke(); // handle
+  x.restore();
+}
+
+// -------- captain cut-out (full standee) ----------
+function captainStandeeTexture(pose){
+  const c=CV(700,1180), x=c.getContext('2d');
+  x.clearRect(0,0,700,1180);
+  // white die-cut base halo
+  x.fillStyle='#ffffff';
+  x.strokeStyle='#e8e2cf'; x.lineWidth=16;
+  // body silhouette block
+  drawCaptainFull(x,350,300,320, pose);
+  return tex(c);
+}
+function drawCaptainFull(x,cx,cy,s,pose){
+  const S=s/175; x.save(); x.translate(cx,cy);
+  // legs
+  x.fillStyle='#161616'; x.fillRect(-70*S,300*S,55*S,240*S); x.fillRect(20*S,300*S,55*S,240*S);
+  x.fillStyle='#24272d'; x.fillRect(-88*S,530*S,80*S,30*S); x.fillRect(10*S,530*S,80*S,30*S); // shoes
+  // shorts
+  x.fillStyle='#2f3a4d'; x.fillRect(-78*S,255*S,158*S,70*S);
+  x.restore();
+  drawCaptain(x,cx,cy-30*(s/175),s*0.92,true);
+}
+
+// -------- backdrop texture ----------
+function backdropTexture(){
+  const c=CV(2320,1760), x=c.getContext('2d');
+  x.fillStyle='#141414'; x.fillRect(0,0,2320,1760);
+  const g=x.createRadialGradient(1160,700,120,1160,880,1500);
+  g.addColorStop(0,'#20211d'); g.addColorStop(1,'#0d0d0c'); x.fillStyle=g; x.fillRect(0,0,2320,1760);
+  // gold frame
+  x.strokeStyle='#e8a400'; x.lineWidth=10; x.strokeRect(40,40,2240,1680);
+  x.lineWidth=3; x.strokeRect(66,66,2188,1628);
+  // rays behind title
+  x.save(); x.translate(1160,470); x.strokeStyle='rgba(232,164,0,.5)'; x.lineWidth=6;
+  for(let i=0;i<20;i++){ const a=-Math.PI+ i*Math.PI/19; x.beginPath(); x.moveTo(Math.cos(a)*160,Math.sin(a)*70); x.lineTo(Math.cos(a)*430,Math.sin(a)*200); x.stroke(); }
+  x.restore();
+  // title
+  x.textAlign='center'; x.textBaseline='middle';
+  x.fillStyle='#f6f0e0'; x.font='900 300px Georgia, serif'; x.fillText('STEERSMAN', 1160, 470);
+  x.fillStyle='#e8a400'; x.font='800 120px "Segoe UI",Arial'; x.fillText('★  WELCOME ABOARD  ★', 1160, 660);
+  // lighthouse left
+  x.save(); x.translate(320,1150); x.fillStyle='#e8dcc0';
+  x.beginPath(); x.moveTo(-55,260); x.lineTo(-30,-190); x.lineTo(30,-190); x.lineTo(55,260); x.closePath(); x.fill();
+  x.fillStyle='#d0402f'; for(let i=0;i<4;i++){ x.fillRect(-52+i*0, -160+i*100, 104, 46); x.fillRect(-52,-160+i*100,104,46);}
+  x.fillStyle='#161616'; x.fillRect(-40,-250,80,64); x.fillStyle='#ffd980'; x.beginPath(); x.arc(0,-218,26,0,Math.PI*2); x.fill();
+  x.restore();
+  // ship right (line art)
+  x.save(); x.translate(1930,1120); x.strokeStyle='#e8a400'; x.lineWidth=6; x.fillStyle='rgba(232,164,0,.12)';
+  x.beginPath(); x.moveTo(-230,150); x.lineTo(230,150); x.lineTo(170,250); x.lineTo(-170,250); x.closePath(); x.fill(); x.stroke();
+  x.beginPath(); x.moveTo(0,150); x.lineTo(0,-190); x.stroke();
+  x.beginPath(); x.moveTo(0,-180); x.lineTo(150,-40); x.lineTo(0,-40); x.closePath(); x.fillStyle='rgba(246,240,224,.85)'; x.fill();
+  x.beginPath(); x.moveTo(0,-30); x.lineTo(140,90); x.lineTo(0,90); x.closePath(); x.fill();
+  x.restore();
+  // four beer glasses centre
+  const cols=['#e8b53a','#3a230e','#c9781f','#edc65a']; const names=['LAGER','BROWN','IPA','HONEY'];
+  for(let i=0;i<4;i++){ const gx=760+i*280, gy=1180;
+    x.fillStyle='rgba(246,240,224,.9)'; x.fillRect(gx-70,gy-300,140,40); // foam
+    x.fillStyle=cols[i]; x.beginPath(); x.moveTo(gx-70,gy-260); x.lineTo(gx+70,gy-260); x.lineTo(gx+56,gy+40); x.lineTo(gx-56,gy+40); x.closePath(); x.fill();
+    x.strokeStyle='rgba(255,255,255,.25)'; x.lineWidth=4; x.stroke();
+  }
+  // hops
+  x.fillStyle='#7fa04a'; for(const hx of [660,1660]){ x.save(); x.translate(hx,1480);
+    for(let k=0;k<5;k++){ x.beginPath(); x.ellipse(0,-k*22,20,26,0,0,Math.PI*2); x.fill(); } x.restore(); }
+  return tex(c);
+}
+
+// -------- counter wrap texture ----------
+function counterTexture(){
+  const c=CV(1800,760), x=c.getContext('2d');
+  x.fillStyle='#141414'; x.fillRect(0,0,1800,760);
+  const g=x.createLinearGradient(0,0,0,760); g.addColorStop(0,'#20232a'); g.addColorStop(1,'#0e0f12'); x.fillStyle=g; x.fillRect(0,0,1800,760);
+  // rope border
+  x.strokeStyle='#c98a00'; x.setLineDash([26,16]); x.lineWidth=9; x.strokeRect(46,46,1708,668); x.setLineDash([]);
+  // centre logo
+  x.fillStyle='#e8a400'; x.beginPath(); x.arc(900,380,190,0,Math.PI*2); x.fill();
+  drawEmblem(x,900,380,120,'#141414');
+  x.fillStyle='#f6f0e0'; x.textAlign='center'; x.font='800 60px Georgia,serif';
+  x.fillText('STEERSMAN', 470, 400); x.fillText('BREWERY', 1330, 400);
+  return tex(c);
+}
+
+// -------- roll-up standee textures ----------
+function standeeTexture(kind){
+  const c=CV(760,1900), x=c.getContext('2d');
+  x.fillStyle='#141414'; x.fillRect(0,0,760,1900);
+  const g=x.createLinearGradient(0,0,0,1900); g.addColorStop(0,'#22242b'); g.addColorStop(1,'#0e0f12'); x.fillStyle=g; x.fillRect(0,0,760,1900);
+  x.strokeStyle='#e8a400'; x.lineWidth=8; x.strokeRect(28,28,704,1844);
+  x.textAlign='center';
+  if(kind==='product'){
+    x.fillStyle='#e8a400'; x.font='900 84px Georgia,serif'; x.fillText('OUR BEER', 380, 150);
+    x.fillStyle='#f6f0e0'; x.font='700 40px "Segoe UI",Arial'; x.fillText('CRAFTED FOR GOOD TIMES', 380, 220);
+    const beers=[['Flying Bees Honey Ale','4.9% · 13 IBU','#edc65a'],
+                 ['Dark Horse Brown Ale','5.5% · 45 IBU','#4a2f14'],
+                 ['Hoppy Monster Session IPA','6.0% · 25 IBU','#c9781f'],
+                 ['Space Pirate Lager','4.2% · 20 IBU','#e8b53a'],
+                 ['Easy Voyage Pilsner','5.0% · 16 IBU','#f0d98a']];
+    beers.forEach((b,i)=>{ const y=340+i*270;
+      // glass icon
+      x.fillStyle='rgba(246,240,224,.9)'; x.fillRect(120-46,y-70,92,20);
+      x.fillStyle=b[2]; x.beginPath(); x.moveTo(120-46,y-50); x.lineTo(120+46,y-50); x.lineTo(120+36,y+120); x.lineTo(120-36,y+120); x.closePath(); x.fill();
+      x.fillStyle='#f6f0e0'; x.textAlign='left'; x.font='800 42px "Segoe UI",Arial'; x.fillText(b[0], 210, y-6);
+      x.fillStyle='#ffd980'; x.font='700 34px "Segoe UI",Arial'; x.fillText(b[1], 210, y+44); x.textAlign='center';
+    });
+    x.fillStyle='#e8a400'; x.beginPath(); x.arc(380,1800,70,0,Math.PI*2); x.fill(); drawEmblem(x,380,1800,46,'#141414');
+  } else {
+    x.fillStyle='#e8a400'; x.font='900 110px Georgia,serif'; x.fillText('AHOY!', 380, 170);
+    x.fillStyle='#f6f0e0'; x.font='800 44px "Segoe UI",Arial';
+    x.fillText('CHECK-IN & SPIN', 380, 250); x.fillText('WIN COOL PRIZES!', 380, 305);
+    drawCaptain(x,380,620,240,false);
+    // spin wheel
+    const wx=380,wy=1030,wr=190, cols=['#e8a400','#161616','#f3c24a','#24272d'];
+    for(let i=0;i<8;i++){ x.fillStyle=cols[i%4]; x.beginPath(); x.moveTo(wx,wy); x.arc(wx,wy,wr,i*Math.PI/4,(i+1)*Math.PI/4); x.closePath(); x.fill(); }
+    x.strokeStyle='#f6f0e0'; x.lineWidth=8; x.beginPath(); x.arc(wx,wy,wr,0,Math.PI*2); x.stroke();
+    x.fillStyle='#f6f0e0'; x.beginPath(); x.arc(wx,wy,34,0,Math.PI*2); x.fill();
+    x.fillStyle='#f6f0e0'; x.font='800 42px "Segoe UI",Arial'; x.fillText('FOLLOW US', 380, 1330);
+    x.fillStyle='#ffd980'; x.font='700 40px "Segoe UI",Arial'; x.fillText('@steersman  ·  IG / FB', 380, 1390);
+    // QR block
+    x.fillStyle='#f6f0e0'; x.fillRect(280,1470,200,200);
+    x.fillStyle='#141414'; for(let a=0;a<10;a++)for(let b=0;b<10;b++){ if((a*b+a+b)%3===0) x.fillRect(280+8+a*18,1470+8+b*18,16,16); }
+  }
+  return tex(c);
+}
+
+// -------- chalkboard / menu / chameleon / wheel ----------
+function chalkTexture(){
+  const c=CV(700,900), x=c.getContext('2d'); x.fillStyle='#20241f'; x.fillRect(0,0,700,900);
+  x.strokeStyle='#8a6b32'; x.lineWidth=26; x.strokeRect(13,13,674,874);
+  x.fillStyle='#f4efe0'; x.textAlign='center'; x.font='900 70px Georgia,serif'; x.fillText('OUR BEER', 350, 110);
+  x.font='500 40px "Comic Sans MS",cursive'; const lines=['5 Craft Beers','5 Hard Sodas','— Flight of 3 —','Spin to WIN 🎡','#SteerYourOwnLife'];
+  lines.forEach((l,i)=>x.fillText(l,350,220+i*120)); return tex(c);
+}
+function chameleonTexture(){
+  const c=CV(900,900), x=c.getContext('2d'); x.fillStyle='#161616'; x.fillRect(0,0,900,900);
+  x.strokeStyle='#e8a400'; x.lineWidth=10; x.strokeRect(20,20,860,860);
+  x.fillStyle='#e8a400'; x.textAlign='center'; x.font='900 54px Georgia,serif'; x.fillText('STEERSMAN CHAMELEON', 450, 78);
+  const icons=['⚓','☸','🐝','🍯','🍺','🚢','🌿','🌾','🍾','🥇','🔱','🧭','🏴‍☠️','🐴','🥭','🍋'];
+  for(let i=0;i<16;i++){ const gx=90+(i%4)*195, gy=150+Math.floor(i/4)*175;
+    x.fillStyle='#fbf0ce'; roundRect2(x,gx,gy,170,150,16); x.fill();
+    x.strokeStyle='#c98a00'; x.lineWidth=5; roundRect2(x,gx,gy,170,150,16); x.stroke();
+    x.fillStyle='#161616'; x.font='72px "Segoe UI Emoji",sans-serif'; x.fillText(icons[i], gx+85, gy+96);
+  }
+  return tex(c);
+}
+function roundRect2(x,gx,gy,w,h,r){ x.beginPath(); x.moveTo(gx+r,gy); x.arcTo(gx+w,gy,gx+w,gy+h,r); x.arcTo(gx+w,gy+h,gx,gy+h,r); x.arcTo(gx,gy+h,gx,gy,r); x.arcTo(gx,gy,gx+w,gy,r); x.closePath(); }
+function wheelTexture(){
+  const c=CV(700,700), x=c.getContext('2d'); const cols=['#e8a400','#161616','#f3c24a','#24272d','#c98a00','#0e0f12'];
+  for(let i=0;i<12;i++){ x.fillStyle=cols[i%6]; x.beginPath(); x.moveTo(350,350); x.arc(350,350,340,i*Math.PI/6,(i+1)*Math.PI/6); x.closePath(); x.fill(); }
+  x.strokeStyle='#f6f0e0'; x.lineWidth=10; x.beginPath(); x.arc(350,350,340,0,Math.PI*2); x.stroke();
+  x.fillStyle='#f6f0e0'; x.beginPath(); x.arc(350,350,54,0,Math.PI*2); x.fill(); drawEmblem(x,350,350,34,'#161616'); return tex(c);
+}
+function groundTexture(){
+  const c=CV(1024,1024), x=c.getContext('2d'); x.fillStyle='#5c6b4a'; x.fillRect(0,0,1024,1024);
+  for(let i=0;i<9000;i++){ const g=Math.random(); x.fillStyle=`rgba(${40+g*40|0},${60+g*50|0},${35+g*35|0},.5)`; x.fillRect(Math.random()*1024,Math.random()*1024,3,3); }
+  const t=new THREE.CanvasTexture(c); t.wrapS=t.wrapT=THREE.RepeatWrapping; t.repeat.set(14,14); t.encoding=THREE.sRGBEncoding; return t;
+}
+
+// ============================================================= build booth
+const booth = new THREE.Group(); scene.add(booth);
+const W=3, H_EAVE=2.6;
+const M = (col,opt={}) => new THREE.MeshStandardMaterial(Object.assign({color:col, roughness:.8, metalness:.05}, opt));
+
+// ---- ground
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(80,80), new THREE.MeshStandardMaterial({map:groundTexture(), roughness:1}));
+ground.rotation.x=-Math.PI/2; ground.receiveShadow=true; scene.add(ground);
+// booth floor mat
+const mat = new THREE.Mesh(new THREE.PlaneGeometry(3.1,3.1), M(0x2a2c30,{roughness:.95}));
+mat.rotation.x=-Math.PI/2; mat.position.y=0.01; mat.receiveShadow=true; booth.add(mat);
+// spillover mat (right side)
+const spill = new THREE.Mesh(new THREE.PlaneGeometry(2.0,3.0), M(0x33352b,{roughness:1}));
+spill.rotation.x=-Math.PI/2; spill.position.set(2.35,0.008,0.1); spill.receiveShadow=true; booth.add(spill);
+
+// ---- tent legs
+const legMat = M(C.metal,{metalness:.7,roughness:.4});
+[[-1.5,-1.5],[1.5,-1.5],[1.5,1.5],[-1.5,1.5]].forEach(([px,pz])=>{
+  const leg=new THREE.Mesh(new THREE.CylinderGeometry(0.04,0.04,H_EAVE,12), legMat);
+  leg.position.set(px,H_EAVE/2,pz); leg.castShadow=true; booth.add(leg);
+});
+
+// ---- canopy roof (hip)
+const roofMat = new THREE.MeshStandardMaterial({color:C.canopy, roughness:.85, side:THREE.DoubleSide});
+const roof = new THREE.Mesh(new THREE.ConeGeometry(2.121,0.8,4), roofMat);
+roof.rotation.y=Math.PI/4; roof.position.y=H_EAVE+0.4; roof.castShadow=true; booth.add(roof);
+registerInfo(roof, {kind:'Structure', title:'3×3 m Pop-up Tent', spec:'Provided by organiser in the 12M booth fee. Canopy is white — we brand it with the gold front header + side valances. Weigh legs with sandbags for wind.', cost:'Included (booth fee)'});
+// eave trim ring
+const trim=new THREE.Mesh(new THREE.TorusGeometry(2.0,0.02,8,4), M(C.goldDeep,{metalness:.3}));
+trim.rotation.x=Math.PI/2; trim.rotation.z=Math.PI/4; trim.position.y=H_EAVE; booth.add(trim);
+
+// ---- valances (short skirts) sides + back in cream/gold
+function valance(w, px,pz, ry, col){
+  const v=new THREE.Mesh(new THREE.PlaneGeometry(w,0.28), M(col,{side:THREE.DoubleSide,roughness:.9}));
+  v.position.set(px,H_EAVE-0.14,pz); v.rotation.y=ry; v.castShadow=true; booth.add(v); return v;
+}
+valance(3, 0,-1.5, 0, C.canopy);
+valance(3, -1.5,0, Math.PI/2, C.canopy);
+const rightVal = valance(3, 1.5,0, Math.PI/2, C.canopy);
+
+// ---- FRONT HEADER banner (gold)
+const header = new THREE.Mesh(new THREE.PlaneGeometry(3.0,0.5), new THREE.MeshStandardMaterial({map:headerTexture(), side:THREE.DoubleSide, roughness:.75}));
+header.position.set(0,H_EAVE-0.25,1.5); booth.add(header);
+// slight box behind for thickness
+const headerBack=new THREE.Mesh(new THREE.PlaneGeometry(3.0,0.5), M(C.goldDeep)); headerBack.position.set(0,H_EAVE-0.25,1.49); booth.add(headerBack);
+registerInfo(header, {kind:'POSM #1', title:'Front Header Banner', spec:'3000 × 500 mm Hiflex with 4-corner grommets. "STEERSMAN · STEERS YOUR OWN LIFE" + logo + captain. The booth\'s #1 attention grabber from the aisle.', cost:'≈ 200,000 VND'});
+
+// ---- BACKDROP
+const backdrop=new THREE.Mesh(new THREE.PlaneGeometry(2.9,2.2), new THREE.MeshStandardMaterial({map:backdropTexture(), roughness:.9}));
+backdrop.position.set(0,1.2,-1.48); booth.add(backdrop);
+const bdFrame=new THREE.Mesh(new THREE.BoxGeometry(2.98,2.28,0.05), M(0x0c0c0c)); bdFrame.position.set(0,1.2,-1.51); booth.add(bdFrame);
+registerInfo(backdrop, {kind:'POSM #2', title:'Backdrop — "Welcome Aboard"', spec:'2900 × 2200 mm printed cloth on a hanging frame. Black nautical scene: lighthouse, ship, 4 beers, hops. The hero photo background. (Optional — confirm with Wayne.)', cost:'≈ 1,200,000 VND'});
+
+// ---- COUNTER (2 tables wrapped)
+const counter=new THREE.Group(); counter.position.set(0,0,0.62); booth.add(counter);
+const cTop=new THREE.Mesh(new THREE.BoxGeometry(1.9,0.06,0.62), M(0x101010,{roughness:.5}));
+cTop.position.y=0.95; cTop.castShadow=true; counter.add(cTop);
+const cWrap=new THREE.Mesh(new THREE.BoxGeometry(1.9,0.92,0.62), new THREE.MeshStandardMaterial({map:counterTexture(), roughness:.92}));
+cWrap.position.y=0.46; cWrap.castShadow=true; counter.add(cWrap);
+registerInfo(cWrap, {kind:'POSM #6', title:'Counter / Table Cover', spec:'2 organiser tables joined, wrapped in printed black CLOTH (not scrunchy Hiflex) with centred logo + rope border. Fitted skirt hides back-of-house storage.', cost:'≈ 700,000 VND (×2)'});
+
+// draft tap tower
+const tower=new THREE.Group(); tower.position.set(-0.55,0.98,0.62); booth.add(tower);
+const column=new THREE.Mesh(new THREE.CylinderGeometry(0.05,0.06,0.42,16), M(0xc9ccd2,{metalness:.85,roughness:.2}));
+column.position.y=0.21; tower.add(column);
+const domeT=new THREE.Mesh(new THREE.SphereGeometry(0.06,16,12), M(0xc9ccd2,{metalness:.85,roughness:.2})); domeT.position.y=0.42; tower.add(domeT);
+for(let i=0;i<3;i++){ const arm=new THREE.Mesh(new THREE.CylinderGeometry(0.012,0.012,0.14,8), M(0xcfd3d8,{metalness:.8})); arm.position.set(0,0.30,0.06+i*0.001); arm.rotation.x=0.9; const hx=(i-1)*0.11; arm.position.x=hx; tower.add(arm);
+  const handle=new THREE.Mesh(new THREE.CylinderGeometry(0.02,0.02,0.14,8), M([C.gold,C.ink,C.goldDeep][i])); handle.position.set(hx,0.14,0.12); tower.add(handle); }
+registerInfo(column, {kind:'Serving', title:'Draft Tap Tower', spec:'2–3 signature beers on draft from kegs (kegerator/jockey box + CO2, from warehouse). The "craft" theatre that pulls a crowd. Needs the extra power line add-on.', cost:'Equipment: warehouse'});
+
+// glasses on counter
+function beerGlass(px,pz,col){ const g=new THREE.Group();
+  const glass=new THREE.Mesh(new THREE.CylinderGeometry(0.045,0.037,0.15,16), new THREE.MeshPhysicalMaterial({color:col,roughness:.15,metalness:0,transmission:.2,transparent:true,opacity:.92}));
+  glass.position.y=0.075; g.add(glass);
+  const foam=new THREE.Mesh(new THREE.CylinderGeometry(0.047,0.045,0.03,16), M(C.foam,{roughness:.7})); foam.position.y=0.16; g.add(foam);
+  g.position.set(px,1.0,pz+0.62); g.castShadow=true; booth.add(g); return g; }
+[[0.15,-0.12,C.beer1],[0.28,-0.1,C.beer2],[0.41,-0.12,C.beer3],[0.02,-0.05,0xd98a12]].forEach(b=>beerGlass(b[0],b[1],b[2]));
+
+// menu mica stand on counter
+const menu=new THREE.Mesh(new THREE.PlaneGeometry(0.24,0.34), new THREE.MeshStandardMaterial({map:standeeTexture('product'),roughness:.6}));
+menu.position.set(0.55,1.2,1.0); menu.rotation.x=-0.15; booth.add(menu);
+registerInfo(menu,{kind:'POSM #7–9', title:'Menu + QR (mica stand)', spec:'A4 menu reprints (×5) + A5 bank-transfer & social QR in clear A5 mica holders on the counter and tables. Frictionless pay + follow.', cost:'≈ 285,000 VND'});
+
+// cooler / bottle bin (back of house)
+const cooler=new THREE.Group(); cooler.position.set(0.75,0,-0.55); booth.add(cooler);
+const box=new THREE.Mesh(new THREE.BoxGeometry(0.6,0.5,0.42), M(0x2b3a4a,{roughness:.6})); box.position.y=0.25; box.castShadow=true; cooler.add(box);
+const iceTop=new THREE.Mesh(new THREE.BoxGeometry(0.56,0.06,0.38), M(0xdfe8ee,{roughness:.4})); iceTop.position.y=0.5; cooler.add(iceTop);
+[[-0.14,C.beer1],[0,0xcf7a1a],[0.14,0xe0a52a],[-0.07,0x3a230e],[0.07,0xd98a12]].forEach(b=>{ const bo=new THREE.Mesh(new THREE.CylinderGeometry(0.03,0.03,0.16,10), M(b[1],{roughness:.35,metalness:.2})); bo.position.set(b[0],0.55,0); cooler.add(bo); });
+registerInfo(box,{kind:'Serving', title:'Bottle / Can Cooler', spec:'Ice bin for bottles & cans (no power needed) — fast grab-and-go service alongside draft. Backup if power fails.', cost:'≈ 300,000 VND'});
+
+// keg
+const keg=new THREE.Mesh(new THREE.CylinderGeometry(0.19,0.19,0.5,20), M(0x9aa0a6,{metalness:.6,roughness:.35})); keg.position.set(-0.4,0.25,-0.7); keg.castShadow=true; booth.add(keg);
+
+// ---- barrel (side table)
+const barrel=new THREE.Group(); barrel.position.set(-1.15,0,-0.55); booth.add(barrel);
+const bBody=new THREE.Mesh(new THREE.CylinderGeometry(0.28,0.24,0.8,20), M(C.wood,{roughness:.85})); bBody.position.y=0.4; bBody.castShadow=true; barrel.add(bBody);
+[0.18,0.4,0.62].forEach(y=>{ const ring=new THREE.Mesh(new THREE.TorusGeometry(0.28,0.018,8,24), M(0x2b2b2b,{metalness:.6})); ring.rotation.x=Math.PI/2; ring.position.y=y; barrel.add(ring); });
+registerInfo(bBody,{kind:'Décor', title:'Wooden Barrel', spec:'From Steersman warehouse (have). Doubles as a cocktail/photo table. Instant craft-brewery warmth.', cost:'Have (warehouse)'});
+
+// ---- CAPTAIN cut-outs (front corners)
+function captainCutout(px,pz,ry){
+  const g=new THREE.Group();
+  const board=new THREE.Mesh(new THREE.PlaneGeometry(0.9,1.5), new THREE.MeshStandardMaterial({map:captainStandeeTexture(),transparent:true,alphaTest:0.5,roughness:.7,side:THREE.DoubleSide}));
+  board.position.y=0.75; board.castShadow=true; g.add(board);
+  const foot=new THREE.Mesh(new THREE.BoxGeometry(0.5,0.03,0.28), M(0x333)); g.add(foot);
+  g.position.set(px,0,pz); g.rotation.y=ry; booth.add(g);
+  registerInfo(board,{kind:'POSM #5', title:'Captain Cut-out (×2)', spec:'H 1500 × W 800–900 mm on Formex 5mm, die-cut + laminated. Two poses flanking the entrance = photo anchors + wayfinding.', cost:'≈ 900,000 VND (×2)'});
+  return g;
+}
+const capL=captainCutout(-1.32,1.28, 0.5);
+const capR=captainCutout(1.32,1.28,-0.5);
+
+// ---- roll-up standees
+function rollup(px,pz,ry,kind,info){
+  const g=new THREE.Group();
+  const panel=new THREE.Mesh(new THREE.PlaneGeometry(0.8,2.0), new THREE.MeshStandardMaterial({map:standeeTexture(kind),roughness:.65,side:THREE.DoubleSide}));
+  panel.position.y=1.05; panel.castShadow=true; g.add(panel);
+  const base=new THREE.Mesh(new THREE.CylinderGeometry(0.03,0.03,0.05,12), M(0xb8bcc2,{metalness:.7})); base.position.y=0.05; g.add(base);
+  const footbar=new THREE.Mesh(new THREE.BoxGeometry(0.5,0.04,0.14), M(0x9aa0a6,{metalness:.6})); g.add(footbar);
+  g.position.set(px,0,pz); g.rotation.y=ry; booth.add(g);
+  registerInfo(panel,info); return g;
+}
+rollup(-1.36,0.55,0.35,'product',{kind:'POSM #3', title:'Roll-up — Product Info', spec:'800 × 2000 mm. "OUR BEER — Crafted for Good Times" with 5 beers, ABV/IBU, icons. Educates guests on the range.', cost:'≈ 200,000 VND'});
+rollup(1.36,0.55,-0.35,'game',{kind:'POSM #4', title:'Roll-up — Check-in & Game', spec:'800 × 2000 mm. "AHOY! Check-in & Spin — Win Cool Prizes!" + @steersman QR. Drives follows + directs to the game zone.', cost:'≈ 200,000 VND'});
+
+// ---- chalkboard A-frame
+const chalk=new THREE.Group(); chalk.position.set(-1.9,0,1.25); chalk.rotation.y=0.5; booth.add(chalk);
+const cb=new THREE.Mesh(new THREE.PlaneGeometry(0.6,0.8), new THREE.MeshStandardMaterial({map:chalkTexture(),roughness:.9,side:THREE.DoubleSide})); cb.position.y=0.75; cb.rotation.x=-0.12; chalk.add(cb);
+const cbLeg=new THREE.Mesh(new THREE.BoxGeometry(0.05,0.9,0.05),M(C.woodDark)); cbLeg.position.set(-0.24,0.45,0); chalk.add(cbLeg);
+const cbLeg2=cbLeg.clone(); cbLeg2.position.x=0.24; chalk.add(cbLeg2);
+registerInfo(cb,{kind:'POSM #10', title:'Chalkboard Menu', spec:'A-frame with daily hand-lettered specials + flight offer. Reusable, adds craft warmth, rewrite for peak hours.', cost:'≈ 250,000 VND'});
+
+// ============================ ACTIVATION ZONE (right spillover) ============
+const gameZone=new THREE.Group(); booth.add(gameZone);
+// Chameleon board on easel
+const cham=new THREE.Group(); cham.position.set(2.3,0,-0.2); cham.rotation.y=-0.6; gameZone.add(cham);
+const board=new THREE.Mesh(new THREE.PlaneGeometry(0.95,0.95), new THREE.MeshStandardMaterial({map:chameleonTexture(),roughness:.7,side:THREE.DoubleSide})); board.position.y=1.25; board.rotation.x=-0.08; cham.add(board);
+const easelC=new THREE.Mesh(new THREE.BoxGeometry(0.05,1.7,0.05),M(C.woodDark)); easelC.position.set(0,0.85,-0.06); easelC.rotation.x=0.12; cham.add(easelC);
+[-0.4,0.4].forEach(x=>{const l=new THREE.Mesh(new THREE.BoxGeometry(0.05,1.5,0.05),M(C.woodDark)); l.position.set(x,0.75,0); l.rotation.z=x*0.12; cham.add(l);});
+registerInfo(board,{kind:'HERO GAME', title:'Steersman Chameleon Board', spec:'4×4 = 16 brand icons with magnetic cut-out tokens. Mode A "Spot-the-Captain" (fast) + Mode B deduction rounds (peak). Drives brand recognition, follows & crowds. Gate: follow + check-in to play.', cost:'≈ 1,200,000 VND'});
+
+// spin wheel
+const spin=new THREE.Group(); spin.position.set(2.55,0,1.0); spin.rotation.y=-0.7; gameZone.add(spin);
+const wStand=new THREE.Mesh(new THREE.CylinderGeometry(0.04,0.05,1.2,10),M(C.woodDark)); wStand.position.y=0.6; spin.add(wStand);
+const wheelMesh=new THREE.Mesh(new THREE.CircleGeometry(0.42,32), new THREE.MeshStandardMaterial({map:wheelTexture(),roughness:.5,side:THREE.DoubleSide})); wheelMesh.position.y=1.35; spin.add(wheelMesh);
+const wheelRim=new THREE.Mesh(new THREE.TorusGeometry(0.42,0.03,10,40),M(C.goldDeep,{metalness:.4})); wheelRim.position.y=1.35; spin.add(wheelRim);
+const pointer=new THREE.Mesh(new THREE.ConeGeometry(0.05,0.14,4),M(C.red)); pointer.position.set(0,1.82,0.02); pointer.rotation.x=Math.PI; spin.add(pointer);
+registerInfo(wheelMesh,{kind:'GAME ②', title:'Spin-the-Wheel', spec:'Answer 1 easy Steersman question → spin → win by slot (sticker→branded glass jackpot). Follow + check-in required. ~40–60 plays/hr.', cost:'≈ 700,000 VND'});
+
+// prize table + stools (seating spillover)
+const ptable=new THREE.Mesh(new THREE.CylinderGeometry(0.4,0.4,0.04,20),M(0x141414,{roughness:.5})); ptable.position.set(2.2,0.72,0.4); ptable.castShadow=true; gameZone.add(ptable);
+const pleg=new THREE.Mesh(new THREE.CylinderGeometry(0.03,0.03,0.72,10),M(0x2b2b2b)); pleg.position.set(2.2,0.36,0.4); gameZone.add(pleg);
+function stool(px,pz){ const g=new THREE.Group(); const seat=new THREE.Mesh(new THREE.CylinderGeometry(0.16,0.16,0.05,16),M(C.wood)); seat.position.y=0.45; g.add(seat); const lg=new THREE.Mesh(new THREE.CylinderGeometry(0.03,0.04,0.45,10),M(0x2b2b2b)); lg.position.y=0.22; g.add(lg); g.position.set(px,0,pz); g.castShadow=true; gameZone.add(g); return g;}
+stool(1.85,0.75); stool(2.5,0.9); stool(2.05,-0.35);
+registerInfo(ptable,{kind:'Seating', title:'Chill-out Seating (spillover)', spec:'Barrel/bar table + extra table & 4 stools (organiser add-on). Longer dwell time = more sales. Placed in side spillover — confirm space with organiser.', cost:'Add-on ≈ 600,000 VND'});
+
+// ============================================================= string lights
+const bulbs=[]; const bulbMat=()=>new THREE.MeshStandardMaterial({color:0xfff0c0, emissive:0xffcf6a, emissiveIntensity:0});
+function lightLine(ax,az,bx,bz,y,n,sag){ for(let i=0;i<=n;i++){ const t=i/n; const x=ax+(bx-ax)*t, z=az+(bz-az)*t; const yy=y-Math.sin(t*Math.PI)*sag;
+  const b=new THREE.Mesh(new THREE.SphereGeometry(0.035,10,8), bulbMat()); b.position.set(x,yy,z); booth.add(b); bulbs.push(b);
+  if(i<n){ // wire not drawn for perf; bulbs imply the string
+  } } }
+lightLine(-1.5,1.5, 1.5,1.5, H_EAVE-0.05, 12, 0.18);
+lightLine(1.5,1.5, 1.5,-1.5, H_EAVE-0.05, 10, 0.16);
+lightLine(-1.5,1.5, -1.5,-1.5, H_EAVE-0.05, 10, 0.16);
+// warm point lights (night)
+const warmLights=[];
+[[-0.7,H_EAVE-0.1,1.2],[0.7,H_EAVE-0.1,1.2],[0,H_EAVE-0.1,-1.0],[2.3,2.0,0.4]].forEach(p=>{ const pl=new THREE.PointLight(0xffbf66,0,6,2); pl.position.set(...p); booth.add(pl); warmLights.push(pl); });
+// counter under-glow (night)
+const counterGlow=new THREE.PointLight(0xffd27a,0,3,2); counterGlow.position.set(0,1.2,0.7); booth.add(counterGlow);
+warmLights.push(counterGlow);
+
+// ============================================================= hotspots
+const hotspotGroup=new THREE.Group(); scene.add(hotspotGroup);
+function hotspotTex(txt){ const c=CV(256,256), x=c.getContext('2d'); x.clearRect(0,0,256,256);
+  x.fillStyle='rgba(232,164,0,.95)'; x.beginPath(); x.arc(128,128,60,0,Math.PI*2); x.fill();
+  x.fillStyle='#161616'; x.font='900 90px Georgia,serif'; x.textAlign='center'; x.textBaseline='middle'; x.fillText(txt,128,132);
+  return tex(c); }
+const hotspotDefs=[
+  ['1',0,H_EAVE-0.25,1.55, header.userData.info],
+  ['2',0,1.9,-1.4, backdrop.userData.info],
+  ['6',0,1.05,0.95, cWrap.userData.info],
+  ['★',2.3,1.85,-0.2, board.userData.info],
+  ['5',-1.32,1.6,1.28, capL.children[0].userData.info],
+];
+hotspotDefs.forEach(([t,x,y,z,info])=>{ const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:hotspotTex(t),depthTest:false,transparent:true}));
+  sp.position.set(x,y,z); sp.scale.set(0.34,0.34,0.34); sp.userData.info=info; sp.userData.isHotspot=true; hotspotGroup.add(sp); interactives.push(sp); });
+
+// ============================================================= legend
+const legendItems=[
+  ['#e8a400','Front header banner', header.userData.info],
+  ['#141414','Backdrop "Welcome Aboard"', backdrop.userData.info],
+  ['#24272d','Counter + draft taps', cWrap.userData.info],
+  ['#f3c24a','Captain cut-outs (×2)', capL.children[0].userData.info],
+  ['#c98a00','Product & game standees', null],
+  ['#e8a400','Chameleon board (hero game)', board.userData.info],
+  ['#8a6b32','Barrel + seating + spin wheel', wheelMesh.userData.info],
+];
+const legendRows=document.getElementById('legendRows');
+legendItems.forEach(([col,label,info])=>{ const d=document.createElement('div'); d.className='row';
+  d.innerHTML=`<span class="dot" style="background:${col}"></span><span>${label}</span>`;
+  if(info) d.onclick=()=>showInfo(info); legendRows.appendChild(d); });
+
+// ============================================================= interaction
+const ray=new THREE.Raycaster(); const mouse=new THREE.Vector2(); let downPos=null;
+function showInfo(info){ if(!info) return;
+  document.getElementById('infoKind').textContent=info.kind||'Element';
+  document.getElementById('infoTitle').textContent=info.title||'';
+  document.getElementById('infoSpec').textContent=info.spec||'';
+  const cost=document.getElementById('infoCost');
+  if(info.cost){ cost.style.display='inline-block'; cost.textContent='💰 '+info.cost; } else cost.style.display='none';
+  document.getElementById('info').classList.add('show');
+}
+document.getElementById('infoClose').onclick=()=>document.getElementById('info').classList.remove('show');
+renderer.domElement.addEventListener('pointerdown',e=>{ downPos=[e.clientX,e.clientY]; });
+renderer.domElement.addEventListener('pointerup',e=>{
+  if(!downPos) return; const dx=e.clientX-downPos[0], dy=e.clientY-downPos[1];
+  if(Math.hypot(dx,dy)>6) return; // was a drag
+  mouse.x=(e.clientX/innerWidth)*2-1; mouse.y=-(e.clientY/innerHeight)*2+1;
+  ray.setFromCamera(mouse,camera);
+  const hits=ray.intersectObjects(interactives,false);
+  if(hits.length){ let o=hits[0].object; while(o && !o.userData.info) o=o.parent; if(o&&o.userData.info) showInfo(o.userData.info); }
+});
+
+// ============================================================= UI buttons
+let night=false, labels=true, autoRot=false, corner=false;
+const btn=(id,fn)=>document.getElementById(id).onclick=fn;
+btn('btnTime',()=>{ night=!night; document.getElementById('stTime').textContent=night?'NIGHT':'DAY';
+  document.getElementById('btnTime').querySelector('span').textContent=night?'☀️ Time of day':'🌙 Time of day';
+  applyTime(); });
+btn('btnLabels',()=>{ labels=!labels; hotspotGroup.visible=labels; document.getElementById('stLabels').textContent=labels?'ON':'OFF'; });
+btn('btnSpin',()=>{ autoRot=!autoRot; controls.autoRotate=autoRot; controls.autoRotateSpeed=0.8; document.getElementById('stSpin').textContent=autoRot?'ON':'OFF'; });
+btn('btnReset',()=>{ camera.position.copy(HOME); controls.target.set(0,1.15,0); controls.update(); });
+btn('btnLayout',()=>{ corner=!corner; document.getElementById('stLayout').textContent=corner?'CORNER':'MID-ROW';
+  if(corner){ rightVal.visible=false; capR.position.set(1.28,0,-1.3); capR.rotation.y=-2.2; gameZone.position.set(-4.4,0,0);
+    header.rotation.y=0; }
+  else { rightVal.visible=true; capR.position.set(1.32,0,1.28); capR.rotation.y=-0.5; gameZone.position.set(0,0,0); }
+});
+function applyTime(){
+  if(night){
+    scene.background.copy(NIGHT_BG); scene.fog.color.copy(NIGHT_BG);
+    sun.intensity=0.22; hemi.intensity=0.24; ambient.intensity=0.14; fill.intensity=0.10;
+    bulbs.forEach(b=>b.material.emissiveIntensity=1.9);
+    warmLights.forEach(l=>l.intensity= l===counterGlow?1.7:1.35);
+    renderer.toneMappingExposure=1.2;
+  } else {
+    scene.background.copy(DAY_BG); scene.fog.color.copy(DAY_BG);
+    sun.intensity=1.35; hemi.intensity=0.65; ambient.intensity=0.22; fill.intensity=0.35;
+    bulbs.forEach(b=>b.material.emissiveIntensity=0.15);
+    warmLights.forEach(l=>l.intensity=0);
+    renderer.toneMappingExposure=1.02;
+  }
+}
+applyTime();
+if(location.hash.indexOf('night')>=0){ night=true; document.getElementById('stTime').textContent='NIGHT'; applyTime(); }
+
+// ============================================================= loop
+addEventListener('resize',()=>{ camera.aspect=innerWidth/innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth,innerHeight); renderer.render(scene,camera); });
+const _SHOT = location.hash.indexOf('shot')>=0; let _f=0;
+function animate(){
+  if(_SHOT && _f>60){ controls.update(); renderer.render(scene,camera); return; } // halt so headless can capture
+  requestAnimationFrame(animate); _f++;
+  controls.update();
+  wheelMesh.rotation.z+=0.004; wheelRim.rotation.z=wheelMesh.rotation.z;
+  renderer.render(scene,camera);
+}
+animate();
+setTimeout(()=>document.getElementById('loader').classList.add('hide'), 500);
+if(location.hash.indexOf('shot')>=0){
+  const paint=()=>{ camera.aspect=innerWidth/innerHeight; camera.updateProjectionMatrix();
+    renderer.setSize(innerWidth,innerHeight); controls.update(); renderer.render(scene,camera); };
+  setTimeout(paint,300); setTimeout(paint,900); setTimeout(paint,1600);
+}
+</script>
+</body>
+</html>

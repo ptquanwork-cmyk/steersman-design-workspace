@@ -1,0 +1,853 @@
+{
+ "sq": {
+  "w": 1080,
+  "h": 1080,
+  "name": "1x1",
+  "layers": [
+   {
+    "kind": "image",
+    "id": "wear",
+    "src": "assets/wear-sq.png",
+    "box": [
+     0,
+     0,
+     1080,
+     1080
+    ],
+    "asset": "wear-sq"
+   },
+   {
+    "kind": "shape",
+    "id": "blob",
+    "path": "M90 40C300 -10 720 10 930 50C1010 70 1000 200 985 320C970 450 1000 560 880 585C650 620 330 600 120 580C20 570 0 470 10 330C20 200 -10 70 90 40Z",
+    "vb": [
+     1000,
+     600
+    ],
+    "box": [
+     58,
+     246,
+     964,
+     404
+    ],
+    "color": "#051C2C"
+   },
+   {
+    "kind": "image",
+    "id": "tower",
+    "src": "assets/ink-tap-tower.png",
+    "box": [
+     376,
+     704,
+     430.2,
+     340
+    ],
+    "asset": "ink-tap-tower"
+   },
+   {
+    "kind": "image",
+    "id": "pint",
+    "src": "assets/ink-pint.png",
+    "box": [
+     874,
+     744,
+     150.8,
+     296
+    ],
+    "asset": "ink-pint"
+   },
+   {
+    "kind": "shape",
+    "id": "pill",
+    "path": "M25 0H195A25 25 0 0 1 195 50H25A25 25 0 0 1 25 0Z",
+    "vb": [
+     220,
+     50
+    ],
+    "box": [
+     430,
+     574,
+     220,
+     50
+    ],
+    "color": "#C51D2C"
+   },
+   {
+    "kind": "image",
+    "id": "st",
+    "src": "assets/steersman-vert-canvas.svg",
+    "box": [
+     322.5,
+     77.7,
+     236,
+     60.5
+    ],
+    "asset": "st"
+   },
+   {
+    "kind": "text",
+    "id": "x",
+    "text": "×",
+    "box": [
+     580.5,
+     88,
+     21.1,
+     40
+    ],
+    "size": 40,
+    "color": "#F5E1A4",
+    "align": "start",
+    "lh": 1
+   },
+   {
+    "kind": "image",
+    "id": "hod",
+    "src": "assets/hod-logo.png",
+    "box": [
+     623.6,
+     56,
+     133.8,
+     104
+    ],
+    "asset": "hod-logo"
+   },
+   {
+    "kind": "text",
+    "id": "date",
+    "text": "10TH\nDECEMBER",
+    "box": [
+     56,
+     66,
+     224.2,
+     80
+    ],
+    "size": 40,
+    "color": "#F5E1A4",
+    "align": "start",
+    "lh": 1
+   },
+   {
+    "kind": "text",
+    "id": "time",
+    "text": "6PM -\nLATE",
+    "box": [
+     910,
+     66,
+     114,
+     80
+    ],
+    "size": 40,
+    "color": "#F5E1A4",
+    "align": "end",
+    "lh": 1
+   },
+   {
+    "kind": "text",
+    "id": "addr",
+    "text": "84 PHAM VIET CHANH, BINH THANH DISTRICT",
+    "box": [
+     0,
+     192,
+     1080,
+     20
+    ],
+    "size": 20,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 1
+   },
+   {
+    "kind": "text",
+    "id": "h1",
+    "text": "TAP\nTAKE-OVER",
+    "box": [
+     0,
+     292,
+     1080,
+     277.2
+    ],
+    "size": 154,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 0.9
+   },
+   {
+    "kind": "text",
+    "id": "popup",
+    "text": "POP-UP",
+    "box": [
+     430,
+     586,
+     220,
+     26
+    ],
+    "size": 26,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 1
+   },
+   {
+    "kind": "text",
+    "id": "beers",
+    "text": "5 DIFFERENT\nBEERS",
+    "box": [
+     56,
+     800,
+     280.2,
+     83.6
+    ],
+    "size": 44,
+    "color": "#F5E1A4",
+    "align": "start",
+    "lh": 0.95
+   },
+   {
+    "kind": "text",
+    "id": "from",
+    "text": "FROM HEART OF\nDARKNESS BREWERY",
+    "box": [
+     56,
+     904,
+     210.3,
+     46.8
+    ],
+    "size": 18,
+    "color": "#F5E1A4",
+    "align": "start",
+    "lh": 1.3
+   }
+  ]
+ },
+ "story": {
+  "w": 1080,
+  "h": 1920,
+  "name": "9x16-story",
+  "layers": [
+   {
+    "kind": "image",
+    "id": "wear",
+    "src": "assets/wear-story.png",
+    "box": [
+     0,
+     0,
+     1080,
+     1920
+    ],
+    "asset": "wear-story"
+   },
+   {
+    "kind": "shape",
+    "id": "blob",
+    "path": "M90 40C300 -10 720 10 930 50C1010 70 1000 200 985 320C970 450 1000 560 880 585C650 620 330 600 120 580C20 570 0 470 10 330C20 200 -10 70 90 40Z",
+    "vb": [
+     1000,
+     600
+    ],
+    "box": [
+     40,
+     600,
+     1000,
+     520
+    ],
+    "color": "#051C2C"
+   },
+   {
+    "kind": "image",
+    "id": "tower",
+    "src": "assets/ink-tap-tower.png",
+    "box": [
+     290,
+     1330,
+     501,
+     396
+    ],
+    "asset": "ink-tap-tower"
+   },
+   {
+    "kind": "image",
+    "id": "pint",
+    "src": "assets/ink-pint.png",
+    "box": [
+     60,
+     1420,
+     152.8,
+     300
+    ],
+    "asset": "ink-pint"
+   },
+   {
+    "kind": "image",
+    "id": "keg",
+    "src": "assets/ink-keg.png",
+    "box": [
+     851.6,
+     1440,
+     168.4,
+     280
+    ],
+    "asset": "ink-keg"
+   },
+   {
+    "kind": "shape",
+    "id": "pill",
+    "path": "M25 0H195A25 25 0 0 1 195 50H25A25 25 0 0 1 25 0Z",
+    "vb": [
+     220,
+     50
+    ],
+    "box": [
+     400,
+     1002,
+     280,
+     62
+    ],
+    "color": "#C51D2C"
+   },
+   {
+    "kind": "image",
+    "id": "st",
+    "src": "assets/steersman-vert-canvas.svg",
+    "box": [
+     263.9,
+     263.5,
+     300,
+     77
+    ],
+    "asset": "st"
+   },
+   {
+    "kind": "text",
+    "id": "x",
+    "text": "×",
+    "box": [
+     591.9,
+     277,
+     26.4,
+     50
+    ],
+    "size": 50,
+    "color": "#F5E1A4",
+    "align": "start",
+    "lh": 1
+   },
+   {
+    "kind": "image",
+    "id": "hod",
+    "src": "assets/hod-logo.png",
+    "box": [
+     646.3,
+     236,
+     169.9,
+     132
+    ],
+    "asset": "hod-logo"
+   },
+   {
+    "kind": "text",
+    "id": "date",
+    "text": "10TH\nDECEMBER",
+    "box": [
+     64,
+     440,
+     302.7,
+     108
+    ],
+    "size": 54,
+    "color": "#F5E1A4",
+    "align": "start",
+    "lh": 1
+   },
+   {
+    "kind": "text",
+    "id": "time",
+    "text": "6PM -\nLATE",
+    "box": [
+     862.1,
+     440,
+     153.9,
+     108
+    ],
+    "size": 54,
+    "color": "#F5E1A4",
+    "align": "end",
+    "lh": 1
+   },
+   {
+    "kind": "text",
+    "id": "addr",
+    "text": "84 PHAM VIET CHANH, BINH THANH DISTRICT",
+    "box": [
+     0,
+     1760,
+     1080,
+     24
+    ],
+    "size": 24,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 1
+   },
+   {
+    "kind": "text",
+    "id": "h1",
+    "text": "TAP\nTAKE-OVER",
+    "box": [
+     0,
+     660,
+     1080,
+     298.8
+    ],
+    "size": 166,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 0.9
+   },
+   {
+    "kind": "text",
+    "id": "popup",
+    "text": "POP-UP",
+    "box": [
+     400,
+     1017,
+     280,
+     32
+    ],
+    "size": 32,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 1
+   },
+   {
+    "kind": "text",
+    "id": "beers",
+    "text": "5 DIFFERENT BEERS",
+    "box": [
+     0,
+     1170,
+     1080,
+     66.5
+    ],
+    "size": 70,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 0.95
+   },
+   {
+    "kind": "text",
+    "id": "from",
+    "text": "FROM HEART OF DARKNESS BREWERY",
+    "box": [
+     0,
+     1256,
+     1080,
+     31.2
+    ],
+    "size": 24,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 1.3
+   }
+  ]
+ },
+ "ev": {
+  "w": 1920,
+  "h": 1005,
+  "name": "FB-event-cover",
+  "layers": [
+   {
+    "kind": "image",
+    "id": "wear",
+    "src": "assets/wear-ev.png",
+    "box": [
+     0,
+     0,
+     1920,
+     1005
+    ],
+    "asset": "wear-ev"
+   },
+   {
+    "kind": "shape",
+    "id": "blob",
+    "path": "M90 40C300 -10 720 10 930 50C1010 70 1000 200 985 320C970 450 1000 560 880 585C650 620 330 600 120 580C20 570 0 470 10 330C20 200 -10 70 90 40Z",
+    "vb": [
+     1000,
+     600
+    ],
+    "box": [
+     500,
+     272,
+     920,
+     462
+    ],
+    "color": "#051C2C"
+   },
+   {
+    "kind": "image",
+    "id": "tower",
+    "src": "assets/ink-tap-tower.png",
+    "box": [
+     40,
+     600,
+     442.8,
+     350
+    ],
+    "asset": "ink-tap-tower"
+   },
+   {
+    "kind": "image",
+    "id": "pint",
+    "src": "assets/ink-pint.png",
+    "box": [
+     1476.8,
+     620,
+     173.2,
+     340
+    ],
+    "asset": "ink-pint"
+   },
+   {
+    "kind": "image",
+    "id": "keg",
+    "src": "assets/ink-keg.png",
+    "box": [
+     1657.6,
+     640,
+     192.4,
+     320
+    ],
+    "asset": "ink-keg"
+   },
+   {
+    "kind": "shape",
+    "id": "pill",
+    "path": "M25 0H195A25 25 0 0 1 195 50H25A25 25 0 0 1 25 0Z",
+    "vb": [
+     220,
+     50
+    ],
+    "box": [
+     840,
+     648,
+     240,
+     54
+    ],
+    "color": "#C51D2C"
+   },
+   {
+    "kind": "image",
+    "id": "st",
+    "src": "assets/steersman-vert-canvas.svg",
+    "box": [
+     716.7,
+     82.4,
+     262,
+     67.2
+    ],
+    "asset": "st"
+   },
+   {
+    "kind": "text",
+    "id": "x",
+    "text": "×",
+    "box": [
+     1004.7,
+     94,
+     23.2,
+     44
+    ],
+    "size": 44,
+    "color": "#F5E1A4",
+    "align": "start",
+    "lh": 1
+   },
+   {
+    "kind": "image",
+    "id": "hod",
+    "src": "assets/hod-logo.png",
+    "box": [
+     1054,
+     58,
+     149.3,
+     116
+    ],
+    "asset": "hod-logo"
+   },
+   {
+    "kind": "text",
+    "id": "date",
+    "text": "10TH\nDECEMBER",
+    "box": [
+     80,
+     72,
+     280.3,
+     100
+    ],
+    "size": 50,
+    "color": "#F5E1A4",
+    "align": "start",
+    "lh": 1
+   },
+   {
+    "kind": "text",
+    "id": "time",
+    "text": "6PM -\nLATE",
+    "box": [
+     1697.5,
+     72,
+     142.5,
+     100
+    ],
+    "size": 50,
+    "color": "#F5E1A4",
+    "align": "end",
+    "lh": 1
+   },
+   {
+    "kind": "text",
+    "id": "addr",
+    "text": "84 PHAM VIET CHANH, BINH THANH DISTRICT",
+    "box": [
+     0,
+     212,
+     1920,
+     22
+    ],
+    "size": 22,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 1
+   },
+   {
+    "kind": "text",
+    "id": "h1",
+    "text": "TAP\nTAKE-OVER",
+    "box": [
+     500,
+     326,
+     920,
+     273.6
+    ],
+    "size": 152,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 0.9
+   },
+   {
+    "kind": "text",
+    "id": "popup",
+    "text": "POP-UP",
+    "box": [
+     840,
+     661,
+     240,
+     28
+    ],
+    "size": 28,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 1
+   },
+   {
+    "kind": "text",
+    "id": "beers",
+    "text": "5 DIFFERENT BEERS",
+    "box": [
+     0,
+     790,
+     1920,
+     60.8
+    ],
+    "size": 64,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 0.95
+   },
+   {
+    "kind": "text",
+    "id": "from",
+    "text": "FROM HEART OF DARKNESS BREWERY",
+    "box": [
+     0,
+     868,
+     1920,
+     28.6
+    ],
+    "size": 22,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 1.3
+   }
+  ]
+ },
+ "fb": {
+  "w": 1640,
+  "h": 624,
+  "name": "FB-page-cover",
+  "layers": [
+   {
+    "kind": "image",
+    "id": "wear",
+    "src": "assets/wear-fb.png",
+    "box": [
+     0,
+     0,
+     1640,
+     624
+    ],
+    "asset": "wear-fb"
+   },
+   {
+    "kind": "shape",
+    "id": "blob",
+    "path": "M90 40C300 -10 720 10 930 50C1010 70 1000 200 985 320C970 450 1000 560 880 585C650 620 330 600 120 580C20 570 0 470 10 330C20 200 -10 70 90 40Z",
+    "vb": [
+     1000,
+     600
+    ],
+    "box": [
+     300,
+     146,
+     1040,
+     226
+    ],
+    "color": "#051C2C"
+   },
+   {
+    "kind": "image",
+    "id": "tower",
+    "src": "assets/ink-tap-tower.png",
+    "box": [
+     -10,
+     372,
+     344.2,
+     272
+    ],
+    "asset": "ink-tap-tower"
+   },
+   {
+    "kind": "image",
+    "id": "pint",
+    "src": "assets/ink-pint.png",
+    "box": [
+     1297.4,
+     330,
+     142.6,
+     280
+    ],
+    "asset": "ink-pint"
+   },
+   {
+    "kind": "image",
+    "id": "keg",
+    "src": "assets/ink-keg.png",
+    "box": [
+     1443.7,
+     350,
+     156.3,
+     260
+    ],
+    "asset": "ink-keg"
+   },
+   {
+    "kind": "image",
+    "id": "st",
+    "src": "assets/steersman-vert-canvas.svg",
+    "box": [
+     625.3,
+     52.8,
+     212,
+     54.4
+    ],
+    "asset": "st"
+   },
+   {
+    "kind": "text",
+    "id": "x",
+    "text": "×",
+    "box": [
+     857.3,
+     62,
+     19,
+     36
+    ],
+    "size": 36,
+    "color": "#F5E1A4",
+    "align": "start",
+    "lh": 1
+   },
+   {
+    "kind": "image",
+    "id": "hod",
+    "src": "assets/hod-logo.png",
+    "box": [
+     896.3,
+     34,
+     118.4,
+     92
+    ],
+    "asset": "hod-logo"
+   },
+   {
+    "kind": "text",
+    "id": "date",
+    "text": "10TH DECEMBER  ·  6PM - LATE",
+    "box": [
+     0,
+     458,
+     1640,
+     34
+    ],
+    "size": 34,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 1
+   },
+   {
+    "kind": "text",
+    "id": "addr",
+    "text": "84 PHAM VIET CHANH, BINH THANH DISTRICT",
+    "box": [
+     0,
+     510,
+     1640,
+     19
+    ],
+    "size": 19,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 1
+   },
+   {
+    "kind": "text",
+    "id": "h1",
+    "text": "TAP TAKE-OVER",
+    "box": [
+     300,
+     196,
+     1040,
+     111.6
+    ],
+    "size": 124,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 0.9
+   },
+   {
+    "kind": "text",
+    "id": "beers",
+    "text": "5 DIFFERENT BEERS  ·  POP-UP",
+    "box": [
+     0,
+     396,
+     1640,
+     41.8
+    ],
+    "size": 44,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 0.95
+   }
+  ]
+ }
+}

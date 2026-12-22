@@ -1,0 +1,113 @@
+{
+ "height": 1920,
+ "layers": [
+  {
+   "id": "logo",
+   "file": "canva\\story-wayne\\logo.png",
+   "box": [
+    425.0,
+    70.0,
+    230.0,
+    16.0
+   ]
+  },
+  {
+   "id": "wayne-chicken",
+   "file": "canva\\story-wayne\\wayne-chicken.png",
+   "box": [
+    0.0,
+    126.0,
+    722.0,
+    878.5
+   ]
+  },
+  {
+   "id": "chicken",
+   "file": "canva\\story-wayne\\chicken.png",
+   "box": [
+    387.5,
+    73.5,
+    567.0,
+    564.0
+   ]
+  },
+  {
+   "id": "wayne-beer",
+   "file": "canva\\story-wayne\\wayne-beer.png",
+   "box": [
+    186.5,
+    749.0,
+    781.5,
+    792.0
+   ]
+  },
+  {
+   "id": "wayne-soda",
+   "file": "canva\\story-wayne\\wayne-soda.png",
+   "box": [
+    0.0,
+    1301.5,
+    879.0,
+    618.5
+   ]
+  },
+  {
+   "id": "can",
+   "file": "canva\\story-wayne\\can.png",
+   "box": [
+    558.5,
+    1265.5,
+    378.5,
+    537.5
+   ]
+  },
+  {
+   "id": "copy-right",
+   "file": "canva\\story-wayne\\copy-right.png",
+   "box": [
+    957.0,
+    164.0,
+    96.5,
+    847.0
+   ]
+  },
+  {
+   "id": "copy-left",
+   "file": "canva\\story-wayne\\copy-left.png",
+   "box": [
+    58.5,
+    928.5,
+    87.0,
+    614.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "copy-right",
+   "text": "GÀ RÁN SIÊU TO!",
+   "box": [
+    924.8125,
+    160,
+    135.1875,
+    855.296875
+   ],
+   "size": 104,
+   "color": "rgb(0, 60, 113)",
+   "vertical": true
+  },
+  {
+   "id": "copy-left",
+   "text": "CHỈ CÓ THỨ 3!",
+   "box": [
+    30,
+    925,
+    119.59375,
+    621.28125
+   ],
+   "size": 92,
+   "color": "rgb(217, 38, 28)",
+   "vertical": true
+  }
+ ]
+}

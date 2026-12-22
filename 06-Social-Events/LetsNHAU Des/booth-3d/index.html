@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+<title>Steersman Brewery — Booth 3D</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚓</text></svg>" />
+<style>
+  @font-face { font-family: "Bronco"; src: url("assets/Bronco.ttf"); font-display: swap; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { height: 100%; overflow: hidden; background: #051c2c; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  #app { position: fixed; inset: 0; }
+  canvas { display: block; touch-action: none; }
+
+  .brand { position: fixed; top: 16px; left: 18px; color: #f5e1a4; pointer-events: none; text-shadow: 0 2px 8px rgba(0,0,0,.45); }
+  .brand h1 { font-family: Bronco, Impact, sans-serif; font-size: clamp(22px, 4vw, 34px); letter-spacing: 2px; color: #fed141; }
+  .brand p { font-size: clamp(11px, 2vw, 14px); opacity: .9; margin-top: 2px; }
+
+  .toolbar { position: fixed; top: 16px; right: 16px; display: flex; gap: 8px; }
+  .toolbar button {
+    border: 2px solid #fed141; background: rgba(5,28,44,.82); color: #fed141;
+    font: 600 14px/1 system-ui, sans-serif; padding: 10px 14px; border-radius: 999px; cursor: pointer;
+    backdrop-filter: blur(4px); transition: background .15s, transform .1s;
+  }
+  .toolbar button:hover { background: #fed141; color: #051c2c; }
+  .toolbar button:active { transform: scale(.96); }
+
+  .hint {
+    position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); white-space: nowrap;
+    color: #f5e1a4; background: rgba(5,28,44,.7); border: 1px solid rgba(245,225,164,.35);
+    font-size: 12px; padding: 8px 14px; border-radius: 999px; pointer-events: none; backdrop-filter: blur(4px);
+    max-width: 94vw; overflow: hidden; text-overflow: ellipsis;
+  }
+
+  .card {
+    position: fixed; left: 18px; bottom: 52px; width: min(360px, calc(100vw - 36px));
+    background: rgba(5,28,44,.94); border: 2px solid #fed141; border-radius: 14px;
+    padding: 16px 18px; color: #f5e1a4; box-shadow: 0 12px 40px rgba(0,0,0,.5);
+    transform: translateY(16px); opacity: 0; pointer-events: none; transition: all .22s ease;
+  }
+  .card.show { transform: none; opacity: 1; pointer-events: auto; }
+  .card h2 { font-family: Bronco, Impact, sans-serif; color: #fed141; font-size: 21px; letter-spacing: 1px; margin-bottom: 4px; padding-right: 24px; }
+  .card h3 { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: #e9503e; margin-bottom: 8px; }
+  .card p { font-size: 13.5px; line-height: 1.55; }
+  .card .spec { margin-top: 10px; font-size: 12px; color: #9fc4d8; border-top: 1px dashed rgba(245,225,164,.3); padding-top: 8px; }
+  .card .close { position: absolute; top: 10px; right: 12px; background: none; border: none; color: #f5e1a4; font-size: 20px; cursor: pointer; line-height: 1; }
+
+  #loader {
+    position: fixed; inset: 0; background: #051c2c; z-index: 10; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 16px; color: #f5e1a4; transition: opacity .5s;
+  }
+  #loader.done { opacity: 0; pointer-events: none; }
+  #loader .wheel { width: 54px; height: 54px; border: 5px solid rgba(254,209,65,.25); border-top-color: #fed141; border-radius: 50%; animation: spin 1s linear infinite; }
+  #loader span { font-family: Bronco, Impact, sans-serif; letter-spacing: 2px; font-size: 18px; color: #fed141; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+
+<div class="brand">
+  <h1>STEERSMAN BREWERY</h1>
+  <p>Booth 3D Concept — Lets NHẬU Festival · bấm vào đồ vật để xem chi tiết</p>
+</div>
+
+<div class="toolbar">
+  <button id="btnDay">🌙 Đêm</button>
+  <button id="btnReset">↺ Đặt lại vị trí</button>
+</div>
+
+<div class="hint">Kéo nền: xoay góc nhìn · Cuộn / véo: phóng to · Kéo đồ vật: dời chỗ · Bấm đồ vật: xem chi tiết</div>
+
+<div class="card" id="card">
+  <button class="close" id="cardClose">✕</button>
+  <h2 id="cardTitle"></h2>
+  <h3 id="cardSub"></h3>
+  <p id="cardBody"></p>
+  <div class="spec" id="cardSpec"></div>
+</div>
+
+<div id="loader"><div class="wheel"></div><span>ĐANG DỰNG BOOTH…</span></div>
+
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.185.1/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.185.1/examples/jsm/"
+} }
+</script>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+
+const C = { anchor: 0x051c2c, horizon: 0x003c71, beacon: 0xfed141, canvas: 0xf5e1a4, coral: 0xe9503e };
+
+const INFO = {
+  booth: {
+    title: "Khung booth 3 × 3 m",
+    sub: "Kết cấu chính",
+    body: "Khung rạp tiêu chuẩn 3×3 m, mái chóp bạt vàng Beacon cùng dây đèn festoon — ban đêm bật sáng tạo điểm nhấn ấm áp giữa khu lễ hội.",
+    spec: "Gợi ý: khung nhôm/sắt sơn kem, mái bạt in màu thương hiệu, dây đèn bulb vàng 2700K.",
+  },
+  header: {
+    title: "Header mặt tiền",
+    sub: "“Steers Your Own Way”",
+    body: "Bảng hiệu chạy hết bề ngang mặt tiền: logo Steersman giữa, Hoppy Monster + captain bên trái, pirate + vẹt bên phải, sóng biển hai màu — nhận diện từ xa.",
+    spec: "Real Final: Front Booth Header 3m × 0.45m, rọi đèn ban đêm.",
+  },
+  backdrop: {
+    title: "Backdrop chính",
+    sub: "“Ahoy! Welcome Aboard”",
+    body: "Backdrop phủ kín vách sau: mascot pirate, đảo dừa, tàu buồm và đủ dải sản phẩm (4 hard soda + 4 craft beer). Là phông chụp ảnh chính của booth.",
+    spec: "Real Final: Backdrop 3.5m × 2m, căng khung phía sau quầy.",
+  },
+  "standee-product": {
+    title: "Standee sản phẩm",
+    sub: "“Meet The Crew”",
+    body: "Giới thiệu đội hình Craft Beer (Flying Bees, Hoppy Monster, Dark Horse, Space Pirate) + Hard Soda (Tropical Punch, Pink Guava, Mango, Peach). Đặt cạnh quầy để khách xem.",
+    spec: "Real Final: Standee 1 in 80 × 200 cm. Kéo thả để thử vị trí.",
+  },
+  "standee-checkin": {
+    title: "Standee minigame",
+    sub: "“Spin The Wheel — Win The Goods!”",
+    body: "Luật chơi 2 bước: ① Quét QR follow IG/FB + đăng story tag @steersmanbrewery, ② Review 5★ cho Steersman trên Google Maps → được quay vòng quay nhận quà: T-shirt, keychain, pin, card game “Captain’s Game”.",
+    spec: "Standee in 80 × 200 cm (Real Final), đặt bên hông cạnh vòng quay.",
+  },
+  fridge: {
+    title: "Tủ lạnh trưng bày",
+    sub: "Tủ mát cửa kính",
+    body: "Tủ mát đứng cỡ lớn đặt trong booth: ướp lạnh bia và hard soda phục vụ tasting + bán tại chỗ, cửa kính cho khách thấy sản phẩm; đèn tủ sáng ban đêm.",
+    spec: "Gợi ý: tủ mát 1 cửa kính ~400–500 L, cao ~190 cm, dán decal thương hiệu.",
+  },
+  storage: {
+    title: "Khu storage",
+    sub: "Két hàng + thùng vận hành",
+    body: "Két sản phẩm dự trữ và thùng đồ vận hành (ly, đá, túi quà…) xếp gọn góc trong booth, khuất sau quầy — lấy hàng nhanh mà không lộ ra mặt tiền.",
+    spec: "Gợi ý: két nhựa xếp chồng + thùng carton, phủ khăn thương hiệu nếu lộ góc nhìn.",
+  },
+  "staff-chair": {
+    title: "Ghế staff",
+    sub: "Khu vực nhân viên",
+    body: "Ghế cho nhân viên ngồi nghỉ giữa ca, đặt phía trong sau quầy — gần tủ lạnh và storage để thao tác nhanh.",
+    spec: "Gợi ý: 2 ghế xếp gọn, thu vào khi đông khách.",
+  },
+  seating: {
+    title: "Bàn ghế khách",
+    sub: "Khu ngồi ngoài booth",
+    body: "Bộ bàn tròn + ghế đẩu đặt trước booth cho khách ngồi thưởng thức sản phẩm — giữ chân khách ở lại khu vực Steersman lâu hơn.",
+    spec: "Gợi ý: 2–3 bộ bàn cocktail + 3 ghế đẩu/bộ, tông navy–vàng thương hiệu.",
+  },
+  table: {
+    title: "Quầy tasting",
+    sub: "Khăn trải bàn in thương hiệu",
+    body: "Quầy dùng thử với khăn trải in logo Steersman nền vàng viền navy. Trên bàn trưng 4 vị: Flying Bees, Jungle IPA, Tropical Punch và Mango Hard Soda.",
+    spec: "Gợi ý: bàn 180 × 70 cm, khăn in ~190 × 80 cm (Table Cloth Front).",
+  },
+  wheel: {
+    title: "Vòng quay may mắn",
+    sub: "Bấm để quay thử!",
+    body: "Vòng quay hình vô-lăng tàu Steersman — các ô phần thưởng: WIN T-SHIRT, KEYCHAIN, PIN và CARD GAME. Tâm điểm của minigame check-in.",
+    spec: "Real Final: Wheel 1m × 1m, chân đứng cao ~130 cm.",
+  },
+  cutout: {
+    title: "Decal standee cut-out",
+    sub: "“Grab a pint, matey!”",
+    body: "Mascot pirate một chân gỗ cùng chú vẹt, tay nâng pint bia Steersman — photo prop đặt ngoài lối vào để khách chụp hình check-in.",
+    spec: "Real Final: Decal Standee 1.5m × 1.5m, cắt theo hình.",
+  },
+};
+
+// ---------- renderer / scene ----------
+const app = document.getElementById("app");
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+app.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.fog = new THREE.Fog(0x9fd8f0, 18, 46);
+
+const camera = new THREE.PerspectiveCamera(40, innerWidth / innerHeight, 0.1, 120);
+camera.position.set(6.4, 3.4, 7.4);
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+controls.dampingFactor = 0.08;
+controls.target.set(0, 1.05, 0.2);
+controls.minDistance = 3.2;
+controls.maxDistance = 15;
+controls.maxPolarAngle = Math.PI / 2.05;
+controls.enablePan = false;
+
+// ---------- loading ----------
+const loader = document.getElementById("loader");
+const manager = new THREE.LoadingManager(() => loader.classList.add("done"));
+manager.onError = () => loader.classList.add("done");
+setTimeout(() => loader.classList.add("done"), 9000);
+const texLoader = new THREE.TextureLoader(manager);
+const tex = (url) => {
+  const t = texLoader.load(url);
+  t.colorSpace = THREE.SRGBColorSpace;
+  t.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 8);
+  return t;
+};
+
+// ---------- lights ----------
+const hemi = new THREE.HemisphereLight(0xfff6dd, 0xd7b98a, 1.15);
+scene.add(hemi);
+const sun = new THREE.DirectionalLight(0xfff1c9, 2.8);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+sun.shadow.camera.left = sun.shadow.camera.bottom = -8;
+sun.shadow.camera.right = sun.shadow.camera.top = 8;
+sun.shadow.camera.far = 40;
+sun.shadow.bias = -0.0004;
+scene.add(sun);
+const glow = new THREE.PointLight(0xffd141, 0, 10, 1.7);
+glow.position.set(0, 2.25, 0.9);
+scene.add(glow);
+
+// ---------- helpers ----------
+const mat = (color, roughness = 0.8) => new THREE.MeshStandardMaterial({ color, roughness });
+const interactive = [];
+function tag(obj, id, movableRoot = null) {
+  obj.traverse((o) => {
+    if (o.isMesh) {
+      o.userData.infoId = id;
+      if (movableRoot) o.userData.movableRoot = movableRoot;
+      o.castShadow = true;
+      o.receiveShadow = true;
+      interactive.push(o);
+    }
+  });
+}
+
+// ---------- ground & sky ----------
+const groundMat = mat(0xe7cf9a, 0.95);
+const ground = new THREE.Mesh(new THREE.CircleGeometry(34, 48).rotateX(-Math.PI / 2), groundMat);
+ground.receiveShadow = true;
+scene.add(ground);
+
+const carpet = new THREE.Mesh(new THREE.PlaneGeometry(4.2, 4.2).rotateX(-Math.PI / 2), mat(0xf5e1a4, 0.9));
+carpet.position.y = 0.01;
+carpet.receiveShadow = true;
+scene.add(carpet);
+
+const starGeo = new THREE.BufferGeometry();
+{
+  const pos = [];
+  for (let i = 0; i < 450; i++) {
+    const th = Math.random() * Math.PI * 2, ph = Math.random() * Math.PI * 0.48, r = 55 + Math.random() * 25;
+    pos.push(r * Math.sin(ph) * Math.cos(th), r * Math.cos(ph) + 2, r * Math.sin(ph) * Math.sin(th));
+  }
+  starGeo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+}
+const starMat = new THREE.PointsMaterial({ color: 0xf5e1a4, size: 0.5, transparent: true, opacity: 0, fog: false, sizeAttenuation: true });
+scene.add(new THREE.Points(starGeo, starMat));
+
+const orbMat = new THREE.MeshBasicMaterial({ color: 0xffd75e, fog: false });
+const orb = new THREE.Mesh(new THREE.SphereGeometry(2.2, 24, 24), orbMat);
+scene.add(orb);
+
+// ---------- booth structure ----------
+const booth = new THREE.Group();
+scene.add(booth);
+
+[[-1.85, -1.85], [1.85, -1.85], [-1.85, 1.85], [1.85, 1.85]].forEach(([x, z]) => {
+  const post = new THREE.Mesh(new THREE.BoxGeometry(0.1, 2.6, 0.1), mat(0xf5e1a4, 0.6));
+  post.position.set(x, 1.3, z);
+  booth.add(post);
+});
+const roofBase = new THREE.Mesh(new THREE.BoxGeometry(4.0, 0.09, 4.0), mat(C.beacon, 0.7));
+roofBase.position.y = 2.62;
+booth.add(roofBase);
+const roofTop = new THREE.Mesh(new THREE.ConeGeometry(2.85, 1.05, 4), mat(C.beacon, 0.7));
+roofTop.rotation.y = Math.PI / 4;
+roofTop.position.y = 3.18;
+booth.add(roofTop);
+const finial = new THREE.Mesh(new THREE.SphereGeometry(0.09, 12, 12), mat(C.horizon, 0.5));
+finial.position.y = 3.74;
+booth.add(finial);
+[["z", 1.98], ["z", -1.98], ["x", 1.98], ["x", -1.98]].forEach(([axis, v]) => {
+  const fascia = new THREE.Mesh(new THREE.BoxGeometry(axis === "z" ? 4.0 : 0.06, 0.3, axis === "z" ? 0.06 : 4.0), mat(C.horizon, 0.65));
+  fascia.position.set(axis === "x" ? v : 0, 2.48, axis === "z" ? v : 0);
+  booth.add(fascia);
+});
+
+const wall = new THREE.Mesh(new THREE.BoxGeometry(3.9, 2.55, 0.06), mat(C.horizon, 0.85));
+wall.position.set(0, 1.31, -1.88);
+booth.add(wall);
+tag(booth, "booth");
+
+// backdrop (Real Final: Backdrop 3.5m × 2m — Ahoy! Welcome Aboard)
+const backdrop = new THREE.Mesh(
+  new THREE.PlaneGeometry(3.5, 2.0),
+  new THREE.MeshStandardMaterial({ map: tex("assets/02-main-backdrop.webp"), roughness: 0.7 }),
+);
+backdrop.position.set(0, 1.28, -1.84);
+scene.add(backdrop);
+tag(backdrop, "backdrop");
+
+// header (Real Final: Front Booth Header 3m × 0.45m), chạy hết bề ngang mặt tiền
+const header = new THREE.Mesh(
+  new THREE.PlaneGeometry(3.92, 0.504),
+  new THREE.MeshStandardMaterial({ map: tex("assets/01-booth-header.webp"), roughness: 0.65, side: THREE.DoubleSide }),
+);
+header.position.set(0, 2.48, 2.02);
+scene.add(header);
+tag(header, "header");
+
+// string lights
+const bulbMat = new THREE.MeshStandardMaterial({ color: 0xfff2c0, emissive: 0xffd141, emissiveIntensity: 0.05, roughness: 0.4 });
+const bulbGeo = new THREE.SphereGeometry(0.035, 10, 10);
+const wirePts = [];
+[[-1.9, 1.92, 1.9, 1.92], [-1.92, -1.9, -1.92, 1.9], [1.92, -1.9, 1.92, 1.9]].forEach(([x1, x2, z1, z2], run) => {
+  for (let i = 0; i <= 10; i++) {
+    const f = i / 10;
+    const x = run === 0 ? x1 + (x2 - x1) * f : x1;
+    const z = run === 0 ? z1 : z1 + (z2 - z1) * f;
+    const y = 2.42 - Math.sin(f * Math.PI) * 0.14;
+    if (i > 0 && i < 10) {
+      const bulb = new THREE.Mesh(bulbGeo, bulbMat);
+      bulb.position.set(x, y - 0.045, z);
+      booth.add(bulb);
+    }
+    wirePts.push(new THREE.Vector3(x, y, z));
+    if (i === 10 && run < 2) wirePts.push(null);
+  }
+});
+{
+  let seg = [];
+  const flush = () => { if (seg.length > 1) booth.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(seg), new THREE.LineBasicMaterial({ color: 0x2a4a63 }))); seg = []; };
+  wirePts.forEach((p) => (p ? seg.push(p) : flush()));
+  flush();
+}
+
+// ---------- movable pieces ----------
+const movables = [];
+function movable(group, id, x, z) {
+  group.position.set(x, 0, z);
+  group.userData = { id, home: new THREE.Vector3(x, 0, z) };
+  scene.add(group);
+  tag(group, id, group);
+  movables.push(group);
+  return group;
+}
+
+function standee(url, w, h) {
+  const g = new THREE.Group();
+  const back = new THREE.Mesh(new THREE.BoxGeometry(w + 0.05, h + 0.05, 0.025), mat(C.horizon, 0.7));
+  back.position.y = h / 2 + 0.02;
+  g.add(back);
+  const face = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshStandardMaterial({ map: tex(url), roughness: 0.7 }));
+  face.position.set(0, h / 2 + 0.02, 0.016);
+  g.add(face);
+  const foot = new THREE.Mesh(new THREE.BoxGeometry(w * 0.5, 0.02, 0.4), mat(C.anchor, 0.8));
+  foot.position.set(0, 0.01, -0.1);
+  g.add(foot);
+  return g;
+}
+// Real Final: Standee 1 "Meet The Crew" + Standee 2 "Spin The Wheel" (80×200cm) — ngoài hai bên hông
+movable(standee("assets/03-product-standee.webp", 0.8, 2.0), "standee-product", -2.45, 0.7).rotation.y = 0.55;
+movable(standee("assets/04-checkin-standee.webp", 0.8, 2.0), "standee-checkin", 2.45, 0.4).rotation.y = -0.55;
+
+// table (Final Des: Table Cloth Front — 1942×809)
+const table = new THREE.Group();
+{
+  const top = new THREE.Mesh(new THREE.BoxGeometry(1.7, 0.07, 0.7), mat(C.anchor, 0.55));
+  top.position.y = 0.885;
+  table.add(top);
+  const cloth = new THREE.Mesh(new THREE.BoxGeometry(1.64, 0.85, 0.62), mat(C.beacon, 0.85));
+  cloth.position.y = 0.425;
+  table.add(cloth);
+  const front = new THREE.Mesh(
+    new THREE.PlaneGeometry(1.62, 0.675),
+    new THREE.MeshStandardMaterial({ map: tex("assets/06-tablecloth-front.webp"), roughness: 0.85 }),
+  );
+  front.position.set(0, 0.44, 0.312);
+  table.add(front);
+
+  const lidMat = new THREE.MeshStandardMaterial({ color: 0xd8dee5, metalness: 0.85, roughness: 0.35 });
+  ["label-1", "label-2", "label-3", "label-4"].forEach((label, i) => {
+    const can = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.056, 0.056, 0.235, 24),
+      [new THREE.MeshStandardMaterial({ map: tex(`assets/${label}.webp`), roughness: 0.5 }), lidMat, lidMat],
+    );
+    can.position.set(-0.62 + i * 0.24, 1.04, 0.06);
+    can.rotation.y = Math.random() * Math.PI;
+    table.add(can);
+  });
+  const glassMat = new THREE.MeshStandardMaterial({ color: 0x4a2508, roughness: 0.25, metalness: 0.1 });
+  [0.42, 0.62].forEach((x) => {
+    const bottle = new THREE.Group();
+    const body = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.22, 20), glassMat);
+    body.position.y = 0.11;
+    const shoulder = new THREE.Mesh(new THREE.CylinderGeometry(0.017, 0.05, 0.09, 20), glassMat);
+    shoulder.position.y = 0.265;
+    const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.017, 0.017, 0.05, 12), glassMat);
+    neck.position.y = 0.335;
+    const cap = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 0.015, 12), mat(C.beacon, 0.4));
+    cap.position.y = 0.365;
+    bottle.add(body, shoulder, neck, cap);
+    bottle.position.set(x, 0.92, 0.06);
+    table.add(bottle);
+  });
+}
+movable(table, "table", 0, 0.6);
+
+// spin wheel (Final Des style: 07-wheel-face)
+const wheelGroup = new THREE.Group();
+let wheelDisc;
+{
+  const foot = new THREE.Mesh(new THREE.BoxGeometry(0.8, 0.06, 0.4), mat(C.anchor, 0.7));
+  foot.position.y = 0.03;
+  wheelGroup.add(foot);
+  const pole = new THREE.Mesh(new THREE.BoxGeometry(0.08, 1.45, 0.08), mat(0xf5e1a4, 0.6));
+  pole.position.set(0, 0.72, -0.05);
+  wheelGroup.add(pole);
+  wheelDisc = new THREE.Mesh(
+    new THREE.PlaneGeometry(1.08, 1.08),
+    new THREE.MeshStandardMaterial({ map: tex("assets/07-wheel-face.webp"), transparent: true, alphaTest: 0.05, roughness: 0.55, side: THREE.DoubleSide }),
+  );
+  wheelDisc.position.set(0, 1.4, 0.02);
+  wheelGroup.add(wheelDisc);
+  const pin = new THREE.Mesh(new THREE.ConeGeometry(0.04, 0.14, 10), mat(C.coral, 0.5));
+  pin.position.set(0, 2.02, 0.05);
+  pin.rotation.z = Math.PI;
+  wheelGroup.add(pin);
+}
+movable(wheelGroup, "wheel", 2.55, 1.5).rotation.y = -0.6;
+
+// captain cut-out (Final Des: Cut out.png → captain.png transparent)
+const cutout = new THREE.Group();
+{
+  const CW = 1.5, CH = 1.5;
+  const face = new THREE.Mesh(
+    new THREE.PlaneGeometry(CW, CH),
+    new THREE.MeshStandardMaterial({ map: tex("assets/captain-cutout.png"), transparent: true, alphaTest: 0.05, side: THREE.DoubleSide, roughness: 0.7 }),
+  );
+  face.position.y = CH / 2;
+  cutout.add(face);
+  const foot = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.02, 0.4), mat(C.anchor, 0.8));
+  foot.position.set(0.2, 0.01, -0.12);
+  cutout.add(foot);
+}
+movable(cutout, "cutout", -2.5, 1.7).rotation.y = 0.55;
+
+// fridge — tủ mát cửa kính (khá to) trong booth
+const fridge = new THREE.Group();
+const fridgeGlassMat = new THREE.MeshStandardMaterial({ color: 0x0d3350, roughness: 0.15, metalness: 0.3, emissive: 0x3d8ab5, emissiveIntensity: 0.05 });
+{
+  const body = new THREE.Mesh(new THREE.BoxGeometry(0.85, 1.95, 0.72), new THREE.MeshStandardMaterial({ color: 0xe8ecef, roughness: 0.4, metalness: 0.15 }));
+  body.position.y = 0.975;
+  fridge.add(body);
+  const glass = new THREE.Mesh(new THREE.BoxGeometry(0.66, 1.45, 0.03), fridgeGlassMat);
+  glass.position.set(0, 1.05, 0.365);
+  fridge.add(glass);
+  const strip = new THREE.Mesh(new THREE.BoxGeometry(0.85, 0.24, 0.03), mat(C.beacon, 0.6));
+  strip.position.set(0, 1.85, 0.36);
+  fridge.add(strip);
+  const handle = new THREE.Mesh(new THREE.BoxGeometry(0.035, 0.95, 0.045), new THREE.MeshStandardMaterial({ color: 0xb9c2c9, metalness: 0.8, roughness: 0.3 }));
+  handle.position.set(0.36, 1.05, 0.39);
+  fridge.add(handle);
+}
+movable(fridge, "fridge", 1.35, -1.25).rotation.y = -0.18;
+
+// storage — két hàng + thùng carton góc trong
+const storage = new THREE.Group();
+{
+  const crate = (w, h, d, x, y, z, color) => {
+    const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat(color, 0.85));
+    m.position.set(x, y, z);
+    storage.add(m);
+  };
+  crate(0.58, 0.34, 0.42, 0, 0.17, 0, C.horizon);
+  crate(0.58, 0.34, 0.42, 0, 0.51, 0, C.coral);
+  crate(0.58, 0.34, 0.42, 0.04, 0.85, -0.02, C.horizon);
+  crate(0.5, 0.48, 0.5, 0.68, 0.24, 0.05, 0xc9a26b);
+  crate(0.42, 0.4, 0.42, 0.7, 0.68, 0.03, 0xd8b47e);
+}
+movable(storage, "storage", -1.35, -1.3);
+
+// ghế staff trong booth
+function staffChair() {
+  const g = new THREE.Group();
+  const seat = new THREE.Mesh(new THREE.BoxGeometry(0.4, 0.04, 0.4), mat(C.horizon, 0.7));
+  seat.position.y = 0.45;
+  g.add(seat);
+  const back = new THREE.Mesh(new THREE.BoxGeometry(0.4, 0.45, 0.04), mat(C.horizon, 0.7));
+  back.position.set(0, 0.71, -0.18);
+  g.add(back);
+  [[-0.17, -0.17], [0.17, -0.17], [-0.17, 0.17], [0.17, 0.17]].forEach(([x, z]) => {
+    const leg = new THREE.Mesh(new THREE.BoxGeometry(0.035, 0.45, 0.035), mat(C.anchor, 0.6));
+    leg.position.set(x, 0.225, z);
+    g.add(leg);
+  });
+  return g;
+}
+movable(staffChair(), "staff-chair", -0.5, -1.0).rotation.y = 0.3;
+movable(staffChair(), "staff-chair", 0.45, -1.05).rotation.y = -0.25;
+
+// bàn ghế khách ngoài booth
+function cafeSet() {
+  const g = new THREE.Group();
+  const top = new THREE.Mesh(new THREE.CylinderGeometry(0.34, 0.34, 0.04, 24), mat(C.canvas, 0.7));
+  top.position.y = 0.74;
+  g.add(top);
+  const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 0.7, 12), mat(C.anchor, 0.5));
+  pole.position.y = 0.37;
+  g.add(pole);
+  const base = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.24, 0.03, 20), mat(C.anchor, 0.5));
+  base.position.y = 0.015;
+  g.add(base);
+  [0, 2.1, 4.2].forEach((a) => {
+    const stool = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.16, 0.45, 14), mat(C.horizon, 0.75));
+    stool.position.set(Math.cos(a) * 0.62, 0.225, Math.sin(a) * 0.62);
+    g.add(stool);
+    const pad = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.14, 0.025, 14), mat(C.beacon, 0.7));
+    pad.position.set(Math.cos(a) * 0.62, 0.462, Math.sin(a) * 0.62);
+    g.add(pad);
+  });
+  return g;
+}
+movable(cafeSet(), "seating", -1.7, 3.1).rotation.y = 0.4;
+movable(cafeSet(), "seating", 1.7, 3.3).rotation.y = 1.8;
+
+// ---------- day / night ----------
+const DAY = {
+  bg: new THREE.Color(0x9fd8f0), hemiSky: new THREE.Color(0xfff6dd), hemiGnd: new THREE.Color(0xd7b98a), hemiInt: 1.15,
+  sunColor: new THREE.Color(0xfff1c9), sunInt: 2.8, sunPos: new THREE.Vector3(7, 11, 5),
+  glowInt: 0, bulb: 0.05, stars: 0, exposure: 1.05, ground: new THREE.Color(0xe7cf9a),
+  orbColor: new THREE.Color(0xffd75e), orbPos: new THREE.Vector3(30, 20, -42),
+};
+const NIGHT = {
+  bg: new THREE.Color(0x071628), hemiSky: new THREE.Color(0x24466b), hemiGnd: new THREE.Color(0x0a1526), hemiInt: 0.4,
+  sunColor: new THREE.Color(0xa9c8ff), sunInt: 0.5, sunPos: new THREE.Vector3(-9, 10, -7),
+  glowInt: 18, bulb: 2.4, stars: 0.95, exposure: 0.92, ground: new THREE.Color(0x3a5068),
+  orbColor: new THREE.Color(0xe8f1ff), orbPos: new THREE.Vector3(-34, 24, -36),
+};
+let mix = 0, mixTarget = 0;
+const _c = new THREE.Color();
+function applyMood(t) {
+  scene.background = _c.copy(DAY.bg).lerp(NIGHT.bg, t).clone();
+  scene.fog.color.copy(scene.background);
+  hemi.color.copy(DAY.hemiSky).lerp(NIGHT.hemiSky, t);
+  hemi.groundColor.copy(DAY.hemiGnd).lerp(NIGHT.hemiGnd, t);
+  hemi.intensity = THREE.MathUtils.lerp(DAY.hemiInt, NIGHT.hemiInt, t);
+  sun.color.copy(DAY.sunColor).lerp(NIGHT.sunColor, t);
+  sun.intensity = THREE.MathUtils.lerp(DAY.sunInt, NIGHT.sunInt, t);
+  sun.position.lerpVectors(DAY.sunPos, NIGHT.sunPos, t);
+  glow.intensity = THREE.MathUtils.lerp(DAY.glowInt, NIGHT.glowInt, t);
+  bulbMat.emissiveIntensity = THREE.MathUtils.lerp(DAY.bulb, NIGHT.bulb, t);
+  starMat.opacity = THREE.MathUtils.lerp(DAY.stars, NIGHT.stars, t);
+  renderer.toneMappingExposure = THREE.MathUtils.lerp(DAY.exposure, NIGHT.exposure, t);
+  groundMat.color.copy(DAY.ground).lerp(NIGHT.ground, t);
+  orbMat.color.copy(DAY.orbColor).lerp(NIGHT.orbColor, t);
+  orb.position.lerpVectors(DAY.orbPos, NIGHT.orbPos, t);
+  fridgeGlassMat.emissiveIntensity = THREE.MathUtils.lerp(0.05, 0.9, t);
+}
+applyMood(0);
+
+const btnDay = document.getElementById("btnDay");
+btnDay.addEventListener("click", () => {
+  mixTarget = mixTarget ? 0 : 1;
+  btnDay.textContent = mixTarget ? "☀️ Ngày" : "🌙 Đêm";
+});
+
+// ---------- interaction: click info + drag ----------
+const card = document.getElementById("card");
+const showInfo = (id) => {
+  const info = INFO[id];
+  if (!info) return;
+  document.getElementById("cardTitle").textContent = info.title;
+  document.getElementById("cardSub").textContent = info.sub;
+  document.getElementById("cardBody").textContent = info.body;
+  document.getElementById("cardSpec").textContent = info.spec;
+  card.classList.add("show");
+};
+document.getElementById("cardClose").addEventListener("click", () => card.classList.remove("show"));
+document.getElementById("btnReset").addEventListener("click", () => {
+  movables.forEach((g) => g.position.copy(g.userData.home));
+});
+
+const raycaster = new THREE.Raycaster();
+const pointer = new THREE.Vector2();
+const floorPlane = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0);
+const planePoint = new THREE.Vector3();
+let drag = null, downX = 0, downY = 0, downHit = null, wheelVel = 0.003;
+
+function pick(e) {
+  const r = renderer.domElement.getBoundingClientRect();
+  pointer.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+  raycaster.setFromCamera(pointer, camera);
+  return raycaster.intersectObjects(interactive, false)[0] || null;
+}
+
+renderer.domElement.addEventListener("pointerdown", (e) => {
+  downX = e.clientX; downY = e.clientY;
+  downHit = pick(e);
+  if (downHit && downHit.object.userData.movableRoot) {
+    const g = downHit.object.userData.movableRoot;
+    raycaster.ray.intersectPlane(floorPlane, planePoint);
+    drag = { g, offX: g.position.x - planePoint.x, offZ: g.position.z - planePoint.z };
+    controls.enabled = false;
+  }
+});
+renderer.domElement.addEventListener("pointermove", (e) => {
+  if (drag) {
+    const r = renderer.domElement.getBoundingClientRect();
+    pointer.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+    raycaster.setFromCamera(pointer, camera);
+    if (raycaster.ray.intersectPlane(floorPlane, planePoint)) {
+      drag.g.position.x = THREE.MathUtils.clamp(planePoint.x + drag.offX, -4.5, 4.5);
+      drag.g.position.z = THREE.MathUtils.clamp(planePoint.z + drag.offZ, -1.35, 5.0);
+    }
+    return;
+  }
+  if (e.pointerType === "mouse") renderer.domElement.style.cursor = pick(e) ? "pointer" : "grab";
+});
+renderer.domElement.addEventListener("pointerup", (e) => {
+  const clicked = Math.hypot(e.clientX - downX, e.clientY - downY) < 7;
+  if (clicked && downHit) {
+    const id = downHit.object.userData.infoId;
+    showInfo(id);
+    if (id === "wheel") wheelVel = 0.35;
+  }
+  drag = null; downHit = null;
+  controls.enabled = true;
+});
+renderer.domElement.addEventListener("pointercancel", () => { drag = null; downHit = null; controls.enabled = true; });
+
+// ---------- loop ----------
+addEventListener("resize", () => {
+  camera.aspect = innerWidth / innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+const clock = new THREE.Clock();
+renderer.setAnimationLoop(() => {
+  const dt = Math.min(clock.getDelta(), 0.1);
+  mix += (mixTarget - mix) * (1 - Math.exp(-3.2 * dt));
+  applyMood(mix);
+  wheelVel = Math.max(0.003, wheelVel * Math.exp(-0.9 * dt));
+  wheelDisc.rotation.z -= wheelVel * 60 * dt;
+  controls.update();
+  renderer.render(scene, camera);
+});
+</script>
+</body>
+</html>

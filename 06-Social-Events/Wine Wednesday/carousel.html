@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wednesday Wine & Dine</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@1,700&display=block" rel="stylesheet">
+<style>
+@font-face{font-family:Bronco;src:url("../4 July/Bronco.ttf")}
+/* Wednesday Wine & Dine IG carousel, 1080x1350. ?s=1..4  (&text=0 hides type + arrows) */
+:root{--ink:#121820;--cream:#FFF8EC;--gold:#FED141}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ink)}
+.sheet{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--ink);color:var(--cream)}
+.sheet>section{display:none;position:absolute;inset:0}
+.s1 .slide1,.s2 .slide2,.s3 .slide3,.s4 .slide4{display:block}
+.notext .t{display:none}
+
+.photo{position:absolute;display:block}
+.shade{position:absolute;inset:0;pointer-events:none}
+.logo{position:absolute;top:56px;left:50%;width:232px;transform:translateX(-50%)}
+
+.head{position:absolute;left:0;right:0;text-align:center}
+.kick{font:400 50px/1 Bronco;letter-spacing:.14em;color:var(--gold);margin-left:.14em}
+.big{font:400 148px/.86 Bronco;letter-spacing:.015em;text-shadow:0 4px 24px rgba(0,0,0,.35)}
+.amp{font:italic 700 .8em/1 "Playfair Display",serif;color:var(--gold);margin:0 .06em;position:relative;top:-.02em}
+.kick .amp{font-size:1.05em;margin:0 .34em 0 .12em;letter-spacing:0}
+.offer{margin-top:24px;display:inline-flex;align-items:center;gap:18px}
+.offer b{font:400 64px/1 Bronco;color:var(--gold);letter-spacing:.02em}
+.offer span{font:600 23px/1.3 Montserrat,sans-serif;letter-spacing:.04em;text-align:left;text-transform:uppercase}
+.sub{margin-top:22px;font:500 27px/1.35 Montserrat,sans-serif;letter-spacing:.03em}
+.sub em{font-style:normal;color:var(--gold)}
+
+.lab{position:absolute;font:400 40px/.95 Bronco;letter-spacing:.06em;text-shadow:0 2px 10px rgba(0,0,0,.55)}
+.lab i{display:block;margin-top:6px;font:italic 700 26px/1.1 "Playfair Display",serif;letter-spacing:.01em;color:var(--gold)}
+svg.arrows{position:absolute;inset:0;width:1080px;height:1350px;overflow:visible;filter:drop-shadow(0 1px 3px rgba(0,0,0,.5))}
+svg.arrows path{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---- 1: overview on the real table photo; mini glasses -> Bayanegra bottles + tall glasses in work/hero2.py ---- */
+/* clean header: flat ink, short straight fade into the (already darkened) background - no blotchy gradient */
+.slide1 .photo{top:60px;left:0;width:1080px;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 160px)}
+.slide1 .shade{background:
+  linear-gradient(180deg,var(--ink) 0,var(--ink) 300px,rgba(18,24,32,0) 430px),
+  linear-gradient(0deg,rgba(18,24,32,.38) 0,rgba(18,24,32,0) 160px)}
+.slide1 .head,.slide4 .head{top:128px}
+
+/* ---- 2/3: held boards, landscape photo at the bottom fading up into the shirt-dark top ---- */
+.held .photo{bottom:0;width:1234px;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 210px)}
+.slide2 .photo{left:-145px}
+.slide3 .photo{left:-154px}
+.held .head{top:176px}
+
+/* ---- 4: AI wine shot, Bayanegra Tempranillo + Verdejo (ai/wine-v3.png) ---- */
+.slide4 .photo{top:110px;left:0;width:1080px;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 150px)}
+.slide4 .shade{background:linear-gradient(180deg,var(--ink) 0,var(--ink) 300px,rgba(18,24,32,0) 430px)}
+</style>
+</head>
+<body>
+<div class="sheet" id="sheet">
+
+  <section class="slide1">
+    <img class="photo" src="assets/hero2.jpg" alt="">
+    <div class="shade"></div>
+    <div class="head t">
+      <div class="kick">WEDNESDAY</div>
+      <div class="big">WINE<span class="amp">&amp;</span>DINE</div>
+      <div class="offer"><b>200K OFF</b><span>when you order Wine &amp; Cold Cut<br>/ Cheese Platter combo</span></div>
+    </div>
+    <div class="t">
+      <div class="lab" style="left:40px;top:440px">RED WINE<i>Tempranillo</i></div>
+      <div class="lab" style="left:236px;top:440px">WHITE WINE<i>Verdejo</i></div>
+      <div class="lab" style="left:36px;top:858px">COLD CUT</div>
+      <div class="lab" style="right:40px;top:1120px;text-align:right">CHEESE<br>PLATTER</div>
+      <svg class="arrows" viewBox="0 0 1080 1350">
+        <!-- red wine: from label down-right to the bowl -->
+        <g><path d="M110 538 C 116 600, 150 640, 204 652"/><path d="M186 642 L205 652 L188 664"/></g>
+        <!-- white wine: from label down to the bowl's rim -->
+        <g><path d="M300 540 C 302 560, 318 574, 352 582"/><path d="M336 572 L353 582 L335 591"/></g>
+        <!-- cold cut -->
+        <g><path d="M118 906 C 135 950, 180 975, 250 985"/><path d="M232 973 L252 985 L234 997"/></g>
+        <!-- cheese platter -->
+        <g><path d="M955 1112 C 948 1085, 930 1065, 905 1052"/><path d="M907 1072 L903 1051 L924 1054"/></g>
+      </svg>
+    </div>
+  </section>
+
+  <section class="slide2 held">
+    <img class="photo" src="../../01-Elements/SOURCE/2aoborgg28wdtr8qbrly6wionkgfl8phthqvrvca2.jpg" alt="">
+    <div class="head t">
+      <div class="kick">WEDNESDAY WINE<span class="amp">&amp;</span>DINE</div>
+      <div class="big">COLD CUT</div>
+      <div class="sub">Cured meats &amp; fresh baguette<br><em>best with a glass of red</em></div>
+    </div>
+  </section>
+
+  <section class="slide3 held">
+    <img class="photo" src="../../01-Elements/SOURCE/2aoborgg27kxw6jf4rllbhqsnmeovrfmoelp5zly5.jpg" alt="">
+    <div class="head t">
+      <div class="kick">WEDNESDAY WINE<span class="amp">&amp;</span>DINE</div>
+      <div class="big">CHEESE PLATTER</div>
+      <div class="sub">Cheeses, olives &amp; fresh baguette<br><em>best with a glass of white</em></div>
+    </div>
+  </section>
+
+  <section class="slide4">
+    <img class="photo" src="ai/wine-v3.png" alt="">
+    <div class="shade"></div>
+    <div class="head t">
+      <div class="kick">WEDNESDAY WINE<span class="amp">&amp;</span>DINE</div>
+      <div class="big">RED<span class="amp">&amp;</span>WHITE</div>
+      <div class="offer"><b>200K OFF</b><span>when you order Wine &amp; Cold Cut<br>/ Cheese Platter combo</span></div>
+    </div>
+  </section>
+
+  <img class="logo" src="../Teacher Day 20.11/assets/logo-canvas.svg" alt="Steersman Brewery">
+</div>
+<script>
+const q = new URLSearchParams(location.search);
+document.body.className = "s" + (q.get("s") || "1") + (q.get("text") === "0" ? " notext" : "");
+</script>
+</body>
+</html>

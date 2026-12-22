@@ -1,0 +1,11 @@
+canva/s1/00-photo.jpg
+canva/s1/01-shade.png
+canva/s1/06-label-1.png
+canva/s1/07-label-2.png
+canva/s1/10-arrow-1.png
+canva/s1/11-arrow-2.png
+canva/s1/12-arrow-3.png
+canva/s1/13-arrow-4.png
+canva/s4/00-photo.png
+canva/s4/01-shade.png
+canva/s4/03-title.png

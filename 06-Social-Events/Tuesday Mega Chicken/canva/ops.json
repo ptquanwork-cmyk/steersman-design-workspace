@@ -1,0 +1,706 @@
+{
+ "post-chicken": {
+  "ops": [
+   {
+    "type": "insert_fill",
+    "page_id": "PBv8kN0Zt8SDWQk4",
+    "asset_type": "image",
+    "asset_id": "MAHcXqZ-3zc",
+    "alt_text": "sqR",
+    "left": 656.5,
+    "top": 565.5,
+    "width": 287.0,
+    "height": 323.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBv8kN0Zt8SDWQk4",
+    "asset_type": "image",
+    "asset_id": "MAHcXm9pJ3g",
+    "alt_text": "sqL",
+    "left": 96.5,
+    "top": 776.5,
+    "width": 76.0,
+    "height": 507.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBv8kN0Zt8SDWQk4",
+    "asset_type": "image",
+    "asset_id": "MAHcXsN_eXQ",
+    "alt_text": "slashT",
+    "left": 114.5,
+    "top": 107.5,
+    "width": 65.0,
+    "height": 47.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBv8kN0Zt8SDWQk4",
+    "asset_type": "image",
+    "asset_id": "MAHcXsN_eXQ",
+    "alt_text": "slashB",
+    "left": 114.5,
+    "top": 447.5,
+    "width": 65.0,
+    "height": 47.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBv8kN0Zt8SDWQk4",
+    "asset_type": "image",
+    "asset_id": "MAHcXihZ8X0",
+    "alt_text": "logo",
+    "left": 415.0,
+    "top": 56.0,
+    "width": 250.0,
+    "height": 18.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBv8kN0Zt8SDWQk4",
+    "asset_type": "image",
+    "asset_id": "MAHcXkbJiN4",
+    "alt_text": "chicken",
+    "left": 165.0,
+    "top": 492.0,
+    "width": 744.5,
+    "height": 858.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBv8kN0Zt8SDWQk4",
+    "asset_type": "image",
+    "asset_id": "MAHcXgSblVQ",
+    "alt_text": "burst",
+    "left": 48.5,
+    "top": 538.5,
+    "width": 233.0,
+    "height": 233.0
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBv8kN0Zt8SDWQk4",
+    "text": "TUESDAY ONLY\nMEGA CHICKEN",
+    "width": 325,
+    "left": -28,
+    "top": 274,
+    "rotation": 90
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBv8kN0Zt8SDWQk4",
+    "text": "GÀ RÁN SIÊU TO\nKHỔNG LỒ",
+    "width": 850,
+    "left": 200,
+    "top": 120
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBv8kN0Zt8SDWQk4",
+    "text": "Chỉ có vào Thứ 3 mỗi tuần\nSố lượng có giới hạn\n(first come, first serve)",
+    "width": 1080,
+    "left": 0,
+    "top": 408
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBv8kN0Zt8SDWQk4",
+    "text": "30CM",
+    "width": 247,
+    "left": 38,
+    "top": 576,
+    "rotation": -8
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBv8kN0Zt8SDWQk4",
+    "text": "SIÊU TO",
+    "width": 191,
+    "left": 74,
+    "top": 661,
+    "rotation": -8
+   }
+  ],
+  "fmt": [
+   {
+    "text": "TUESDAY ONLY\nMEGA CHICKEN",
+    "font_size": 34,
+    "color": "#003C71",
+    "align": "center"
+   },
+   {
+    "text": "GÀ RÁN SIÊU TO\nKHỔNG LỒ",
+    "font_size": 92,
+    "color": "#003C71",
+    "align": "start"
+   },
+   {
+    "text": "Chỉ có vào Thứ 3 mỗi tuần\nSố lượng có giới hạn\n(first come, first serve)",
+    "font_size": 24,
+    "color": "#003C71",
+    "align": "center"
+   },
+   {
+    "text": "30CM",
+    "font_size": 64,
+    "color": "#D9261C",
+    "align": "center"
+   },
+   {
+    "text": "SIÊU TO",
+    "font_size": 34,
+    "color": "#D9261C",
+    "align": "center"
+   }
+  ]
+ },
+ "post-no-chicken": {
+  "ops": [
+   {
+    "type": "insert_fill",
+    "page_id": "PBg1XHcJg2XKs7P4",
+    "asset_type": "image",
+    "asset_id": "MAHcXqZ-3zc",
+    "alt_text": "sqR",
+    "left": 656.5,
+    "top": 565.5,
+    "width": 287.0,
+    "height": 323.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBg1XHcJg2XKs7P4",
+    "asset_type": "image",
+    "asset_id": "MAHcXm9pJ3g",
+    "alt_text": "sqL",
+    "left": 96.5,
+    "top": 776.5,
+    "width": 76.0,
+    "height": 507.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBg1XHcJg2XKs7P4",
+    "asset_type": "image",
+    "asset_id": "MAHcXsN_eXQ",
+    "alt_text": "slashT",
+    "left": 114.5,
+    "top": 107.5,
+    "width": 65.0,
+    "height": 47.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBg1XHcJg2XKs7P4",
+    "asset_type": "image",
+    "asset_id": "MAHcXsN_eXQ",
+    "alt_text": "slashB",
+    "left": 114.5,
+    "top": 447.5,
+    "width": 65.0,
+    "height": 47.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBg1XHcJg2XKs7P4",
+    "asset_type": "image",
+    "asset_id": "MAHcXihZ8X0",
+    "alt_text": "logo",
+    "left": 415.0,
+    "top": 56.0,
+    "width": 250.0,
+    "height": 18.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBg1XHcJg2XKs7P4",
+    "asset_type": "image",
+    "asset_id": "MAHcXgSblVQ",
+    "alt_text": "burst",
+    "left": 48.5,
+    "top": 538.5,
+    "width": 233.0,
+    "height": 233.0
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBg1XHcJg2XKs7P4",
+    "text": "TUESDAY ONLY\nMEGA CHICKEN",
+    "width": 325,
+    "left": -28,
+    "top": 274,
+    "rotation": 90
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBg1XHcJg2XKs7P4",
+    "text": "GÀ RÁN SIÊU TO\nKHỔNG LỒ",
+    "width": 850,
+    "left": 200,
+    "top": 120
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBg1XHcJg2XKs7P4",
+    "text": "Chỉ có vào Thứ 3 mỗi tuần\nSố lượng có giới hạn\n(first come, first serve)",
+    "width": 1080,
+    "left": 0,
+    "top": 408
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBg1XHcJg2XKs7P4",
+    "text": "30CM",
+    "width": 247,
+    "left": 38,
+    "top": 576,
+    "rotation": -8
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBg1XHcJg2XKs7P4",
+    "text": "SIÊU TO",
+    "width": 191,
+    "left": 74,
+    "top": 661,
+    "rotation": -8
+   }
+  ],
+  "fmt": [
+   {
+    "text": "TUESDAY ONLY\nMEGA CHICKEN",
+    "font_size": 34,
+    "color": "#003C71",
+    "align": "center"
+   },
+   {
+    "text": "GÀ RÁN SIÊU TO\nKHỔNG LỒ",
+    "font_size": 92,
+    "color": "#003C71",
+    "align": "start"
+   },
+   {
+    "text": "Chỉ có vào Thứ 3 mỗi tuần\nSố lượng có giới hạn\n(first come, first serve)",
+    "font_size": 24,
+    "color": "#003C71",
+    "align": "center"
+   },
+   {
+    "text": "30CM",
+    "font_size": 64,
+    "color": "#D9261C",
+    "align": "center"
+   },
+   {
+    "text": "SIÊU TO",
+    "font_size": 34,
+    "color": "#D9261C",
+    "align": "center"
+   }
+  ]
+ },
+ "story-chicken": {
+  "ops": [
+   {
+    "type": "insert_fill",
+    "page_id": "PBs7xXMgXGbZY2XB",
+    "asset_type": "image",
+    "asset_id": "MAHcXkBqu50",
+    "alt_text": "sqR",
+    "left": 646.5,
+    "top": 994.5,
+    "width": 307.0,
+    "height": 375.5
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBs7xXMgXGbZY2XB",
+    "asset_type": "image",
+    "asset_id": "MAHcXsnIr8c",
+    "alt_text": "sqL",
+    "left": 89.0,
+    "top": 1276.5,
+    "width": 80.0,
+    "height": 547.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBs7xXMgXGbZY2XB",
+    "asset_type": "image",
+    "asset_id": "MAHcXsN_eXQ",
+    "alt_text": "slashT",
+    "left": 114.5,
+    "top": 452.5,
+    "width": 65.0,
+    "height": 47.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBs7xXMgXGbZY2XB",
+    "asset_type": "image",
+    "asset_id": "MAHcXsN_eXQ",
+    "alt_text": "slashB",
+    "left": 114.5,
+    "top": 842.5,
+    "width": 65.0,
+    "height": 47.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBs7xXMgXGbZY2XB",
+    "asset_type": "image",
+    "asset_id": "MAHcXihZ8X0",
+    "alt_text": "logo",
+    "left": 390.0,
+    "top": 120.0,
+    "width": 300.0,
+    "height": 21.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBs7xXMgXGbZY2XB",
+    "asset_type": "image",
+    "asset_id": "MAHcXgubFUE",
+    "alt_text": "chicken",
+    "left": 140.0,
+    "top": 916.5,
+    "width": 850.0,
+    "height": 1003.5
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBs7xXMgXGbZY2XB",
+    "asset_type": "image",
+    "asset_id": "MAHcXgSblVQ",
+    "alt_text": "burst",
+    "left": 40.0,
+    "top": 970.0,
+    "width": 260.0,
+    "height": 260.0
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBs7xXMgXGbZY2XB",
+    "text": "TUESDAY ONLY\nMEGA CHICKEN",
+    "width": 325,
+    "left": -28,
+    "top": 624,
+    "rotation": 90
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBs7xXMgXGbZY2XB",
+    "text": "GÀ RÁN SIÊU TO\nKHỔNG LỒ",
+    "width": 850,
+    "left": 200,
+    "top": 500
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBs7xXMgXGbZY2XB",
+    "text": "Chỉ có vào Thứ 3 mỗi tuần\nSố lượng có giới hạn\n(first come, first serve)",
+    "width": 1080,
+    "left": 0,
+    "top": 815
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBs7xXMgXGbZY2XB",
+    "text": "30CM",
+    "width": 269,
+    "left": 31,
+    "top": 1013,
+    "rotation": -8
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBs7xXMgXGbZY2XB",
+    "text": "SIÊU TO",
+    "width": 207,
+    "left": 72,
+    "top": 1107,
+    "rotation": -8
+   }
+  ],
+  "fmt": [
+   {
+    "text": "TUESDAY ONLY\nMEGA CHICKEN",
+    "font_size": 34,
+    "color": "#003C71",
+    "align": "center"
+   },
+   {
+    "text": "GÀ RÁN SIÊU TO\nKHỔNG LỒ",
+    "font_size": 104,
+    "color": "#003C71",
+    "align": "start"
+   },
+   {
+    "text": "Chỉ có vào Thứ 3 mỗi tuần\nSố lượng có giới hạn\n(first come, first serve)",
+    "font_size": 30,
+    "color": "#003C71",
+    "align": "center"
+   },
+   {
+    "text": "30CM",
+    "font_size": 64,
+    "color": "#D9261C",
+    "align": "center"
+   },
+   {
+    "text": "SIÊU TO",
+    "font_size": 34,
+    "color": "#D9261C",
+    "align": "center"
+   }
+  ]
+ },
+ "story-no-chicken": {
+  "ops": [
+   {
+    "type": "insert_fill",
+    "page_id": "PBFvh3cw1JhsQrrg",
+    "asset_type": "image",
+    "asset_id": "MAHcXkBqu50",
+    "alt_text": "sqR",
+    "left": 646.5,
+    "top": 994.5,
+    "width": 307.0,
+    "height": 375.5
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBFvh3cw1JhsQrrg",
+    "asset_type": "image",
+    "asset_id": "MAHcXsnIr8c",
+    "alt_text": "sqL",
+    "left": 89.0,
+    "top": 1276.5,
+    "width": 80.0,
+    "height": 547.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBFvh3cw1JhsQrrg",
+    "asset_type": "image",
+    "asset_id": "MAHcXsN_eXQ",
+    "alt_text": "slashT",
+    "left": 114.5,
+    "top": 452.5,
+    "width": 65.0,
+    "height": 47.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBFvh3cw1JhsQrrg",
+    "asset_type": "image",
+    "asset_id": "MAHcXsN_eXQ",
+    "alt_text": "slashB",
+    "left": 114.5,
+    "top": 842.5,
+    "width": 65.0,
+    "height": 47.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBFvh3cw1JhsQrrg",
+    "asset_type": "image",
+    "asset_id": "MAHcXihZ8X0",
+    "alt_text": "logo",
+    "left": 390.0,
+    "top": 120.0,
+    "width": 300.0,
+    "height": 21.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBFvh3cw1JhsQrrg",
+    "asset_type": "image",
+    "asset_id": "MAHcXgSblVQ",
+    "alt_text": "burst",
+    "left": 40.0,
+    "top": 970.0,
+    "width": 260.0,
+    "height": 260.0
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBFvh3cw1JhsQrrg",
+    "text": "TUESDAY ONLY\nMEGA CHICKEN",
+    "width": 325,
+    "left": -28,
+    "top": 624,
+    "rotation": 90
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBFvh3cw1JhsQrrg",
+    "text": "GÀ RÁN SIÊU TO\nKHỔNG LỒ",
+    "width": 850,
+    "left": 200,
+    "top": 500
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBFvh3cw1JhsQrrg",
+    "text": "Chỉ có vào Thứ 3 mỗi tuần\nSố lượng có giới hạn\n(first come, first serve)",
+    "width": 1080,
+    "left": 0,
+    "top": 815
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBFvh3cw1JhsQrrg",
+    "text": "30CM",
+    "width": 269,
+    "left": 31,
+    "top": 1013,
+    "rotation": -8
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBFvh3cw1JhsQrrg",
+    "text": "SIÊU TO",
+    "width": 207,
+    "left": 72,
+    "top": 1107,
+    "rotation": -8
+   }
+  ],
+  "fmt": [
+   {
+    "text": "TUESDAY ONLY\nMEGA CHICKEN",
+    "font_size": 34,
+    "color": "#003C71",
+    "align": "center"
+   },
+   {
+    "text": "GÀ RÁN SIÊU TO\nKHỔNG LỒ",
+    "font_size": 104,
+    "color": "#003C71",
+    "align": "start"
+   },
+   {
+    "text": "Chỉ có vào Thứ 3 mỗi tuần\nSố lượng có giới hạn\n(first come, first serve)",
+    "font_size": 30,
+    "color": "#003C71",
+    "align": "center"
+   },
+   {
+    "text": "30CM",
+    "font_size": 64,
+    "color": "#D9261C",
+    "align": "center"
+   },
+   {
+    "text": "SIÊU TO",
+    "font_size": 34,
+    "color": "#D9261C",
+    "align": "center"
+   }
+  ]
+ },
+ "story-wayne": {
+  "ops": [
+   {
+    "type": "insert_fill",
+    "page_id": "PBHBfdwydyq3RzDX",
+    "asset_type": "image",
+    "asset_id": "MAHcXihZ8X0",
+    "alt_text": "logo",
+    "left": 425.0,
+    "top": 70.0,
+    "width": 230.0,
+    "height": 16.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBHBfdwydyq3RzDX",
+    "asset_type": "image",
+    "asset_id": "MAHcXnbCzDc",
+    "alt_text": "wayne-chicken",
+    "left": 0.0,
+    "top": 126.0,
+    "width": 721.5,
+    "height": 878.5
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBHBfdwydyq3RzDX",
+    "asset_type": "image",
+    "asset_id": "MAHcXpeZbSM",
+    "alt_text": "chicken",
+    "left": 384.5,
+    "top": 72.0,
+    "width": 604.0,
+    "height": 602.0
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBHBfdwydyq3RzDX",
+    "asset_type": "image",
+    "asset_id": "MAHcXuVjdmQ",
+    "alt_text": "wayne-beer",
+    "left": 286.0,
+    "top": 707.0,
+    "width": 794.0,
+    "height": 864.5
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBHBfdwydyq3RzDX",
+    "asset_type": "image",
+    "asset_id": "MAHcXpYUGfs",
+    "alt_text": "wayne-soda",
+    "left": 0.0,
+    "top": 1301.5,
+    "width": 878.5,
+    "height": 618.5
+   },
+   {
+    "type": "insert_fill",
+    "page_id": "PBHBfdwydyq3RzDX",
+    "asset_type": "image",
+    "asset_id": "MAHcXq1wL-o",
+    "alt_text": "can",
+    "left": 558.5,
+    "top": 1266.0,
+    "width": 378.5,
+    "height": 537.5
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBHBfdwydyq3RzDX",
+    "text": "GÀ RÁN SIÊU TO!",
+    "width": 1010,
+    "left": 474,
+    "top": 589,
+    "rotation": 90
+   },
+   {
+    "type": "add_text",
+    "page_id": "PBHBfdwydyq3RzDX",
+    "text": "CHỈ CÓ THỨ 3!",
+    "width": 796,
+    "left": -291,
+    "top": 1235,
+    "rotation": 90
+   }
+  ],
+  "fmt": [
+   {
+    "text": "GÀ RÁN SIÊU TO!",
+    "font_size": 118,
+    "color": "#003C71",
+    "align": "center"
+   },
+   {
+    "text": "CHỈ CÓ THỨ 3!",
+    "font_size": 112,
+    "color": "#D9261C",
+    "align": "center"
+   }
+  ]
+ }
+}

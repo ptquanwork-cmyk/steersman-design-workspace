@@ -1,0 +1,3 @@
+canva/s1/00-photo.jpg
+canva/s1/10-arrow-1.png
+canva/s1/11-arrow-2.png

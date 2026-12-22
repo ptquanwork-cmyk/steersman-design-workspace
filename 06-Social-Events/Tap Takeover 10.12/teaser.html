@@ -1,0 +1,74 @@
+﻿<!doctype html>
+<!-- Design 1 - TEASER (Steersman logo only, HoD not revealed). ?f=sq|story. Same system as poster.html (reveal). -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:BrEB;src:url(fonts/BricolageGrotesque-ExtraBold.ttf)}
+@font-face{font-family:BrB;src:url(fonts/BricolageGrotesque-Bold.ttf)}
+@font-face{font-family:ComSB;src:url(fonts/Commissioner-SemiBold.ttf)}
+:root{--hz:#003C71;--cv:#F5E1A4;--an:#051C2C;--red:#C51D2C;--bc:#FED141;--bg:var(--hz);--fg:var(--cv);--hd:var(--cv)}
+/* ?c=beacon: Beacon yellow bg, Anchor type/ink/logo, Beacon headline in the Anchor blob */
+[data-c=beacon]{--bg:var(--bc);--fg:var(--an);--hd:var(--bc)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);position:relative;overflow:hidden;color:var(--fg)}
+body>*{position:absolute}
+img{display:block}
+.txt{font-family:BrEB;line-height:1;white-space:pre}
+#wear{left:0;top:0;width:100%;height:100%}
+#blob{fill:var(--an)}
+#date{text-align:left}#time{text-align:right}
+#addr{font-family:ComSB;letter-spacing:.14em;text-align:center;left:0;width:100%}
+#h1{color:var(--hd);text-align:center;line-height:.9;left:0;width:100%}
+#pill{fill:var(--red)}
+#special{color:var(--cv);font-family:BrB;letter-spacing:.16em;text-align:center;left:0;width:100%}
+#q{color:var(--red);text-align:center}
+
+/* 1:1 post 1080 */
+body.sq{width:1080px;height:1080px}
+.sq #st{left:400px;top:58px;width:280px}
+.sq #date{left:56px;top:66px;font-size:40px}.sq #time{right:56px;top:66px;font-size:40px}
+.sq #addr{top:196px;font-size:20px}
+.sq #blob{left:58px;top:250px;width:964px;height:380px}
+.sq #h1{top:296px;font-size:154px}
+.sq #pill{left:310px;top:592px;width:460px;height:68px}.sq #special{top:607px;font-size:34px}
+.sq #can{left:446px;top:706px;height:340px}
+.sq #q{left:446px;width:195px;top:780px;font-size:190px}
+.sq #pint{left:120px;top:760px;height:280px}.sq #keg{right:110px;top:790px;height:250px}
+
+/* 9:16 story 1080x1920 (IG top ~250px and bottom ~220px are UI) */
+body.story{width:1080px;height:1920px}
+.story #st{left:375px;top:250px;width:330px}
+.story #date{left:64px;top:450px;font-size:54px}.story #time{right:64px;top:450px;font-size:54px}
+.story #blob{left:40px;top:610px;width:1000px;height:500px}
+.story #h1{top:668px;font-size:166px}
+.story #pill{left:250px;top:1060px;width:580px;height:84px}.story #special{top:1078px;font-size:44px}
+.story #can{left:402px;top:1200px;height:476px}
+.story #q{left:402px;width:274px;top:1304px;font-size:260px}
+.story #pint{left:80px;top:1350px;height:320px}.story #keg{right:70px;top:1390px;height:285px}
+.story #addr{top:1730px;font-size:24px}
+</style></head>
+<body>
+<img id="wear" data-layer>
+<svg id="blob" data-layer data-shape viewBox="0 0 1000 600" preserveAspectRatio="none"><path d="M90 40C300 -10 720 10 930 50C1010 70 1000 200 985 320C970 450 1000 560 880 585C650 620 330 600 120 580C20 570 0 470 10 330C20 200 -10 70 90 40Z"/></svg>
+<img id="pint" src="assets/ink-pint.png" data-layer>
+<img id="keg" src="assets/ink-keg.png" data-layer>
+<img id="can" src="assets/can-mystery.png" data-layer>
+<div id="q" class="txt">?</div>
+<svg id="pill" data-layer data-shape data-round="1" viewBox="0 0 220 50" preserveAspectRatio="none"><rect width="220" height="50" rx="25"/></svg>
+<img id="st" src="assets/steersman-vert-canvas.svg" data-layer>
+<div id="date" class="txt">10TH
+DECEMBER</div>
+<div id="time" class="txt">6PM -
+LATE</div>
+<div id="addr" class="txt">84 PHAM VIET CHANH, BINH THANH DISTRICT</div>
+<div id="h1" class="txt">TAP
+TAKE-OVER</div>
+<div id="special" class="txt">SPECIAL BREWERY</div>
+<script>
+const q = new URLSearchParams(location.search), f = q.get('f') || 'sq', c = q.get('c');
+document.body.className = f;
+if (c === 'beacon') { document.body.dataset.c = c; pint.src = 'assets/ink-pint-anchor.png'; keg.src = 'assets/ink-keg-anchor.png'; st.src = 'assets/steersman-vert-anchor.svg'; }
+document.getElementById('wear').src = `assets/wear-${f}.png`;
+document.querySelectorAll('svg[data-shape]').forEach(s => { const r = s.getBoundingClientRect(); s.setAttribute('width', r.width); s.setAttribute('height', r.height); });
+Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode().catch(() => {}))]).then(() => document.body.dataset.ready = 1);
+</script>
+</body></html>

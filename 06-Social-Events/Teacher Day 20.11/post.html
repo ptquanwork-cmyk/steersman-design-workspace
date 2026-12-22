@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Steersman Teacher's Day</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@1,9..144,900,100,1&display=block" rel="stylesheet">
+<style>
+@font-face{font-family:Commissioner;font-weight:700;src:url(assets/Commissioner-Bold.ttf)}
+@font-face{font-family:Bricolage;font-weight:800;src:url(assets/BricolageGrotesque-ExtraBold.ttf)}
+:root{--horizon:#003C71;--anchor:#051C2C;--canvas:#F5E1A4;--beacon:#FED141;--pink:#F0559A;--cream:#FFF1CF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--horizon)}
+.sheet{width:1080px;height:1350px;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;
+  background:var(--horizon)}
+.story .sheet{height:1920px}
+
+/* lockup: round mark + stacked wordmark, top-centre */
+.logo{display:flex;align-items:center;gap:28px;margin-top:46px;position:relative;z-index:2}
+.logo .mk{width:132px}
+.logo .wm{width:330px}
+.story .logo{margin-top:200px;gap:32px}
+.story .logo .mk{width:152px}
+.story .logo .wm{width:380px}
+
+/* headline: retro soft-serif italic, stacked & staggered */
+h1{position:relative;z-index:2;margin-top:18px;color:var(--cream);text-align:center;
+  font-family:Fraunces,serif;font-style:italic;font-weight:900;font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144;
+  line-height:.84;text-shadow:0 7px 0 rgba(2,22,44,.35)}
+h1 span{display:block}
+.l1{font-size:140px;transform:translateX(-190px)}
+.l2{font-size:186px;letter-spacing:-.025em;margin-top:-6px}
+.l3{font-size:186px;letter-spacing:-.02em;transform:translateX(180px);margin-top:-4px}
+.story h1{margin-top:70px}
+.story .l1{font-size:156px}
+.story .l2{font-size:196px}
+.story .l3{font-size:196px}
+
+/* 20.11 badge tucked left of "Day!" */
+.badge{position:absolute;left:46px;bottom:-40px;width:176px;height:176px;transform:rotate(-12deg);z-index:3}
+.badge svg{position:absolute;inset:0;width:100%;height:100%}
+.badge b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  color:var(--anchor);font:800 48px/1 Bricolage,sans-serif;letter-spacing:-.02em;text-shadow:none;font-style:normal}
+.badge b small{font:700 12px/1 Commissioner,sans-serif;letter-spacing:.22em;margin-top:6px;padding-left:.22em}
+.story .badge{left:56px;bottom:-44px;width:190px;height:190px}
+
+.sub{position:relative;z-index:2;margin-top:28px;color:var(--cream);text-align:center;
+  font:700 23px/1.45 Commissioner,sans-serif;letter-spacing:.2em;padding-left:.2em}
+.story .sub{margin-top:56px;font-size:27px}
+
+/* products on a stack of books */
+.stage{position:relative;z-index:2;margin-top:auto;margin-bottom:26px;display:flex;flex-direction:column;align-items:center}
+.story .stage{margin-bottom:180px}
+.row{display:flex;align-items:flex-end;justify-content:center;gap:2px;margin-bottom:-4px}
+.row img{display:block;filter:drop-shadow(0 10px 8px rgba(2,22,44,.45))}
+.row .b{height:376px}
+.row .c{height:201px}
+.story .row .b{height:432px}
+.story .row .c{height:231px}
+
+.book{position:relative;border-radius:9px 16px 16px 9px;display:flex;align-items:center;justify-content:center;
+  box-shadow:inset 0 5px 0 rgba(255,255,255,.28),inset 0 -7px 0 rgba(0,0,0,.16),0 12px 18px rgba(2,22,44,.35)}
+.book::before,.book::after{content:"";position:absolute;top:0;bottom:0;width:22px;border-left:5px solid rgba(0,0,0,.18);border-right:5px solid rgba(0,0,0,.18)}
+.book::before{left:34px}.book::after{right:34px}
+.book span{font:700 15px/1 Commissioner,sans-serif;letter-spacing:.42em;padding-left:.42em}
+.bk1{width:940px;height:54px;background:var(--pink);color:var(--cream);transform:translateX(-14px)}
+.bk2{width:1000px;height:68px;background:var(--beacon);color:var(--anchor);transform:translateX(10px)}
+.bk3{width:960px;height:44px;background:var(--canvas);color:var(--anchor);transform:translateX(-6px)}
+.story .bk1{width:990px}.story .bk2{width:1040px}.story .bk3{width:1000px}
+
+.spark{position:absolute;z-index:3}
+
+/* text-only variant (?text): no products, bigger type centred in the frame */
+.text .stage{display:none}
+.text h1{margin-top:auto}
+.text .sub{margin-bottom:auto;margin-top:64px;font-size:28px}
+.text .l1{font-size:178px;transform:translateX(-200px)}
+.text .l2{font-size:232px}
+.text .l3{font-size:232px;transform:translateX(190px)}
+.text .badge{width:210px;height:210px;left:20px;bottom:-30px}
+.text .badge b{font-size:58px}
+.text .badge b small{font-size:14px}
+.story.text .sub{font-size:31px;margin-top:90px}
+.story.text .sheet::after{content:"";height:120px;flex:none} /* nudge block up, away from reply bar */
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="sp" viewBox="0 0 100 100"><path d="M50 0C54 36 64 46 100 50C64 54 54 64 50 100C46 64 36 54 0 50C36 46 46 36 50 0Z"/></symbol>
+  <symbol id="burst" viewBox="0 0 200 200"><path id="bp"/></symbol>
+</svg>
+
+<div class="sheet">
+  <div class="logo"><img class="mk" src="assets/mark-canvas.svg" alt=""><img class="wm" src="assets/logo-canvas.svg" alt="Steersman Brewery"></div>
+
+  <h1>
+    <span class="l1">Happy</span>
+    <span class="l2">Teacher’s</span>
+    <span class="l3">Day!</span>
+    <div class="badge"><svg viewBox="0 0 200 200"><path fill="#FED141"/></svg><b>20.11<small>NOVEMBER</small></b></div>
+  </h1>
+
+  <p class="sub">MAY ALL THE TEACHERS<br>BE FILLED WITH JOY<br>AND HAPPINESS</p>
+
+  <div class="stage">
+    <div class="row">
+      <img class="c" src="assets/peach.png">
+      <img class="b" src="assets/flying-bees.png">
+      <img class="c" src="assets/tropical-punch.png">
+      <img class="b" src="assets/dark-horse.png">
+      <img class="b" src="assets/space-pirate.png">
+      <img class="c" src="assets/mango.png">
+      <img class="b" src="assets/hoppy-monster.png">
+      <img class="c" src="assets/pink-guava.png">
+    </div>
+    <div class="book bk1"><span>STEERSMAN</span></div>
+    <div class="book bk2"><span>BREWERY</span></div>
+    <div class="book bk3"></div>
+  </div>
+
+  <!-- sparkles: [left, top, size, color] per mode, placed by script -->
+</div>
+
+<script>
+const q = new URLSearchParams(location.search);
+const mode = q.get('mode') || 'post', text = q.has('text');
+document.body.className = mode + (text ? ' text' : '');
+
+// scalloped 20.11 badge
+const pts = [];
+for (let i = 0; i < 48; i++) {
+  const r = i % 2 ? 86 : 100, a = i / 48 * Math.PI * 2;
+  pts.push((100 + r * Math.cos(a)).toFixed(1) + ' ' + (100 + r * Math.sin(a)).toFixed(1));
+}
+document.querySelector('.badge path').setAttribute('d', 'M' + pts.join('L') + 'Z');
+
+// ponytail: hand-placed sparkles per format, tweak coords here
+const SPARKS = {
+  post:  [[70,190,64,'pink'],[930,170,90,'cream'],[1010,330,40,'pink'],[1000,560,54,'beacon'],[40,520,40,'cream'],[150,760,36,'beacon'],[900,740,50,'pink'],[245,112,30,'beacon']],
+  story: [[70,330,70,'pink'],[920,300,100,'cream'],[880,460,44,'pink'],[1000,760,60,'beacon'],[36,720,46,'cream'],[110,1080,40,'beacon'],[930,1060,56,'pink'],[200,276,32,'beacon'],[60,1240,30,'pink'],[990,1220,36,'cream']],
+};
+SPARKS['post-text'] = [[70,260,70,'pink'],[960,230,96,'cream'],[1010,420,40,'pink'],[1010,860,56,'beacon'],[50,700,44,'cream'],[110,1150,40,'beacon'],[950,1180,60,'pink'],[245,112,30,'beacon'],[540,1270,34,'cream']];
+SPARKS['story-text'] = [[70,420,74,'pink'],[960,400,104,'cream'],[1010,600,44,'pink'],[1030,1290,56,'beacon'],[40,1330,40,'cream'],[110,1500,42,'beacon'],[960,1460,62,'pink'],[200,276,32,'beacon'],[540,1600,36,'cream']];
+const C = {pink:'#F0559A', cream:'#FFF1CF', beacon:'#FED141'};
+const sheet = document.querySelector('.sheet');
+for (const [x, y, s, c] of SPARKS[mode + (text ? '-text' : '')]) {
+  sheet.insertAdjacentHTML('beforeend',
+    `<svg class="spark" style="left:${x - s/2}px;top:${y - s/2}px;width:${s}px;height:${s}px;fill:${C[c]}"><use href="#sp"/></svg>`);
+}
+</script>
+</body>
+</html>

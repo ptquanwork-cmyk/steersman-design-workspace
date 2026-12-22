@@ -1,0 +1,362 @@
+{
+"1": [
+{
+"type": "insert_fill",
+"page_id": "PAGE1",
+"asset_type": "image",
+"asset_id": "MAHcZQYOEJI",
+"alt_text": "photo",
+"left": 0.0,
+"top": 0.0,
+"width": 1080.0,
+"height": 1350.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE1",
+"asset_type": "image",
+"asset_id": "MAHcZQDltx4",
+"alt_text": "shade",
+"left": 0.0,
+"top": 0.0,
+"width": 1080.0,
+"height": 1350.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE1",
+"asset_type": "image",
+"asset_id": "MAHcZWxXsEc",
+"alt_text": "kicker",
+"left": 419.5,
+"top": 146.5,
+"width": 241.5,
+"height": 33.5
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE1",
+"asset_type": "image",
+"asset_id": "MAHcZZ5AC94",
+"alt_text": "title",
+"left": 227.0,
+"top": 178.5,
+"width": 624.5,
+"height": 156.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE1",
+"asset_type": "image",
+"asset_id": "MAHcZXWFDxM",
+"alt_text": "offer-200k",
+"left": 193.5,
+"top": 349.0,
+"width": 192.0,
+"height": 43.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE1",
+"asset_type": "image",
+"asset_id": "MAHcZT6TazE",
+"alt_text": "offer-text",
+"left": 404.0,
+"top": 346.5,
+"width": 484.0,
+"height": 49.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE1",
+"asset_type": "image",
+"asset_id": "MAHcZQgNSmo",
+"alt_text": "label-1",
+"left": 38.0,
+"top": 496.0,
+"width": 156.0,
+"height": 51.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE1",
+"asset_type": "image",
+"asset_id": "MAHcZevt_qk",
+"alt_text": "label-2",
+"left": 851.0,
+"top": 496.0,
+"width": 188.5,
+"height": 51.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE1",
+"asset_type": "image",
+"asset_id": "MAHcZUbOcpw",
+"alt_text": "label-3",
+"left": 30.0,
+"top": 786.0,
+"width": 152.0,
+"height": 51.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE1",
+"asset_type": "image",
+"asset_id": "MAHcZaS110s",
+"alt_text": "label-4",
+"left": 912.0,
+"top": 1082.0,
+"width": 135.5,
+"height": 89.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE1",
+"asset_type": "image",
+"asset_id": "MAHcZXlY8MQ",
+"alt_text": "arrow-1",
+"left": 142.0,
+"top": 545.0,
+"width": 206.0,
+"height": 170.5
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE1",
+"asset_type": "image",
+"asset_id": "MAHcZfePxJA",
+"alt_text": "arrow-2",
+"left": 971.0,
+"top": 544.5,
+"width": 42.0,
+"height": 157.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE1",
+"asset_type": "image",
+"asset_id": "MAHcZfGmov0",
+"alt_text": "arrow-3",
+"left": 141.5,
+"top": 832.5,
+"width": 130.5,
+"height": 119.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE1",
+"asset_type": "image",
+"asset_id": "MAHcZQvFwOI",
+"alt_text": "arrow-4",
+"left": 869.0,
+"top": 980.0,
+"width": 79.5,
+"height": 107.5
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE1",
+"asset_type": "image",
+"asset_id": "MAHcZVjvS5I",
+"alt_text": "logo",
+"left": 424.0,
+"top": 56.0,
+"width": 232.0,
+"height": 60.0
+}
+],
+"2": [
+{
+"type": "insert_fill",
+"page_id": "PAGE2",
+"asset_type": "image",
+"asset_id": "MAHcZcYyudM",
+"alt_text": "photo",
+"left": 0.0,
+"top": 527.5,
+"width": 1080.0,
+"height": 822.5
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE2",
+"asset_type": "image",
+"asset_id": "MAHcZVQcnVI",
+"alt_text": "kicker",
+"left": 273.0,
+"top": 185.0,
+"width": 533.0,
+"height": 39.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE2",
+"asset_type": "image",
+"asset_id": "MAHcZXI7jII",
+"alt_text": "title",
+"left": 297.0,
+"top": 222.5,
+"width": 485.0,
+"height": 157.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE2",
+"asset_type": "image",
+"asset_id": "MAHcZXlyBJY",
+"alt_text": "sub",
+"left": 324.5,
+"top": 387.5,
+"width": 430.5,
+"height": 63.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE2",
+"asset_type": "image",
+"asset_id": "MAHcZVjvS5I",
+"alt_text": "logo",
+"left": 424.0,
+"top": 56.0,
+"width": 232.0,
+"height": 60.0
+}
+],
+"3": [
+{
+"type": "insert_fill",
+"page_id": "PAGE3",
+"asset_type": "image",
+"asset_id": "MAHcZWmz7NY",
+"alt_text": "photo",
+"left": 0.0,
+"top": 527.5,
+"width": 1080.0,
+"height": 822.5
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE3",
+"asset_type": "image",
+"asset_id": "MAHcZVQcnVI",
+"alt_text": "kicker",
+"left": 273.0,
+"top": 185.0,
+"width": 533.0,
+"height": 39.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE3",
+"asset_type": "image",
+"asset_id": "MAHcZX9pYWM",
+"alt_text": "title",
+"left": 133.5,
+"top": 222.5,
+"width": 809.0,
+"height": 157.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE3",
+"asset_type": "image",
+"asset_id": "MAHcZWKLzLo",
+"alt_text": "sub",
+"left": 308.0,
+"top": 387.5,
+"width": 463.0,
+"height": 63.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE3",
+"asset_type": "image",
+"asset_id": "MAHcZVjvS5I",
+"alt_text": "logo",
+"left": 424.0,
+"top": 56.0,
+"width": 232.0,
+"height": 60.0
+}
+],
+"4": [
+{
+"type": "insert_fill",
+"page_id": "PAGE4",
+"asset_type": "image",
+"asset_id": "MAHcZaO5-xY",
+"alt_text": "photo",
+"left": 0.0,
+"top": 70.5,
+"width": 1080.0,
+"height": 1279.5
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE4",
+"asset_type": "image",
+"asset_id": "MAHcZS38iAU",
+"alt_text": "shade",
+"left": 0.0,
+"top": 0.0,
+"width": 1080.0,
+"height": 519.5
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE4",
+"asset_type": "image",
+"asset_id": "MAHcZVQcnVI",
+"alt_text": "kicker",
+"left": 273.0,
+"top": 159.0,
+"width": 533.0,
+"height": 39.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE4",
+"asset_type": "image",
+"asset_id": "MAHcZR3APiE",
+"alt_text": "title",
+"left": 221.5,
+"top": 196.5,
+"width": 635.0,
+"height": 157.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE4",
+"asset_type": "image",
+"asset_id": "MAHcZXWFDxM",
+"alt_text": "offer-200k",
+"left": 193.5,
+"top": 367.0,
+"width": 192.0,
+"height": 43.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE4",
+"asset_type": "image",
+"asset_id": "MAHcZT6TazE",
+"alt_text": "offer-text",
+"left": 404.0,
+"top": 364.5,
+"width": 484.0,
+"height": 49.0
+},
+{
+"type": "insert_fill",
+"page_id": "PAGE4",
+"asset_type": "image",
+"asset_id": "MAHcZVjvS5I",
+"alt_text": "logo",
+"left": 424.0,
+"top": 56.0,
+"width": 232.0,
+"height": 60.0
+}
+]
+}

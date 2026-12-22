@@ -1,0 +1,11 @@
+canva/s1/00-photo.jpg {"mediaId":"MAHcZlI_TFI"}
+canva/s1/01-shade.png {"mediaId":"MAHcZht-mrw"}
+canva/s1/06-label-1.png {"mediaId":"MAHcZvkoS-8"}
+canva/s1/07-label-2.png {"mediaId":"MAHcZrzuAX4"}
+canva/s1/10-arrow-1.png {"mediaId":"MAHcZhZPR2A"}
+canva/s1/11-arrow-2.png {"mediaId":"MAHcZjSDf0U"}
+canva/s1/12-arrow-3.png {"mediaId":"MAHcZorluTc"}
+canva/s1/13-arrow-4.png {"mediaId":"MAHcZnP3Fvw"}
+canva/s4/00-photo.png {"mediaId":"MAHcZjsQeJ8"}
+canva/s4/01-shade.png {"mediaId":"MAHcZnrKTQw"}
+canva/s4/03-title.png {"mediaId":"MAHcZuHDvIE"}

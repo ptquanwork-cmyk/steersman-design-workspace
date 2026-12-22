@@ -1,0 +1,64 @@
+<!doctype html>
+<!-- Tuesday Mega Chicken — Ji Pai ref layout on Steersman yellow.
+     ?f=post|story  &chicken=0|1  &text=0|1  &deco=0|1   (rendered by render_v2.py) -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Brico;src:url("../../01-Elements/Package to understand Steerman/Steersman-Marketing-Brand-Kit-2026-10-06/09-Fonts-and-Logos/Fonts/Core/BricolageGrotesque-ExtraBold.ttf")}
+@font-face{font-family:Comm;font-weight:700;src:url("../../01-Elements/Package to understand Steerman/Steersman-Marketing-Brand-Kit-2026-10-06/09-Fonts-and-Logos/Fonts/Core/Commissioner-Bold.ttf")}
+@font-face{font-family:Comm;font-weight:600;src:url("../../01-Elements/Package to understand Steerman/Steersman-Marketing-Brand-Kit-2026-10-06/09-Fonts-and-Logos/Fonts/Core/Commissioner-SemiBold.ttf")}
+@font-face{font-family:Brush;src:url("file:///C:/Windows/Fonts/STXINGKA.TTF")}
+:root{--bg:#FED141;--ink:#003C71;--deep:#EDB21A;--red:#D9261C}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:var(--h);background:var(--bg);overflow:hidden;position:relative}
+.a{position:absolute}
+#kanji{font-family:Brush;color:var(--deep);writing-mode:vertical-rl;line-height:1;letter-spacing:-.04em}
+#logo{left:50%;transform:translateX(-50%)}
+#side{font-family:Comm;font-weight:700;color:var(--ink);writing-mode:vertical-rl;font-size:34px;line-height:1.15;letter-spacing:.06em;text-align:center}
+#head{font-family:Brico;color:var(--ink);text-align:left;line-height:1.4;letter-spacing:-.01em}
+#body{font-family:Comm;font-weight:600;color:var(--ink);text-align:center;width:100%;left:0;line-height:1.45}
+#burst text{font-family:Comm;font-weight:700;fill:var(--red)}
+svg.sq path{fill:none;stroke:var(--ink);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+#chicken{filter:drop-shadow(14px 22px 26px rgba(110,60,0,.35))}
+</style></head><body>
+<svg id="sqR" class="a sq"><path/></svg>
+<svg id="sqL" class="a sq"><path/></svg>
+<svg id="slashT" class="a sq"><path d="M8 34 L44 6 M30 46 L66 18"/></svg>
+<svg id="slashB" class="a sq"><path d="M8 34 L44 6 M30 46 L66 18"/></svg>
+<img id="logo" class="a" src="components/logo-anchor.png">
+<div id="side" class="a txt">TUESDAY ONLY<br>MEGA CHICKEN</div>
+<div id="head" class="a txt">GÀ RÁN SIÊU TO<br>KHỔNG LỒ</div>
+<div id="body" class="a txt">Chỉ có vào Thứ 3 mỗi tuần<br>Số lượng có giới hạn<br>(first come, first serve)</div>
+<img id="chicken" class="a" src="components/jipai-hand.png">
+<svg id="burst" class="a" viewBox="-130 -130 260 260"><polygon fill="#fff"/>
+  <text class="txt" y="-4" text-anchor="middle" font-size="64">30CM</text>
+  <text class="txt" y="50" text-anchor="middle" font-size="34">SIÊU TO</text></svg>
+<script>
+const q = new URLSearchParams(location.search), story = q.get("f") === "story";
+const H = story ? 1920 : 1350; document.body.style.setProperty("--h", H + "px");
+// layout px — post mirrors the ref page at 0.9 scale; story = same blocks pushed into the 9:16 safe zone
+const L = story ? {
+  kanji:[790,280,330], logo:[120,300], side:[96,520], slashT:[110,450], slashB:[110,840], head:[200,500,104],
+  body:[815,30], chicken:[180,950,740], burst:[30,960,280], sqR:[640,970,320,420], sqL:[50,1270,170,560]
+} : {
+  kanji:[790,40,300], logo:[56,250], side:[96,170], slashT:[110,105], slashB:[110,445], head:[200,120,92],
+  body:[408,24], chicken:[205,525,640], burst:[40,530,250], sqR:[650,545,300,360], sqL:[60,770,160,520]
+};
+const $ = id => document.getElementById(id), px = v => v + "px";
+$("logo").style.top = px(L.logo[0]); $("logo").style.width = px(L.logo[1]);
+$("side").style.left = px(L.side[0]); $("side").style.top = px(L.side[1]);
+for (const s of ["slashT","slashB"]) Object.assign($(s).style, {left:px(L[s][0]), top:px(L[s][1]), width:"74px", height:"52px"});
+Object.assign($("head").style, {left:px(L.head[0]), top:px(L.head[1]), fontSize:px(L.head[2])});
+Object.assign($("body").style, {top:px(L.body[0]), fontSize:px(L.body[1])});
+const c = $("chicken"); Object.assign(c.style, {left:px(L.chicken[0]), top:px(L.chicken[1]), width:px(L.chicken[2])});
+// starburst like the ref "ほぼ原寸大" badge: 16 spikes, slightly irregular
+const pts = []; for (let i = 0; i < 32; i++) { const r = i % 2 ? 92 : 128 - (i % 4) * 4, t = i * Math.PI / 16 - .2; pts.push((r*Math.cos(t)).toFixed(1) + "," + (r*Math.sin(t)).toFixed(1)); }
+$("burst").querySelector("polygon").setAttribute("points", pts.join(" "));
+Object.assign($("burst").style, {left:px(L.burst[0]), top:px(L.burst[1]), width:px(L.burst[2]), height:px(L.burst[2]), transform:"rotate(-8deg)"});
+// hand-drawn squiggles: right = loop-de-loop coming off the top-right (ref), left = zig-zag down the side
+function sq(id, [x, y, w, h], d) { const s = $(id); Object.assign(s.style, {left:px(x), top:px(y), width:px(w), height:px(h)}); s.setAttribute("viewBox", `0 0 ${w} ${h}`); s.querySelector("path").setAttribute("d", d(w, h)); }
+sq("sqR", L.sqR, (w, h) => `M10 ${h*.12} C ${w*.25} ${h*.2}, ${w*.45} ${h*.02}, ${w*.62} ${h*.08} S ${w*.72} ${h*.3}, ${w*.55} ${h*.42} S ${w*.5} ${h*.62}, ${w*.78} ${h*.6} S ${w*.82} ${h*.85}, ${w*.62} ${h*.9} S ${w*.86} ${h*.98}, ${w-10} ${h*.86}`);
+sq("sqL", L.sqL, (w, h) => `M${w*.25} 10 C ${w*.75} ${h*.05}, ${w*.85} ${h*.14}, ${w*.35} ${h*.2} C ${w*.05} ${h*.28}, ${w*.95} ${h*.32}, ${w*.4} ${h*.44} C ${w*.02} ${h*.52}, ${w*.9} ${h*.6}, ${w*.45} ${h*.7} C ${w*.1} ${h*.8}, ${w*.85} ${h*.86}, ${w*.6} ${h-10}`);
+if (q.get("chicken") === "0") c.remove();
+if (q.get("text") === "0") document.querySelectorAll(".txt").forEach(e => e.remove());
+document.fonts.ready.then(() => document.body.dataset.ready = 1);
+</script></body></html>

@@ -1,0 +1,24 @@
+{
+  "checks": [
+    {
+      "type": "Post",
+      "width": 1080,
+      "height": 1080,
+      "changedPixelsOutsideEditMask": 0,
+      "originalLogoSVGUsed": true,
+      "logoWidth": 450,
+      "logoTop": 266,
+      "originalUpperFacePixelsPreserved": true
+    },
+    {
+      "type": "Story",
+      "width": 1080,
+      "height": 1920,
+      "changedPixelsOutsideEditMask": 0,
+      "originalLogoSVGUsed": true,
+      "logoWidth": 500,
+      "logoTop": 439,
+      "originalUpperFacePixelsPreserved": true
+    }
+  ]
+}

@@ -1,0 +1,548 @@
+{
+ "sq": {
+  "w": 1080,
+  "h": 1080,
+  "layers": [
+   {
+    "kind": "image",
+    "id": "wear",
+    "asset": "wear-sq",
+    "box": [
+     0,
+     0,
+     1080,
+     1080
+    ]
+   },
+   {
+    "kind": "shape",
+    "id": "blob",
+    "path": "M90 40C300 -10 720 10 930 50C1010 70 1000 200 985 320C970 450 1000 560 880 585C650 620 330 600 120 580C20 570 0 470 10 330C20 200 -10 70 90 40Z",
+    "vb": [
+     1000,
+     600
+    ],
+    "box": [
+     58,
+     250,
+     964,
+     380
+    ],
+    "color": "#051C2C"
+   },
+   {
+    "kind": "image",
+    "id": "pint",
+    "asset": "ink-pint",
+    "box": [
+     120,
+     760,
+     142.6,
+     280
+    ]
+   },
+   {
+    "kind": "image",
+    "id": "keg",
+    "asset": "ink-keg",
+    "box": [
+     819.7,
+     790,
+     150.3,
+     250
+    ]
+   },
+   {
+    "kind": "image",
+    "id": "can",
+    "asset": "can-mystery",
+    "box": [
+     446,
+     706,
+     195.4,
+     340
+    ]
+   },
+   {
+    "kind": "text",
+    "id": "q",
+    "box": [
+     491.7,
+     749.6,
+     103.6,
+     250.8
+    ],
+    "el": [
+     446,
+     780,
+     195,
+     190
+    ],
+    "tight": [
+     503.1,
+     761,
+     80.8,
+     228
+    ],
+    "text": "?",
+    "size": 190,
+    "color": "#C51D2C",
+    "align": "center",
+    "lh": 1,
+    "ls": 0,
+    "font": "BrEB",
+    "asset": "t-q"
+   },
+   {
+    "kind": "shape",
+    "id": "pill",
+    "path": "M25 0H195A25 25 0 0 1 195 50H25A25 25 0 0 1 25 0Z",
+    "vb": [
+     220,
+     50
+    ],
+    "box": [
+     310,
+     592,
+     460,
+     68
+    ],
+    "color": "#C51D2C"
+   },
+   {
+    "kind": "image",
+    "id": "st",
+    "asset": "st",
+    "box": [
+     400,
+     58,
+     280,
+     71.8
+    ]
+   },
+   {
+    "kind": "text",
+    "id": "date",
+    "box": [
+     53.6,
+     59.6,
+     229,
+     92.8
+    ],
+    "el": [
+     56,
+     66,
+     224.2,
+     80
+    ],
+    "tight": [
+     56,
+     62,
+     224.2,
+     88
+    ],
+    "text": "10TH\nDECEMBER",
+    "size": 40,
+    "color": "#F5E1A4",
+    "align": "start",
+    "lh": 1,
+    "ls": 0,
+    "font": "BrEB",
+    "asset": "t-date"
+   },
+   {
+    "kind": "text",
+    "id": "time",
+    "box": [
+     907.6,
+     59.6,
+     118.8,
+     92.8
+    ],
+    "el": [
+     910,
+     66,
+     114,
+     80
+    ],
+    "tight": [
+     910,
+     62,
+     114,
+     88
+    ],
+    "text": "6PM -\nLATE",
+    "size": 40,
+    "color": "#F5E1A4",
+    "align": "end",
+    "lh": 1,
+    "ls": 0,
+    "font": "BrEB",
+    "asset": "t-time"
+   },
+   {
+    "kind": "text",
+    "id": "addr",
+    "box": [
+     262.1,
+     192.8,
+     555.8,
+     26.4
+    ],
+    "el": [
+     0,
+     196,
+     1080,
+     20
+    ],
+    "tight": [
+     263.3,
+     194,
+     553.4,
+     24
+    ],
+    "text": "84 PHAM VIET CHANH, BINH THANH DISTRICT",
+    "size": 20,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 1,
+    "ls": 0.13999999999999999,
+    "font": "ComSB",
+    "asset": "t-addr"
+   },
+   {
+    "kind": "text",
+    "id": "h1",
+    "box": [
+     98.7,
+     262.8,
+     882.6,
+     342.1
+    ],
+    "el": [
+     0,
+     296,
+     1080,
+     277.2
+    ],
+    "tight": [
+     107.9,
+     272,
+     864.1,
+     323.6
+    ],
+    "text": "TAP\nTAKE-OVER",
+    "size": 154,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 0.8999999999999999,
+    "ls": 0,
+    "font": "BrEB",
+    "asset": "t-h1"
+   },
+   {
+    "kind": "text",
+    "id": "special",
+    "box": [
+     340.6,
+     601,
+     398.9,
+     45.1
+    ],
+    "el": [
+     0,
+     607,
+     1080,
+     34
+    ],
+    "tight": [
+     342.6,
+     603,
+     394.8,
+     41
+    ],
+    "text": "SPECIAL BREWERY",
+    "size": 34,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 1,
+    "ls": 0.16,
+    "font": "BrB",
+    "asset": "t-special"
+   }
+  ]
+ },
+ "story": {
+  "w": 1080,
+  "h": 1920,
+  "layers": [
+   {
+    "kind": "image",
+    "id": "wear",
+    "asset": "wear-story",
+    "box": [
+     0,
+     0,
+     1080,
+     1920
+    ]
+   },
+   {
+    "kind": "shape",
+    "id": "blob",
+    "path": "M90 40C300 -10 720 10 930 50C1010 70 1000 200 985 320C970 450 1000 560 880 585C650 620 330 600 120 580C20 570 0 470 10 330C20 200 -10 70 90 40Z",
+    "vb": [
+     1000,
+     600
+    ],
+    "box": [
+     40,
+     610,
+     1000,
+     500
+    ],
+    "color": "#051C2C"
+   },
+   {
+    "kind": "image",
+    "id": "pint",
+    "asset": "ink-pint",
+    "box": [
+     80,
+     1350,
+     163,
+     320
+    ]
+   },
+   {
+    "kind": "image",
+    "id": "keg",
+    "asset": "ink-keg",
+    "box": [
+     838.6,
+     1390,
+     171.4,
+     285
+    ]
+   },
+   {
+    "kind": "image",
+    "id": "can",
+    "asset": "can-mystery",
+    "box": [
+     402,
+     1200,
+     273.6,
+     476
+    ]
+   },
+   {
+    "kind": "text",
+    "id": "q",
+    "box": [
+     468.2,
+     1262.4,
+     141.7,
+     343.2
+    ],
+    "el": [
+     402,
+     1304,
+     274,
+     260
+    ],
+    "tight": [
+     483.8,
+     1278,
+     110.5,
+     312
+    ],
+    "text": "?",
+    "size": 260,
+    "color": "#C51D2C",
+    "align": "center",
+    "lh": 1,
+    "ls": 0,
+    "font": "BrEB",
+    "asset": "t-q"
+   },
+   {
+    "kind": "shape",
+    "id": "pill",
+    "path": "M25 0H195A25 25 0 0 1 195 50H25A25 25 0 0 1 25 0Z",
+    "vb": [
+     220,
+     50
+    ],
+    "box": [
+     250,
+     1060,
+     580,
+     84
+    ],
+    "color": "#C51D2C"
+   },
+   {
+    "kind": "image",
+    "id": "st",
+    "asset": "st",
+    "box": [
+     375,
+     250,
+     330,
+     84.6
+    ]
+   },
+   {
+    "kind": "text",
+    "id": "date",
+    "box": [
+     60.8,
+     440.8,
+     309.2,
+     125.5
+    ],
+    "el": [
+     64,
+     450,
+     302.7,
+     108
+    ],
+    "tight": [
+     64,
+     444,
+     302.7,
+     119
+    ],
+    "text": "10TH\nDECEMBER",
+    "size": 54,
+    "color": "#F5E1A4",
+    "align": "start",
+    "lh": 1,
+    "ls": 0,
+    "font": "BrEB",
+    "asset": "t-date"
+   },
+   {
+    "kind": "text",
+    "id": "time",
+    "box": [
+     858.9,
+     440.8,
+     160.4,
+     125.5
+    ],
+    "el": [
+     862.1,
+     450,
+     153.9,
+     108
+    ],
+    "tight": [
+     862.1,
+     444,
+     153.9,
+     119
+    ],
+    "text": "6PM -\nLATE",
+    "size": 54,
+    "color": "#F5E1A4",
+    "align": "end",
+    "lh": 1,
+    "ls": 0,
+    "font": "BrEB",
+    "asset": "t-time"
+   },
+   {
+    "kind": "text",
+    "id": "addr",
+    "box": [
+     206.5,
+     1725.6,
+     666.9,
+     31.9
+    ],
+    "el": [
+     0,
+     1730,
+     1080,
+     24
+    ],
+    "tight": [
+     208,
+     1727,
+     664,
+     29
+    ],
+    "text": "84 PHAM VIET CHANH, BINH THANH DISTRICT",
+    "size": 24,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 1,
+    "ls": 0.13999999999999999,
+    "font": "ComSB",
+    "asset": "t-addr"
+   },
+   {
+    "kind": "text",
+    "id": "h1",
+    "box": [
+     64.3,
+     633,
+     951.4,
+     368.3
+    ],
+    "el": [
+     0,
+     668,
+     1080,
+     298.8
+    ],
+    "tight": [
+     74.3,
+     643,
+     931.4,
+     348.4
+    ],
+    "text": "TAP\nTAKE-OVER",
+    "size": 166,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 0.9,
+    "ls": 0,
+    "font": "BrEB",
+    "asset": "t-h1"
+   },
+   {
+    "kind": "text",
+    "id": "special",
+    "box": [
+     281.9,
+     1070.4,
+     516.2,
+     58.3
+    ],
+    "el": [
+     0,
+     1078,
+     1080,
+     44
+    ],
+    "tight": [
+     284.5,
+     1073,
+     510.9,
+     53
+    ],
+    "text": "SPECIAL BREWERY",
+    "size": 44,
+    "color": "#F5E1A4",
+    "align": "center",
+    "lh": 1,
+    "ls": 0.16,
+    "font": "BrB",
+    "asset": "t-special"
+   }
+  ]
+ }
+}

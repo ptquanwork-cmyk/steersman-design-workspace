@@ -1,0 +1,116 @@
+<!doctype html>
+<!-- Steersman x Heart of Darkness tap takeover, 10.12. ?f=sq|story|ev|fb
+     Refs: Oslow "Bar Take-Over" (date | logo | time header, giant sans on a blob) + Suelo x Pablo (worn sleeve, xerox line art).
+     Layers: [data-layer] = image/shape element, .txt = live text (becomes editable Canva text). -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:BrEB;src:url(fonts/BricolageGrotesque-ExtraBold.ttf)}
+@font-face{font-family:BrB;src:url(fonts/BricolageGrotesque-Bold.ttf)}
+@font-face{font-family:ComSB;src:url(fonts/Commissioner-SemiBold.ttf)}
+:root{--hz:#003C71;--cv:#F5E1A4;--an:#051C2C;--red:#C51D2C}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--hz);position:relative;overflow:hidden;color:var(--cv)}
+body>*,.abs{position:absolute}
+img{display:block}
+.txt{font-family:BrEB;line-height:1;white-space:pre}
+#wear{left:0;top:0;width:100%;height:100%}
+#blob{fill:var(--an)}
+#lock{display:flex;align-items:center;left:0;right:0;justify-content:center}
+#lock #x{position:static;font-family:BrB}
+#date{text-align:left}#time{text-align:right}
+#addr,#from{font-family:ComSB;letter-spacing:.14em;text-align:center}
+#h1{text-align:center;line-height:.9}
+#pill{fill:var(--red)}
+#popup{font-family:BrB;letter-spacing:.16em;text-align:center}
+#beers{line-height:.95}
+#from{text-align:left;letter-spacing:.08em;line-height:1.3}
+/* ?c=beacon: Beacon bg, Anchor ink/text, Beacon type on the Anchor blob + red pill (art swapped to *-anchor in JS) */
+body.beacon{background:#FED141;color:var(--an)}
+.beacon #h1,.beacon #popup{color:#FED141}
+
+/* 1:1 post 1080 */
+body.sq{width:1080px;height:1080px}
+.sq #lock{top:56px;height:104px;gap:22px}.sq #st{width:236px}.sq #hod{height:104px}.sq #x{font-size:40px}
+.sq #date{left:56px;top:66px;font-size:40px}.sq #time{right:56px;top:66px;font-size:40px}
+.sq #addr{left:0;width:1080px;top:192px;font-size:20px}
+.sq #blob{left:58px;top:246px;width:964px;height:404px}
+.sq #h1{left:0;width:1080px;top:292px;font-size:154px}
+.sq #pill{left:430px;top:574px;width:220px;height:50px}.sq #popup{left:430px;width:220px;top:586px;font-size:26px}
+.sq #can{left:449px;top:706px;height:340px}  /* teaser #can spot: before/after match */
+.sq #beers{left:56px;top:800px;font-size:44px}.sq #from{left:56px;top:904px;font-size:18px}
+.sq #pint{left:874px;top:744px;height:296px}
+
+/* 9:16 story 1080x1920 (IG top ~250px and bottom ~220px are UI) */
+body.story{width:1080px;height:1920px}
+.story #lock{top:236px;height:132px;gap:28px}.story #st{width:300px}.story #hod{height:132px}.story #x{font-size:50px}
+.story #date{left:64px;top:440px;font-size:54px}.story #time{right:64px;top:440px;font-size:54px}
+.story #blob{left:40px;top:600px;width:1000px;height:520px}
+.story #h1{left:0;width:1080px;top:660px;font-size:166px}
+.story #pill{left:400px;top:1002px;width:280px;height:62px}.story #popup{left:400px;width:280px;top:1017px;font-size:32px}
+.story #beers{left:0;width:1080px;top:1170px;font-size:70px;text-align:center}
+.story #from{left:0;width:1080px;top:1256px;font-size:24px;text-align:center;letter-spacing:.14em}
+.story #can{left:429px;top:1326px;height:400px}
+.story #pint{left:60px;top:1420px;height:300px}.story #keg{right:60px;top:1440px;height:280px}
+.story #addr{left:0;width:1080px;top:1760px;font-size:24px}
+
+/* FB event cover 1920x1005 */
+body.ev{width:1920px;height:1005px}
+.ev #lock{top:58px;height:116px;gap:26px}.ev #st{width:262px}.ev #hod{height:116px}.ev #x{font-size:44px}
+.ev #date{left:80px;top:72px;font-size:50px}.ev #time{right:80px;top:72px;font-size:50px}
+.ev #addr{left:0;width:1920px;top:212px;font-size:22px}
+.ev #blob{left:500px;top:272px;width:920px;height:462px}
+.ev #h1{left:500px;width:920px;top:326px;font-size:152px}
+.ev #pill{left:840px;top:648px;width:240px;height:54px}.ev #popup{left:840px;width:240px;top:661px;font-size:28px}
+.ev #beers{left:0;width:1920px;top:790px;font-size:64px;text-align:center}
+.ev #from{left:0;width:1920px;top:868px;font-size:22px;text-align:center;letter-spacing:.14em}
+.ev #can{left:164px;top:600px;height:350px}
+.ev #pint{right:270px;top:620px;height:340px}.ev #keg{right:70px;top:640px;height:320px}
+
+/* FB page cover 1640x624; mobile shows only the centre ~1110px */
+body.fb{width:1640px;height:624px}
+.fb #lock{top:34px;height:92px;gap:20px}.fb #st{width:212px}.fb #hod{height:92px}.fb #x{font-size:36px}
+.fb #blob{left:300px;top:146px;width:1040px;height:226px}
+.fb #h1{left:300px;width:1040px;top:196px;font-size:124px}
+.fb #beers{left:0;width:1640px;top:396px;font-size:44px;text-align:center}
+.fb #date{left:0;width:1640px;top:458px;font-size:34px;text-align:center}
+.fb #addr{left:0;width:1640px;top:510px;font-size:19px}
+.fb #can{left:87px;top:340px;height:270px}
+.fb #pint{right:200px;top:330px;height:280px}.fb #keg{right:40px;top:350px;height:260px}
+</style></head>
+<body>
+<img id="wear" data-layer>
+<svg id="blob" data-layer data-shape viewBox="0 0 1000 600" preserveAspectRatio="none"><path d="M90 40C300 -10 720 10 930 50C1010 70 1000 200 985 320C970 450 1000 560 880 585C650 620 330 600 120 580C20 570 0 470 10 330C20 200 -10 70 90 40Z"/></svg>
+<img id="can" src="assets/hod-can-tropical-bia.png" data-layer><!-- reveal of the teaser mystery can; HoD Shopify mockup -->
+<img id="pint" src="assets/ink-pint.png" data-layer>
+<img id="keg" src="assets/ink-keg.png" data-layer>
+<svg id="pill" data-layer data-shape data-round="1" viewBox="0 0 220 50" preserveAspectRatio="none"><rect width="220" height="50" rx="25"/></svg>
+<div id="lock"><img id="st" src="assets/steersman-vert-canvas.svg" data-layer><span id="x" class="txt">×</span><img id="hod" src="assets/hod-logo.png" data-layer></div>
+<div id="date" class="txt">10TH
+DECEMBER</div>
+<div id="time" class="txt">6PM -
+LATE</div>
+<div id="addr" class="txt">84 PHAM VIET CHANH, BINH THANH DISTRICT</div>
+<div id="h1" class="txt">TAP
+TAKE-OVER</div>
+<div id="popup" class="txt">POP-UP</div>
+<div id="beers" class="txt">5 DIFFERENT
+BEERS</div>
+<div id="from" class="txt">FROM HEART OF
+DARKNESS BREWERY</div>
+<script>
+const f = new URLSearchParams(location.search).get('f') || 'sq';
+const beacon = new URLSearchParams(location.search).get('c') === 'beacon';
+document.body.className = f + (beacon ? ' beacon' : '');
+document.getElementById('wear').src = `assets/wear-${f}${beacon ? '-anchor' : ''}.png`;
+if (beacon) ['pint', 'keg', 'st'].forEach(i => { const e = document.getElementById(i); e.src = e.getAttribute('src').replace(/-canvas\.svg$|\.png$/, m => m === '.png' ? '-anchor.png' : '-anchor.svg'); });
+// per-format copy/visibility tweaks
+const one = id => document.getElementById(id);
+if (f === 'sq') one('keg').remove();
+if (f === 'story' || f === 'ev') { one('beers').textContent = '5 DIFFERENT BEERS'; one('from').textContent = 'FROM HEART OF DARKNESS BREWERY'; }
+if (f === 'fb') { one('beers').textContent = '5 DIFFERENT BEERS  ·  POP-UP'; one('h1').textContent = 'TAP TAKE-OVER';
+  one('date').textContent = '10TH DECEMBER  ·  6PM - LATE'; ['time','pill','popup','from'].forEach(i => one(i).remove()); }
+// scale svg shapes to their css box
+document.querySelectorAll('svg[data-shape]').forEach(s => { const r = s.getBoundingClientRect(); s.setAttribute('width', r.width); s.setAttribute('height', r.height); });
+Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode().catch(() => {}))]).then(() => document.body.dataset.ready = 1);
+</script>
+</body></html>

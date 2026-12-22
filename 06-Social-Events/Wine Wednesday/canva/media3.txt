@@ -1,0 +1,4 @@
+canva/s1/00-photo.jpg {"mediaId":"MAHcZ3x9aCc"}
+canva/s1/07-label-2.png {"mediaId":"MAHcZ_E0a-Q"}
+canva/s1/10-arrow-1.png {"mediaId":"MAHcZ_Clwnw"}
+canva/s1/11-arrow-2.png {"mediaId":"MAHcZ5IhdJ0"}

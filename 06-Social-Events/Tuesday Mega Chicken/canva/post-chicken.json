@@ -1,0 +1,172 @@
+{
+ "height": 1350,
+ "layers": [
+  {
+   "id": "sqR",
+   "file": "canva\\post-chicken\\sqR.png",
+   "box": [
+    656.5,
+    565.5,
+    287.0,
+    323.0
+   ]
+  },
+  {
+   "id": "sqL",
+   "file": "canva\\post-chicken\\sqL.png",
+   "box": [
+    96.5,
+    776.5,
+    76.0,
+    507.0
+   ]
+  },
+  {
+   "id": "slashT",
+   "file": "canva\\post-chicken\\slashT.png",
+   "box": [
+    114.5,
+    107.5,
+    65.0,
+    47.0
+   ]
+  },
+  {
+   "id": "slashB",
+   "file": "canva\\post-chicken\\slashB.png",
+   "box": [
+    114.5,
+    447.5,
+    65.0,
+    47.0
+   ]
+  },
+  {
+   "id": "logo",
+   "file": "canva\\post-chicken\\logo.png",
+   "box": [
+    415.0,
+    56.0,
+    250.0,
+    18.0
+   ]
+  },
+  {
+   "id": "side",
+   "file": "canva\\post-chicken\\side.png",
+   "box": [
+    101.0,
+    171.5,
+    65.5,
+    279.5
+   ]
+  },
+  {
+   "id": "head",
+   "file": "canva\\post-chicken\\head.png",
+   "box": [
+    203.5,
+    129.5,
+    710.0,
+    214.5
+   ]
+  },
+  {
+   "id": "body",
+   "file": "canva\\post-chicken\\body.png",
+   "box": [
+    400.0,
+    410.5,
+    279.5,
+    97.5
+   ]
+  },
+  {
+   "id": "chicken",
+   "file": "canva\\post-chicken\\chicken.png",
+   "box": [
+    165.0,
+    492.0,
+    744.5,
+    858.0
+   ]
+  },
+  {
+   "id": "burst",
+   "file": "canva\\post-chicken\\burst.png",
+   "box": [
+    48.5,
+    538.5,
+    233.0,
+    233.0
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "side",
+   "text": "TUESDAY ONLY\nMEGA CHICKEN",
+   "box": [
+    96,
+    170,
+    78.1875,
+    285.4375
+   ],
+   "size": 34,
+   "color": "rgb(0, 60, 113)",
+   "vertical": true
+  },
+  {
+   "id": "head",
+   "text": "GÀ RÁN SIÊU TO\nKHỔNG LỒ",
+   "box": [
+    200,
+    120,
+    716.234375,
+    257.59375
+   ],
+   "size": 92,
+   "color": "rgb(0, 60, 113)",
+   "vertical": false
+  },
+  {
+   "id": "body",
+   "text": "Chỉ có vào Thứ 3 mỗi tuần\nSố lượng có giới hạn\n(first come, first serve)",
+   "box": [
+    0,
+    408,
+    1080,
+    104.390625
+   ],
+   "size": 24,
+   "color": "rgb(0, 60, 113)",
+   "vertical": false
+  },
+  {
+   "id": "burst",
+   "text": null,
+   "box": [
+    67.52426147460938,
+    576.4125366210938,
+    186.92225646972656,
+    100.0440673828125
+   ],
+   "size": 64,
+   "color": "rgb(0, 0, 0)",
+   "vertical": false
+  },
+  {
+   "id": "burst",
+   "text": null,
+   "box": [
+    104.47157287597656,
+    661.1286010742188,
+    130.82037353515625,
+    57.21392822265625
+   ],
+   "size": 34,
+   "color": "rgb(0, 0, 0)",
+   "vertical": false
+  }
+ ]
+}

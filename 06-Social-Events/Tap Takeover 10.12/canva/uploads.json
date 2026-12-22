@@ -1,0 +1,62 @@
+{
+"wear-sq": {
+"mediaId": "MAHcloWiWPw"
+},
+"wear-story": {
+"mediaId": "MAHclrqtGF4"
+},
+"wear-ev": {
+"mediaId": "MAHclpihGMw"
+},
+"wear-fb": {
+"mediaId": "MAHclsVPX2M"
+},
+"ink-tap-tower": {
+"mediaId": "MAHclt4Di3k"
+},
+"ink-pint": {
+"mediaId": "MAHclovtR2E"
+},
+"ink-keg": {
+"mediaId": "MAHcltSvTBI"
+},
+"hod-logo": {
+"mediaId": "MAHclnM5rNs"
+},
+"st": {
+"mediaId": "MAHclw7y8ho",
+"note": "work/steersman-vert-canvas.png; old MAHclvhqt6E was a broken-image screenshot from layers.py"
+},
+"can-mystery": {
+"mediaId": "MAHcl0CDpVg"
+},
+"t-q": {
+"mediaId": "MAHcl7qNe0M"
+},
+"t-date": {
+"mediaId": "MAHclwIRw_c"
+},
+"t-time": {
+"mediaId": "MAHcl05TYhM"
+},
+"t-addr": {
+"mediaId": "MAHclwnHp4A"
+},
+"t-h1": {
+"mediaId": "MAHcl3Nnw6U"
+},
+"t-special": {
+"mediaId": "MAHcl2oqhM4"
+},
+"ink-pint-anchor": {
+"mediaId": "MAHcmA8CUtg"
+},
+"ink-keg-anchor": {
+"mediaId": "MAHcmHwoCWE"
+},
+"st-anchor": {
+"mediaId": "MAHcmCkoLpU",
+"note": "work/steersman-vert-anchor.png (Beacon teaser)"
+},
+"_": 0
+}

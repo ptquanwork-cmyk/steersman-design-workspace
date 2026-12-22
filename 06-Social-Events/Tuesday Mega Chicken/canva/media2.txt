@@ -1,0 +1,7 @@
+story-chicken/side.png {"mediaId":"MAHcXvKkgc8"}
+story-chicken/head.png {"mediaId":"MAHcXlVuVY8"}
+story-chicken/body.png {"mediaId":"MAHcXhBQMv0"}
+story-chicken/burst.png {"mediaId":"MAHcXi7J6sw"}
+story-wayne/wayne-beer.png {"mediaId":"MAHcXlC6Ixo"}
+story-wayne/copy-right.png {"mediaId":"MAHcXlc_kpo"}
+story-wayne/copy-left.png {"mediaId":"MAHcXvfZRXo"}
