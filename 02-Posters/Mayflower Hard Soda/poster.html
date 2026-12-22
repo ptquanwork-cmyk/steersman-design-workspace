@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mayflower x Steersman Hard Soda A4</title>
+<!-- A4 210x297. Mayflower moodboard (their menu cover): black + deep red band, white line-art ship/flowers,
+     red fret corners, League Spartan-style caps (Archivo wide/heavy stands in), 五月花 stamp -> NEW stamp on Peach. v3: on-tap glasses instead of cans. -->
+<style>
+@font-face{font-family:Archivo;src:url("assets/fonts/Archivo.ttf");font-weight:100 900;font-stretch:62% 125%}
+:root{--band:#841C13;--red:#C94736;--ink:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+@page{size:210mm 297mm;margin:0}
+html,body{width:210mm;height:297mm;background:#000;overflow:hidden}
+body{font-family:Archivo,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;position:relative}
+.abs{position:absolute}
+.band{left:68mm;width:74mm;top:0;bottom:0;background:var(--band)}
+.flowers{left:-6mm;top:-4mm;width:112mm;opacity:.2}
+.flowers.r{left:auto;right:-10mm;top:150mm;width:92mm;transform:scaleX(-1) rotate(8deg);opacity:.14}
+.wm{left:50%;top:118mm;width:58mm;transform:translateX(-50%);opacity:.07}
+.ship{left:50%;top:196mm;width:66mm;transform:translateX(-50%);opacity:.2}
+.fret{width:24mm}
+.fret.tr{right:6mm;top:6mm}.fret.tl{left:6mm;top:6mm;transform:scaleX(-1)}
+.fret.br{right:6mm;bottom:6mm;transform:scaleY(-1)}.fret.bl{left:6mm;bottom:6mm;transform:scale(-1)}
+.lock{left:0;right:0;top:11mm;display:flex;justify-content:center;align-items:center;gap:4mm}
+.lock .mf{height:17mm}.lock .x{font-weight:300;font-size:5mm;opacity:.85}.lock .sm{height:13.5mm}
+h1{left:0;right:0;top:36mm;text-align:center;font-weight:800;font-stretch:112%;font-size:23mm;line-height:1;letter-spacing:.06em;padding-left:.06em}
+.sub{left:0;right:0;top:62mm;text-align:center;font-weight:600;font-stretch:110%;font-size:3.6mm;letter-spacing:.34em;text-transform:uppercase}
+.sub b{color:var(--red);font-weight:800}
+.shadow{height:7mm;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.75),rgba(0,0,0,0))}
+.glass{display:block}
+.fruit{filter:drop-shadow(0 1.2mm 1.6mm rgba(0,0,0,.55))}
+.ice{display:block}
+.stamp{width:52mm;left:86mm;top:64.5mm;transform:rotate(-5deg)}
+.col{top:228mm;width:62mm;text-align:center}
+.col h2{font-weight:800;font-stretch:106%;font-size:5.7mm;letter-spacing:.03em;white-space:nowrap;line-height:1}
+.tags{display:flex;justify-content:center;gap:1.6mm;margin-top:2.6mm}
+.tag{background:var(--red);color:#fff;font-weight:800;font-stretch:108%;font-size:3.1mm;letter-spacing:.08em;padding:1mm 2mm .8mm;line-height:1}
+.col.peach .tag{background:#fff;color:var(--band)}
+.col.peach .tag.new{background:var(--red);color:#fff;box-shadow:0 0 0 .45mm #fff}
+.col p{margin-top:2.8mm;font-weight:400;font-stretch:100%;font-size:3.15mm;line-height:1.38;opacity:.88}
+.price{margin-top:3mm;font-weight:800;font-stretch:112%;font-size:9mm;line-height:1;letter-spacing:.02em}
+.foot{left:0;right:0;top:271mm;text-align:center;font-weight:700;font-stretch:110%;font-size:2.9mm;letter-spacing:.26em;text-transform:uppercase}
+.warn{left:0;right:0;top:279mm;text-align:center;font-weight:400;font-size:2.35mm;opacity:.7}
+</style>
+</head>
+<body>
+  <div class="abs band"></div>
+  <img class="abs flowers" src="assets/flowers.svg">
+  <img class="abs flowers r" src="assets/flowers.svg">
+  <img class="abs wm" src="assets/mf-stamp.png">
+  <img class="abs ship" src="assets/ship.svg">
+  <img class="abs fret tl" src="assets/fret.svg"><img class="abs fret tr" src="assets/fret.svg">
+  <img class="abs fret bl" src="assets/fret.svg"><img class="abs fret br" src="assets/fret.svg">
+
+  <div class="abs lock">
+    <img class="mf" src="assets/mf-logo.png"><span class="x">×</span><img class="sm" src="assets/steersman-mark-white.svg">
+  </div>
+  <h1 class="abs">HARD SODA</h1>
+  <div class="abs sub">Now on tap <b>·</b> Light <b>·</b> Fizzy <b>·</b> Fruity</div>
+
+  <!-- products = ON TAP glasses (v3), real Steersman sailor glass with each soda's colour; bases on the 214 mm floor.
+       glass body 1387 px (+110 px ice headroom): body 92 mm side / 110 mm peach -> img 99.30 / 118.72 mm. Front fruit stays below the glass print (~171 mm) and above the names. -->
+  <div class="abs shadow" style="left:10mm;top:210.5mm;width:52mm"></div>
+  <div class="abs shadow" style="left:74mm;top:210.5mm;width:62mm"></div>
+  <div class="abs shadow" style="left:148mm;top:210.5mm;width:52mm"></div>
+
+  <!-- fruit behind the glasses -->
+  <img class="abs fruit" src="assets/el-guava-0.png" style="left:-3mm;top:108mm;width:30mm;transform:rotate(-14deg)">
+  <img class="abs fruit" src="assets/el-guava-1.png" style="left:43mm;top:106mm;width:28mm;transform:rotate(22deg)">
+  <img class="abs fruit" src="assets/el-peach-2.png" style="left:64mm;top:93mm;width:15mm;transform:rotate(-38deg)">
+  <img class="abs fruit" src="assets/el-peach-0.png" style="left:125mm;top:101mm;width:29mm;transform:rotate(10deg)">
+  <img class="abs fruit" src="assets/fruit-9.png" style="left:177mm;top:106mm;width:16mm;transform:rotate(14deg)">
+  <img class="abs fruit" src="assets/fruit-7.png" style="left:191mm;top:114mm;width:14mm;transform:rotate(-8deg)">
+  <img class="abs fruit" src="assets/fruit-11.png" style="left:194mm;top:140mm;width:15mm;transform:rotate(30deg)">
+
+  <img class="abs glass" src="assets/glass-pink-guava.png" style="left:8.7mm;top:114.70mm;height:99.30mm">
+  <img class="abs glass" src="assets/glass-tropical-punch.png" style="left:146.7mm;top:114.70mm;height:99.30mm">
+  <img class="abs glass" src="assets/glass-peach.png" style="left:72.3mm;top:95.28mm;height:118.72mm">
+
+  <!-- fruit + ice in front, along the floor -->
+  <img class="abs fruit" src="assets/el-guava-3.png" style="left:1mm;top:206mm;width:27mm;transform:rotate(-6deg)">
+  <!-- loose real ice on the floor (same photo as the ice in the glasses), each with its own little wet spot -->
+  <img class="abs ice" src="assets/ice-floor-0.png" style="left:29mm;top:205.4mm;width:15mm">
+  <img class="abs ice" src="assets/ice-floor-0.png" style="left:99mm;top:206.6mm;width:13.5mm;transform:scaleX(-1) rotate(-4deg)">
+  <img class="abs ice" src="assets/ice-floor-1.png" style="left:169.5mm;top:204.8mm;width:15mm">
+  <img class="abs fruit" src="assets/el-guava-2.png" style="left:48mm;top:196mm;width:21mm;transform:rotate(8deg)">
+  <img class="abs fruit" src="assets/el-peach-4.png" style="left:71mm;top:206mm;width:22mm;transform:rotate(-6deg)">
+  <img class="abs fruit" src="assets/el-peach-5.png" style="left:117mm;top:199mm;width:24mm;transform:rotate(6deg)">
+  <img class="abs fruit" src="assets/fruit-10.png" style="left:141mm;top:204mm;width:15mm">
+  <img class="abs fruit" src="assets/fruit-8.png" style="left:156mm;top:208mm;width:12mm">
+  <img class="abs fruit" src="assets/fruit-4.png" style="left:187mm;top:203mm;width:18mm;transform:rotate(-6deg)">
+
+  <img class="abs stamp" src="assets/new-stamp.png">
+
+  <div class="abs col" style="left:6mm">
+    <h2>PINK GUAVA</h2>
+    <div class="tags"><span class="tag">4.9% ABV</span></div>
+    <p>Fresh pink guava, gently sweet,<br>light &amp; well carbonated.</p>
+    <div class="price">80K</div>
+  </div>
+  <div class="abs col peach" style="left:74mm">
+    <h2>PEACH</h2>
+    <div class="tags"><span class="tag new">NEW</span><span class="tag">5.0% ABV</span></div>
+    <p>Juicy ripe peach with a gentle<br>sweetness and a light, crisp body.</p>
+    <div class="price">85K</div>
+  </div>
+  <div class="abs col" style="left:142mm">
+    <h2>TROPICAL PUNCH</h2>
+    <div class="tags"><span class="tag">6.5% ABV</span></div>
+    <p>Lychee &amp; tropical fruit with a<br>subtle tartness. Bright &amp; refreshing.</p>
+    <div class="price">85K</div>
+  </div>
+
+  <div class="abs foot">Steersman Brewery · Best served ice cold</div>
+  <div class="abs warn">Sản phẩm có cồn. Không dành cho người dưới 18 tuổi và phụ nữ mang thai. Đã uống rượu bia không lái xe.</div>
+</body>
+</html>

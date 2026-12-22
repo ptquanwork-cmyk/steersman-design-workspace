@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Steersman mart poster</title>
+<!-- A3 mart posters. ?p=soda | beer | beer-gold, &l=vi | en. Photo layer = assets/scene-<p>.png (compose.py); type is live here. -->
+<style>
+/* no blurred shadows (box-shadow blur / filter): Chrome writes them as PDF soft masks, which phone viewers draw as dark boxes (client 2026-12-12) */
+@font-face{font-family:Archivo;src:url("assets/fonts/Archivo.ttf");font-weight:100 900;font-stretch:62% 125%}
+@page{size:297mm 420mm;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:297mm;height:420mm}
+body{font-family:Archivo,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{position:relative;width:297mm;height:420mm;overflow:hidden;--ink:#051C2C}
+.scene{position:absolute;inset:0;width:100%;height:100%}
+/* logo ends at its gold outer ring (client 2026-12-12): navy fill sits just inside the ring, no rim, no shadow */
+.logo{position:absolute;left:50%;transform:translateX(-50%);top:8mm;width:32mm;height:32mm}
+.logo::before{content:"";position:absolute;inset:.25mm;border-radius:50%;background:#051C2C}
+.logo img{position:relative;display:block;width:100%;height:100%}
+h1{position:absolute;left:15mm;top:45mm;font-weight:900;font-stretch:96%;font-size:31mm;line-height:.84;letter-spacing:-.015em;text-transform:uppercase;white-space:nowrap}
+.sub{position:absolute;left:16mm;font-weight:800;font-size:10.5mm;line-height:1.05;letter-spacing:-.01em}
+.tag{position:absolute;left:16.5mm;font-weight:700;font-size:3.9mm;letter-spacing:.16em;text-transform:uppercase}
+.tag.slogan{left:16mm;font-weight:800;font-size:5.8mm;line-height:1.18;letter-spacing:0;text-transform:none}  /* client 2026-12-12: bigger, replaces the soda tag */
+.badge{position:absolute;right:12mm;top:42mm;width:56mm;height:56mm;transform:rotate(-9deg)}
+.badge svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.badge div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.badge b{font-weight:900;font-stretch:88%;font-size:7.6mm;line-height:.95;text-transform:uppercase}
+.badge b .pct{display:block;font-size:12mm;font-stretch:96%;line-height:.9;margin-bottom:.6mm}
+.badge i{font-style:normal;font-weight:700;font-size:3.7mm;margin-top:1.8mm;line-height:1.15}
+.name{position:absolute;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;white-space:nowrap}
+.name b{font-weight:900;font-stretch:72%;font-size:8mm;line-height:1;text-transform:uppercase;color:#fff;padding:2.3mm 5mm 2mm;border-radius:99mm;box-shadow:0 .7mm 0 rgba(5,28,44,.25)}
+.name i{font-style:normal;font-weight:700;font-size:4.1mm;margin-top:1.8mm}
+.foot{position:absolute;left:15mm;right:15mm;top:396mm;border-top:.35mm solid var(--ink);padding-top:2.6mm;display:flex;justify-content:space-between;font-weight:800;font-size:3.8mm;letter-spacing:.08em;text-transform:uppercase}
+.warn{position:absolute;left:0;right:0;top:409.5mm;text-align:center;font-weight:600;font-size:2.7mm;opacity:.85}
+</style>
+</head>
+<body>
+<script>
+const P = {
+  soda: {
+    head: ["Hard Soda"], subTop: 77.5, tagGap: 12.5, tagCls: "slogan", badgeFill: "#FED141",
+    // client 2026-12-13: VI version all Vietnamese (their wording); EN approved as is
+    vi: { sub: "Nước trái cây lên men có cồn", tag: "Thanh ngọt, dễ uống", badge: ['<span class="pct">100%</span>Trái cây<br>thật'],
+          d: ["Soda xoài chín", "Soda ổi hồng", "Soda nhiệt đới", "Soda đào tươi"] },
+    en: { sub: "Ice cold · 4 real-fruit flavours", tag: "Real fruit, real fizz, real kick.<br>Not average soda. Not heavy beer.", badge: ['<span class="pct">100%</span>Real fruit<br>juice'],
+          d: ["Ripe mango soda", "Pink guava soda", "Tropical fruit soda", "Fresh peach soda"] },
+    // centres (mm) printed by compose.py; colours = can label colours
+    row: 365, names: [
+      [40.2, "Mango", "#13683C", "4.9"],
+      [105.0, "Pink Guava", "#E93D86", "4.9"],
+      [191.0, "Tropical Punch", "#1D3263", "6.5"],
+      [256.8, "Peach", "#D8262F", "5.0"]],
+    foot: "4.9 – 6.5% ABV · 330 mL",
+  },
+  beer: {
+    head: ["Craft Beer"], subTop: 79, tagGap: 13, badgeFill: "#FED141",
+    vi: { sub: "Bia thủ công chất lượng", tag: "Được nấu bởi nhà nấu bia Steersman", badge: ["Sản xuất<br>tại<br>Việt Nam"],  // client 2026-12-13
+          d: ["Bia brown ale", "Bia ale mật ong", "Bia session IPA", "Bia lager"] },
+    en: { sub: "Ice cold · 4 craft beers", tag: "Brewed by Steersman · 330 mL bottle", badge: ["Made in<br>Vietnam"],
+          d: ["Brown ale", "Honey ale", "Session IPA", "Lager"] },
+    row: 365, names: [
+      [41.4, "Dark Horse", "#E8731F", "5.2"],
+      [112.8, "Flying Bees", "#F2C318", "4.9", "#051C2C"],
+      [184.2, "Hoppy Monster", "#4E9A2B", "6.0"],
+      [255.6, "Space Pirate", "#6E3FA8", "4.2"]],
+    foot: "4.2 – 6.0% ABV · 330 mL",
+  },
+};
+P["beer-gold"] = P.beer;
+const T = {  // shared per-language lines
+  vi: { chill: "Uống lạnh ngon hơn",
+        warn: "Sản phẩm có cồn. Không dành cho người dưới 18 tuổi và phụ nữ mang thai. Đã uống rượu bia không lái xe." },
+  en: { chill: "Best served chilled",
+        warn: "Contains alcohol. Not for anyone under 18 or pregnant women. Don’t drink and drive." },
+};
+
+function scallop(n = 22, r = 47, d = 3.2) {  // wavy seal like the "Real Fruit Juice" sticker on the cans
+  let s = "";
+  for (let k = 0; k <= 360; k++) {
+    const a = k * Math.PI / 180, rr = r + d * Math.cos(n * a);
+    s += (k ? "L" : "M") + (50 + rr * Math.cos(a)).toFixed(2) + " " + (50 + rr * Math.sin(a)).toFixed(2);
+  }
+  return s + "Z";
+}
+
+function page(key, l) {
+  const c = { ...P[key], ...P[key][l], ...T[l] };
+  return `<div class="page">
+  <img class="scene" src="assets/scene-${key}.png">
+  <div class="logo"><img src="../../01-Elements/Package to understand Steerman/Steersman-Marketing-Brand-Kit-2026-10-06/09-Fonts-and-Logos/Logos/Logomark/SVG/4.Logomark_Beacon.svg"></div>
+  <h1>${c.head.join("<br>")}</h1>
+  <div class="sub" style="top:${c.subTop}mm">${c.sub}</div>
+  <div class="tag ${c.tagCls || ""}" style="top:${c.subTop + (c.tagGap || 26)}mm">${c.tag}</div>
+  <div class="badge"><svg viewBox="0 0 100 100"><path d="${scallop()}" fill="#051C2C" fill-opacity=".25" transform="translate(0 2)"/><path d="${scallop()}" fill="${c.badgeFill}"/></svg>
+    <div><b>${c.badge[0]}</b>${c.badge[1] ? `<i>${c.badge[1]}</i>` : ""}</div></div>
+  ${c.names.map(([x, n, col, abv, ink], i) => `<div class="name" style="left:${x}mm;top:${c.row}mm">
+    <b style="background:${col}${ink ? ";color:" + ink : ""}">${n}</b><i>${c.d[i]} · ${abv}% ABV</i></div>`).join("")}
+  <div class="foot"><span>${c.foot}</span><span>${c.chill}</span></div>
+  <div class="warn">${c.warn}</div>
+</div>`;
+}
+
+const u = new URLSearchParams(location.search), q = u.get("p") || "soda", L = u.get("l") || "vi";
+document.documentElement.lang = L;
+document.body.innerHTML = page(q, L);
+</script>
+</body>
+</html>

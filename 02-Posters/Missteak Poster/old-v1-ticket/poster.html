@@ -1,0 +1,80 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=block" rel="stylesheet">
+<style>
+:root{--green:#1E2B20;--cream:#F1EADB;--honey:#E7B24A;--line:rgba(241,234,219,.55)}
+@page{size:148mm 210mm;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:148mm;height:210mm;background:var(--green);color:var(--cream);overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{position:relative;font-family:Oswald,sans-serif}
+.abs{position:absolute}
+svg.frame{left:0;top:0;width:148mm;height:210mm}
+
+.logos{left:0;right:0;top:13mm;display:flex;align-items:center;justify-content:center;gap:4.2mm}
+.logos .ms{height:11mm;width:auto}
+.logos .x{font-size:4.5mm;font-weight:400;color:var(--honey);line-height:1}
+.logos .ss{height:5.4mm;width:auto}
+
+.kicker{left:0;right:0;top:30mm;text-align:center;font-size:2.55mm;letter-spacing:.55mm;font-weight:500;color:var(--honey)}
+h1{left:0;right:0;top:34mm;text-align:center;font-weight:700;font-size:21mm;line-height:1;letter-spacing:.3mm}
+.sub{left:0;right:0;top:57.5mm;text-align:center;font-family:"Instrument Serif",serif;font-style:italic;font-size:5.4mm;color:var(--honey)}
+
+.bottle{left:50%;transform:translateX(-50%);top:68mm;height:96mm;filter:drop-shadow(0 1.6mm 1.8mm rgba(0,0,0,.5))}
+.shelf{left:20mm;right:20mm;top:164.3mm;border-top:.35mm solid var(--cream)}
+
+.note{width:37mm}
+.note h3{font-size:3.3mm;font-weight:600;letter-spacing:.5mm;color:var(--honey);padding-bottom:1.1mm;border-bottom:.25mm solid var(--line)}
+.note p{font-family:"Instrument Serif",serif;font-style:italic;font-size:4.3mm;line-height:1.15;margin-top:1.6mm}
+.note i{display:block;font-style:normal;font-weight:300;font-size:2.75mm;line-height:1.35;letter-spacing:.15mm;margin-top:1.2mm;opacity:.85}
+.l{left:17mm;text-align:left} .r{right:17mm;text-align:right}
+
+/* price slot: mini ticket, left blank for the venue to fill */
+.price{right:17mm;top:121mm;width:37mm;height:27mm}
+.price svg{position:absolute;inset:0;width:100%;height:100%}
+.price div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:3.4mm 0 3.6mm;text-align:center}
+.price span{font-size:2.9mm;font-weight:600;letter-spacing:.5mm;color:var(--honey)}
+.price small{font-family:"Instrument Serif",serif;font-style:italic;font-size:3.6mm;opacity:.8}
+
+.tag{left:0;right:0;top:169mm;text-align:center;font-family:"Instrument Serif",serif;font-style:italic;font-size:7mm;line-height:1}
+.tag b{font-family:Oswald,sans-serif;font-style:normal;font-weight:600;font-size:5.2mm;letter-spacing:.4mm;color:var(--honey);margin-left:1mm}
+.vi{left:0;right:0;top:178.5mm;text-align:center;font-weight:300;font-size:2.9mm;letter-spacing:.3mm;opacity:.85}
+
+.foot{left:0;right:0;top:191.5mm;display:flex;justify-content:center;gap:5mm;font-size:2.35mm;letter-spacing:.35mm;font-weight:400}
+.foot b{font-weight:600;color:var(--honey);margin-right:1.2mm}
+.foot i{width:.25mm;background:var(--line)}
+</style></head>
+<body>
+<svg class="frame abs" viewBox="0 0 148 210">
+  <path d="M15 6 H133 A9 9 0 0 0 142 15 V195 A9 9 0 0 0 133 204 H15 A9 9 0 0 0 6 195 V15 A9 9 0 0 0 15 6 Z"
+        fill="none" stroke="#F1EADB" stroke-width=".55"/>
+  <path d="M16.5 8 H131.5 A8.5 8.5 0 0 0 140 16.5 V193.5 A8.5 8.5 0 0 0 131.5 202 H16.5 A8.5 8.5 0 0 0 8 193.5 V16.5 A8.5 8.5 0 0 0 16.5 8 Z"
+        fill="none" stroke="#F1EADB" stroke-opacity=".35" stroke-width=".2"/>
+  <circle cx="74" cy="122" r="25" fill="#E7B24A" fill-opacity=".12"/>
+  <circle cx="74" cy="122" r="25" fill="none" stroke="#E7B24A" stroke-opacity=".5" stroke-width=".25" stroke-dasharray=".8 1.2"/>
+</svg>
+
+<div class="logos abs">
+  <img class="ms" src="assets/missteak-logo-white.png">
+  <span class="x">&times;</span>
+  <img class="ss" src="LOGO_SS">
+</div>
+<div class="kicker abs">CRAFT BEER &nbsp;&times;&nbsp; STEAK LOVE</div>
+<h1 class="abs">FLYING BEES</h1>
+<p class="sub abs">Honey Ale &nbsp;·&nbsp; 4.9% ABV &nbsp;·&nbsp; 13 IBU</p>
+
+<div class="note abs l" style="top:80mm"><h3>AROMA</h3><p>Honey, slightly fruity.</p><i>Thơm mật ong, thoảng trái cây</i></div>
+<div class="note abs l" style="top:121mm"><h3>FLAVOR</h3><p>Soft malt, sweet honey finish.</p><i>Mạch nha dịu, hậu ngọt mật ong</i></div>
+<div class="note abs r" style="top:80mm"><h3>BODY</h3><p>Light, low bitterness, easy drinking.</p><i>Nhẹ, ít đắng, dễ uống</i></div>
+<div class="price abs">
+  <svg viewBox="0 0 37 27"><path d="M4 .4 H33 A3.6 3.6 0 0 0 36.6 4 V23 A3.6 3.6 0 0 0 33 26.6 H4 A3.6 3.6 0 0 0 .4 23 V4 A3.6 3.6 0 0 0 4 .4 Z" fill="none" stroke="#E7B24A" stroke-width=".4"/></svg>
+  <div><span>330 ML</span><small>giá / price</small></div>
+</div>
+
+<img class="bottle abs" src="BEER_BEES">
+<div class="shelf abs"></div>
+
+<p class="tag abs">Good steak, honey beer &mdash;<b>NO MISSTEAK.</b></p>
+<p class="vi abs">Steak ngon, nhâm nhi bia mật ong</p>
+
+<div class="foot abs"><span><b>ĐÀ NẴNG</b>99 Mai Thúc Lân</span><i></i><span><b>HỘI AN</b>117 Trần Quang Khải</span></div>
+</body></html>
