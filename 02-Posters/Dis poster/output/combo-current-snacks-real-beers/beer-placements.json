@@ -1,0 +1,79 @@
+[
+  {
+    "kind": "peach",
+    "x": 48,
+    "y": 42,
+    "height_mm": 27,
+    "effective_ppi": 1411
+  },
+  {
+    "kind": "pale",
+    "x": 113,
+    "y": 42,
+    "height_mm": 18,
+    "effective_ppi": 2625
+  },
+  {
+    "kind": "peach",
+    "x": 126,
+    "y": 42,
+    "height_mm": 18,
+    "effective_ppi": 2117
+  },
+  {
+    "kind": "pale",
+    "x": 11.0,
+    "y": 96,
+    "height_mm": 17,
+    "effective_ppi": 2779
+  },
+  {
+    "kind": "peach",
+    "x": 26.5,
+    "y": 96,
+    "height_mm": 17,
+    "effective_ppi": 2241
+  },
+  {
+    "kind": "pale",
+    "x": 42.0,
+    "y": 96,
+    "height_mm": 17,
+    "effective_ppi": 2779
+  },
+  {
+    "kind": "peach",
+    "x": 57.5,
+    "y": 96,
+    "height_mm": 17,
+    "effective_ppi": 2241
+  },
+  {
+    "kind": "pale",
+    "x": 78.0,
+    "y": 96,
+    "height_mm": 20,
+    "effective_ppi": 2362
+  },
+  {
+    "kind": "peach",
+    "x": 93.5,
+    "y": 96,
+    "height_mm": 20,
+    "effective_ppi": 1905
+  },
+  {
+    "kind": "pale",
+    "x": 109.0,
+    "y": 96,
+    "height_mm": 20,
+    "effective_ppi": 2362
+  },
+  {
+    "kind": "peach",
+    "x": 124.5,
+    "y": 96,
+    "height_mm": 20,
+    "effective_ppi": 1905
+  }
+]
