@@ -1,0 +1,336 @@
+{
+  "copied_files_hash_match": true,
+  "products": [
+    {
+      "file": "01-Peach-Hard-Soda.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        254
+      ],
+      "all_alpha_bounds": [
+        0,
+        82,
+        898,
+        1482
+      ],
+      "visible_product_bounds_alpha128": [
+        130,
+        86,
+        893,
+        1471
+      ],
+      "note": "Original source preserved, including faint edge alpha."
+    },
+    {
+      "file": "02-Tropical-Punch-Hard-Soda.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        254
+      ],
+      "all_alpha_bounds": [
+        0,
+        31,
+        1000,
+        1491
+      ],
+      "visible_product_bounds_alpha128": [
+        166,
+        98,
+        858,
+        1485
+      ],
+      "note": "Original source preserved, including faint edge alpha."
+    },
+    {
+      "file": "03-Mango-Hard-Soda.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        254
+      ],
+      "all_alpha_bounds": [
+        0,
+        93,
+        1004,
+        1470
+      ],
+      "visible_product_bounds_alpha128": [
+        155,
+        95,
+        870,
+        1459
+      ],
+      "note": "Original source preserved, including faint edge alpha."
+    },
+    {
+      "file": "04-Pink-Guava-Hard-Soda.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        254
+      ],
+      "all_alpha_bounds": [
+        0,
+        23,
+        962,
+        1488
+      ],
+      "visible_product_bounds_alpha128": [
+        131,
+        73,
+        893,
+        1477
+      ],
+      "note": "Original source preserved, including faint edge alpha."
+    },
+    {
+      "file": "05-Flying-Bees-Craft-Beer.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        254
+      ],
+      "all_alpha_bounds": [
+        49,
+        0,
+        940,
+        1512
+      ],
+      "visible_product_bounds_alpha128": [
+        307,
+        11,
+        718,
+        1493
+      ],
+      "note": "Original source preserved, including faint edge alpha."
+    },
+    {
+      "file": "06-Dark-Horse-Craft-Beer.png",
+      "size": [
+        1055,
+        1491
+      ],
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        255
+      ],
+      "all_alpha_bounds": [
+        125,
+        14,
+        1006,
+        1477
+      ],
+      "visible_product_bounds_alpha128": [
+        322,
+        18,
+        734,
+        1474
+      ],
+      "note": "Original source preserved, including faint edge alpha."
+    },
+    {
+      "file": "07-Hoppy-Monster-Craft-Beer.png",
+      "size": [
+        1055,
+        1491
+      ],
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        255
+      ],
+      "all_alpha_bounds": [
+        33,
+        21,
+        1008,
+        1475
+      ],
+      "visible_product_bounds_alpha128": [
+        335,
+        24,
+        722,
+        1466
+      ],
+      "note": "Original source preserved, including faint edge alpha."
+    },
+    {
+      "file": "08-Space-Pirate-Craft-Beer.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        254
+      ],
+      "all_alpha_bounds": [
+        49,
+        8,
+        1012,
+        1523
+      ],
+      "visible_product_bounds_alpha128": [
+        314,
+        15,
+        710,
+        1521
+      ],
+      "note": "Original source preserved, including faint edge alpha."
+    }
+  ],
+  "brochures": [
+    {
+      "file": "06-Brochures\\English\\Steersman-HoReCa-English-5-Contacts.pdf",
+      "pages": 2
+    },
+    {
+      "file": "06-Brochures\\English\\STEERSMAN_central_A6.pdf",
+      "pages": 10
+    },
+    {
+      "file": "06-Brochures\\English\\STEERSMAN_northern_A6.pdf",
+      "pages": 10
+    },
+    {
+      "file": "06-Brochures\\English\\STEERSMAN_saigon_A6.pdf",
+      "pages": 10
+    },
+    {
+      "file": "06-Brochures\\Tieng-Viet\\Steersman-HoReCa-Tieng-Viet-5-Lien-He.pdf",
+      "pages": 2
+    },
+    {
+      "file": "06-Brochures\\Tieng-Viet\\STEERSMAN_central_A6_VI.pdf",
+      "pages": 10
+    },
+    {
+      "file": "06-Brochures\\Tieng-Viet\\STEERSMAN_northern_A6_VI.pdf",
+      "pages": 10
+    },
+    {
+      "file": "06-Brochures\\Tieng-Viet\\STEERSMAN_saigon_A6_VI.pdf",
+      "pages": 10
+    }
+  ],
+  "menus": [
+    {
+      "file": "Steersman-Menu-A5-EN-VI-3mm-Bleed.pdf",
+      "pages": 4,
+      "width_mm": 154.0,
+      "height_mm": 216.0,
+      "trim_width_mm": 148.0,
+      "trim_height_mm": 210.0,
+      "no_prices": true
+    },
+    {
+      "file": "Steersman-Menu-A5-EN-VI.pdf",
+      "pages": 4,
+      "width_mm": 148.0,
+      "height_mm": 210.0,
+      "trim_width_mm": 148.0,
+      "trim_height_mm": 210.0,
+      "no_prices": true
+    },
+    {
+      "file": "Steersman-Menu-A6-EN-VI-3mm-Bleed.pdf",
+      "pages": 4,
+      "width_mm": 111.0,
+      "height_mm": 154.0,
+      "trim_width_mm": 105.0,
+      "trim_height_mm": 148.0,
+      "no_prices": true
+    },
+    {
+      "file": "Steersman-Menu-A6-EN-VI.pdf",
+      "pages": 4,
+      "width_mm": 105.0,
+      "height_mm": 148.0,
+      "trim_width_mm": 105.0,
+      "trim_height_mm": 148.0,
+      "no_prices": true
+    }
+  ],
+  "posters": [
+    {
+      "file": "Steersman-Dark-Horse-2400x3000.png",
+      "size": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "file": "Steersman-Flying-Bees-2400x3000.png",
+      "size": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "file": "Steersman-Hoppy-Monster-2400x3000.png",
+      "size": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "file": "Steersman-Space-Pirate-2400x3000.png",
+      "size": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "file": "Steersman-Mango-2400x3000.png",
+      "size": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "file": "Steersman-Peach-2400x3000.png",
+      "size": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "file": "Steersman-Pink-Guava-2400x3000.png",
+      "size": [
+        2400,
+        3000
+      ]
+    },
+    {
+      "file": "Steersman-Tropical-Punch-2400x3000.png",
+      "size": [
+        2400,
+        3000
+      ]
+    }
+  ],
+  "visual_qa": "Rendered PNGs reviewed: typography, palette, menus A5/A6, signage, glass placement, social asset."
+}
