@@ -1,0 +1,13 @@
+BỘ FISH EYE 8 CM - LABEL HARD SODA MỚI
+
+Mango / Pink Guava / Tropical Punch / Peach.
+Nguồn nhận diện: New Brochures/Hard Soda_Sticker Label (1).pdf.
+Đường kính thành phẩm: 80 mm. PDF 80mm có 4 trang, mỗi trang một vị.
+PDF A4 có cả bốn vị trên một trang. In Actual size / 100%; không Fit to page.
+PNG nền ngoài trong suốt, nền bên trong kín màu, xuất từ PDF ở 600 dpi.
+Chi tiết gốc AI 1254 x 1254 px tương đương khoảng 398 dpi ở 8 cm; xuất 600 dpi không tăng chi tiết gốc.
+Đây là thiết kế raster chuyển bố cục bằng built-in ImageGen, không phải vector nguyên bản.
+Mango 4.9% ABV / Pink Guava 4.9% ABV / Tropical Punch 6.9% ABV / Peach 5.5% ABV, xác minh trên file label mới.
+Đã giữ bố cục logo thương hiệu, hình minh họa và màu theo label mới; bỏ nội dung mặt sau và dung tích lon.
+PDF ở kích thước thành phẩm, không có bleed. Cắt theo chu vi tròn.
+PROMPTS.json lưu các prompt đã dùng.

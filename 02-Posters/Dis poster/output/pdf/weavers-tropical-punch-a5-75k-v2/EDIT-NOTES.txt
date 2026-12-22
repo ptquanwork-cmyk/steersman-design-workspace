@@ -1,0 +1,2 @@
+Final edit specification: Weavers logo at the top left over a water-texture extension; price 75k in a separate navy box beside PUNCH; no bottom band. Preserve the complete original Tropical Punch poster and its proportions. Output A5 148 x 210 mm.
+Method: native PDF composition and Poppler render. No generative repainting was needed because the editable PDF source was available.

@@ -1,0 +1,102 @@
+[
+  {
+    "flavor": "Peach",
+    "abv": "5.5%",
+    "can_ml": 330,
+    "artwork_native_px": [
+      1122,
+      1402
+    ],
+    "png_export_px": [
+      2400,
+      3000
+    ],
+    "pdf_size_mm": [
+      128,
+      160
+    ],
+    "raster_effective_ppi_at_pdf_size": 222.6,
+    "fonts": [
+      "/Helvetica",
+      "/AAAAAA+Commissioner-Bold",
+      "/AAAAAA+BricolageGrotesque-ExtraBold"
+    ],
+    "pdf_text": "STEERSMAN BREWERY\nHARD SODA / 330 ML\nPEACH\n HARD SODA\n5.5% ABV / 330 ML\nBEST SERVED CHILLED\nFRAGRANT, BUBBLY PEACH.\n",
+    "pdf_bytes": 4140296
+  },
+  {
+    "flavor": "Tropical-Punch",
+    "abv": "6.9%",
+    "can_ml": 330,
+    "artwork_native_px": [
+      1122,
+      1402
+    ],
+    "png_export_px": [
+      2400,
+      3000
+    ],
+    "pdf_size_mm": [
+      128,
+      160
+    ],
+    "raster_effective_ppi_at_pdf_size": 222.6,
+    "fonts": [
+      "/Helvetica",
+      "/AAAAAA+Commissioner-Bold",
+      "/AAAAAA+BricolageGrotesque-ExtraBold"
+    ],
+    "pdf_text": "STEERSMAN BREWERY\nHARD SODA / 330 ML\nTROPICAL\nPUNCH\n HARD SODA\n6.9% ABV / 330 ML\nBEST SERVED CHILLED\nBOLD, FRUITY & TROPICAL.\n",
+    "pdf_bytes": 4274009
+  },
+  {
+    "flavor": "Pink-Guava",
+    "abv": "4.9%",
+    "can_ml": 330,
+    "artwork_native_px": [
+      1122,
+      1402
+    ],
+    "png_export_px": [
+      2400,
+      3000
+    ],
+    "pdf_size_mm": [
+      128,
+      160
+    ],
+    "raster_effective_ppi_at_pdf_size": 222.6,
+    "fonts": [
+      "/Helvetica",
+      "/AAAAAA+Commissioner-Bold",
+      "/AAAAAA+BricolageGrotesque-ExtraBold"
+    ],
+    "pdf_text": "STEERSMAN BREWERY\nHARD SODA / 330 ML\nPINK\nGUAVA\n HARD SODA\n4.9% ABV / 330 ML\nBEST SERVED CHILLED\nCRISP, AROMATIC PINK GUAVA.\n",
+    "pdf_bytes": 4242912
+  },
+  {
+    "flavor": "Mango",
+    "abv": "4.9%",
+    "can_ml": 330,
+    "artwork_native_px": [
+      1122,
+      1402
+    ],
+    "png_export_px": [
+      2400,
+      3000
+    ],
+    "pdf_size_mm": [
+      128,
+      160
+    ],
+    "raster_effective_ppi_at_pdf_size": 222.6,
+    "fonts": [
+      "/Helvetica",
+      "/AAAAAA+Commissioner-Bold",
+      "/AAAAAA+BricolageGrotesque-ExtraBold"
+    ],
+    "pdf_text": "STEERSMAN BREWERY\nHARD SODA / 330 ML\nMANGO\n HARD SODA\n4.9% ABV / 330 ML\nBEST SERVED CHILLED\nSWEET & TANGY MANGO.\n",
+    "pdf_bytes": 4400837
+  }
+]

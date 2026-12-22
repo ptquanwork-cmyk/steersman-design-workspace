@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "Mango",
+    "src": 2,
+    "title": "MANGO",
+    "abv": "4.9%",
+    "palette": "solid deep forest green background, warm cream typography, golden yellow accent keyline and ABV",
+    "art": "EXACT source skeleton skateboarder wearing a mustard orange bucket hat, bright pink shirt, brown shorts and pink sneakers, riding a pink skateboard, with a whole yellow mango, sliced crosshatched mango flesh, green leaves and small branch. Keep the precise source silhouette, pose, fruit and skateboard design.",
+    "path": "C:\\Users\\quanp\\.codex\\generated_images\\01a100e2-8aef-7ee3-a096-f500472d61a2\\exec-d8cfca58-8888-4c45-a2f3-9353f81a631d.png",
+    "background_rgb": [
+      0.0619821474,
+      0.2683604062,
+      0.1414206177
+    ],
+    "native_pixels": 1254,
+    "effective_dpi_at_80mm": 398.1
+  },
+  {
+    "slug": "Pink-Guava",
+    "src": 3,
+    "title": "PINK GUAVA",
+    "abv": "4.9%",
+    "palette": "solid vibrant guava pink background, warm pale pink/cream typography, dark plum accent keyline and ABV",
+    "art": "EXACT source pirate skeleton wearing a mustard yellow pirate hat and orange coat, green trousers and golden boots, holding a curved sword, accompanied by a little pink octopus; behind him green-skinned guava and pink-flesh cut guava with deep plum seeds, dark green leaves. Keep the precise source silhouette and pose.",
+    "path": "C:\\Users\\quanp\\.codex\\generated_images\\01a100e2-8aef-7ee3-a096-f500472d61a2\\exec-43dc0d0f-33ef-4bdf-9464-9395d9370fc9.png",
+    "background_rgb": [
+      0.8476081491,
+      0.3168841004,
+      0.5831692815
+    ],
+    "native_pixels": 1254,
+    "effective_dpi_at_80mm": 398.1
+  },
+  {
+    "slug": "Tropical-Punch",
+    "src": 1,
+    "title": "TROPICAL PUNCH",
+    "abv": "6.9%",
+    "palette": "solid dark navy background, pale icy blue typography, bright cyan accent keyline and ABV",
+    "art": "EXACT source skeleton surfer with blue sunglasses, cyan shirt and dark navy shorts, carrying a green surfboard with palm/star motifs; backed by red lychee with white flesh, red strawberries, yellow cut passion fruit with navy seeds, green leaves. Keep the precise source silhouette, pose and fruit design.",
+    "path": "C:\\Users\\quanp\\.codex\\generated_images\\01a100e2-8aef-7ee3-a096-f500472d61a2\\exec-c03bcd4e-e985-4435-b764-c11912a228f0.png",
+    "background_rgb": [
+      0.0926833004,
+      0.176012814,
+      0.3347218931
+    ],
+    "native_pixels": 1254,
+    "effective_dpi_at_80mm": 398.1
+  },
+  {
+    "slug": "Peach",
+    "src": 0,
+    "title": "PEACH",
+    "abv": "5.5%",
+    "palette": "solid deep burgundy red background, warm pale pink/cream typography, vivid coral pink accent keyline and ABV",
+    "art": "EXACT source smiling cowboy skeleton wearing a brown cowboy hat, red/orange shirt with little sheriff/star details, blue jeans and golden cowboy boots, seated on peach fruit with a tiny yellow bird on his raised hand. Behind him coral pink whole peach, bright yellow cut peach flesh, dark red/brown stone and green leaves. Keep the precise source silhouette and pose.",
+    "path": "C:\\Users\\quanp\\.codex\\generated_images\\01a100e2-8aef-7ee3-a096-f500472d61a2\\exec-d2deb0e8-9a07-4250-86b9-56af736aeca6.png",
+    "background_rgb": [
+      0.5163042545,
+      0.0818799138,
+      0.1447318196
+    ],
+    "native_pixels": 1254,
+    "effective_dpi_at_80mm": 398.1
+  }
+]

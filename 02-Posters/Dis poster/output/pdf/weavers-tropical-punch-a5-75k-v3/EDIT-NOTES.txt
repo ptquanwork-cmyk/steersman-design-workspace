@@ -1,0 +1,2 @@
+Final edit specification: enlarge and move Steersman branding onto the same top row as Weavers; use the official Steersman vector logo and full-resolution supplied Weavers source. Keep the existing boxed 75k price and A5 148 x 210 mm layout.
+Method: native PDF composition with official SVG vector paths and Poppler render.

@@ -1,0 +1,11 @@
+BỘ 4 FISH EYE HARD SODA - STEERSMAN BREWERY
+
+Mango / Pink Guava / Tropical Punch / Peach.
+Đường kính cắt thành phẩm: 80 mm (8 cm).
+PDF 80mm: 4 trang, mỗi trang một vị, khổ 80 x 80 mm, hình tròn đúng 80 mm.
+PDF A4: bốn hình tròn 80 mm trên một trang. In Actual size / 100%; không Fit to page.
+PNG: nền ngoài hình tròn trong suốt, xuất từ PDF ở 600 dpi.
+Original-Generated-Artwork: ảnh gốc AI 1254 x 1254 px, tương đương khoảng 398 dpi ở 8 cm. PNG 600 dpi là bản xuất, không tăng chi tiết gốc.
+Thiết kế được chuyển bố cục bằng built-in ImageGen từ label cũ; đây là bản raster, không phải vector gốc.
+Đã bỏ ABV, dung tích và thông tin mặt sau theo bố cục fish eye mẫu.
+File này ở kích thước thành phẩm, không có bleed. Cắt theo chu vi hình tròn.

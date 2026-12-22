@@ -1,0 +1,98 @@
+[
+  {
+    "product": "Flying-Bees",
+    "abv": "4.9%",
+    "ml": 330,
+    "style": "HONEY ALE",
+    "source_artwork_px": [
+      1122,
+      1402
+    ],
+    "png_export_px": [
+      2400,
+      3000
+    ],
+    "pdf_size_mm": [
+      128,
+      160
+    ],
+    "image_ppi_at_pdf_size": 222.6,
+    "embedded_fonts": [
+      "/AAAAAA+Commissioner-Bold",
+      "/AAAAAA+BricolageGrotesque-ExtraBold"
+    ],
+    "pdf_text": "STEERSMAN BREWERY\nCRAFT BEER / 330 ML\nFLYING\nBEES\nHONEY ALE\nCRAFT BEER\n4.9% ABV / 330 ML\nBEST SERVED CHILLED\nGENTLE MALT. CLEAN HONEY FINISH.\n"
+  },
+  {
+    "product": "Dark-Horse",
+    "abv": "5.5%",
+    "ml": 330,
+    "style": "BROWN ALE",
+    "source_artwork_px": [
+      1122,
+      1402
+    ],
+    "png_export_px": [
+      2400,
+      3000
+    ],
+    "pdf_size_mm": [
+      128,
+      160
+    ],
+    "image_ppi_at_pdf_size": 222.6,
+    "embedded_fonts": [
+      "/AAAAAA+Commissioner-Bold",
+      "/AAAAAA+BricolageGrotesque-ExtraBold"
+    ],
+    "pdf_text": "STEERSMAN BREWERY\nCRAFT BEER / 330 ML\nDARK\nHORSE\nBROWN ALE\nCRAFT BEER\n5.5% ABV / 330 ML\nBEST SERVED CHILLED\nCARAMEL MALT. TOFFEE & COFFEE NOTES.\n"
+  },
+  {
+    "product": "Hoppy-Monster",
+    "abv": "6.0%",
+    "ml": 330,
+    "style": "SESSION IPA",
+    "source_artwork_px": [
+      1122,
+      1402
+    ],
+    "png_export_px": [
+      2400,
+      3000
+    ],
+    "pdf_size_mm": [
+      128,
+      160
+    ],
+    "image_ppi_at_pdf_size": 222.6,
+    "embedded_fonts": [
+      "/AAAAAA+Commissioner-Bold",
+      "/AAAAAA+BricolageGrotesque-ExtraBold"
+    ],
+    "pdf_text": "STEERSMAN BREWERY\nCRAFT BEER / 330 ML\nHOPPY\nMONSTER\nSESSION IPA\nCRAFT BEER\n6.0% ABV / 330 ML\nBEST SERVED CHILLED\nCITRUS HOPS. CLEAN, DRY FINISH.\n"
+  },
+  {
+    "product": "Space-Pirate",
+    "abv": "4.2%",
+    "ml": 330,
+    "style": "GALAXY HOPPED LAGER",
+    "source_artwork_px": [
+      1122,
+      1402
+    ],
+    "png_export_px": [
+      2400,
+      3000
+    ],
+    "pdf_size_mm": [
+      128,
+      160
+    ],
+    "image_ppi_at_pdf_size": 222.6,
+    "embedded_fonts": [
+      "/AAAAAA+Commissioner-Bold",
+      "/AAAAAA+BricolageGrotesque-ExtraBold"
+    ],
+    "pdf_text": "STEERSMAN BREWERY\nCRAFT BEER / 330 ML\nSPACE\nPIRATE\nGALAXY HOPPED LAGER\nCRAFT BEER\n4.2% ABV / 330 ML\nBEST SERVED CHILLED\nGALAXY HOPS. TROPICAL & PEACH NOTES.\n"
+  }
+]
