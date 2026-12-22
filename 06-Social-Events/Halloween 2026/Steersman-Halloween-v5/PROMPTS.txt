@@ -1,0 +1,29 @@
+Built-in ImageGen localized lower-information edits; original face/logo/title and pixels outside the lower edit area preserved during export.
+
+POST
+Edit ONLY the lower event-information area of this approved Steersman Halloween poster. Keep the giant Hoppy face, horns/eyes/mouth/teeth, original SVG STEERSMAN BREWERY logo, navy/yellow/cream/green palette, textures and exact HALLOWEEN PARTY title shape and position unchanged. Do not restore the deleted "Steersman’s" line.
+Make these precise lower layout updates:
+1. Replace the single line "31.10 • 18:00 - late" with TWO centered lines: "31.10" on the upper line, and "18:00 - late" directly below in smaller cream type, around 60%-65% of the date's font size. Date is centered on the vertical axis.
+2. Retain the exact two-line cream tagline "Something spooky awaits..," / "do you want trick or treats?" beneath date/time. Keep it clean and readable, adjusting only lower-block spacing to fit.
+3. Replace the old centered DJs/separator and the line Secret Treats awaiting.. with a BALANCED TWO-COLUMN feature row. On the LEFT use "DJ" in substantially larger BOLD BEACON YELLOW #FED141 type, prominent and easily readable. On the RIGHT use cream "Secret Treats" on its first line and smaller cream "awaiting.." directly underneath. These are side by side with a clear center gap, aligned visually on the same feature band. No DJs in center, no long divider lines across the row.
+4. Footer, centered and spaced, exactly THREE lines:
+"Steersman Brewery"
+"84 Phạm Viết Chánh"
+"Bình Thạnh Ward"
+Preserve all Vietnamese diacritics: ạ, ế, á, ì, ạ. Use those exact English/Vietnamese words.
+The new event-info area should feel deliberate and premium: clear size hierarchy, even breathing spaces, centered date/time and footer, genuinely left/right DJ versus Secret Treats. Leave all other content intact. Do not shift or reduce the main Halloween title to fit. No extra copy or icons. Sharp flat illustration, output one full-bleed finished poster in the same aspect ratio.
+SQUARE 1:1, 1080x1080 layout reference. Fit new lower information in central mouth x260-820, y735-997. Example centers: date y755, smaller time y793, tagline lines y827/y853, feature row y895 (DJ left around x365; Secret Treats right around x660), footer lines y944/y971/y993. Keep ward line above bottom central teeth, never touching them. Main headline and dangling yellow drips stay unchanged; do not overlap them. All supporting type must remain readable.
+
+STORY
+Edit ONLY the lower event-information area of this approved Steersman Halloween poster. Keep the giant Hoppy face, horns/eyes/mouth/teeth, original SVG STEERSMAN BREWERY logo, navy/yellow/cream/green palette, textures and exact HALLOWEEN PARTY title shape and position unchanged. Do not restore the deleted "Steersman’s" line.
+Make these precise lower layout updates:
+1. Replace the single line "31.10 • 18:00 - late" with TWO centered lines: "31.10" on the upper line, and "18:00 - late" directly below in smaller cream type, around 60%-65% of the date's font size. Date is centered on the vertical axis.
+2. Retain the exact two-line cream tagline "Something spooky awaits..," / "do you want trick or treats?" beneath date/time. Keep it clean and readable, adjusting only lower-block spacing to fit.
+3. Replace the old centered DJs/separator and the line Secret Treats awaiting.. with a BALANCED TWO-COLUMN feature row. On the LEFT use "DJ" in substantially larger BOLD BEACON YELLOW #FED141 type, prominent and easily readable. On the RIGHT use cream "Secret Treats" on its first line and smaller cream "awaiting.." directly underneath. These are side by side with a clear center gap, aligned visually on the same feature band. No DJs in center, no long divider lines across the row.
+4. Footer, centered and spaced, exactly THREE lines:
+"Steersman Brewery"
+"84 Phạm Viết Chánh"
+"Bình Thạnh Ward"
+Preserve all Vietnamese diacritics: ạ, ế, á, ì, ạ. Use those exact English/Vietnamese words.
+The new event-info area should feel deliberate and premium: clear size hierarchy, even breathing spaces, centered date/time and footer, genuinely left/right DJ versus Secret Treats. Leave all other content intact. Do not shift or reduce the main Halloween title to fit. No extra copy or icons. Sharp flat illustration, output one full-bleed finished poster in the same aspect ratio.
+PORTRAIT 9:16, 1080x1920 layout reference. Lower information in central mouth x200-880, y1205-1670. Example: centered date y1245, smaller time y1298, tagline lines y1350/y1396, feature row centered y1462 (DJ left x350; Secret Treats right x700), footer lines y1550/y1596/y1640. All final address text must end before y1668, leaving more than 250px at bottom for Story UI. Keep title and dripping letter tips unchanged.

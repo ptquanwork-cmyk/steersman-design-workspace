@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "mode": "built-in ImageGen",
+  "slides": [
+    {
+      "slide": "01-Halloween-Night",
+      "nativePixels": [
+        1122,
+        1402
+      ],
+      "exportPixels": [
+        1080,
+        1350
+      ],
+      "sha256": "f11870dd8ad6ec88d3f354a9fd21ebd57cb5ce3517f86fe2b53ea35e483b82f3",
+      "sponsor": "sponsored by Nine Lives Lucky Vodka"
+    },
+    {
+      "slide": "02-DJ-Claszy-B",
+      "nativePixels": [
+        1122,
+        1402
+      ],
+      "exportPixels": [
+        1080,
+        1350
+      ],
+      "sha256": "9a532c38e1ee2e38654815ebdef0a299cbf9c4a7ab782220ed68c84f3f58149f",
+      "sponsor": "sponsored by Nine Lives Lucky Vodka"
+    },
+    {
+      "slide": "03-Lucky-Draw",
+      "nativePixels": [
+        1122,
+        1402
+      ],
+      "exportPixels": [
+        1080,
+        1350
+      ],
+      "sha256": "f4357f7064287b211b9ad88bf9b4726dff27ef25717df453eed47a727f79ed02",
+      "sponsor": "sponsored by Nine Lives Lucky Vodka"
+    }
+  ],
+  "changes": [
+    "MISSING replaced by DJ",
+    "Get on a ride to the removed",
+    "Main activities arranged on two sides with timeline connection",
+    "DJ on Deck and Lucky Draw use matching yellow highlights",
+    "Expanded sponsor text on all 3 slides: sponsored by Nine Lives Lucky Vodka"
+  ]
+}

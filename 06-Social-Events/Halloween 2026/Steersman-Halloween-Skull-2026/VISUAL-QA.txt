@@ -1,0 +1,12 @@
+Final visual review: PASS
+
+Both exact-size exported PNGs were inspected.
+Skull portrait remains visually consistent with the approved etched concept: face, head tilt, hair and lace collar retained.
+Hoppy Monster appears beside the skull on the upper right and is recognizable by the green body, spotted yellow horns, red eyes, teeth, hop cone and barrel.
+The original screenshot play button and interface frame are absent from the final artwork.
+Headline and full event copy checked, including 31.10, 18:00 - late, DJs, Secret Treats and the Vietnamese address.
+No text cropped by the canvas; all text remains readable.
+Post: 1080 x 1080 (1:1). Story: 1080 x 1920 (9:16). PNG/JPG, sRGB.
+Native raster source dimensions and export hashes recorded in VALIDATION.json.
+The original 18-file Hoppy-mouth poster package passed SHA-256 preservation checks.
+Skull-only baselines are also retained in 02-Masters for reference.

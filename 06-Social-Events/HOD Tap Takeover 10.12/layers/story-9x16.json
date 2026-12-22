@@ -1,0 +1,186 @@
+{
+ "w": 1080,
+ "h": 1920,
+ "els": [
+  {
+   "id": "blob",
+   "txt": false,
+   "text": "",
+   "box": [
+    263.65625,
+    400,
+    552.6875,
+    1150
+   ],
+   "size": 16,
+   "weight": "400",
+   "family": "\"Times New Roman\"",
+   "color": "rgb(0, 0, 0)",
+   "align": "start",
+   "ls": "normal",
+   "lh": "normal"
+  },
+  {
+   "id": "tap",
+   "txt": false,
+   "text": "",
+   "box": [
+    40,
+    1150,
+    265.15625,
+    640
+   ],
+   "size": 16,
+   "weight": "400",
+   "family": "\"Times New Roman\"",
+   "color": "rgb(0, 0, 0)",
+   "align": "start",
+   "ls": "normal",
+   "lh": "normal"
+  },
+  {
+   "id": "glass",
+   "txt": false,
+   "text": "",
+   "box": [
+    792.734375,
+    1250,
+    247.265625,
+    540
+   ],
+   "size": 16,
+   "weight": "400",
+   "family": "\"Times New Roman\"",
+   "color": "rgb(0, 0, 0)",
+   "align": "start",
+   "ls": "normal",
+   "lh": "normal"
+  },
+  {
+   "id": "logo",
+   "txt": false,
+   "text": "",
+   "box": [
+    375,
+    200,
+    330,
+    84.640625
+   ],
+   "size": 16,
+   "weight": "400",
+   "family": "\"Times New Roman\"",
+   "color": "rgb(0, 0, 0)",
+   "align": "start",
+   "ls": "normal",
+   "lh": "normal"
+  },
+  {
+   "id": "date",
+   "txt": true,
+   "text": "10TH\nDECEMBER",
+   "box": [
+    60,
+    206,
+    269.140625,
+    79.6875
+   ],
+   "size": 48,
+   "weight": "700",
+   "family": "BG",
+   "color": "rgb(245, 225, 164)",
+   "align": "left",
+   "ls": "0.48px",
+   "lh": "48px"
+  },
+  {
+   "id": "time",
+   "txt": true,
+   "text": "6PM -\nLATE",
+   "box": [
+    882.140625,
+    206,
+    137.859375,
+    79.6875
+   ],
+   "size": 48,
+   "weight": "700",
+   "family": "BG",
+   "color": "rgb(245, 225, 164)",
+   "align": "right",
+   "ls": "0.48px",
+   "lh": "48px"
+  },
+  {
+   "id": "addr",
+   "txt": true,
+   "text": "84 Pham Viet Chanh, Binh Thanh District",
+   "box": [
+    300.9765625,
+    306,
+    478.046875,
+    16.40625
+   ],
+   "size": 23,
+   "weight": "500",
+   "family": "CM",
+   "color": "rgb(245, 225, 164)",
+   "align": "center",
+   "ls": "1.38px",
+   "lh": "27.6px"
+  },
+  {
+   "id": "head",
+   "txt": true,
+   "text": "TAP\nTAKE-OVER",
+   "box": [
+    60.03125,
+    520,
+    959.9375,
+    271.234375
+   ],
+   "size": 173.879,
+   "weight": "800",
+   "family": "BG",
+   "color": "rgb(245, 225, 164)",
+   "align": "center",
+   "ls": "-1.73879px",
+   "lh": "156.491px"
+  },
+  {
+   "id": "sub",
+   "txt": true,
+   "text": "SPECIAL BREWERY",
+   "box": [
+    311.3046875,
+    918,
+    457.390625,
+    24.234375
+   ],
+   "size": 34,
+   "weight": "700",
+   "family": "CM",
+   "color": "rgb(254, 209, 65)",
+   "align": "center",
+   "ls": "9.52px",
+   "lh": "34px"
+  },
+  {
+   "id": "q",
+   "txt": true,
+   "text": "?",
+   "box": [
+    455,
+    968,
+    170,
+    264
+   ],
+   "size": 400,
+   "weight": "800",
+   "family": "BG",
+   "color": "rgb(254, 209, 65)",
+   "align": "center",
+   "ls": "normal",
+   "lh": "400px"
+  }
+ ]
+}

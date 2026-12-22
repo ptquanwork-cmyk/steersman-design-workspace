@@ -1,0 +1,62 @@
+{
+  "source": "Original Hoppy vector paths from supplied Sticker.pdf; unmodified official Beacon wordmark SVG",
+  "brandAssetsRedrawnByAI": false,
+  "checks": [
+    {
+      "type": "Post",
+      "width": 1080,
+      "height": 1080,
+      "png": "01-Instagram\\Steersman-Halloween-Post-1080x1080-v2.png",
+      "jpg": "01-Instagram\\Steersman-Halloween-Post-1080x1080-v2.jpg",
+      "outsideAuthorizedMaskChangedPixels": 0,
+      "originalLogoOpaquePixelsVerified": 9050,
+      "originalLogoMismatchedPixels": 0,
+      "originalHoppyOpaquePixelsVerified": 39368,
+      "originalHoppyMismatchedPixels": 0,
+      "originalLogoSvgSHA256": "68ebb1c7a710ca2e06eee1f367d9656086995af613f0dd1b1f76cb49f4c6e21c",
+      "originalMascotVectorSHA256": "04677771e03bc5ea6467468d34c8e6cf292addf2914af394838f838453b3ee47",
+      "pngSHA256": "6342fa106ac9c8a21ec33aacaba03991e7deb1c28bbe8241823238f2106ffcf5",
+      "jpgSHA256": "7ec1cba4161651d9a8e7cca1896cd91e58139332477c687b53e6c954de8808d3",
+      "mascotPlacement": {
+        "left": 426,
+        "top": 5,
+        "width": 228,
+        "height": 257
+      },
+      "logoPlacement": {
+        "left": 250,
+        "top": 267,
+        "width": 580,
+        "height": 41
+      }
+    },
+    {
+      "type": "Story",
+      "width": 1080,
+      "height": 1920,
+      "png": "01-Instagram\\Steersman-Halloween-Story-1080x1920-v2.png",
+      "jpg": "01-Instagram\\Steersman-Halloween-Story-1080x1920-v2.jpg",
+      "outsideAuthorizedMaskChangedPixels": 0,
+      "originalLogoOpaquePixelsVerified": 11743,
+      "originalLogoMismatchedPixels": 0,
+      "originalHoppyOpaquePixelsVerified": 90751,
+      "originalHoppyMismatchedPixels": 0,
+      "originalLogoSvgSHA256": "68ebb1c7a710ca2e06eee1f367d9656086995af613f0dd1b1f76cb49f4c6e21c",
+      "originalMascotVectorSHA256": "04677771e03bc5ea6467468d34c8e6cf292addf2914af394838f838453b3ee47",
+      "pngSHA256": "1fb5a64c5248ea1294fe9870558f67cc515e7464425043ca7612e00f0b82a1b8",
+      "jpgSHA256": "a92ed6fbd2b3206cf8ce37ba8e5d088a5c06871351406c2518e4fe7c9d629d95",
+      "mascotPlacement": {
+        "left": 368,
+        "top": 20,
+        "width": 344,
+        "height": 388
+      },
+      "logoPlacement": {
+        "left": 215,
+        "top": 434,
+        "width": 650,
+        "height": 46
+      }
+    }
+  ]
+}

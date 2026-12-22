@@ -1,0 +1,13 @@
+Final visual review: PASS
+
+Square Post 1:1 and Story 9:16 were inspected after export.
+Headline: Steersman’s HALLOWEEN PARTY.
+Date: 31.10, confirmed by client as Halloween in Vietnam.
+Time: 18:00 - late.
+Tagline, DJs and Secret Treats copy retained from the supplied brief.
+Venue and address: Steersman Brewery / 84 Phạm Viết Chánh.
+Vietnamese address diacritics visually checked.
+No lettering clipped by the outer canvas or tooth framing.
+Story information was moved upward to leave approximately 280 px below the address at the final 1920 px height.
+Final export dimensions and sRGB encoding validated programmatically; SHA-256 values in VALIDATION.json.
+Source dimensions are recorded separately; final export sizing is resampling, not recovery of extra native detail.

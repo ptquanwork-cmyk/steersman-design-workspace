@@ -1,0 +1,46 @@
+Tool: built-in ImageGen
+
+SQUARE SKULL CONCEPT
+Use case: ads-marketing / compositing.
+Create a NEW finished premium square 1:1 Steersman Halloween Party poster, high native resolution and crisp professional graphic edges. Input 1 is the REQUIRED skull portrait to feature; input 2 is the previously approved Hoppy poster for brand colors, typography character and exact event copy; input 3 is the authentic Steersman wordmark.
+This is an additional new concept; replace the big cartoon monster-mouth framing with a sophisticated horror portrait composition. Feature the specific skeletal old-woman character from input 1 as the unmistakable main visual: tilted skull face, two cracked dark eye sockets, open toothy grin, wispy long hair and lace collar. Preserve its facial proportions, head angle and recognizable expression. Convert the supplied low-resolution grayscale screenshot into an intentionally crisp cream-and-navy graphic portrait, fine etched shadows and controlled duotone halftone, subtly edged with brand yellow. It should clearly resemble the supplied subject, not a generic skull. Remove the circular PLAY symbol, progress/interface marks, lower-right screenshot mark and screenshot border entirely. No video UI. Avoid merely pasting a tiny rectangular photo. Integrate the portrait into the poster as high-end editorial horror art, spooky and uncanny, no blood/gore.
+Steersman brand palette: deep Anchor navy #051C2C dominant, Beacon yellow #FED141 hero typography and graphic accents, warm Canvas cream #F5E1A4 portrait and supporting text. No orange/red Halloween color scheme. No green monster around the frame in this version. NO generic pumpkins, graves, bats, extra skeletons, ornamental clutter, gradients or glow. Rich dark negative space, strong hierarchy, controlled fine texture only. All text clean and extremely legible.
+Square layout: portrait occupies upper half predominantly left-of-center, wispy hair cropped elegantly into upper/left edges; the face large enough to read. Authentic yellow wordmark in the upper-right dark negative space, with small cream "Steersman’s" below it. Giant yellow condensed organic horror lettering "HALLOWEEN" over "PARTY" across the middle-to-lower field, in front of only the lower neck/collar, leaving eyes/nose/grin fully visible. Similar dripping personality to the approved poster but more restrained sharp forms. The full event copy below in a deliberate balanced compact footer, with readable text, substantial outside margins and no clipping. Use the composition creatively to fit without crowding. Date/time prominent. No tiny footnotes.
+Exact visible copy, no changes:
+Steersman’s
+HALLOWEEN
+PARTY
+31.10  •  18:00 - late
+Something spooky awaits..,
+do you want trick or treats?
+DJs
+Secret Treats awaiting..
+Steersman Brewery
+84 Phạm Viết Chánh
+Render Vietnamese accurately including ạ in Phạm, ế in Viết, á in Chánh. Authentic wordmark is STEERSMAN BREWERY with its original distinctive A shape. No other words, date years, URLs, prices, QR codes, sponsor marks or new claims.
+This must feel like a professionally designed graphic event poster, not a generic AI Halloween collage. One finished SQUARE full-bleed poster only, no mockup.
+
+SQUARE FOOTER POLISH
+Edit this square Steersman skull Halloween poster. Preserve the specific skull portrait, etched/halftone graphic detail, composition, palette, brand logo, Halloween Party typography, date, time and all event details. Change ONLY the small event-copy footer beneath the date/time: remove the stray opening quote/apostrophe-like mark before the word "Something". The first tagline line must start cleanly with S in "Something spooky awaits..," and the second must be "do you want trick or treats?". Keep "DJs", "Secret Treats awaiting..", "Steersman Brewery", and "84 Phạm Viết Chánh". Make the footer clean and legible, retain enough separation between tagline and DJs; do not add quote marks anywhere. Keep exact Vietnamese diacritics. Keep 1:1 square dimensions. No other changes.
+
+STORY ADAPTATION
+Adapt the supplied finished Steersman skull portrait poster to a separately composed portrait 9:16 Instagram STORY. Same design family and same recognizable skeletal woman portrait from this poster: tilted head, cracked hollow eye sockets, toothy grin, long wispy hair and lace collar. Same premium sharp etched/halftone cream/navy illustration with yellow hair accents. Retain Anchor navy #051C2C field, Beacon yellow #FED141 horror title and logo, Canvas cream #F5E1A4 portrait and small text. No play button, screenshot UI, borders, watermarks, extra objects or Hoppy mouth frame. Use fine graphic detail, clean lettering and restrained grain.
+Re-layout for Story breathing room; do not simply stretch the square. All important lettering and logo must be inside the safe area between 16% and 84% canvas height. Skull portrait may extend into top decorative area. Portrait large across upper-left and upper center; logo at upper-right with clear dark negative space around 22% height; small Steersman’s below it. Enormous crisp yellow organic dripping HALLOWEEN over PARTY around 42%-62% height, keeping the face clearly visible above. Date/time around 66%; two-line tagline around 71%-75%; DJs and Secret Treats around 78%; venue/address around 81%-84% max. Enough gap between all text lines, no overlap. Blank navy below the venue and decoration at edges. Make typography readable on a phone with professional optical spacing. Preserve exact approved event copy and original distinctive Steersman wordmark.
+Exact text:
+Steersman’s
+HALLOWEEN
+PARTY
+31.10  •  18:00 - late
+Something spooky awaits..,
+do you want trick or treats?
+DJs
+Secret Treats awaiting..
+Steersman Brewery
+84 Phạm Viết Chánh
+IMPORTANT remove the accidental quote mark before Something in the input poster. No opening/closing quotation marks anywhere. Vietnamese must have ạ in Phạm, ế in Viết and á in Chánh. No extra copy, no year, no price, no QR, no website, no additional logo. Finished full-bleed portrait 9:16 Story only. Extremely crisp high-quality final graphic art, request high native resolution.
+
+FINAL SQUARE WITH HOPPY MONSTER
+undefined
+
+FINAL STORY WITH HOPPY MONSTER
+undefined

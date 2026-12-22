@@ -1,0 +1,24 @@
+Tool: built-in ImageGen
+
+FINAL SQUARE POST
+Recompose the supplied Steersman Halloween poster as a polished premium SQUARE 1:1 Instagram POST. Request high native resolution, ideally 2160x2160, and razor-sharp flat illustration contours and clean typography. Do not stretch or crop the supplied portrait. Make a new balanced square layout with all content readable on a phone.
+Keep the same recognizable Hoppy Monster mouth framing: green monster with spotted yellow horns, blue central horn, pink/red eyes, cream teeth and upper fangs. Keep the same Anchor navy #051C2C background, Beacon yellow #FED141 hero, Canvas cream #F5E1A4 small text, green character accent. Maintain the theatrical spooky mouth concept and handcrafted horror typography. Increase refinement: much less coarse grain, clean headline interiors, sharp cream text and logo edges, minimal fine silkscreen grain only in illustration/background. High-end professionally art-directed graphic poster. Flat illustration, no photorealism, no 3D, no gradients or glow.
+Re-layout: Hoppy eyes/horns along the top decorative fifth, giant fangs at upper left/right. Authentic supplied STEERSMAN BREWERY wordmark centered around 24% canvas height, relatively small. Small "Steersman’s" around 29%. Big condensed yellow "HALLOWEEN" over "PARTY" approximately 33%-60%, controlled drips, clear distinct letter forms. Compact date/time at 65%, two-line tagline at 70%-75%, DJs and treats at 79%-83%, venue/address at 87%-90%. Lower teeth at the very bottom only, leaving the venue wholly inside the mouth. Keep all text comfortably away from fangs. Use elegant tight spacing, optical alignment, no crowded overlapping.
+Exact text:
+Steersman’s
+HALLOWEEN
+PARTY
+31.10  •  18:00 - late
+Something spooky awaits..,
+do you want trick or treats?
+DJs
+Secret Treats awaiting..
+Steersman Brewery
+84 Phạm Viết Chánh
+The Vietnamese address must have ạ in Phạm, ế in Viết and á in Chánh. Retain the authentic wordmark from the poster; never replace it with a generic font. Do not add any other words, prices, year, QR, website, date or sponsors. One finished full-bleed SQUARE poster, not a mockup.
+
+STORY SAFE AREA UPDATE
+Edit ONLY the small supporting text spacing in the supplied 9:16 Steersman Halloween Story poster. Preserve artwork, colors, character, teeth, texture, title lettering, official wordmark and date/time exactly. The bottom venue text is too low for the Instagram Story interface. In the current 941x1672 source, keep the date/time at its present position, shift the two-line tagline upward about 20 pixels, shift the DJs and Secret Treats block upward about 50 pixels, and shift both venue lines upward about 85 pixels. Compact the gaps between these supporting blocks elegantly, without overlapping any letters. Keep the bottom edge of the final address ABOVE y1410 on the 1672px-tall canvas, so the venue is above y1620 when exported at 1920px tall. All critical copy should stay above that bottom safe-area cutoff. Leave more blank navy area below the venue before the lower teeth. Exact text unchanged: "31.10 • 18:00 - late"; "Something spooky awaits..,"; "do you want trick or treats?"; "DJs"; "Secret Treats awaiting.."; "Steersman Brewery"; "84 Phạm Viết Chánh". Preserve Vietnamese ạ, ế, á exactly. No new text, no date changes. Preserve portrait 9:16 aspect ratio. Finished poster only.
+
+FINAL STORY POLISH
+Refine this exact 9:16 Steersman Halloween Story poster for a premium high-end, extremely crisp final delivery. Request high native resolution, ideally 2160x3840. Keep its exact composition, all copy and spelling, typography sizes and positions, Hoppy Monster identity, teeth, horns, eyes, wordmark, date 31.10 and time 18:00 - late. Make ONLY a surface/edge polish: remove the coarse black speckled distress from the green character and cream teeth, leaving only very subtle fine silkscreen texture in decorative regions; make all yellow and cream type and logo interiors clean solid color, razor-sharp outlines, no grain on letters. Background dark navy can retain very restrained fine texture, without mottling or muddy blur. Overall clean professional flat graphic craft-brewery Halloween poster. Preserve brand palette navy #051C2C, Beacon yellow #FED141, Canvas cream #F5E1A4, green character, red/pink eyes. No gradients, glow, shadows, 3D or photorealism. Match a precise professional print illustration. Do not move the bottom venue block down: last address line must remain above 84.3% canvas height, safe for Instagram UI. Preserve exact copy and Vietnamese diacritics, especially "84 Phạm Viết Chánh". Do not remove, change, or add any words. One portrait 9:16 full-bleed poster only.

@@ -1,0 +1,56 @@
+{
+  "sourceSheet": "https://docs.google.com/spreadsheets/d/1ne_8ixpwIeyTIseVVoWfmSc40ueOkA3v1kPQ-2Mjzzk/edit",
+  "sourceTab": "2610 - 01.11",
+  "mode": "built-in ImageGen",
+  "slides": [
+    {
+      "slide": "01-Halloween-Night",
+      "nativePixels": [
+        1122,
+        1402
+      ],
+      "exportPixels": [
+        1080,
+        1350
+      ],
+      "sha256": "c26f272a959ce8093ecae409667dadf5f10623ed4a9fe253e0297f264987bf59",
+      "sponsor": "sponsored by Lucky Vodka"
+    },
+    {
+      "slide": "02-Missing-DJ-Claszy-B",
+      "nativePixels": [
+        1122,
+        1402
+      ],
+      "exportPixels": [
+        1080,
+        1350
+      ],
+      "sha256": "a6ed28e1e8853f723973780c3482e1461368c783783eba3b8137ceb0918f9136",
+      "sponsor": "sponsored by Lucky Vodka"
+    },
+    {
+      "slide": "03-Lucky-Draw",
+      "nativePixels": [
+        1122,
+        1402
+      ],
+      "exportPixels": [
+        1080,
+        1350
+      ],
+      "sha256": "3aa7559733628e4a41d2aee7faa0824539a7df8966ea57555fc601cb77ca7ebe",
+      "sponsor": "sponsored by Lucky Vodka"
+    }
+  ],
+  "checks": {
+    "allThreeSlides": true,
+    "consistentBlackYellowDesign": true,
+    "largeLogoHeader": true,
+    "sponsorLineAllSlides": true,
+    "exactRequiredEventCopy": true,
+    "DJSourcePhotoReferenced": true,
+    "luckyDrawPrize": "up to 3,000,000 VND",
+    "noInventedDate": true
+  }
+}

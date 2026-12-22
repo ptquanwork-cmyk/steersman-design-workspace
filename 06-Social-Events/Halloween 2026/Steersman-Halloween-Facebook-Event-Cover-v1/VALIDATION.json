@@ -1,0 +1,23 @@
+{
+  "mode": "Built-in ImageGen landscape adaptation with exact original SVG wordmark composited separately",
+  "sourceDimensions": {
+    "width": 1733,
+    "height": 907
+  },
+  "finalDimensions": {
+    "width": 1920,
+    "height": 1005
+  },
+  "fit": "Proportional scaling, centre crop to exact target; no stretch",
+  "logo": {
+    "sourceSHA256": "68ebb1c7a710ca2e06eee1f367d9656086995af613f0dd1b1f76cb49f4c6e21c",
+    "width": 530,
+    "left": 412,
+    "top": 316
+  },
+  "files": [
+    "png",
+    "jpg"
+  ],
+  "pngSHA256": "491ad820bb4e220f728a3358086941701e5de6f1d1a44eaaf96c8f46335f0509"
+}

@@ -1,0 +1,25 @@
+{
+  "method": "ImageGen face edit, restricted to header; approved typography and authentic SVG logo preserved from v2",
+  "checks": [
+    {
+      "type": "Post",
+      "width": 1080,
+      "height": 1080,
+      "changedPixelsOutsideFaceMask": 0,
+      "changedPixelsInOriginalLogo": 0,
+      "copyAndTypographyBelowFace": "pixel-identical to v2",
+      "pngSHA256": "8ef9818947a72810a1071352e1aa2bf9ca7d0955b8a0219681297f9b45bb7add",
+      "jpgSHA256": "5edc2ed18f283c7e59b3c01dff31ec76671eaab5edcb02053350c15085e37129"
+    },
+    {
+      "type": "Story",
+      "width": 1080,
+      "height": 1920,
+      "changedPixelsOutsideFaceMask": 0,
+      "changedPixelsInOriginalLogo": 0,
+      "copyAndTypographyBelowFace": "pixel-identical to v2",
+      "pngSHA256": "530d8ec528591241b1fea6ed19faaac9ac4fff1a66b2cae19775a0207553ff4d",
+      "jpgSHA256": "de973008b662ab6d269b85f23d6cb4305e1f5bbc0069935937f549673995eea7"
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "spreadsheetId": "1ne_8ixpwIeyTIseVVoWfmSc40ueOkA3v1kPQ-2Mjzzk",
+  "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1ne_8ixpwIeyTIseVVoWfmSc40ueOkA3v1kPQ-2Mjzzk/edit",
+  "properties": {
+    "title": "DESIGN BRIEF TRACKING",
+    "locale": "en_US",
+    "timeZone": "Asia/Saigon"
+  },
+  "sheets": [
+    {
+      "properties": {
+        "sheetId": 0,
+        "title": "2610 - 01.11",
+        "index": 0,
+        "sheetType": "GRID",
+        "gridProperties": {
+          "rowCount": 1000,
+          "columnCount": 27
+        }
+      },
+      "data": [
+        {
+          "rowData": [
+            {
+              "values": [
+                {
+                  "formattedValue": "DESIGN BRIEF",
+                  "userEnteredValue": {
+                    "stringValue": "DESIGN BRIEF"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "No.",
+                  "userEnteredValue": {
+                    "stringValue": "No."
+                  }
+                },
+                {
+                  "formattedValue": "Post Angle",
+                  "userEnteredValue": {
+                    "stringValue": "Post Angle"
+                  }
+                },
+                {
+                  "formattedValue": "Post Type",
+                  "userEnteredValue": {
+                    "stringValue": "Post Type"
+                  }
+                },
+                {
+                  "formattedValue": "Content ",
+                  "userEnteredValue": {
+                    "stringValue": "Content "
+                  }
+                },
+                {
+                  "formattedValue": "Design Brief",
+                  "userEnteredValue": {
+                    "stringValue": "Design Brief"
+                  }
+                },
+                {
+                  "formattedValue": "Reference",
+                  "userEnteredValue": {
+                    "stringValue": "Reference"
+                  }
+                },
+                {
+                  "formattedValue": "Note",
+                  "userEnteredValue": {
+                    "stringValue": "Note"
+                  }
+                },
+                {
+                  "formattedValue": "Ảnh dùng để design",
+                  "userEnteredValue": {
+                    "stringValue": "Ảnh dùng để design"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "1",
+                  "userEnteredValue": {
+                    "numberValue": 1
+                  }
+                },
+                {
+                  "formattedValue": "Release Halloween Activities/Partners ",
+                  "userEnteredValue": {
+                    "stringValue": "Release Halloween Activities/Partners "
+                  }
+                },
+                {
+                  "formattedValue": "Carousel ",
+                  "userEnteredValue": {
+                    "stringValue": "Carousel "
+                  }
+                },
+                {
+                  "formattedValue": "ẢNH 1 (ảnh quan trọng nhất)\n\nLogo Steersman\nLogo Nine Lives\n\nHEADLINE\nviết thường (chữ nhỏ) Get on a ride to the\nviết hoa, center: HALLOWEEN NIGHT \n\n8pm: DJ on Deck\nTrick-or-Treat Lucky Draw \n(sneak peek: exclusive prizes await)\n\nReminder: Costume up, if you dare 🎃\n\nSteersman Brewery \n84 Pham Viet Chanh, Binh Thanh District ",
+                  "userEnteredValue": {
+                    "stringValue": "ẢNH 1 (ảnh quan trọng nhất)\n\nLogo Steersman\nLogo Nine Lives\n\nHEADLINE\nviết thường (chữ nhỏ) Get on a ride to the\nviết hoa, center: HALLOWEEN NIGHT \n\n8pm: DJ on Deck\nTrick-or-Treat Lucky Draw \n(sneak peek: exclusive prizes await)\n\nReminder: Costume up, if you dare 🎃\n\nSteersman Brewery \n84 Pham Viet Chanh, Binh Thanh District "
+                  },
+                  "textFormatRuns": [
+                    {
+                      "format": {
+                        "foregroundColor": {
+                          "red": 1
+                        },
+                        "bold": true,
+                        "foregroundColorStyle": {
+                          "rgbColor": {
+                            "red": 1
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "startIndex": 29,
+                      "format": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "startIndex": 70
+                    },
+                    {
+                      "startIndex": 92,
+                      "format": {
+                        "italic": true
+                      }
+                    },
+                    {
+                      "startIndex": 112
+                    },
+                    {
+                      "startIndex": 131,
+                      "format": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "startIndex": 164
+                    },
+                    {
+                      "startIndex": 165,
+                      "format": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "startIndex": 192,
+                      "format": {
+                        "foregroundColor": {
+                          "red": 1
+                        },
+                        "bold": true,
+                        "italic": true,
+                        "foregroundColorStyle": {
+                          "rgbColor": {
+                            "red": 1
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "startIndex": 228
+                    },
+                    {
+                      "startIndex": 230,
+                      "format": {
+                        "bold": true,
+                        "italic": true
+                      }
+                    },
+                    {
+                      "startIndex": 240
+                    },
+                    {
+                      "startIndex": 268,
+                      "format": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "startIndex": 287
+                    }
+                  ]
+                },
+                {
+                  "formattedValue": "1. Sử dụng resource hình ảnh có sẵn làm main focus \n(Con monster giấy và con ma)\nHow: tách nền ra, lấy hình người làm chủ thể thôi\n\n2. Background làm Spooky xíu \n\n3. Color: vẫn giữ theo tone của Steersman \n(vàng, đen)\n\n4. Font: có thể làm nhìn Spooky xíu ",
+                  "userEnteredValue": {
+                    "stringValue": "1. Sử dụng resource hình ảnh có sẵn làm main focus \n(Con monster giấy và con ma)\nHow: tách nền ra, lấy hình người làm chủ thể thôi\n\n2. Background làm Spooky xíu \n\n3. Color: vẫn giữ theo tone của Steersman \n(vàng, đen)\n\n4. Font: có thể làm nhìn Spooky xíu "
+                  },
+                  "textFormatRuns": [
+                    {},
+                    {
+                      "startIndex": 81,
+                      "format": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "startIndex": 85
+                    },
+                    {
+                      "startIndex": 166,
+                      "format": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "startIndex": 173
+                    },
+                    {
+                      "startIndex": 221,
+                      "format": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "startIndex": 227
+                    }
+                  ]
+                },
+                {},
+                {
+                  "formattedValue": "Nhớ làm tất cả các ảnh đồng nhất về mặt thiết kế, tone & mood nha ",
+                  "userEnteredValue": {
+                    "stringValue": "Nhớ làm tất cả các ảnh đồng nhất về mặt thiết kế, tone & mood nha "
+                  }
+                },
+                {
+                  "formattedValue": "Ảnh này nha\n\nhttps://drive.google.com/file/d/1_IEuwBUSQsUVTGKGDBqCYJH3wBHkxev0/view?usp=sharing",
+                  "userEnteredValue": {
+                    "stringValue": "Ảnh này nha\n\nhttps://drive.google.com/file/d/1_IEuwBUSQsUVTGKGDBqCYJH3wBHkxev0/view?usp=sharing"
+                  },
+                  "textFormatRuns": [
+                    {},
+                    {
+                      "startIndex": 13,
+                      "format": {
+                        "foregroundColor": {
+                          "red": 0.06666667,
+                          "green": 0.33333334,
+                          "blue": 0.8
+                        },
+                        "underline": true,
+                        "foregroundColorStyle": {
+                          "rgbColor": {
+                            "red": 0.06666667,
+                            "green": 0.33333334,
+                            "blue": 0.8
+                          }
+                        },
+                        "link": {
+                          "uri": "https://drive.google.com/file/d/1_IEuwBUSQsUVTGKGDBqCYJH3wBHkxev0/view?usp=sharing"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "ẢNH 2 \n\nFollow theo brief \n(làm kiểu giống tìm ng bị mất tích á =)) )\n\n\nLogo Steersman\nLogo Nine Lives\n\nHave you seen this DJ? \n(dưới là ảnh DJ) \n\nẢnh DJ nhớ note GPT (kh chỉnh mặt DJ nha)\n\nFocus vô mặt 1 mình ông Claszy B luôn \nDJ Claszy B \n",
+                  "userEnteredValue": {
+                    "stringValue": "ẢNH 2 \n\nFollow theo brief \n(làm kiểu giống tìm ng bị mất tích á =)) )\n\n\nLogo Steersman\nLogo Nine Lives\n\nHave you seen this DJ? \n(dưới là ảnh DJ) \n\nẢnh DJ nhớ note GPT (kh chỉnh mặt DJ nha)\n\nFocus vô mặt 1 mình ông Claszy B luôn \nDJ Claszy B \n"
+                  },
+                  "textFormatRuns": [
+                    {
+                      "format": {
+                        "foregroundColor": {
+                          "red": 1
+                        },
+                        "foregroundColorStyle": {
+                          "rgbColor": {
+                            "red": 1
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "startIndex": 72
+                    },
+                    {
+                      "startIndex": 102,
+                      "format": {
+                        "foregroundColor": {
+                          "red": 1
+                        },
+                        "foregroundColorStyle": {
+                          "rgbColor": {
+                            "red": 1
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "startIndex": 104
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {},
+                {},
+                {
+                  "formattedValue": "ẢNH 3\n\nLogo Steersman\nLogo Nine Lives\n\nLUCKY DRAW \nEvery order gets you a raffle ticket to join our Lucky Draw\nWinners announced from 11 PM\n\nVisual focus: Mystery gift box / surprise prize box at the centre.\n\nBottom copy:\nOne lucky winner could take home a grand prize worth up to 3,000,000 VND",
+                  "userEnteredValue": {
+                    "stringValue": "ẢNH 3\n\nLogo Steersman\nLogo Nine Lives\n\nLUCKY DRAW \nEvery order gets you a raffle ticket to join our Lucky Draw\nWinners announced from 11 PM\n\nVisual focus: Mystery gift box / surprise prize box at the centre.\n\nBottom copy:\nOne lucky winner could take home a grand prize worth up to 3,000,000 VND"
+                  },
+                  "textFormatRuns": [
+                    {},
+                    {
+                      "startIndex": 7
+                    },
+                    {
+                      "startIndex": 38
+                    },
+                    {
+                      "startIndex": 50,
+                      "format": {
+                        "bold": false
+                      }
+                    },
+                    {
+                      "startIndex": 141
+                    },
+                    {
+                      "startIndex": 154,
+                      "format": {
+                        "bold": false
+                      }
+                    },
+                    {
+                      "startIndex": 209
+                    },
+                    {
+                      "startIndex": 221,
+                      "format": {
+                        "bold": false
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

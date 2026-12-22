@@ -1,0 +1,37 @@
+{
+  "edits": [
+    "Centered date above smaller time",
+    "Large yellow DJ left, Secret Treats awaiting.. right",
+    "Bình Thạnh Ward added to address"
+  ],
+  "checks": [
+    {
+      "type": "Post",
+      "width": 1080,
+      "height": 1080,
+      "lowerInformationRegion": {
+        "left": 260,
+        "top": 732,
+        "right": 820,
+        "bottom": 999
+      },
+      "changedPixelsOutsideLowerEditMask": 0,
+      "originalFaceLogoAndHeadline": "pixel-identical to v4 PNG",
+      "pngSHA256": "1827d132e41df0ceb04664307e79df9f72bbc290157b607db5b8c0ce071466b0"
+    },
+    {
+      "type": "Story",
+      "width": 1080,
+      "height": 1920,
+      "lowerInformationRegion": {
+        "left": 200,
+        "top": 1180,
+        "right": 880,
+        "bottom": 1680
+      },
+      "changedPixelsOutsideLowerEditMask": 0,
+      "originalFaceLogoAndHeadline": "pixel-identical to v4 PNG",
+      "pngSHA256": "58b6ebcf9d1c676f5b5b9b72c59915c49577364595c1cdf46c3bec2bb5fe3ebb"
+    }
+  ]
+}

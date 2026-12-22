@@ -1,0 +1,87 @@
+{
+  "created": "2026-10-27",
+  "tool": "built-in ImageGen",
+  "source": "Steersman-Halloween-Carousel-2026-10-26-v3/01-Halloween-Night.png",
+  "copyAdded": "DJ Claszy B",
+  "exports": [
+    {
+      "file": "Facebook-Cover-1702x630.png",
+      "size": [
+        1702,
+        630
+      ],
+      "nativeSize": [
+        2060,
+        763
+      ],
+      "resize": "proportional centre cover; no stretching",
+      "sha256": "468956d1d970b7e4dd4d999a8ec92fbb5a8bc2f1baa078f3e092c73edab7f748"
+    },
+    {
+      "file": "Facebook-Cover-1702x630.jpg",
+      "size": [
+        1702,
+        630
+      ],
+      "nativeSize": [
+        2060,
+        763
+      ],
+      "resize": "proportional centre cover; no stretching",
+      "sha256": "10d8d482319ec674643b03d6e18630a5f1987769d4128ee356cab11728a3cc85"
+    },
+    {
+      "file": "Facebook-Cover-851x315.png",
+      "size": [
+        851,
+        315
+      ],
+      "nativeSize": [
+        2060,
+        763
+      ],
+      "resize": "proportional centre cover; no stretching",
+      "sha256": "9fd4472624ff27e49c99ec5a34a7a7859809d8879a9218622a7f808a07a61ec4"
+    },
+    {
+      "file": "Facebook-Cover-851x315.jpg",
+      "size": [
+        851,
+        315
+      ],
+      "nativeSize": [
+        2060,
+        763
+      ],
+      "resize": "proportional centre cover; no stretching",
+      "sha256": "f7a48f4f5704e09719cba2c45d85169488e2dd0ca55be3858f86b12049fd584b"
+    },
+    {
+      "file": "Facebook-Event-Cover-1920x1005.png",
+      "size": [
+        1920,
+        1005
+      ],
+      "nativeSize": [
+        1733,
+        907
+      ],
+      "resize": "proportional centre cover; no stretching",
+      "sha256": "2fb5c20cf23ea0f741b1602117e0f34674b9024f69e706d10212ea5e4a050efa"
+    },
+    {
+      "file": "Facebook-Event-Cover-1920x1005.jpg",
+      "size": [
+        1920,
+        1005
+      ],
+      "nativeSize": [
+        1733,
+        907
+      ],
+      "resize": "proportional centre cover; no stretching",
+      "sha256": "ae38a1ccefc43e97a432cddbe2dd03d4d0db00ab37151a4e39c9fd4a333ebbe7"
+    }
+  ],
+  "dimensionReference": "https://buffer.com/resources/facebook-cover-photo-size/"
+}

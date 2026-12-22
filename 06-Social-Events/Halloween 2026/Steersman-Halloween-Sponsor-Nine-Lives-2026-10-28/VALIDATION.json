@@ -1,0 +1,81 @@
+{
+  "created": "2026-10-28",
+  "mode": "built-in image_gen",
+  "copy": [
+    "INTRODUCING OUR",
+    "HALLOWEEN",
+    "SPONSOR",
+    "sponsored by",
+    "NINE LIVES LUCKY VODKA"
+  ],
+  "exports": [
+    {
+      "file": "01-Ready-to-post/Steersman-Halloween-Sponsor-Post-1080x1080.png",
+      "dimensions": [
+        1080,
+        1080
+      ],
+      "space": "srgb",
+      "icc": true,
+      "native": [
+        1254,
+        1254
+      ],
+      "fullDecode": true,
+      "sha256": "f02747465dd1d2f61250ceca5b28cc1ed10d83240caef264e3498070fa25802d"
+    },
+    {
+      "file": "01-Ready-to-post/Steersman-Halloween-Sponsor-Post-1080x1080.jpg",
+      "dimensions": [
+        1080,
+        1080
+      ],
+      "space": "srgb",
+      "icc": true,
+      "native": [
+        1254,
+        1254
+      ],
+      "fullDecode": true,
+      "sha256": "1b6a43e12a138ee3026b8c15499806e5846e9e0ef8856c0a8aff0cd44c1cf5b1"
+    },
+    {
+      "file": "01-Ready-to-post/Steersman-Halloween-Sponsor-Story-1080x1920.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "space": "srgb",
+      "icc": true,
+      "native": [
+        941,
+        1672
+      ],
+      "fullDecode": true,
+      "sha256": "1398f02ccf124a4affe0e801f8400ebd7e108ec6c4b6a6fad20045b3560a5a20"
+    },
+    {
+      "file": "01-Ready-to-post/Steersman-Halloween-Sponsor-Story-1080x1920.jpg",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "space": "srgb",
+      "icc": true,
+      "native": [
+        941,
+        1672
+      ],
+      "fullDecode": true,
+      "sha256": "7ae1904e378f19846291e4084d137ed0a0c625cd9097caaadc23e05dce864015"
+    }
+  ],
+  "visualReview": {
+    "whiteAnnouncementAndSponsorText": true,
+    "officialYellowSteersmanLogo": true,
+    "singleBottleAtCenter": true,
+    "allRequiredCopyLegible": true,
+    "storyTextClearOfTopAndBottomUIRegions": true
+  },
+  "note": "AI-composed artwork using supplied product photo and official logo as visual references. Masters retained at native generated resolution. Exporting does not add source detail."
+}

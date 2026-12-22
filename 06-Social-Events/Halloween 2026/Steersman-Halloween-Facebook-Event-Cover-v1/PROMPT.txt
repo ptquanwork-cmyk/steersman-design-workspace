@@ -1,0 +1,16 @@
+Mode: Built-in ImageGen edit. Exact official SVG logo inserted separately at export.
+Use case: compositing / layout adaptation. Edit target: supplied approved Steersman Halloween poster v7. Adapt it into a premium horizontal Facebook Event Cover, exact target aspect ratio 1920:1005 (approximately 1.91:1), high resolution clean sharp artwork. Recompose for landscape rather than squashing, stretching or cropping a square poster. Preserve the established giant green Hoppy Monster identity: the same round bulging eyes with red irises and black pupils, same two small round black nostrils, yellow horns with blue circles and central blue horn, thick black outlines, cream fangs and teeth framing a deep navy mouth. Keep original spooky comic print texture and vivid Steersman yellow, navy, green, cream. Do not replace the monster with a different creature. Face must stay clearly visible, recognizable, and proportional across the top; navy mouth expands across the wide canvas. Extend existing illustration only as needed to fill landscape; no new props or characters.
+LANDSCAPE COMPOSITION on a 1920x1005 canvas: monster upper face and eyes across top ~0–280 pixels, mouth frame/fangs at outer edges, generous clear navy interior. Left half contains the large original yellow dripping two-line headline HALLOWEEN / PARTY around x250–1000 and y380–790. Reserve EMPTY navy header for the exact official wordmark above headline at x300–950, y295–360. Do NOT draw ANY logo or top wordmark: it will be inserted separately from the exact original SVG, smaller than the headline. Right half contains clearly legible, comfortably spaced event details around x1090–1630, y325–850. Date centered in that information column, time smaller directly below, tagline two lines below, then DJ on the LEFT and Secret Treats on the RIGHT of one yellow feature row; last three footer lines centered below. Keep all important text at least 140px from left/right outer edges and 95px from bottom; do not obscure it with teeth. Balanced spacing and large readable typography.
+TEXT VERBATIM, no other text:
+HALLOWEEN
+PARTY
+31.10
+18:00 - late
+Something spooky awaits..,
+do you want trick or treats?
+DJ
+Secret Treats
+Steersman Brewery
+84 Phạm Viết Chánh
+Bình Thạnh Ward
+Main headline stays yellow dripping horror font. DJ and Secret Treats are yellow; Secret Treats one straight horizontal line. Date/time/tagline/footer cream, footer Steersman Brewery small, address one perfectly straight single line with correct Vietnamese diacritics. No awaiting, no Steersman's subtitle. Premium crisp edges, no blur, no mockup, no border, no watermark. Output ONLY the single finished landscape design, not a presentation of multiple sizes.

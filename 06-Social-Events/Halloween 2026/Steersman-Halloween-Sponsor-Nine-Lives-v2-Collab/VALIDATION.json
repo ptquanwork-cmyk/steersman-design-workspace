@@ -1,0 +1,44 @@
+{
+  "version": 2,
+  "mode": "built-in image_gen + bounded header restoration",
+  "change": "Steersman x Nine Lives/Lucky Vodka brand lockup",
+  "sourceLogosUsedDirectly": true,
+  "checks": [
+    {
+      "format": "Steersman-Halloween-Sponsor-Post-1080x1080",
+      "dimensions": [
+        1080,
+        1080
+      ],
+      "headerRect": [
+        310,
+        0,
+        470,
+        183
+      ],
+      "changedPixels": 82970,
+      "changedPixelsOutsideHeader": 0,
+      "bodyPreservedExactly": true,
+      "pngSha256": "993c66a3c6e97d3fddb2b964b49300806334efb0d498e22c1ecac6c42284e04f",
+      "jpgSha256": "894707a65d7e57bb3fdfff10a6a3d5a3eddabec9b34463ac1a4d7f48e4297dcc"
+    },
+    {
+      "format": "Steersman-Halloween-Sponsor-Story-1080x1920",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "headerRect": [
+        260,
+        210,
+        590,
+        250
+      ],
+      "changedPixels": 138039,
+      "changedPixelsOutsideHeader": 0,
+      "bodyPreservedExactly": true,
+      "pngSha256": "38da674e5d01e8fed7684acacadc10bc0316cf790fca383581330c16d4043aa1",
+      "jpgSha256": "0b4187eb8ba934f6e7d51bcaf34352c7120a905ed1f404f5887cd287c4909df6"
+    }
+  ]
+}

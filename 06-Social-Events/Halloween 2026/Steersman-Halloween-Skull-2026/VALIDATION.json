@@ -1,0 +1,51 @@
+{
+  "exportDimensionsPassed": true,
+  "encoding": "sRGB",
+  "process": "ImageGen artwork; proportional export with contain fit, no content cropping or retouching",
+  "files": [
+    {
+      "file": "01-Instagram\\Steersman-Halloween-Skull-Post-1080x1080.png",
+      "width": 1080,
+      "height": 1080,
+      "format": "png",
+      "colourSpace": "srgb",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "bytes": 2452138,
+      "sha256": "46b71298af67fbaec97e16f7d2cc8b1d8d25f58607b59d8c6299a90edab430f6"
+    },
+    {
+      "file": "01-Instagram\\Steersman-Halloween-Skull-Post-1080x1080.jpg",
+      "width": 1080,
+      "height": 1080,
+      "format": "jpeg",
+      "colourSpace": "srgb",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "bytes": 1114992,
+      "sha256": "323c06491065cc17967093c03528769af3f8f6bb069fed618f9789f6c097c471"
+    },
+    {
+      "file": "01-Instagram\\Steersman-Halloween-Skull-Story-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "format": "png",
+      "colourSpace": "srgb",
+      "sourceWidth": 941,
+      "sourceHeight": 1672,
+      "bytes": 4005469,
+      "sha256": "b355de0c8e9da0c7bfc113c9817b89b0f045c6b000dcc758b04e01dc0e3a919b"
+    },
+    {
+      "file": "01-Instagram\\Steersman-Halloween-Skull-Story-1080x1920.jpg",
+      "width": 1080,
+      "height": 1920,
+      "format": "jpeg",
+      "colourSpace": "srgb",
+      "sourceWidth": 941,
+      "sourceHeight": 1672,
+      "bytes": 1709614,
+      "sha256": "91ec01218123b5606b5e8d54d3e8f72c4c9265407631a628931eab7abd5bd802"
+    }
+  ]
+}

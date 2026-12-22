@@ -1,0 +1,6 @@
+Built-in ImageGen fitting refinement after the initial lower-layout edit.
+
+Square Post: uniformly reduce the complete lower information block to 90%, center horizontally, with upper date at 68.3% of the canvas height and ward line above 92.0%.
+Story: uniformly reduce the complete lower information block to 82%, center horizontally, with upper date at 63.5% and ward line above 86.6%; keep the DJ/Secret Treats row within 26%-74% of the canvas width.
+
+Retain exact date/time, tagline, yellow DJ left, Secret Treats awaiting.. right, and three-line venue/address. Keep face, logo and Halloween title unchanged. Original v4 artwork outside the lower information mask is preserved at export.

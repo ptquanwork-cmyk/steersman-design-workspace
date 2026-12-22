@@ -1,0 +1,33 @@
+{
+  "original": {
+    "width": 1122,
+    "height": 1402
+  },
+  "largeExport": "2160x2700 is a resampled export, not additional native detail.",
+  "files": [
+    {
+      "file": "Wayne-10.10-Feed-1080x1350.jpg",
+      "width": 1080,
+      "height": 1350,
+      "format": "jpeg",
+      "bytes": 1281263,
+      "decoded": true
+    },
+    {
+      "file": "Wayne-10.10-Feed-1080x1350.png",
+      "width": 1080,
+      "height": 1350,
+      "format": "png",
+      "bytes": 3076522,
+      "decoded": true
+    },
+    {
+      "file": "Wayne-10.10-Feed-2160x2700.png",
+      "width": 2160,
+      "height": 2700,
+      "format": "png",
+      "bytes": 9955411,
+      "decoded": true
+    }
+  ]
+}

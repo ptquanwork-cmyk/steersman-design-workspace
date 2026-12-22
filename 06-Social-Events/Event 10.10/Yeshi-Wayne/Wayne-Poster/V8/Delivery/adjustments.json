@@ -1,0 +1,32 @@
+{
+  "basis": "V7",
+  "sideBrightness": [
+    {
+      "subject": "left",
+      "brightnessGain": 1.06,
+      "brightnessOffset": 1,
+      "alphaUnchanged": true,
+      "width": 893,
+      "height": 1184
+    },
+    {
+      "subject": "right",
+      "brightnessGain": 1.06,
+      "brightnessOffset": 1,
+      "alphaUnchanged": true,
+      "width": 1167,
+      "height": 1224
+    }
+  ],
+  "bottleSharpening": {
+    "sigma": 1,
+    "m1": 0.8,
+    "m2": 2.6,
+    "x1": 2,
+    "y2": 12,
+    "y3": 12
+  },
+  "unchangedAlpha": true,
+  "unchangedGeometry": true,
+  "newGenerationUsed": false
+}

@@ -1,0 +1,51 @@
+{
+  "sourceSceneAndGeometryUnchanged": true,
+  "cutoutMattes": [
+    {
+      "subject": "left",
+      "alphaPixelsChanged": 0
+    },
+    {
+      "subject": "right",
+      "alphaPixelsChanged": 0
+    },
+    {
+      "subject": "central",
+      "alphaPixelsChanged": 0
+    },
+    {
+      "subject": "flying",
+      "alphaPixelsChanged": 0
+    },
+    {
+      "subject": "hoppy",
+      "alphaPixelsChanged": 0
+    }
+  ],
+  "centralFaceRGBChanges": 0,
+  "opaqueCentralPortraitRGBChanges": 0,
+  "headerFooterPixelsChanged": 0,
+  "menuInteriorPixelsChanged": 0,
+  "compositePixelsAdjusted": 91084,
+  "newGenerationUsed": false,
+  "exports": [
+    {
+      "file": "Wayne-10.10-V8-Light-and-Clarity-1080x1350.jpg",
+      "width": 1080,
+      "height": 1350,
+      "decoded": true
+    },
+    {
+      "file": "Wayne-10.10-V8-Light-and-Clarity-1080x1350.png",
+      "width": 1080,
+      "height": 1350,
+      "decoded": true
+    },
+    {
+      "file": "Wayne-10.10-V8-Light-and-Clarity-2160x2700.png",
+      "width": 2160,
+      "height": 2700,
+      "decoded": true
+    }
+  ]
+}

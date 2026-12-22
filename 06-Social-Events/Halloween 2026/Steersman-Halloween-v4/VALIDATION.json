@@ -1,0 +1,33 @@
+{
+  "edit": "Remove cream Steersman’s line only",
+  "checks": [
+    {
+      "type": "Post",
+      "width": 1080,
+      "height": 1080,
+      "removedLineRegion": {
+        "left": 376,
+        "top": 313,
+        "width": 333,
+        "height": 58
+      },
+      "changedPixelsOutsideRemovedLine": 0,
+      "originalLogoAndAllOtherArtwork": "pixel-identical to v3 PNG",
+      "pngSHA256": "73bb67783563600da907a6b9ad90539b7a25973555bc2e1101b8db999e807d3d"
+    },
+    {
+      "type": "Story",
+      "width": 1080,
+      "height": 1920,
+      "removedLineRegion": {
+        "left": 320,
+        "top": 533,
+        "width": 445,
+        "height": 79
+      },
+      "changedPixelsOutsideRemovedLine": 0,
+      "originalLogoAndAllOtherArtwork": "pixel-identical to v3 PNG",
+      "pngSHA256": "56d40c2164861abfbebb719d5476913dbd1db6e179d92adeb9fe365233b4653f"
+    }
+  ]
+}

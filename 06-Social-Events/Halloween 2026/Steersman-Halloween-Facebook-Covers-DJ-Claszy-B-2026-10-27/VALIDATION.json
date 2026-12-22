@@ -1,0 +1,63 @@
+{
+  "images": [
+    {
+      "file": "Facebook-Cover-1702x630.png",
+      "size": [
+        1702,
+        630
+      ],
+      "decode": "passed"
+    },
+    {
+      "file": "Facebook-Cover-1702x630.jpg",
+      "size": [
+        1702,
+        630
+      ],
+      "decode": "passed"
+    },
+    {
+      "file": "Facebook-Cover-851x315.png",
+      "size": [
+        851,
+        315
+      ],
+      "decode": "passed"
+    },
+    {
+      "file": "Facebook-Cover-851x315.jpg",
+      "size": [
+        851,
+        315
+      ],
+      "decode": "passed"
+    },
+    {
+      "file": "Facebook-Event-Cover-1920x1005.png",
+      "size": [
+        1920,
+        1005
+      ],
+      "decode": "passed"
+    },
+    {
+      "file": "Facebook-Event-Cover-1920x1005.jpg",
+      "size": [
+        1920,
+        1005
+      ],
+      "decode": "passed"
+    }
+  ],
+  "visualReview": [
+    "Page cover PNG viewed at output size",
+    "Event cover PNG viewed at output size"
+  ],
+  "copy": [
+    "DJ Claszy B appears directly below DJ on Deck on both compositions",
+    "All original event lines retained",
+    "No date invented",
+    "Sponsor small label retained"
+  ],
+  "resize": "proportional; no stretching"
+}

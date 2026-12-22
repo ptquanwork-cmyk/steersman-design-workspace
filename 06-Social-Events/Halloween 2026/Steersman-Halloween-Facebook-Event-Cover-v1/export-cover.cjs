@@ -1,0 +1,24 @@
+const fs=require('node:fs');
+const path=require('node:path');
+const crypto=require('node:crypto');
+const sharp=require('C:/Users/quanp/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/sharp');
+(async()=>{
+ const root=__dirname;
+ const source=path.join(root,'02-Sources','Landscape-ImageGen.png');
+ const logoPath=path.join(root,'02-Sources','Steersman-Original.svg');
+ const originalLogoHash=crypto.createHash('sha256').update(fs.readFileSync(logoPath)).digest('hex');
+ if(originalLogoHash!=='68ebb1c7a710ca2e06eee1f367d9656086995af613f0dd1b1f76cb49f4c6e21c')throw new Error('Incorrect logo source');
+ const meta=await sharp(source).metadata();
+ const logoWidth=Number(process.argv[2]||620),logoLeft=Number(process.argv[3]||310),logoTop=Number(process.argv[4]||310);
+ const logo=await sharp(logoPath,{density:300}).resize({width:logoWidth}).png().toBuffer();
+ const name='Steersman-Halloween-Facebook-Event-Cover-1920x1005';
+ const png=path.join(root,'01-Facebook',name+'.png');
+ const resized=await sharp(source).resize(1920,1005,{fit:'cover',position:'centre',kernel:'lanczos3'}).toColorspace('srgb').png().toBuffer();
+ await sharp(resized).composite([{input:logo,left:logoLeft,top:logoTop}]).removeAlpha().png().toFile(png);
+ await sharp(png).jpeg({quality:97,chromaSubsampling:'4:4:4'}).toFile(path.join(root,'01-Facebook',name+'.jpg'));
+ const out=await sharp(png).metadata();
+ if(out.width!==1920||out.height!==1005)throw new Error('Incorrect export dimensions');
+ const validation={mode:'Built-in ImageGen landscape adaptation with exact original SVG wordmark composited separately',sourceDimensions:{width:meta.width,height:meta.height},finalDimensions:{width:out.width,height:out.height},fit:'Proportional scaling, centre crop to exact target; no stretch',logo:{sourceSHA256:originalLogoHash,width:logoWidth,left:logoLeft,top:logoTop},files:['png','jpg'],pngSHA256:crypto.createHash('sha256').update(fs.readFileSync(png)).digest('hex')};
+ fs.writeFileSync(path.join(root,'VALIDATION.json'),JSON.stringify(validation,null,2));
+ console.log(JSON.stringify(validation));
+})().catch(e=>{console.error(e);process.exit(1)});

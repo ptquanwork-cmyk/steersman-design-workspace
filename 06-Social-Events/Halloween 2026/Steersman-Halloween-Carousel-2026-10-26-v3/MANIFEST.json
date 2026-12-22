@@ -1,0 +1,50 @@
+{
+  "version": 3,
+  "mode": "built-in ImageGen",
+  "sourceVersion": 2,
+  "slides": [
+    {
+      "slide": "01-Halloween-Night",
+      "nativePixels": [
+        1122,
+        1402
+      ],
+      "exportPixels": [
+        1080,
+        1350
+      ],
+      "sha256": "daeed4bd4a4d45116f0bfa174d4ac30b8987380dca503ad8fd309421089f2792"
+    },
+    {
+      "slide": "02-DJ-Claszy-B",
+      "nativePixels": [
+        1122,
+        1402
+      ],
+      "exportPixels": [
+        1080,
+        1350
+      ],
+      "sha256": "6a7e4029face3ab1d21c83dac9a7a573550206c721f1de12f21e2514d49d7054"
+    },
+    {
+      "slide": "03-Lucky-Draw",
+      "nativePixels": [
+        1122,
+        1402
+      ],
+      "exportPixels": [
+        1080,
+        1350
+      ],
+      "sha256": "e0be8c5841deb425aef035196d8f3cf393155dec4f342a627d61624cb1f6de1e"
+    }
+  ],
+  "requestedChanges": [
+    "Smaller sponsored by label on all slides",
+    "Main poster: (Exclusive Prizes await)",
+    "Main poster: remove horizontal timeline line and nodes beneath NIGHT",
+    "DJ poster: remove Have you seen this DJ?",
+    "Lucky Draw poster: Winner earn Grand Prize up to"
+  ]
+}

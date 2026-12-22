@@ -1,0 +1,13 @@
+{
+  "colors": {
+    "Anchor": "#051C2C",
+    "Beacon": "#FED141",
+    "Horizon": "#003C71",
+    "Canvas": "#F5E1A4"
+  },
+  "fonts": {
+    "headings": "Bricolage Grotesque",
+    "body": "Commissioner"
+  },
+  "source": "Supplied New Logo and Font SVG assets; existing regional brochure stylesheet"
+}

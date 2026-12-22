@@ -1,0 +1,37 @@
+Tool: built-in ImageGen
+
+INITIAL POST
+Use case: ads-marketing.
+Create a finished premium Steersman Brewery Halloween party Instagram POST poster in portrait 4:5 aspect ratio, ideally 1080 x 1350 pixels. This is a flat print-like graphic poster, not a mockup.
+References: first supplied image is the Halloween bat/graveyard reference; second is the vampire mouth framing reference; third is the authentic Steersman Hoppy Monster character; fourth is the official yellow horizontal Steersman Brewery wordmark.
+Art direction: boldly reinterpret the mouth/fangs reference in STEERSMAN's own brand world. Giant recognizable creepy Hoppy Monster looming around the outer frame, green silhouette with its signature yellow horns with blue spots and small blue center horn. Its two large pink/red eyes peer menacingly inward near the upper corners. Its huge open mouth forms a nearly-black navy (#051C2C) field with oversized warm cream (#F5E1A4) teeth and two upper sharp fangs framing typography. Only a little green face at outer edges, not a full illustration pasted on a generic Halloween background. Stylish sinister craft-brewery party graphic, playful adult spooky, angular hand-drawn thick outlines, striking restrained silkscreen texture. Echo the theatrical fang framing and organic dripping lettering of the second reference. Dominant navy/ink, Beacon yellow #FED141 headline, warm cream secondary text. Character green as accent. No red/orange Halloween headline. No photorealism, no 3D, no excessive effects or props. One strong central hierarchy.
+Include the authentic wordmark from reference 4, faithfully spelled and shaped, reasonably small centered at top with breathing space. Below it use a small cream line "Steersman’s". Center hero typography reads "HALLOWEEN" over "PARTY" in very large yellow condensed organic irregular horror letters with a few controlled long drips. The whole title must read easily, dramatic rhythm, not cheap clipart. Then clearly readable cream "18:00 - late". Then the supplied sentence in two centered lines, with exactly this wording and punctuation: "Something spooky awaits..," and "do you want trick or treats?" Then a readable small separator and centered "DJs" and "Secret Treats awaiting.." Below, venue in warm cream "Steersman Brewery" and "84 Phạm Viết Chánh". Exact Vietnamese diacritics: Phạm Viết Chánh.
+Text verbatim:
+Steersman’s
+HALLOWEEN
+PARTY
+18:00 - late
+Something spooky awaits..,
+do you want trick or treats?
+DJs
+Secret Treats awaiting..
+Steersman Brewery
+84 Phạm Viết Chánh
+Keep all lettering inside a generous clear mouth area, never obstructed by teeth. No date, weekday, QR code, URL, admission price, sponsors or extra copy. The reference's dates and addresses must NOT appear. Show both typography and Hoppy mouth as an integrated elegant poster. Entire venue block above the lower teeth. Professional optical alignment and legible on mobile. No white outer border. Output one full-bleed poster only.
+
+POST DATE UPDATE
+Edit this Steersman Halloween poster. Keep the Hoppy Monster face framing, exact navy/yellow/cream/green palette, overall illustration, wordmark, Halloween Party headline, all supporting copy and address. Make only the event-date update: replace the time line "18:00 - late" with the single compact, well spaced warm cream line "31.10  •  18:00 - late", centered. Fit cleanly in the space below PARTY without crowding or touching the letters. Keep the tagline below it and all other details. Preserve exact copy "Something spooky awaits..," on first line and "do you want trick or treats?" on second line; "DJs"; "Secret Treats awaiting.."; "Steersman Brewery"; "84 Phạm Viết Chánh". Retain the dot below ạ in Phạm and correct Vietnamese diacritics. Output a finished portrait 4:5 Instagram POST, full bleed. Do not add extra dates or copy. Keep the typography comfortably inside the fangs.
+
+STORY ADAPTATION
+Adapt the supplied finished Steersman Halloween poster into a separately composed portrait 9:16 Instagram STORY, ideally 1080x1920. Use the same Hoppy Monster face/mouth framing, yellow horns with blue spots, blue central horn, pink/red eyes, same navy #051C2C / Beacon yellow #FED141 / warm cream #F5E1A4 / green character palette, distressed silkscreen texture, same organic dripping HALLOWEEN PARTY typography, same authentic wordmark shape and spelling. This is a cohesive companion to the supplied 4:5 poster, not a different concept. Use the added vertical room to create breathing space between blocks, do not simply stretch the poster. Make the face/eyes occupy the upper decorative area, cream teeth frame the dark central mouth, lower teeth in the bottom decorative area. ALL critical copy/logo must stay inside the STORY SAFE AREA: x 100-980, y 270-1630 on a 1080x1920 canvas. Decoration may reach edges. Wordmark at about y300, "Steersman’s" small below; gigantic readable "HALLOWEEN" over "PARTY" from y450-990; then compact centered "31.10  •  18:00 - late" around y1100; tagline centered in two readable lines around y1220; "DJs" and "Secret Treats awaiting.." below; venue block centered around y1490-1590, above lower teeth. The supplied poster lacks date: ADD "31.10" as specified, Halloween in Vietnam. Exact copy:
+Steersman’s
+HALLOWEEN
+PARTY
+31.10  •  18:00 - late
+Something spooky awaits..,
+do you want trick or treats?
+DJs
+Secret Treats awaiting..
+Steersman Brewery
+84 Phạm Viết Chánh
+Typography must be easy to read on a phone. Exact Vietnamese diacritics including ạ in Phạm, ế in Viết, á in Chánh. Do not add any other copy. No date year, no price, no QR, no other sponsor. Same crafted spooky graphic brand identity, premium finished poster only, no mockup, no border.
