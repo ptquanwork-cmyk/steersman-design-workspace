@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Steersman Main Dish Poster</title>
+<style>
+/* 1rem = 1 mm on the 600 x 1200 mm print. Other modes rescale the root font-size. */
+@font-face{font-family:Bricolage;font-weight:400;src:url(assets/fonts/BricolageGrotesque-Regular.ttf)}
+@font-face{font-family:Bricolage;font-weight:600;src:url(assets/fonts/BricolageGrotesque-SemiBold.ttf)}
+@font-face{font-family:Bricolage;font-weight:800;src:url(assets/fonts/BricolageGrotesque-ExtraBold.ttf)}
+@font-face{font-family:Commissioner;font-weight:400;src:url(assets/fonts/Commissioner-Regular.ttf)}
+@font-face{font-family:Commissioner;font-weight:600;src:url(assets/fonts/Commissioner-SemiBold.ttf)}
+@font-face{font-family:Commissioner;font-weight:700;src:url(assets/fonts/Commissioner-Bold.ttf)}
+@page{size:600mm 1200mm;margin:0}
+
+:root{
+  --anchor:#051C2C; --beacon:#FED141; --horizon:#003C71; --canvas:#F5E1A4;
+  --W:600rem; --H:1200rem;
+  --top-h:600rem; --pad-top:34rem;
+  --logo-w:184rem; --eyebrow-gap:20rem;
+  --t1:40rem; --t2:68rem; --k-w:468rem; --p-w:530rem; --port:96rem;
+}
+html{font-size:1mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--anchor);font-family:Commissioner,sans-serif;color:var(--anchor)}
+.sheet{width:var(--W);height:var(--H);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.sec{position:relative;display:flex;flex-direction:column;align-items:center;padding:0 40rem}
+img{display:block}
+
+/* ---------- shared bits ---------- */
+.logo{width:var(--logo-w)}
+.eyebrow{display:flex;align-items:center;gap:12rem;width:100%;font:600 11rem/1 Commissioner;letter-spacing:.28em;text-transform:uppercase}
+.eyebrow i{flex:1;height:.9rem;background:currentColor;opacity:.55}
+.eyebrow b{font:800 13rem/1 Bricolage;letter-spacing:.04em}
+.title{text-align:center;font-family:Bricolage;letter-spacing:-.025em}
+.title .s{display:block;font-weight:600;font-size:var(--t1);line-height:1;letter-spacing:-.01em}
+.title .b{display:block;font-weight:800;font-size:var(--t2);line-height:.92;white-space:nowrap}
+.hero{position:relative}
+.hero .food{position:relative;width:100%}
+.hero .shadow{position:absolute;pointer-events:none}
+
+/* ---------- top: karaage on Beacon ---------- */
+.top{height:var(--top-h);padding-top:var(--pad-top);
+  background:radial-gradient(ellipse 62% 44% at 50% 66%,#FFE48C 0%,rgba(255,228,140,0) 100%),var(--beacon)}
+.top .eyebrow{margin-top:var(--eyebrow-gap)}
+.top .title{margin-top:14rem}
+.top .hero{width:var(--k-w);margin-top:14rem}
+/* shadow png = silhouette/4 + 54px pad each side -> 216 src px of 2758 wide */
+.top .hero .shadow{width:115.66%;left:-7.83%;top:-15.29%;opacity:.42;transform:translate(1.2%,6.5%)}
+.stamp{position:absolute;right:-30rem;top:14rem;width:96rem;height:96rem;border-radius:50%;
+  background:var(--anchor);color:var(--beacon);display:flex;flex-direction:column;align-items:center;justify-content:center;
+  transform:rotate(-12deg);box-shadow:0 0 0 2.4rem var(--beacon),0 0 0 3.4rem var(--anchor)}
+.stamp::before{content:"";position:absolute;inset:5rem;border-radius:50%;border:1.1rem dashed rgba(254,209,65,.7)}
+.stamp b{font:800 46rem/.8 Bricolage}
+.stamp span{font:700 10.5rem/1 Commissioner;letter-spacing:.2em;text-transform:uppercase;margin-top:5rem;padding-left:.2em}
+
+.choose{margin-top:auto;padding-top:14rem}
+.choose span{white-space:nowrap}
+.flavors{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);width:100%;margin:12rem 0 30rem}
+.flavors li{text-align:center;padding:0 4rem;position:relative}
+.flavors li+li::before{content:"";position:absolute;left:0;top:2rem;bottom:2rem;width:.9rem;background:var(--anchor);opacity:.35}
+.flavors b{display:block;font:800 17.5rem/1.05 Bricolage;letter-spacing:-.015em;white-space:nowrap}
+.flavors span{display:block;font:400 11.5rem/1.2 Commissioner;margin-top:5rem}
+
+/* ---------- bottom: sausage platter on Anchor ---------- */
+.bot{flex:1;color:var(--canvas);padding-top:36rem;
+  background:radial-gradient(ellipse 60% 36% at 50% 42%,#0C3654 0%,rgba(12,54,84,0) 100%),var(--anchor)}
+.wave{position:absolute;left:0;top:-11rem;width:100%;height:12rem;display:block}
+.bot .eyebrow{color:var(--canvas)}
+.bot .eyebrow b{color:var(--beacon)}
+.bot .title{color:var(--beacon);margin-top:20rem}
+.bot .hero{width:var(--p-w);margin-top:14rem}
+.bot .hero .shadow{width:112.5%;left:-6.25%;top:-15.1%;opacity:.55;transform:translate(0,6%)}
+
+.ports{list-style:none;display:flex;justify-content:space-between;width:100%;padding:0 18rem;margin-top:14rem}
+.ports li{display:flex;flex-direction:column;align-items:center;width:150rem;text-align:center}
+.port{width:var(--port);height:var(--port);border-radius:50%;position:relative;
+  background:var(--beacon);padding:7rem}
+.port::after{content:"";position:absolute;inset:7rem;border-radius:50%;box-shadow:inset 0 0 0 1.4rem var(--anchor)}
+.port img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.bolt{position:absolute;width:3.4rem;height:3.4rem;border-radius:50%;background:var(--anchor);left:50%;top:50%;margin:-1.7rem}
+.ports b{font:800 21rem/1 Bricolage;color:var(--beacon);margin-top:12rem;letter-spacing:-.01em}
+.ports span{font:400 11.5rem/1.2 Commissioner;margin-top:4rem}
+
+.foot{margin-top:auto;margin-bottom:26rem;width:100%;display:flex;align-items:center;gap:16rem}
+.foot .pill{background:var(--beacon);color:var(--anchor);font:800 16rem/1 Bricolage;letter-spacing:.06em;text-transform:uppercase;
+  padding:9rem 24rem 10rem;border-radius:40rem;white-space:nowrap}
+.foot i{flex:1;height:.9rem;background:var(--canvas);opacity:.35}
+.only-sq2{display:none}
+
+/* ---------- IG story 1080x1920 (600 x 1066.7 rem), keeps clear of IG header / reply bar ---------- */
+body.story{--H:1066.67rem;--top-h:548rem;--pad-top:64rem;--logo-w:150rem;--t1:34rem;--t2:58rem;--k-w:420rem;--p-w:420rem;--port:66rem}
+body.story .eyebrow:not(.choose){display:none}
+body.story .top .title{margin-top:14rem}
+body.story .top .hero{margin-top:12rem}
+body.story .choose{padding-top:12rem}
+body.story .flavors{margin:10rem 0 22rem}
+body.story .bot{padding-top:28rem}
+body.story .bot .title{margin-top:0}
+body.story .bot .hero{margin-top:12rem}
+body.story .ports{margin-top:12rem}
+body.story .ports b{font-size:19rem;margin-top:8rem}
+body.story .foot{margin-bottom:80rem}
+body.story .stamp{width:84rem;height:84rem;right:-24rem}
+body.story .stamp b{font-size:40rem}
+
+/* ---------- IG post carousel 1080x1080: one dish per square ---------- */
+body.sq1,body.sq2{--H:600rem}
+body.sq1 .bot,body.sq2 .top{display:none}
+body.sq2{--p-w:430rem;--port:80rem}
+body.sq2 .only-sq2{display:block}
+body.sq2 .bot{padding-top:34rem}
+body.sq2 .bot .eyebrow{margin-top:20rem}
+body.sq2 .bot .title{margin-top:12rem}
+body.sq2 .bot .hero{margin-top:12rem}
+body.sq2 .ports{margin-top:12rem}
+body.sq2 .ports b{font-size:19rem;margin-top:8rem}
+</style>
+</head>
+<body>
+<main class="sheet">
+  <section class="sec top">
+    <img class="logo" src="assets/logo/logotype-anchor.svg" alt="Steersman Brewery">
+    <div class="eyebrow"><b>Nº 01</b><i></i><span>From the galley</span></div>
+    <h1 class="title"><span class="s">Captain’s Fried</span><span class="b">Karaage Bites</span></h1>
+    <figure class="hero">
+      <img class="shadow" src="assets/karaage-shadow.png" alt="">
+      <img class="food" src="assets/karaage.png" alt="Captain's Fried Karaage Bites">
+      <div class="stamp"><b>4</b><span>flavors</span></div>
+    </figure>
+    <div class="eyebrow choose"><i></i><span>Choose your flavor</span><i></i></div>
+    <ul class="flavors">
+      <li><b>Habanero</b><span>spicy &amp; hot</span></li>
+      <li><b>Buffalo</b><span>tangy &amp; vinegary</span></li>
+      <li><b>Cajun</b><span>smoky &amp; peppery</span></li>
+      <li><b>Lemon Pepper</b><span>zesty &amp; umami</span></li>
+    </ul>
+  </section>
+
+  <section class="sec bot">
+    <svg class="wave" viewBox="0 0 600 12" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#051C2C" d="M0 6 Q12.5 0 25 6 T50 6 T75 6 T100 6 T125 6 T150 6 T175 6 T200 6 T225 6 T250 6 T275 6 T300 6 T325 6 T350 6 T375 6 T400 6 T425 6 T450 6 T475 6 T500 6 T525 6 T550 6 T575 6 T600 6 V12 H0 Z"/>
+    </svg>
+    <img class="logo only-sq2" src="assets/logo/logotype-beacon.svg" alt="Steersman Brewery">
+    <div class="eyebrow"><b>Nº 02</b><i></i><span>Share with the crew</span></div>
+    <h2 class="title"><span class="b">Sausage Platter</span></h2>
+    <figure class="hero">
+      <img class="shadow" src="assets/platter-shadow.png" alt="">
+      <img class="food" src="assets/platter.png" alt="Sausage Platter">
+    </figure>
+    <ul class="ports">
+      <li><div class="port"><img src="assets/traditional.jpg" alt=""></div><b>Traditional</b><span>Xúc xích Đức</span></li>
+      <li><div class="port"><img src="assets/spiced.jpg" alt=""></div><b>Spiced</b><span>Xúc xích Cay Châu Phi</span></li>
+      <li><div class="port"><img src="assets/smoked.jpg" alt=""></div><b>Smoked</b><span>Xúc xích xông khói</span></li>
+    </ul>
+    <div class="foot"><i></i><span class="pill">Perfect with our craft beer</span><i></i></div>
+  </section>
+</main>
+<script>
+  // porthole bolts: 8 around the brass ring
+  document.querySelectorAll('.port').forEach(p => {
+    for (let k = 0; k < 8; k++) {
+      const b = document.createElement('i'); b.className = 'bolt';
+      b.style.transform = `rotate(${k * 45 + 22.5}deg) translateY(calc(var(--port) / -2 + 3.5rem))`;
+      p.appendChild(b);
+    }
+  });
+  // ?px=1000 renders at a screen width instead of mm; ?mode=story|sq1|sq2 for social
+  const q = new URLSearchParams(location.search);
+  if (q.get('mode')) document.body.classList.add(q.get('mode'));
+  if (q.get('px')) document.documentElement.style.fontSize = (q.get('px') / 600) + 'px';
+</script>
+</body>
+</html>

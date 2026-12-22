@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Steersman Main Dish Poster v2</title>
+<style>
+/* v2 promo: 1rem = 1 mm on the 600 x 1200 mm print. ?px=W renders W px wide; ?mode=story|sq1|sq2 for IG. */
+@font-face{font-family:Bronco;src:url(assets/fonts/Bronco.ttf)}
+@font-face{font-family:Commissioner;font-weight:400;src:url(assets/fonts/Commissioner-Regular.ttf)}
+@font-face{font-family:Commissioner;font-weight:600;src:url(assets/fonts/Commissioner-SemiBold.ttf)}
+@page{size:600mm 1200mm;margin:0}
+:root{--anchor:#051C2C;--beacon:#FED141;--canvas:#F5E1A4;
+  --H:1200rem;--seam-l:672rem;--seam-r:652rem;
+  --logo-t:26rem;--logo-w:170rem;
+  --k1-t:80rem;--k1-f:60rem;--k2-t:132rem;--k2-f:113rem;
+  --kd-t:212rem;--kd-w:560rem;
+  --kb-l:16rem;--kb-t:252rem;--kb-s:112rem;
+  --pick-t:550rem;--fl-t:584rem;
+  --s-t:690rem;--s-f:96rem;
+  --sd-t:790rem;--sd-w:500rem;
+  --kn-t:1046rem;--tape-t:1116rem}
+html{font-size:1mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--beacon)}
+img{display:block}
+.sheet{width:600rem;height:var(--H);position:relative;overflow:hidden;background:var(--beacon);color:var(--anchor)}
+.sheet>*{position:absolute}
+.c{left:50%;transform:translateX(-50%)}
+.navy{inset:0;background:var(--anchor);clip-path:polygon(0 var(--seam-l),100% var(--seam-r),100% 100%,0 100%)}
+
+.logo{top:var(--logo-t);width:var(--logo-w)}
+.logo.b{display:none}
+.h{font-family:Bronco;line-height:1;white-space:nowrap;text-align:center;z-index:1}
+.k1{top:var(--k1-t);font-size:var(--k1-f)}
+.k2{top:var(--k2-t);font-size:var(--k2-f)}
+
+/* dish = white die-cut sticker + hard brand-colour shadow, tilted, sitting over the headline */
+.dish{z-index:2}
+.dish .sh{position:absolute;inset:0;width:100%;transform:translate(9rem,12rem)}
+.dish .food{position:relative;width:100%}
+.kd{top:var(--kd-t);width:var(--kd-w);transform:translateX(-50%) rotate(-5deg)}
+.sd{top:var(--sd-t);width:var(--sd-w);transform:translateX(-50%) rotate(4deg)}
+
+.burst{z-index:3;display:grid;place-items:center;text-align:center;font-family:Bronco;line-height:.9}
+.burst svg{position:absolute;inset:0;width:100%;height:100%}
+.burst div{position:relative}
+.kb{left:var(--kb-l);top:var(--kb-t);width:var(--kb-s);height:var(--kb-s);color:var(--beacon);transform:rotate(-12deg)}
+.kb b{display:block;font-size:calc(var(--kb-s) * .5);font-weight:400}
+.kb span{display:block;font-size:calc(var(--kb-s) * .17);letter-spacing:.04em}
+
+.pick{top:var(--pick-t);font-size:24rem;letter-spacing:.12em;display:flex;align-items:center;gap:12rem}
+.pick i{width:40rem;height:1.6rem;background:currentColor}
+.tags{list-style:none;display:flex;justify-content:space-between;left:32rem;right:32rem}
+.flavors{top:var(--fl-t)}
+.flavors li{width:130rem;background:var(--anchor);color:var(--beacon);border-radius:12rem;padding:9rem 4rem 10rem;text-align:center}
+.flavors b{display:block;font:400 23.5rem/1 Bronco;letter-spacing:.02em;white-space:nowrap}
+.flavors span{display:block;font:400 10.5rem/1.15 Commissioner;color:var(--canvas);margin-top:5rem;white-space:nowrap}
+.tags li:nth-child(1){transform:rotate(-3deg)}
+.tags li:nth-child(2){transform:rotate(2deg)}
+.tags li:nth-child(3){transform:rotate(-2deg)}
+.tags li:nth-child(4){transform:rotate(3deg)}
+
+.s{top:var(--s-t);font-size:var(--s-f);color:var(--beacon)}
+.kinds{top:var(--kn-t)}
+.kinds li{display:flex;align-items:center;gap:8rem;background:var(--beacon);color:var(--anchor);border-radius:40rem;padding:5rem 14rem 5rem 5rem}
+.kinds img{width:46rem;height:46rem;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2.4rem var(--anchor)}
+.kinds b{display:block;font:400 21rem/1 Bronco;letter-spacing:.02em}
+.kinds span{display:block;font:600 9.6rem/1.15 Commissioner;margin-top:3rem;white-space:nowrap}
+
+.tape{top:var(--tape-t);transform:translateX(-50%) rotate(-2deg);background:var(--beacon);color:var(--anchor);
+  font:400 33rem/1 Bronco;letter-spacing:.03em;white-space:nowrap;padding:10rem 34rem 9rem;
+  clip-path:polygon(0 0,100% 0,97% 25%,100% 50%,97% 75%,100% 100%,0 100%,3% 75%,0 50%,3% 25%)}
+
+.spark{z-index:3;width:var(--sz)}
+.spark.y path{fill:var(--beacon)}
+.spark.n path{fill:var(--anchor)}
+
+/* ---------- IG story 1080x1920: 600 x 1066.7 rem, clear of IG header / reply bar ---------- */
+body.story{--H:1066.67rem;--seam-l:600rem;--seam-r:582rem;--logo-t:58rem;--logo-w:140rem;
+  --k1-t:104rem;--k1-f:46rem;--k2-t:146rem;--k2-f:96rem;--kd-t:226rem;--kd-w:452rem;
+  --kb-l:20rem;--kb-t:246rem;--kb-s:100rem;--pick-t:484rem;--fl-t:512rem;
+  --s-t:610rem;--s-f:86rem;--sd-t:700rem;--sd-w:440rem;--kn-t:910rem;--tape-t:978rem}
+body.story .tape{font-size:30rem}
+/* ---------- IG carousel 1080x1080: one dish per square ---------- */
+body.sq1,body.sq2{--H:600rem}
+body.sq1 .navy,body.sq1 .bot,body.sq2 .top{display:none}
+body.sq1{--logo-t:24rem;--logo-w:150rem;--k1-t:66rem;--k1-f:50rem;--k2-t:110rem;--k2-f:104rem;
+  --kd-t:196rem;--kd-w:470rem;--kb-l:22rem;--kb-t:222rem;--kb-s:100rem;--pick-t:476rem;--fl-t:508rem}
+body.sq2{--seam-l:0rem;--seam-r:0rem;--logo-t:24rem;--logo-w:150rem;--s-t:70rem;--s-f:96rem;
+  --sd-t:172rem;--sd-w:480rem;--kn-t:440rem;--tape-t:520rem}
+body.sq2 .logo.b{display:block}
+</style>
+</head>
+<body>
+<main class="sheet">
+  <!-- top: karaage on Beacon -->
+  <img class="logo c top" src="assets/logo/logotype-anchor.svg" alt="Steersman Brewery">
+  <div class="h c k1 top">CAPTAIN'S FRIED</div>
+  <div class="h c k2 top">KARAAGE BITES</div>
+  <div class="dish c kd top">
+    <img class="sh" src="assets/karaage-hard-shadow.png" alt="">
+    <img class="food" src="assets/karaage-sticker.png" alt="Captain's Fried Karaage Bites">
+  </div>
+  <div class="burst kb top"><svg viewBox="0 0 100 100"><polygon class="star" fill="#051C2C"/></svg>
+    <div><b>4</b><span>FLAVORS!</span></div></div>
+  <div class="h c pick top"><i></i>PICK YOUR FLAVOR<i></i></div>
+  <ul class="tags flavors top">
+    <li><b>HABANERO</b><span>spicy &amp; hot</span></li>
+    <li><b>BUFFALO</b><span>tangy &amp; vinegary</span></li>
+    <li><b>CAJUN</b><span>smoky &amp; peppery</span></li>
+    <li><b>LEMON PEPPER</b><span>zesty &amp; umami</span></li>
+  </ul>
+
+  <!-- bottom: sausage platter on Anchor -->
+  <div class="navy"></div>
+  <img class="logo b c bot" src="assets/logo/logotype-beacon.svg" alt="Steersman Brewery">
+  <div class="h c s bot">SAUSAGE PLATTER</div>
+  <div class="dish c sd bot">
+    <img class="sh" src="assets/platter-hard-shadow.png" alt="">
+    <img class="food" src="assets/platter-sticker.png" alt="Sausage Platter">
+  </div>
+  <ul class="tags kinds bot">
+    <li><img src="assets/traditional.jpg" alt=""><div><b>TRADITIONAL</b><span>Xúc xích Đức</span></div></li>
+    <li><img src="assets/spiced.jpg" alt=""><div><b>SPICED</b><span>Xúc xích Cay Châu Phi</span></div></li>
+    <li><img src="assets/smoked.jpg" alt=""><div><b>SMOKED</b><span>Xúc xích xông khói</span></div></li>
+  </ul>
+  <div class="c tape bot">PERFECT WITH OUR CRAFT BEER!</div>
+</main>
+<script>
+  const q = new URLSearchParams(location.search);
+  if (q.get('mode')) document.body.classList.add(q.get('mode'));
+  if (q.get('px')) document.documentElement.style.fontSize = (q.get('px') / 600) + 'px';
+  // 18-point starburst
+  const pts = [];
+  for (let k = 0; k < 36; k++) { const r = k % 2 ? 41 : 50, a = Math.PI * k / 18; pts.push((50 + r * Math.sin(a)).toFixed(2) + ',' + (50 - r * Math.cos(a)).toFixed(2)); }
+  document.querySelectorAll('.star').forEach(p => p.setAttribute('points', pts.join(' ')));
+  // sparkles: [class, left, top, size] in rem, per mode
+  const SPARK = {
+    poster: [['n top', 548, 236, 30], ['n top', 526, 276, 16], ['n top', 22, 540, 22], ['y bot', 30, 778, 30], ['y bot', 62, 818, 16], ['y bot', 540, 990, 26]],
+    story: [['n top', 528, 296, 26], ['n top', 506, 336, 14], ['y bot', 36, 700, 24], ['y bot', 540, 860, 22]],
+    sq1: [['n top', 535, 268, 28], ['n top', 512, 310, 15], ['n top', 34, 430, 20]],
+    sq2: [['y bot', 34, 176, 28], ['y bot', 66, 214, 15], ['y bot', 540, 400, 24]],
+  }[q.get('mode') || 'poster'];
+  const sheet = document.querySelector('.sheet');
+  for (const [cls, x, y, s] of SPARK) sheet.insertAdjacentHTML('beforeend',
+    `<svg class="spark ${cls}" style="left:${x}rem;top:${y}rem;--sz:${s}rem" viewBox="0 0 100 100"><path d="M50 0C54 36 64 46 100 50C64 54 54 64 50 100C46 64 36 54 0 50C36 46 46 36 50 0Z"/></svg>`);
+</script>
+</body>
+</html>
