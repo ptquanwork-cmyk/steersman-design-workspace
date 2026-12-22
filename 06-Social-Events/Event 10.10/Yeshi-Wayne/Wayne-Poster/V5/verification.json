@@ -1,0 +1,42 @@
+{
+  "headerPixelsChanged": 0,
+  "footerPixelsChanged": 0,
+  "menuInteriorPixelsChanged": 0,
+  "photos": [
+    {
+      "subject": "main",
+      "sourceRGBChanges": 0,
+      "visibleOriginalPixels": 1330010
+    },
+    {
+      "subject": "left",
+      "sourceRGBChanges": 0,
+      "visibleOriginalPixels": 435771
+    },
+    {
+      "subject": "right",
+      "sourceRGBChanges": 0,
+      "visibleOriginalPixels": 735754
+    }
+  ],
+  "exports": [
+    {
+      "file": "Wayne-10.10-V5-Original-Photography-1080x1350.jpg",
+      "width": 1080,
+      "height": 1350,
+      "decoded": true
+    },
+    {
+      "file": "Wayne-10.10-V5-Original-Photography-1080x1350.png",
+      "width": 1080,
+      "height": 1350,
+      "decoded": true
+    },
+    {
+      "file": "Wayne-10.10-V5-Original-Photography-2160x2700.png",
+      "width": 2160,
+      "height": 2700,
+      "decoded": true
+    }
+  ]
+}

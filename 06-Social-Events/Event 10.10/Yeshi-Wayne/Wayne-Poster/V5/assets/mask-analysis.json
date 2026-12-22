@@ -1,0 +1,44 @@
+[
+  {
+    "subject": "main",
+    "method": "GrabCut segmentation only; original RGB photograph remains unchanged",
+    "size": [
+      1920,
+      2560
+    ],
+    "bounds": [
+      224,
+      722,
+      1807,
+      2419
+    ]
+  },
+  {
+    "subject": "left",
+    "method": "GrabCut segmentation only; original RGB photograph remains unchanged",
+    "size": [
+      1920,
+      2560
+    ],
+    "bounds": [
+      342,
+      612,
+      1265,
+      1755
+    ]
+  },
+  {
+    "subject": "right",
+    "method": "GrabCut segmentation only; original RGB photograph remains unchanged",
+    "size": [
+      1920,
+      2560
+    ],
+    "bounds": [
+      336,
+      802,
+      1493,
+      1991
+    ]
+  }
+]

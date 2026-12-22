@@ -1,0 +1,40 @@
+{
+  "noncentralSVGLayersUnchanged": true,
+  "sidePhotographSourcesAndTransformsUnchanged": true,
+  "protectedCompositePixelsChanged": 0,
+  "menuInteriorPixelsChanged": 0,
+  "referencePortraitRGBChanges": 0,
+  "bottles": [
+    {
+      "product": "flying",
+      "sourceRGBChanges": 0,
+      "perspectiveWarp": false
+    },
+    {
+      "product": "hoppy",
+      "sourceRGBChanges": 0,
+      "perspectiveWarp": false
+    }
+  ],
+  "newGenerationUsed": false,
+  "exports": [
+    {
+      "file": "Wayne-10.10-V7-Reference-Hero-1080x1350.jpg",
+      "width": 1080,
+      "height": 1350,
+      "decoded": true
+    },
+    {
+      "file": "Wayne-10.10-V7-Reference-Hero-1080x1350.png",
+      "width": 1080,
+      "height": 1350,
+      "decoded": true
+    },
+    {
+      "file": "Wayne-10.10-V7-Reference-Hero-2160x2700.png",
+      "width": 2160,
+      "height": 2700,
+      "decoded": true
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "edit": "Rebuild with real original photographic cutouts, no person or label synthesis",
+  "sources": [
+    {
+      "subject": "left",
+      "sourceDimensions": [
+        1920,
+        2560
+      ],
+      "croppedDimensions": [
+        893,
+        1184
+      ],
+      "placement": {
+        "x": 30,
+        "y": 420,
+        "width": 260,
+        "height": 344.72564389697646
+      },
+      "faceRetouched": false,
+      "bottleRedrawn": false,
+      "uniformScale": true
+    },
+    {
+      "subject": "right",
+      "sourceDimensions": [
+        1920,
+        2560
+      ],
+      "croppedDimensions": [
+        1167,
+        1224
+      ],
+      "placement": {
+        "x": 786,
+        "y": 448,
+        "width": 260,
+        "height": 272.6992287917738
+      },
+      "faceRetouched": false,
+      "bottleRedrawn": false,
+      "uniformScale": true
+    },
+    {
+      "subject": "main",
+      "sourceDimensions": [
+        1920,
+        2560
+      ],
+      "croppedDimensions": [
+        1574,
+        1744
+      ],
+      "placement": {
+        "x": 262,
+        "y": 450,
+        "width": 660,
+        "height": 731.2833545108006
+      },
+      "faceRetouched": false,
+      "bottleRedrawn": false,
+      "uniformScale": true
+    }
+  ]
+}

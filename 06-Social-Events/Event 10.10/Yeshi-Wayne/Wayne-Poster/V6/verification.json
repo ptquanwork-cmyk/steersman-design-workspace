@@ -1,0 +1,46 @@
+{
+  "outsidePhotoAreaPixelsChanged": 0,
+  "menuInteriorPixelsChanged": 0,
+  "changedCompositePixels": 16464,
+  "fixedPhotoPlacement": true,
+  "photos": [
+    {
+      "subject": "main",
+      "originalRGBPixelsChanged": 0,
+      "mattePixelsChanged": 33518,
+      "restoredNeckPixels": 677
+    },
+    {
+      "subject": "left",
+      "originalRGBPixelsChanged": 0,
+      "mattePixelsChanged": 23472,
+      "restoredNeckPixels": 0
+    },
+    {
+      "subject": "right",
+      "originalRGBPixelsChanged": 0,
+      "mattePixelsChanged": 25701,
+      "restoredNeckPixels": 0
+    }
+  ],
+  "exports": [
+    {
+      "file": "Wayne-10.10-V6-Smooth-Cutouts-1080x1350.jpg",
+      "width": 1080,
+      "height": 1350,
+      "decoded": true
+    },
+    {
+      "file": "Wayne-10.10-V6-Smooth-Cutouts-1080x1350.png",
+      "width": 1080,
+      "height": 1350,
+      "decoded": true
+    },
+    {
+      "file": "Wayne-10.10-V6-Smooth-Cutouts-2160x2700.png",
+      "width": 2160,
+      "height": 2700,
+      "decoded": true
+    }
+  ]
+}

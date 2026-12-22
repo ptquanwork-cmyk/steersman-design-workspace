@@ -1,0 +1,22 @@
+{
+  "basis": "V2",
+  "edit": "Built-in ImageGen complexion brightening, composited only onto exposed skin selected from V2; V1 and V2 preserved.",
+  "files": [
+    {
+      "file": "Wayne-10.10-V3-1080x1350.png",
+      "width": 1080,
+      "height": 1350,
+      "changedPixels": 192869,
+      "changesOutsideSelectedSkin": 0,
+      "decoded": true
+    },
+    {
+      "file": "Wayne-10.10-V3-2160x2700.png",
+      "width": 2160,
+      "height": 2700,
+      "changedPixels": 772771,
+      "changesOutsideSelectedSkin": 0,
+      "decoded": true
+    }
+  ]
+}

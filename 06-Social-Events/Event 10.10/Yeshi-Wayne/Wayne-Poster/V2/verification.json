@@ -1,0 +1,34 @@
+{
+  "V1Preserved": true,
+  "method": "ImageGen under-chin retouch; feathered local skin region from generated result merged onto unchanged V1 pixels",
+  "files": [
+    {
+      "file": "Wayne-10.10-V2-1080x1350.png",
+      "width": 1080,
+      "height": 1350,
+      "changedPixels": 13273,
+      "changedOutsideMask": 0,
+      "changedBounds": {
+        "left": 460,
+        "top": 617,
+        "right": 636,
+        "bottom": 728
+      },
+      "decoded": true
+    },
+    {
+      "file": "Wayne-10.10-V2-2160x2700.png",
+      "width": 2160,
+      "height": 2700,
+      "changedPixels": 52145,
+      "changedOutsideMask": 0,
+      "changedBounds": {
+        "left": 922,
+        "top": 1236,
+        "right": 1271,
+        "bottom": 1455
+      },
+      "decoded": true
+    }
+  ]
+}

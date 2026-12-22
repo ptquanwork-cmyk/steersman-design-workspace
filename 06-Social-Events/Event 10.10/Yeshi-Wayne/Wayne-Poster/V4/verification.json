@@ -1,0 +1,23 @@
+{
+  "basis": "V3 preserved portraits and skin, selective blue graphics",
+  "bottleSource": "Wayne Picture/8204864ee33663683a2713.jpg",
+  "method": "Original photograph pixels, clipped and perspective-transformed; no generated bottle graphic",
+  "files": [
+    {
+      "file": "Wayne-10.10-V4-Blue-Original-Bottles-1080x1350.png",
+      "width": 1080,
+      "height": 1350,
+      "recoloredGraphicPixels": 248858,
+      "originalBottleOverlayPixels": 43688,
+      "decoded": true
+    },
+    {
+      "file": "Wayne-10.10-V4-Blue-Original-Bottles-2160x2700.png",
+      "width": 2160,
+      "height": 2700,
+      "recoloredGraphicPixels": 997530,
+      "originalBottleOverlayPixels": 174614,
+      "decoded": true
+    }
+  ]
+}

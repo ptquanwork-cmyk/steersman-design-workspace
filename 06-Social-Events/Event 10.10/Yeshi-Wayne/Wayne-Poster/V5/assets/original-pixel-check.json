@@ -1,0 +1,17 @@
+[
+  {
+    "subject": "main",
+    "sourcePhotoPixelsChanged": 0,
+    "onlyAlphaEdited": true
+  },
+  {
+    "subject": "left",
+    "sourcePhotoPixelsChanged": 0,
+    "onlyAlphaEdited": true
+  },
+  {
+    "subject": "right",
+    "sourcePhotoPixelsChanged": 0,
+    "onlyAlphaEdited": true
+  }
+]

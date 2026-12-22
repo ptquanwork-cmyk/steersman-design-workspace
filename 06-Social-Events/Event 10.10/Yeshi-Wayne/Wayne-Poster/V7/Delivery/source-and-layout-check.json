@@ -1,0 +1,21 @@
+{
+  "sourcePortrait": "V3/Wayne-10.10-V3-2160x2700.png",
+  "userReference": "codex-clipboard-7a1bc594-9696-4f0c-9178-8178c3277d0f.png",
+  "bottleSource": "Wayne Picture/8204864ee33663683a2713.jpg",
+  "newGenerationUsed": false,
+  "portraitColourRetouched": false,
+  "perspectiveWarpUsed": false,
+  "bottleTransforms": "Uniform scaling and Flying Bees rotation only; original label artwork retained",
+  "mainTransform": {
+    "scale": 0.94,
+    "x": 31,
+    "y": 52
+  },
+  "fixedSidePortraits": true,
+  "trim": {
+    "left": 577,
+    "top": 857,
+    "width": 1082,
+    "height": 982
+  }
+}

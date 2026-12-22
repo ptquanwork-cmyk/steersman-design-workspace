@@ -1,0 +1,29 @@
+[
+  {
+    "subject": "main",
+    "maskOnly": true,
+    "photoPixelsRegenerated": false,
+    "sourceSize": [
+      1920,
+      2560
+    ]
+  },
+  {
+    "subject": "left",
+    "maskOnly": true,
+    "photoPixelsRegenerated": false,
+    "sourceSize": [
+      1920,
+      2560
+    ]
+  },
+  {
+    "subject": "right",
+    "maskOnly": true,
+    "photoPixelsRegenerated": false,
+    "sourceSize": [
+      1920,
+      2560
+    ]
+  }
+]
