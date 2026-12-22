@@ -1,0 +1,1963 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Steersman Brewery - Brand and taproom dashboard</title>
+  <meta name="description" content="A cinematic brand and taproom dashboard for Steersman Brewery, built from supplied official menus, brand summary, and product assets.">
+  <meta property="og:title" content="Steersman Brewery - Brand and taproom dashboard">
+  <meta property="og:description" content="Craft beer, hard soda, brand identity, menu, and portfolio system for Steersman Brewery.">
+  <meta property="og:image" content="assets/brand-board-steersman.png">
+  <link rel="icon" href="assets/logo-steersman.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;900&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brand-dark: #0a0805;
+      --brand-ink: #17110a;
+      --brand-amber: #f6c634;
+      --brand-gold: #c47c2b;
+      --brand-cream: #f5e6c8;
+      --brand-foam: #fff7df;
+      --brand-muted: #b89967;
+      --brand-surface: #141008;
+      --hop-green: #2b7d55;
+      --guava: #e34c43;
+      --lager-blue: #2e356e;
+      --radius: 8px;
+      --max: 1240px;
+      --shadow: 0 28px 70px rgb(0 0 0 / .38);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--brand-dark);
+    }
+
+    body {
+      margin: 0;
+      color: var(--brand-cream);
+      font-family: "DM Sans", system-ui, sans-serif;
+      background:
+        radial-gradient(circle at 18% 8%, rgb(196 124 43 / .18), transparent 34rem),
+        linear-gradient(180deg, #0a0805 0%, #110d08 48%, #0a0805 100%);
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 100;
+      opacity: .08;
+      background-image:
+        linear-gradient(rgb(255 255 255 / .06) 1px, transparent 1px),
+        linear-gradient(90deg, rgb(255 255 255 / .04) 1px, transparent 1px);
+      background-size: 42px 42px;
+      mix-blend-mode: screen;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .skip-link {
+      position: fixed;
+      left: 1rem;
+      top: .75rem;
+      z-index: 999;
+      transform: translateY(-150%);
+      background: var(--brand-amber);
+      color: #17110a;
+      padding: .7rem 1rem;
+      border-radius: 999px;
+      font-weight: 900;
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .site-nav {
+      position: fixed;
+      z-index: 50;
+      top: 18px;
+      left: 50%;
+      width: min(calc(100% - 32px), var(--max));
+      transform: translateX(-50%);
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: 1rem;
+      padding: .7rem .8rem;
+      border: 1px solid rgb(245 230 200 / .18);
+      border-radius: 999px;
+      background: rgb(10 8 5 / .72);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 12px 40px rgb(0 0 0 / .24);
+    }
+
+    .nav-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      min-width: 0;
+      font-weight: 900;
+      letter-spacing: .03em;
+      white-space: nowrap;
+    }
+
+    .nav-mark img {
+      width: 42px;
+      height: 42px;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      gap: clamp(.3rem, 1vw, 1rem);
+      min-width: 0;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-links a {
+      padding: .62rem .8rem;
+      border-radius: 999px;
+      color: rgb(245 230 200 / .78);
+      font-size: .88rem;
+      white-space: nowrap;
+      transition: color .2s ease, background .2s ease, transform .2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--brand-cream);
+      background: rgb(245 230 200 / .1);
+      outline: none;
+    }
+
+    .nav-cta,
+    .button,
+    .ghost-button,
+    .icon-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .5rem;
+      min-height: 44px;
+      border-radius: 999px;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: transform .2s ease, background .2s ease, color .2s ease, border-color .2s ease;
+    }
+
+    .nav-cta,
+    .button {
+      border: 1px solid var(--brand-amber);
+      background: var(--brand-amber);
+      color: #17110a;
+      padding: .7rem 1rem;
+      font-weight: 900;
+    }
+
+    .ghost-button {
+      border: 1px solid rgb(245 230 200 / .34);
+      background: rgb(245 230 200 / .04);
+      color: var(--brand-cream);
+      padding: .7rem 1rem;
+      font-weight: 800;
+    }
+
+    .button:hover,
+    .nav-cta:hover,
+    .ghost-button:hover {
+      transform: translateY(-2px);
+    }
+
+    .button:active,
+    .nav-cta:active,
+    .ghost-button:active,
+    .icon-button:active {
+      transform: translateY(1px) scale(.98);
+    }
+
+    .button:focus-visible,
+    .ghost-button:focus-visible,
+    .nav-cta:focus-visible,
+    .icon-button:focus-visible,
+    .filter-button:focus-visible,
+    .tap-item:focus-visible,
+    .portfolio-card:focus-visible {
+      outline: 3px solid rgb(246 198 52 / .85);
+      outline-offset: 3px;
+    }
+
+    .hero {
+      min-height: 100dvh;
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      align-items: center;
+      padding: 7rem 1rem 3rem;
+      overflow: hidden;
+    }
+
+    #hero-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -2;
+      transition: opacity .2s linear;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(90deg, rgb(10 8 5 / .86), rgb(10 8 5 / .32) 48%, rgb(10 8 5 / .8)),
+        radial-gradient(circle at 76% 40%, rgb(246 198 52 / .22), transparent 32rem);
+    }
+
+    .hero-grid {
+      width: min(100%, var(--max));
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(340px, .78fr);
+      gap: clamp(2rem, 5vw, 5rem);
+      align-items: end;
+    }
+
+    .hero-logo {
+      width: clamp(112px, 14vw, 174px);
+      aspect-ratio: 1;
+      object-fit: contain;
+      border-radius: 50%;
+      filter: drop-shadow(0 20px 40px rgb(0 0 0 / .42));
+      margin-bottom: 2rem;
+    }
+
+    .eyebrow {
+      color: var(--brand-amber);
+      font-size: .82rem;
+      letter-spacing: .12em;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-weight: 700;
+      line-height: .98;
+      margin: 0;
+      text-wrap: balance;
+    }
+
+    h1 {
+      font-size: clamp(4.1rem, 10vw, 9.2rem);
+      letter-spacing: 0;
+      max-width: 9ch;
+    }
+
+    h2 {
+      font-size: clamp(2.5rem, 5.8vw, 5.2rem);
+    }
+
+    h3 {
+      font-size: clamp(1.55rem, 2.6vw, 2.45rem);
+    }
+
+    p {
+      color: rgb(245 230 200 / .76);
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    .hero-copy {
+      display: grid;
+      gap: 1.2rem;
+    }
+
+    .hero-copy p {
+      max-width: 62ch;
+      font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .8rem;
+      margin-top: .6rem;
+    }
+
+    .source-panel {
+      align-self: stretch;
+      border: 1px solid rgb(245 230 200 / .18);
+      border-radius: var(--radius);
+      background: linear-gradient(180deg, rgb(20 16 8 / .8), rgb(20 16 8 / .55));
+      box-shadow: var(--shadow);
+      padding: clamp(1rem, 2vw, 1.25rem);
+      display: grid;
+      gap: 1rem;
+      backdrop-filter: blur(14px);
+    }
+
+    .source-panel img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: var(--radius);
+      border: 1px solid rgb(245 230 200 / .18);
+    }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: .7rem;
+    }
+
+    .metric {
+      border-radius: var(--radius);
+      border: 1px solid rgb(245 230 200 / .14);
+      padding: .8rem;
+      min-width: 0;
+      background: rgb(245 230 200 / .06);
+    }
+
+    .metric strong {
+      display: block;
+      color: var(--brand-amber);
+      font-size: clamp(1.25rem, 2vw, 1.9rem);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .metric span {
+      color: rgb(245 230 200 / .68);
+      font-size: .78rem;
+      line-height: 1.3;
+    }
+
+    .chevron {
+      position: absolute;
+      left: 50%;
+      bottom: 22px;
+      width: 16px;
+      height: 16px;
+      transform: translateX(-50%) rotate(45deg);
+      border-right: 2px solid rgb(245 230 200 / .72);
+      border-bottom: 2px solid rgb(245 230 200 / .72);
+      animation: bob 1.4s infinite ease-in-out;
+    }
+
+    @keyframes bob {
+      50% { translate: 0 8px; opacity: .4; }
+    }
+
+    section {
+      position: relative;
+      padding: clamp(5rem, 10vw, 8rem) 1rem;
+    }
+
+    .section-inner {
+      width: min(100%, var(--max));
+      margin: 0 auto;
+    }
+
+    .section-head {
+      display: grid;
+      gap: 1rem;
+      margin-bottom: clamp(2rem, 5vw, 4rem);
+    }
+
+    .section-head p {
+      max-width: 68ch;
+    }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: minmax(280px, .9fr) minmax(0, 1.1fr);
+      gap: clamp(2rem, 5vw, 5rem);
+      align-items: center;
+    }
+
+    .story-media {
+      position: relative;
+      min-height: 540px;
+    }
+
+    .story-media img {
+      position: absolute;
+      border-radius: var(--radius);
+      border: 1px solid rgb(245 230 200 / .16);
+      box-shadow: var(--shadow);
+      object-fit: cover;
+    }
+
+    .story-media .story-main {
+      inset: 0 12% 9% 0;
+      width: 88%;
+      height: 91%;
+      object-position: center right;
+    }
+
+    .story-media .story-card {
+      right: 0;
+      bottom: 0;
+      width: 52%;
+      aspect-ratio: 1;
+      background: var(--brand-surface);
+      padding: .7rem;
+    }
+
+    .story-copy {
+      display: grid;
+      gap: 1.2rem;
+    }
+
+    .story-copy .rule {
+      width: min(220px, 40%);
+      height: 1px;
+      background: rgb(246 198 52 / .42);
+      margin: .5rem 0;
+    }
+
+    .direction-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: .8rem;
+      margin-top: 1rem;
+    }
+
+    .direction-card {
+      border: 1px solid rgb(245 230 200 / .14);
+      border-radius: var(--radius);
+      padding: 1rem;
+      background: rgb(245 230 200 / .055);
+    }
+
+    .direction-card span {
+      display: block;
+      color: var(--brand-amber);
+      font-variant-numeric: tabular-nums;
+      margin-bottom: .35rem;
+      font-weight: 900;
+    }
+
+    .tap-section {
+      background:
+        linear-gradient(180deg, #120d06, #0a0805),
+        radial-gradient(circle at 8% 0%, rgb(43 125 85 / .28), transparent 28rem);
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .65rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .filter-button {
+      border: 1px solid rgb(245 230 200 / .2);
+      background: rgb(245 230 200 / .045);
+      color: rgb(245 230 200 / .82);
+      padding: .65rem .9rem;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 900;
+      transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
+    }
+
+    .filter-button.active {
+      background: var(--brand-amber);
+      color: #17110a;
+      border-color: var(--brand-amber);
+    }
+
+    .tap-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 360px;
+      gap: 1.2rem;
+      align-items: start;
+    }
+
+    .tap-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .85rem;
+    }
+
+    .tap-item {
+      width: 100%;
+      text-align: left;
+      border: 1px solid rgb(245 230 200 / .16);
+      border-radius: var(--radius);
+      background: rgb(245 230 200 / .055);
+      color: var(--brand-cream);
+      padding: 0;
+      cursor: pointer;
+      overflow: clip;
+      transition: border-color .2s ease, transform .2s ease, background .2s ease;
+    }
+
+    .tap-item:hover {
+      transform: translateY(-2px);
+      border-color: rgb(246 198 52 / .48);
+      background: rgb(245 230 200 / .08);
+    }
+
+    .tap-summary {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: .9rem;
+      align-items: center;
+      padding: 1rem;
+    }
+
+    .tap-no {
+      color: var(--brand-amber);
+      font-size: 1.7rem;
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+      min-width: 2ch;
+    }
+
+    .tap-name {
+      min-width: 0;
+    }
+
+    .tap-name strong {
+      display: block;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.35rem;
+      line-height: 1.1;
+    }
+
+    .tap-name span {
+      display: inline-flex;
+      margin-top: .5rem;
+      border: 1px solid rgb(246 198 52 / .42);
+      color: rgb(245 230 200 / .78);
+      border-radius: 999px;
+      padding: .25rem .55rem;
+      font-size: .75rem;
+      font-weight: 900;
+    }
+
+    .tap-abv {
+      text-align: right;
+      color: var(--brand-amber);
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .tap-detail {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows .28s ease;
+      border-top: 1px solid transparent;
+    }
+
+    .tap-item.open .tap-detail {
+      grid-template-rows: 1fr;
+      border-top-color: rgb(245 230 200 / .12);
+    }
+
+    .tap-detail > div {
+      overflow: hidden;
+      padding: 0 1rem;
+    }
+
+    .tap-item.open .tap-detail > div {
+      padding-bottom: 1rem;
+    }
+
+    .tap-detail p {
+      font-size: .92rem;
+      margin-bottom: .75rem;
+    }
+
+    .tap-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+    }
+
+    .tap-meta span {
+      background: rgb(245 230 200 / .08);
+      border-radius: 999px;
+      padding: .42rem .6rem;
+      font-size: .78rem;
+      color: rgb(245 230 200 / .78);
+    }
+
+    .menu-photo-card {
+      position: sticky;
+      top: 110px;
+      border: 1px solid rgb(245 230 200 / .16);
+      border-radius: var(--radius);
+      background: rgb(245 230 200 / .055);
+      padding: .85rem;
+      box-shadow: var(--shadow);
+    }
+
+    .menu-photo-card img {
+      border-radius: var(--radius);
+      aspect-ratio: 3 / 4.6;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .menu-photo-card p {
+      margin-top: .75rem;
+      font-size: .85rem;
+    }
+
+    .signature-section {
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 72% 18%, rgb(227 76 67 / .16), transparent 28rem),
+        linear-gradient(180deg, #0a0805, #141008 54%, #0a0805);
+    }
+
+    .showcase-shell {
+      border-top: 1px solid rgb(245 230 200 / .14);
+      border-bottom: 1px solid rgb(245 230 200 / .14);
+      padding-top: 1.5rem;
+    }
+
+    .showcase-canvas-wrap {
+      position: relative;
+      width: 100%;
+      height: min(78vh, 720px);
+      min-height: 480px;
+    }
+
+    #showcase-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: grab;
+    }
+
+    #showcase-canvas:active {
+      cursor: grabbing;
+    }
+
+    .showcase-controls {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 1rem;
+      align-items: center;
+      padding: 1rem 0 0;
+    }
+
+    .icon-button {
+      width: 52px;
+      border: 1px solid rgb(245 230 200 / .22);
+      background: rgb(245 230 200 / .06);
+      color: var(--brand-cream);
+      font-size: 1.35rem;
+    }
+
+    .signature-labels {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      text-align: center;
+    }
+
+    .signature-labels strong {
+      display: block;
+      color: var(--brand-cream);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.35rem;
+    }
+
+    .signature-labels span {
+      color: rgb(245 230 200 / .7);
+      font-size: .88rem;
+      line-height: 1.4;
+    }
+
+    .portfolio-section {
+      background: var(--brand-foam);
+      color: #17110a;
+    }
+
+    .portfolio-section p,
+    .portfolio-section .eyebrow {
+      color: rgb(23 17 10 / .68);
+    }
+
+    .portfolio-section .eyebrow {
+      color: #9c5d16;
+    }
+
+    .portfolio-grid {
+      columns: 3 260px;
+      column-gap: 1rem;
+    }
+
+    .portfolio-card {
+      position: relative;
+      display: block;
+      width: 100%;
+      margin: 0 0 1rem;
+      border: 0;
+      padding: 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+      cursor: pointer;
+      background: #17110a;
+      box-shadow: 0 18px 46px rgb(23 17 10 / .16);
+      break-inside: avoid;
+    }
+
+    .portfolio-card img {
+      width: 100%;
+      min-height: 240px;
+      object-fit: cover;
+      transition: transform .45s ease, filter .45s ease;
+    }
+
+    .portfolio-card:hover img {
+      transform: scale(1.04);
+      filter: saturate(1.08);
+    }
+
+    .portfolio-card .overlay {
+      position: absolute;
+      inset: auto 0 0;
+      padding: 1.2rem;
+      color: var(--brand-foam);
+      background: linear-gradient(180deg, transparent, rgb(10 8 5 / .86));
+      transform: translateY(34%);
+      transition: transform .25s ease;
+    }
+
+    .portfolio-card:hover .overlay,
+    .portfolio-card:focus-visible .overlay {
+      transform: translateY(0);
+    }
+
+    .portfolio-card strong {
+      display: block;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.25rem;
+      line-height: 1.1;
+    }
+
+    .portfolio-card span {
+      display: inline-flex;
+      margin-top: .5rem;
+      padding: .32rem .55rem;
+      border-radius: 999px;
+      background: rgb(246 198 52 / .9);
+      color: #17110a;
+      font-size: .72rem;
+      font-weight: 900;
+    }
+
+    .credit-block {
+      margin-top: 2rem;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 1rem;
+      align-items: center;
+      padding: 1.1rem;
+      border: 1px solid rgb(23 17 10 / .16);
+      border-radius: var(--radius);
+      background: rgb(255 255 255 / .52);
+    }
+
+    .credit-block p {
+      color: rgb(23 17 10 / .72);
+    }
+
+    .events-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(320px, .72fr);
+      gap: clamp(1.2rem, 4vw, 3rem);
+      align-items: start;
+    }
+
+    .event-list {
+      display: grid;
+      gap: .85rem;
+    }
+
+    .event-item {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 1rem;
+      border: 1px solid rgb(245 230 200 / .15);
+      border-radius: var(--radius);
+      padding: 1rem;
+      background: rgb(245 230 200 / .055);
+    }
+
+    .event-date {
+      border-radius: var(--radius);
+      border: 1px solid rgb(246 198 52 / .44);
+      color: var(--brand-amber);
+      min-height: 92px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .event-date span {
+      display: block;
+      font-size: 2rem;
+      line-height: 1;
+    }
+
+    .event-copy {
+      display: grid;
+      gap: .45rem;
+    }
+
+    .event-copy strong {
+      font-size: 1.16rem;
+    }
+
+    .gallery-stack {
+      display: grid;
+      gap: .85rem;
+    }
+
+    .gallery-stack img {
+      border-radius: var(--radius);
+      border: 1px solid rgb(245 230 200 / .16);
+      box-shadow: 0 16px 42px rgb(0 0 0 / .25);
+      object-fit: cover;
+      transition: transform .25s ease;
+    }
+
+    .gallery-stack img:hover {
+      transform: scale(1.02);
+    }
+
+    .gallery-stack img:nth-child(1) {
+      aspect-ratio: 16 / 9;
+      object-position: center;
+    }
+
+    .gallery-stack img:nth-child(2) {
+      aspect-ratio: 4 / 3;
+      object-position: top center;
+      width: 86%;
+      justify-self: end;
+    }
+
+    .gallery-stack img:nth-child(3) {
+      aspect-ratio: 16 / 10;
+      object-position: top center;
+      width: 72%;
+    }
+
+    .visit-section {
+      padding-bottom: 4rem;
+    }
+
+    .visit-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(320px, .78fr);
+      gap: clamp(1.2rem, 4vw, 3rem);
+      align-items: stretch;
+    }
+
+    .map-wrap {
+      min-height: 440px;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgb(245 230 200 / .16);
+      box-shadow: var(--shadow);
+      background: #1a130a;
+    }
+
+    .map-wrap iframe {
+      border: 0;
+      width: 100%;
+      height: 100%;
+      min-height: 440px;
+      filter: sepia(.18) saturate(.8) contrast(.95);
+    }
+
+    .contact-card {
+      border: 1px solid rgb(245 230 200 / .16);
+      border-radius: var(--radius);
+      background: rgb(245 230 200 / .055);
+      padding: clamp(1.2rem, 3vw, 2rem);
+      display: grid;
+      gap: 1rem;
+    }
+
+    .contact-card address {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(1.7rem, 3vw, 2.8rem);
+      line-height: 1.04;
+      font-style: normal;
+      color: var(--brand-cream);
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      color: rgb(245 230 200 / .76);
+    }
+
+    .hours-table td {
+      padding: .65rem 0;
+      border-top: 1px solid rgb(245 230 200 / .12);
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      color: var(--brand-cream);
+    }
+
+    .footer {
+      padding: 2rem 1rem;
+      border-top: 1px solid rgb(245 230 200 / .14);
+      background: #080604;
+    }
+
+    .footer-inner {
+      width: min(100%, var(--max));
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 1rem;
+      align-items: center;
+      color: rgb(245 230 200 / .65);
+      font-size: .92rem;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+      color: var(--brand-cream);
+      font-weight: 900;
+    }
+
+    .footer-brand img {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .8rem;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      display: none;
+      place-items: center;
+      padding: 1rem;
+      background: rgb(10 8 5 / .84);
+      backdrop-filter: blur(16px);
+    }
+
+    .lightbox.open {
+      display: grid;
+    }
+
+    .lightbox-panel {
+      width: min(1120px, 100%);
+      max-height: min(88vh, 900px);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 320px;
+      gap: 1rem;
+      border: 1px solid rgb(245 230 200 / .18);
+      border-radius: var(--radius);
+      background: #111;
+      padding: .9rem;
+      box-shadow: var(--shadow);
+    }
+
+    .lightbox-panel img {
+      width: 100%;
+      max-height: calc(88vh - 2rem);
+      object-fit: contain;
+      border-radius: var(--radius);
+      background: #080604;
+    }
+
+    .lightbox-info {
+      display: grid;
+      align-content: start;
+      gap: 1rem;
+      padding: .5rem;
+    }
+
+    .close-lightbox {
+      justify-self: start;
+    }
+
+    @media (max-width: 980px) {
+      .site-nav {
+        grid-template-columns: auto auto;
+      }
+
+      .nav-links {
+        order: 3;
+        grid-column: 1 / -1;
+        overflow-x: auto;
+        justify-content: start;
+        padding-bottom: 0;
+      }
+
+      .nav-links a {
+        padding: .56rem .72rem;
+      }
+
+      .hero-grid,
+      .story-grid,
+      .tap-layout,
+      .events-grid,
+      .visit-grid,
+      .lightbox-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-grid {
+        align-items: center;
+      }
+
+      .tap-list {
+        grid-template-columns: 1fr;
+      }
+
+      .menu-photo-card {
+        position: static;
+        max-width: 460px;
+      }
+
+      .footer-inner,
+      .credit-block {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .site-nav {
+        top: 10px;
+        width: calc(100% - 20px);
+        border-radius: 22px;
+      }
+
+      .nav-mark span {
+        display: none;
+      }
+
+      .nav-cta {
+        padding-inline: .75rem;
+      }
+
+      .nav-links a {
+        padding: .52rem .66rem;
+        font-size: .84rem;
+      }
+
+      .hero {
+        padding-top: 8.8rem;
+      }
+
+      h1 {
+        font-size: clamp(3.4rem, 20vw, 5.1rem);
+      }
+
+      .source-panel {
+        padding: .85rem;
+      }
+
+      .metric-grid,
+      .direction-grid,
+      .signature-labels {
+        grid-template-columns: 1fr;
+      }
+
+      .story-media {
+        min-height: 400px;
+      }
+
+      .story-media .story-card {
+        width: 64%;
+      }
+
+      .showcase-canvas-wrap {
+        min-height: 420px;
+        height: 58vh;
+      }
+
+      .showcase-controls {
+        grid-template-columns: 52px 1fr 52px;
+      }
+
+      .signature-labels div:not(:nth-child(2)) {
+        display: none;
+      }
+
+      .event-item {
+        grid-template-columns: 76px 1fr;
+      }
+
+      .footer-links {
+        justify-content: start;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="site-nav" aria-label="Primary navigation">
+    <a href="#hero" class="nav-mark" aria-label="Steersman Brewery home">
+      <img src="assets/logo-steersman.png" alt="Steersman Brewery logo">
+      <span>Steersman Brewery</span>
+    </a>
+    <div class="nav-links">
+      <a href="#story">Story</a>
+      <a href="#tap-list">Tap list</a>
+      <a href="#signatures">Signatures</a>
+      <a href="#portfolio">Design work</a>
+      <a href="#events">Events</a>
+      <a href="#visit">Visit</a>
+    </div>
+    <a class="nav-cta" href="#tap-list">Menu</a>
+  </nav>
+
+  <main id="main">
+    <section id="hero" class="hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <img class="hero-logo" src="assets/logo-steersman.png" alt="Steersman Brewery logo">
+          <span class="eyebrow reveal">Craft beer and hard sodas brewed locally in Saigon</span>
+          <h1 class="hero-title">Steer your own life</h1>
+          <p class="reveal">A source-backed brand and taproom dashboard for Steersman Brewery: founded in 2019, built around adventure, community energy, local brewing, and approachable craft flavor.</p>
+          <div class="hero-actions reveal">
+            <a class="button" href="#tap-list">Explore the menu</a>
+            <a class="ghost-button" href="#portfolio">View design work</a>
+          </div>
+        </div>
+        <aside class="source-panel reveal" aria-label="Brand source dashboard">
+          <img src="assets/brand-board-steersman.png" alt="Steersman brand board built from official logo, menu, and brand summary assets">
+          <div class="metric-grid">
+            <div class="metric"><strong>2019</strong><span>Brand origin from public site and brand deck</span></div>
+            <div class="metric"><strong>150+</strong><span>Bars, restaurants, and stores noted by official site</span></div>
+            <div class="metric"><strong>18</strong><span>Beers listed on Untappd source page</span></div>
+          </div>
+        </aside>
+      </div>
+      <span class="chevron" aria-hidden="true"></span>
+    </section>
+
+    <section id="story" class="story-section">
+      <div class="section-inner story-grid">
+        <div class="story-media reveal">
+          <img class="story-main" src="assets/brand-summary-2.png" alt="Steersman beer pour and Flying Bees bottle from the brand summary deck" loading="lazy">
+          <img class="story-card" src="assets/logo-steersman.png" alt="Official Steersman Brewery logo" loading="lazy">
+        </div>
+        <div class="story-copy">
+          <span class="eyebrow">Our story</span>
+          <h2>Adventure, craft culture, and a clearer system.</h2>
+          <p class="story-line">Steersman Brewery began in 2019 as a passion project and grew into craft beers and hard sodas available across Vietnam. The official story frames the brand around drinks brewed locally with handpicked ingredients for both new craft drinkers and full beer nerds.</p>
+          <p class="story-line">The internal brand summary is careful: do not reinvent the existing spirit. Preserve the recognizable personality, refine the visual hierarchy, and sync packaging, menu, social, and taproom touchpoints into one scalable system.</p>
+          <div class="rule"></div>
+          <div class="direction-grid">
+            <div class="direction-card"><span>01</span><strong>Preserve</strong><p>Keep the adventurous emotional core and familiar logo world intact.</p></div>
+            <div class="direction-card"><span>02</span><strong>Refine</strong><p>Make hierarchy, product families, and digital layouts clearer.</p></div>
+            <div class="direction-card"><span>03</span><strong>Sync</strong><p>Connect packaging, menu, posters, and web into one system.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tap-list" class="tap-section">
+      <div class="section-inner">
+        <div class="section-head">
+          <span class="eyebrow">Tap list / official menu</span>
+          <h2>On tap tonight</h2>
+          <p>Menu data is transcribed from the supplied official menu image. Tasting notes are taken from the supplied event menu PDF and kept tied to real Steersman products.</p>
+        </div>
+        <div class="filter-row" role="tablist" aria-label="Filter tap list">
+          <button class="filter-button active" type="button" data-filter="All">All</button>
+          <button class="filter-button" type="button" data-filter="Craft Beer">Craft beer</button>
+          <button class="filter-button" type="button" data-filter="Hard Soda">Hard soda</button>
+          <button class="filter-button" type="button" data-filter="Non-Alcoholic">Non-alcoholic</button>
+        </div>
+        <div class="tap-layout">
+          <div id="tapList" class="tap-list" aria-live="polite"></div>
+          <aside class="menu-photo-card">
+            <img src="assets/menu-official.jpg" alt="Official Steersman Brewery menu with beer and hard soda prices" loading="lazy">
+            <p>Official menu source shows 200ml, 330ml, and 900ml pricing plus contact details. Tap cards expand for notes, IBU, and prices.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="signatures" class="signature-section">
+      <div class="section-inner">
+        <div class="section-head">
+          <span class="eyebrow">Signature beers</span>
+          <h2>Product labels in motion</h2>
+          <p>The 3D showcase maps exact product crops from the supplied event menu onto rotating cylinders, keeping the visible labels grounded in the real Steersman artwork.</p>
+        </div>
+      </div>
+      <div class="showcase-shell">
+        <div class="section-inner">
+          <div class="showcase-canvas-wrap">
+            <canvas id="showcase-canvas" aria-label="Interactive 3D Steersman product showcase"></canvas>
+          </div>
+          <div class="showcase-controls">
+            <button id="prevBeer" class="icon-button" type="button" aria-label="Previous product">&#8592;</button>
+            <div class="signature-labels" id="signatureLabels"></div>
+            <button id="nextBeer" class="icon-button" type="button" aria-label="Next product">&#8594;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio-section">
+      <div class="section-inner">
+        <div class="section-head">
+          <span class="eyebrow">Portfolio / design work</span>
+          <h2>The design behind this experience</h2>
+          <p>Brand identity, menu systems, packaging references, posters, and digital interaction work created as a hiring-manager-ready case study. Reference styles were translated into Steersman assets only.</p>
+        </div>
+        <div class="portfolio-grid" id="portfolioGrid"></div>
+        <div class="credit-block">
+          <div>
+            <strong>UI/Brand Designer Candidate</strong>
+            <p>Application showcase for brand identity, print, web interaction, and source-backed visual systems. Personal name and contact can be added without changing the layout.</p>
+          </div>
+          <a class="button" href="#visit">Contact source</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="events" class="events-section">
+      <div class="section-inner events-grid">
+        <div>
+          <div class="section-head">
+            <span class="eyebrow">Events and taproom</span>
+            <h2>Happening at the bar</h2>
+            <p>The provided files do not include a current dated event calendar. This board uses source-backed taproom milestones and leaves a clear slot for social-fed events.</p>
+          </div>
+          <div class="event-list">
+            <article class="event-item reveal">
+              <div class="event-date"><div><span>30</span>Mar 2023</div></div>
+              <div class="event-copy">
+                <strong>Flagship taproom opening</strong>
+                <p>Asia Brewers Network reported the public opening on Phan Ke Binh with a three-story taproom, food menu, rotating drafts, billiards, private rooms, and rooftop deck.</p>
+              </div>
+            </article>
+            <article class="event-item reveal">
+              <div class="event-date"><div><span>84</span>PVC</div></div>
+              <div class="event-copy">
+                <strong>Current menu contact source</strong>
+                <p>The supplied official menu lists 84 Pham Viet Chanh, Thanh My Tay, phone 076 760 1869, and info@steersman-brewery.com.</p>
+              </div>
+            </article>
+            <article class="event-item reveal">
+              <div class="event-date"><div><span>Live</span>Social</div></div>
+              <div class="event-copy">
+                <strong>Event feed ready</strong>
+                <p>Instagram and Facebook links are prepared in the footer. Add live social posts when dates are confirmed to avoid inventing events.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="gallery-stack">
+          <img src="assets/brand-summary-2.png" alt="Steersman product pour image from brand summary" loading="lazy">
+          <img src="assets/menu-event-1.png" alt="Steersman event menu with product labels and tasting notes" loading="lazy">
+          <img src="assets/menu-official.jpg" alt="Steersman official menu photo" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="visit-section">
+      <div class="section-inner visit-grid">
+        <div class="map-wrap" aria-label="Map to Steersman Brewery menu contact location">
+          <iframe title="Map to Steersman Brewery at 84 Pham Viet Chanh" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=84%20Pham%20Viet%20Chanh%20Thanh%20My%20Tay%20Ho%20Chi%20Minh%20City&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+        </div>
+        <aside class="contact-card">
+          <span class="eyebrow">Visit / contact</span>
+          <address>84 Pham Viet Chanh<br>Thanh My Tay<br>Ho Chi Minh City</address>
+          <table class="hours-table" aria-label="Taproom hours source status">
+            <tr><td>Hours</td><td>Confirm on social</td></tr>
+            <tr><td>Phone</td><td>076 760 1869</td></tr>
+            <tr><td>Email</td><td>info@steersman-brewery.com</td></tr>
+            <tr><td>Payment note</td><td>Cash or QR transfer</td></tr>
+          </table>
+          <div class="hero-actions">
+            <a class="button" href="https://maps.google.com/?q=84%20Pham%20Viet%20Chanh%20Thanh%20My%20Tay%20Ho%20Chi%20Minh%20City" target="_blank" rel="noreferrer">Get directions</a>
+            <a class="ghost-button" href="mailto:info@steersman-brewery.com">Email taproom</a>
+          </div>
+          <p>Address, phone, payment note, and email are taken from the supplied official menu. Public web sources also reference historical Phan Ke Binh taproom details, so this site favors the latest supplied menu contact.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-steersman.png" alt="Steersman Brewery logo">
+        <span>Steersman Brewery</span>
+      </div>
+      <div class="footer-links">
+        <a href="#tap-list">Menu</a>
+        <a href="#events">Events</a>
+        <a href="#visit">Visit</a>
+        <a href="https://www.instagram.com/steersmanbrewery/" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://www.facebook.com/Steersmanbrewery/" target="_blank" rel="noreferrer">Facebook</a>
+      </div>
+      <div>Must be 18+ to purchase alcohol. &copy; 2026 Steersman Brewery.</div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Portfolio item preview">
+    <div class="lightbox-panel">
+      <img id="lightboxImage" src="assets/brand-board-steersman.png" alt="">
+      <div class="lightbox-info">
+        <span class="eyebrow" id="lightboxTag">Design</span>
+        <h3 id="lightboxTitle">Portfolio item</h3>
+        <p id="lightboxDesc"></p>
+        <button class="ghost-button close-lightbox" type="button">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/three@0.158.0/build/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script>
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    const drinks = [
+      {
+        name: "Flying Bees Honey Ale",
+        short: "Flying Bees",
+        category: "Craft Beer",
+        style: "Honey Ale",
+        abv: "4.9%",
+        ibu: "13",
+        price: "55k / 85k / 220k",
+        notes: "Honey and slightly fruity aroma. Gentle malt sweetness up front, then a honey finish.",
+        mouthfeel: "Low bitterness, high drinkability, light body, medium carbonation.",
+        image: "assets/product-flying-bees.png",
+        texture: "assets/object-flying-bees-bottle.png",
+        color: "#f6c634"
+      },
+      {
+        name: "Dark Horse Brown Ale",
+        short: "Dark Horse",
+        category: "Craft Beer",
+        style: "Brown Ale",
+        abv: "5.5%",
+        ibu: "25",
+        price: "55k / 85k / 220k",
+        notes: "Caramel malt with fruity hops. Toffee and coffee balanced with medium-body malt.",
+        mouthfeel: "Dry finish with medium-low bitterness and medium carbonation.",
+        image: "assets/product-dark-horse.png",
+        texture: "assets/object-dark-horse-bottle.png",
+        color: "#d86a2b"
+      },
+      {
+        name: "Hoppy Monster Session IPA",
+        short: "Hoppy Monster",
+        category: "Craft Beer",
+        style: "Session IPA",
+        abv: "6.0%",
+        ibu: "45",
+        price: "60k / 95k / 245k",
+        notes: "Intense citrusy, floral, and tropical hops with strong hop flavor and medium-low malt.",
+        mouthfeel: "Medium-light body with extra smooth texture and medium-high carbonation.",
+        image: "assets/product-hoppy-monster.png",
+        texture: "assets/object-hoppy-monster-bottle.png",
+        color: "#5cc16f"
+      },
+      {
+        name: "Space Pirate Lager",
+        short: "Space Pirate",
+        category: "Craft Beer",
+        style: "Galaxy Hopped Lager",
+        abv: "4.2%",
+        ibu: "20",
+        price: "60k / 95k / 245k",
+        notes: "Prominent Galaxy hop with tropical profile and peach notes. Low malt and fruity medium hop bitterness.",
+        mouthfeel: "Smooth, light-bodied lager with medium-high carbonation.",
+        image: "assets/product-space-pirate.png",
+        texture: "assets/object-space-pirate-bottle.png",
+        color: "#4a3d96"
+      },
+      {
+        name: "Easy Voyage Pilsner",
+        short: "Easy Voyage",
+        category: "Craft Beer",
+        style: "Pilsner",
+        abv: "5.0%",
+        ibu: "16",
+        price: "40k / 50k / 130k",
+        notes: "Official menu listing. Event tasting panel was not supplied for this beer.",
+        mouthfeel: "Light, approachable, and positioned as the easiest-priced craft pour.",
+        image: "assets/menu-official.jpg",
+        texture: "assets/logo-steersman.png",
+        color: "#f6c634"
+      },
+      {
+        name: "Mango Hard Soda",
+        short: "Mango",
+        category: "Hard Soda",
+        style: "Mango Hard Soda",
+        abv: "5.0%",
+        ibu: "0",
+        price: "50k / 75k / 195k",
+        notes: "Fresh mango aroma with a hint of sour. Mango flavor with slight lime sourness.",
+        mouthfeel: "Juicy, fizzy, and medium sweetness aftertaste.",
+        image: "assets/product-mango.png",
+        texture: "assets/object-mango-can.png",
+        color: "#f0a641"
+      },
+      {
+        name: "Pink Guava Hard Soda",
+        short: "Pink Guava",
+        category: "Hard Soda",
+        style: "Pink Guava Hard Soda",
+        abv: "5.0%",
+        ibu: "0",
+        price: "50k / 75k / 195k",
+        notes: "Fresh pink guava with bubble gum sweetness. Gentle sweetness of pink guava.",
+        mouthfeel: "Slightly-bodied and well-carbonated.",
+        image: "assets/product-pink-guava.png",
+        texture: "assets/object-pink-guava-can.png",
+        color: "#e95f57"
+      },
+      {
+        name: "Tropical Punch Hard Soda",
+        short: "Tropical Punch",
+        category: "Hard Soda",
+        style: "Tropical Punch Hard Soda",
+        abv: "6.9%",
+        ibu: "0",
+        price: "55k / 85k / 220k",
+        notes: "Fresh lychee aroma with tropical fruit sweetness and subtle tartness.",
+        mouthfeel: "Refreshing and light-bodied.",
+        image: "assets/product-tropical-punch.png",
+        texture: "assets/object-tropical-punch-can.png",
+        color: "#0aa79b"
+      },
+      {
+        name: "Peach Hard Soda",
+        short: "Peach",
+        category: "Hard Soda",
+        style: "Peach Hard Soda",
+        abv: "5.5%",
+        ibu: "0",
+        price: "50k / 75k / 195k",
+        notes: "Bright and juicy with soft floral notes and refreshing sweetness.",
+        mouthfeel: "Gentle sweetness of peach with a slightly-bodied, well-carbonated finish.",
+        image: "assets/product-peach.png",
+        texture: "assets/object-peach-can.png",
+        color: "#ee8b4c"
+      },
+      {
+        name: "Yuzu Lemon Hard Soda",
+        short: "Yuzu Lemon",
+        category: "Hard Soda",
+        style: "Yuzu Lemon Hard Soda",
+        abv: "7.9%",
+        ibu: "0",
+        price: "55k / 85k / 220k",
+        notes: "Official menu listing. Dedicated event tasting panel was not supplied.",
+        mouthfeel: "High-ABV citrus hard soda in the official lineup.",
+        image: "assets/menu-official.jpg",
+        texture: "assets/logo-steersman.png",
+        color: "#f6c634"
+      },
+      {
+        name: "Hop Water Seltzer",
+        short: "Hop Water",
+        category: "Non-Alcoholic",
+        style: "Non-Alcoholic Seltzer",
+        abv: "0.0%",
+        ibu: "0",
+        price: "30k / 330ml",
+        notes: "Official menu lists Hop Water Seltzer as the non-alcoholic option.",
+        mouthfeel: "Clear, cold, and positioned for non-alcoholic refreshment.",
+        image: "assets/menu-official.jpg",
+        texture: "assets/logo-steersman.png",
+        color: "#f6c634"
+      }
+    ];
+
+    const portfolioItems = [
+      ["assets/brand-board-steersman.png", "Steersman identity board", "Brand identity", "Logo lockup, color, strategy, product, menu, and event board presented as one system."],
+      ["assets/poster-steersman-adventure.png", "Adventure poster system", "Print", "Poster composition inspired by supplied references but rebuilt with Steersman product assets only."],
+      ["assets/poster-steersman-hard-soda.png", "Hard soda promo poster", "Print", "Commercial refresh board using official hard soda prices and real can crops."],
+      ["assets/poster-steersman-friday-tap.png", "Friday tap poster", "Motion-ready print", "Heavy-type taproom poster treatment using real bottle crops from the event menu."],
+      ["assets/menu-official.jpg", "Official menu board", "Menu", "Current official menu and pricing source retained as-is for product accuracy."],
+      ["assets/menu-event-1.png", "Event tap board", "Packaging", "Event menu page with Steersman label art, tasting notes, and source product imagery."],
+      ["assets/brand-summary-3.png", "Brand strategy insight", "Strategy", "Internal brand insight page framing adventure, approachable craft culture, and system cohesion."],
+      ["assets/brand-summary-5.png", "Preserve refine sync", "Brand system", "Strategic direction page used to anchor the site's design logic."],
+      ["assets/product-hoppy-monster.png", "Hoppy Monster product card", "Packaging", "Product block crop from the event menu, used directly for the live board and 3D texture source."],
+      ["assets/product-pink-guava.png", "Pink Guava hard soda card", "Packaging", "Hard soda label and tasting panel crop from the event menu."]
+    ];
+
+    const tapList = document.getElementById("tapList");
+    const filterButtons = document.querySelectorAll(".filter-button");
+
+    function renderTapList(filter = "All") {
+      tapList.innerHTML = "";
+      drinks
+        .filter((drink) => filter === "All" || drink.category === filter)
+        .forEach((drink, index) => {
+          const item = document.createElement("button");
+          item.type = "button";
+          item.className = "tap-item reveal";
+          item.innerHTML = `
+            <div class="tap-summary">
+              <div class="tap-no">${String(index + 1).padStart(2, "0")}</div>
+              <div class="tap-name">
+                <strong>${drink.name}</strong>
+                <span>${drink.style}</span>
+              </div>
+              <div class="tap-abv">${drink.abv}<br>ABV</div>
+            </div>
+            <div class="tap-detail">
+              <div>
+                <p>${drink.notes}</p>
+                <p>${drink.mouthfeel}</p>
+                <div class="tap-meta">
+                  <span>${drink.category}</span>
+                  <span>IBU ${drink.ibu}</span>
+                  <span>${drink.price}</span>
+                </div>
+              </div>
+            </div>
+          `;
+          item.addEventListener("click", () => item.classList.toggle("open"));
+          tapList.appendChild(item);
+        });
+    }
+
+    filterButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        filterButtons.forEach((b) => b.classList.remove("active"));
+        button.classList.add("active");
+        renderTapList(button.dataset.filter);
+        requestAnimationFrame(() => ScrollTrigger.refresh());
+      });
+    });
+
+    function renderPortfolio() {
+      const grid = document.getElementById("portfolioGrid");
+      portfolioItems.forEach(([src, title, tag, desc]) => {
+        const card = document.createElement("button");
+        card.className = "portfolio-card";
+        card.type = "button";
+        card.dataset.src = src;
+        card.dataset.title = title;
+        card.dataset.tag = tag;
+        card.dataset.desc = desc;
+        card.innerHTML = `
+          <img src="${src}" alt="${title}" loading="lazy">
+          <div class="overlay">
+            <strong>${title}</strong>
+            <span>${tag}</span>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function setupLightbox() {
+      const lightbox = document.getElementById("lightbox");
+      const img = document.getElementById("lightboxImage");
+      const title = document.getElementById("lightboxTitle");
+      const tag = document.getElementById("lightboxTag");
+      const desc = document.getElementById("lightboxDesc");
+      const close = lightbox.querySelector(".close-lightbox");
+
+      document.querySelectorAll(".portfolio-card").forEach((card) => {
+        card.addEventListener("click", () => {
+          img.src = card.dataset.src;
+          img.alt = card.dataset.title;
+          title.textContent = card.dataset.title;
+          tag.textContent = card.dataset.tag;
+          desc.textContent = card.dataset.desc;
+          lightbox.classList.add("open");
+          close.focus();
+        });
+      });
+
+      function closeLightbox() {
+        lightbox.classList.remove("open");
+      }
+
+      close.addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", (event) => {
+        if (event.target === lightbox) closeLightbox();
+      });
+      window.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeLightbox();
+      });
+    }
+
+    function setupGsap() {
+      gsap.registerPlugin(ScrollTrigger);
+      gsap.defaults({ ease: "power2.out", duration: .7 });
+
+      if (reducedMotion) {
+        gsap.set(".reveal, .hero-logo, .hero-title", { autoAlpha: 1, y: 0 });
+        return;
+      }
+
+      gsap.timeline()
+        .from(".hero-logo", { autoAlpha: 0, y: 24 })
+        .from(".hero-title", { autoAlpha: 0, y: 42 }, "<0.12")
+        .from(".hero .reveal", { autoAlpha: 0, y: 24, stagger: .08 }, "<0.1");
+
+      gsap.utils.toArray(".story-line").forEach((line, index) => {
+        gsap.from(line, {
+          autoAlpha: 0,
+          y: 30,
+          delay: index * .06,
+          scrollTrigger: {
+            trigger: line,
+            start: "top 82%",
+            toggleActions: "play reverse play reverse"
+          }
+        });
+      });
+
+      ScrollTrigger.batch(".reveal", {
+        start: "top 84%",
+        onEnter: (batch) => gsap.fromTo(batch, { autoAlpha: 0, y: 26 }, { autoAlpha: 1, y: 0, stagger: .07, overwrite: true }),
+        once: true
+      });
+
+      gsap.to(".story-main", {
+        y: -54,
+        ease: "none",
+        scrollTrigger: {
+          trigger: ".story-media",
+          start: "top bottom",
+          end: "bottom top",
+          scrub: 1
+        }
+      });
+    }
+
+    function setupHeroScene() {
+      const canvas = document.getElementById("hero-canvas");
+      const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(45, 1, .1, 10);
+      camera.position.z = 1.65;
+      let targetX = 0;
+      let targetY = 0;
+      let visible = true;
+
+      const vertexShader = `
+        varying vec2 vUv;
+        void main() {
+          vUv = uv;
+          gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+        }
+      `;
+      const fragmentShader = `
+        precision highp float;
+        varying vec2 vUv;
+        uniform float uTime;
+        float hash(vec2 p) {
+          return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123);
+        }
+        float noise(vec2 p) {
+          vec2 i = floor(p);
+          vec2 f = fract(p);
+          vec2 u = f * f * (3.0 - 2.0 * f);
+          return mix(mix(hash(i + vec2(0.0, 0.0)), hash(i + vec2(1.0, 0.0)), u.x), mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), u.x), u.y);
+        }
+        float fbm(vec2 p) {
+          float value = 0.0;
+          float amp = 0.5;
+          for (int i = 0; i < 5; i++) {
+            value += amp * noise(p);
+            p *= 2.04;
+            amp *= 0.48;
+          }
+          return value;
+        }
+        void main() {
+          vec2 uv = vUv;
+          float n = fbm(uv * 3.2 + vec2(uTime * .045, -uTime * .025));
+          float wave = sin((uv.y + n * .26 + uTime * .045) * 10.0) * .055;
+          vec3 dark = vec3(0.04, 0.025, 0.01);
+          vec3 amber = vec3(0.76, 0.42, 0.12);
+          vec3 gold = vec3(0.98, 0.78, 0.22);
+          vec3 color = mix(dark, amber, smoothstep(.18, .82, n + wave));
+          color = mix(color, gold, smoothstep(.74, 1.05, n + uv.y * .22) * .38);
+          float vig = distance(uv, vec2(.5));
+          color *= 1.0 - smoothstep(.42, .82, vig) * .72;
+          gl_FragColor = vec4(color, 1.0);
+        }
+      `;
+
+      const plane = new THREE.Mesh(
+        new THREE.PlaneGeometry(4, 2.5, 1, 1),
+        new THREE.ShaderMaterial({
+          uniforms: { uTime: { value: 0 } },
+          vertexShader,
+          fragmentShader
+        })
+      );
+      scene.add(plane);
+
+      const bubbleMat = new THREE.MeshStandardMaterial({
+        color: 0xf6c634,
+        emissive: 0xc47c2b,
+        emissiveIntensity: 1.2,
+        roughness: .35,
+        metalness: .05
+      });
+      const light = new THREE.PointLight(0xf6c634, 1.6, 5);
+      light.position.set(-1.2, 1.1, 1.6);
+      scene.add(light, new THREE.AmbientLight(0xf5e6c8, .25));
+      const bubbles = [];
+      for (let i = 0; i < 18; i++) {
+        const mesh = new THREE.Mesh(new THREE.SphereGeometry(.018 + Math.random() * .038, 16, 16), bubbleMat);
+        mesh.position.set((Math.random() - .5) * 3.5, -1.1 + Math.random() * 2.2, .35 + Math.random() * .35);
+        mesh.userData = { speed: .0025 + Math.random() * .004, drift: .004 + Math.random() * .006, phase: Math.random() * Math.PI * 2 };
+        scene.add(mesh);
+        bubbles.push(mesh);
+      }
+
+      function resize() {
+        const w = canvas.clientWidth || window.innerWidth;
+        const h = canvas.clientHeight || window.innerHeight;
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, window.innerWidth < 768 ? 1.2 : 1.8));
+        renderer.setSize(w, h, false);
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+        plane.scale.x = Math.max(1, camera.aspect / 1.45);
+      }
+
+      window.addEventListener("resize", resize);
+      window.addEventListener("mousemove", (event) => {
+        targetX = ((event.clientX / window.innerWidth) - .5) * .1;
+        targetY = -((event.clientY / window.innerHeight) - .5) * .1;
+      });
+      window.addEventListener("scroll", () => {
+        const fade = Math.max(0, 1 - window.scrollY / 220);
+        canvas.style.opacity = String(fade);
+      }, { passive: true });
+
+      const observer = new IntersectionObserver(([entry]) => {
+        visible = entry.isIntersecting;
+      }, { threshold: .05 });
+      observer.observe(document.getElementById("hero"));
+
+      const clock = new THREE.Clock();
+      function render() {
+        requestAnimationFrame(render);
+        if (!visible && window.scrollY > window.innerHeight) return;
+        const t = clock.getElapsedTime();
+        plane.material.uniforms.uTime.value = t;
+        camera.position.x += (targetX - camera.position.x) * .04;
+        camera.position.y += (targetY - camera.position.y) * .04;
+        bubbles.forEach((bubble, index) => {
+          bubble.position.y += bubble.userData.speed;
+          bubble.position.x += Math.sin(t * bubble.userData.drift * 80 + bubble.userData.phase) * .0008;
+          if (bubble.position.y > 1.2) {
+            bubble.position.y = -1.18;
+            bubble.position.x = (Math.random() - .5) * 3.4;
+          }
+          bubble.scale.setScalar(1 + Math.sin(t * 1.5 + index) * .08);
+        });
+        renderer.render(scene, camera);
+      }
+      resize();
+      render();
+    }
+
+    function setupShowcase() {
+      const canvas = document.getElementById("showcase-canvas");
+      const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(42, 1, .1, 100);
+      camera.position.set(0, .25, 4.3);
+      const textureLoader = new THREE.TextureLoader();
+      const group = new THREE.Group();
+      scene.add(group);
+      scene.add(new THREE.AmbientLight(0x1a1410, 1.2));
+      const key = new THREE.PointLight(0xf6c634, 2.4, 10);
+      key.position.set(-3, 4, 3);
+      const fill = new THREE.PointLight(0xf5e6c8, .8, 8);
+      fill.position.set(3, 1.2, 2.5);
+      scene.add(key, fill);
+      const products = drinks.filter((drink) => drink.texture && drink.category !== "Non-Alcoholic").slice(0, 8);
+      let centerIndex = 2;
+      let dragging = false;
+      let lastX = 0;
+      let visible = true;
+      const meshes = [];
+
+      function makeProductMesh(slot) {
+        const geometry = new THREE.CylinderGeometry(.42, .42, 1.42, 72, 1, false);
+        const material = new THREE.MeshStandardMaterial({
+          color: 0xffffff,
+          roughness: .48,
+          metalness: .18
+        });
+        const mesh = new THREE.Mesh(geometry, material);
+        mesh.position.x = slot * 1.25;
+        mesh.position.y = slot === 0 ? .16 : 0;
+        group.add(mesh);
+        meshes.push(mesh);
+      }
+
+      [-1, 0, 1].forEach(makeProductMesh);
+
+      function productAt(offset) {
+        return products[(centerIndex + offset + products.length) % products.length];
+      }
+
+      function setTexture(mesh, drink) {
+        textureLoader.load(drink.texture, (texture) => {
+          texture.colorSpace = THREE.SRGBColorSpace;
+          texture.wrapS = THREE.RepeatWrapping;
+          texture.repeat.x = 1;
+          mesh.material.map = texture;
+          mesh.material.color.set(0xffffff);
+          mesh.material.needsUpdate = true;
+        });
+      }
+
+      function updateProducts() {
+        const active = [productAt(-1), productAt(0), productAt(1)];
+        meshes.forEach((mesh, i) => setTexture(mesh, active[i]));
+        const labels = document.getElementById("signatureLabels");
+        labels.innerHTML = active.map((drink) => `
+          <div>
+            <strong>${drink.short}</strong>
+            <span>${drink.style} / ${drink.abv} ABV</span>
+          </div>
+        `).join("");
+      }
+
+      function resize() {
+        const w = canvas.clientWidth;
+        const h = canvas.clientHeight;
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, window.innerWidth < 768 ? 1.2 : 1.8));
+        renderer.setSize(w, h, false);
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+      }
+
+      document.getElementById("prevBeer").addEventListener("click", () => {
+        centerIndex = (centerIndex - 1 + products.length) % products.length;
+        updateProducts();
+      });
+      document.getElementById("nextBeer").addEventListener("click", () => {
+        centerIndex = (centerIndex + 1) % products.length;
+        updateProducts();
+      });
+
+      canvas.addEventListener("pointerdown", (event) => {
+        dragging = true;
+        lastX = event.clientX;
+        canvas.setPointerCapture(event.pointerId);
+      });
+      canvas.addEventListener("pointermove", (event) => {
+        if (!dragging) return;
+        const delta = event.clientX - lastX;
+        meshes[1].rotation.y += delta * .012;
+        lastX = event.clientX;
+      });
+      canvas.addEventListener("pointerup", () => {
+        dragging = false;
+      });
+
+      const observer = new IntersectionObserver(([entry]) => {
+        visible = entry.isIntersecting;
+      }, { threshold: .05 });
+      observer.observe(canvas);
+      window.addEventListener("resize", resize);
+
+      function render() {
+        requestAnimationFrame(render);
+        if (!visible) return;
+        meshes.forEach((mesh, index) => {
+          mesh.rotation.y += index === 1 && dragging ? 0 : .003;
+          mesh.rotation.x = Math.sin(Date.now() * .0005 + index) * .04;
+        });
+        group.rotation.y = Math.sin(Date.now() * .00022) * .08;
+        renderer.render(scene, camera);
+      }
+
+      resize();
+      updateProducts();
+      render();
+    }
+
+    renderTapList();
+    renderPortfolio();
+    setupLightbox();
+    setupGsap();
+    setupHeroScene();
+    setupShowcase();
+  </script>
+</body>
+</html>

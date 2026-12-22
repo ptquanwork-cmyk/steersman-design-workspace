@@ -1,0 +1,25 @@
+{
+  "cookies": [
+    {
+      "name": "sm_age_ok",
+      "value": "1",
+      "domain": "localhost",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sm_age_ok",
+      "value": "1",
+      "domain": "steersman-site.vercel.app",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

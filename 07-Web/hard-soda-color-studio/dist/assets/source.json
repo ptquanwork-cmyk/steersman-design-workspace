@@ -1,0 +1,48 @@
+{
+  "source": "Hard Soda_Sticker Label (1).pdf",
+  "sourceSHA256": "dc42346a551343e0cf9ef5770399313038d629366f7b59b56e3c2d5ebaef5cda",
+  "sourceModified": "2026-08-10",
+  "method": "Original PDF-derived vector shapes. Background fill and explicitly selected source ink-color tokens can be edited; geometry, lettering and layout remain unchanged.",
+  "flavors": [
+    {
+      "id": "peach",
+      "name": "Peach",
+      "vi": "Đào tươi",
+      "abv": "5.5%",
+      "original": "#841525",
+      "page": 1,
+      "widthMM": 204.0,
+      "heightMM": 88.0
+    },
+    {
+      "id": "tropical",
+      "name": "Tropical Punch",
+      "vi": "Trái cây nhiệt đới",
+      "abv": "6.9%",
+      "original": "#182D55",
+      "page": 2,
+      "widthMM": 204.0,
+      "heightMM": 88.0
+    },
+    {
+      "id": "mango",
+      "name": "Mango",
+      "vi": "Xoài chín",
+      "abv": "4.9%",
+      "original": "#104424",
+      "page": 3,
+      "widthMM": 204.0,
+      "heightMM": 88.0
+    },
+    {
+      "id": "guava",
+      "name": "Pink Guava",
+      "vi": "Ổi hồng",
+      "abv": "4.9%",
+      "original": "#D85195",
+      "page": 4,
+      "widthMM": 204.0,
+      "heightMM": 88.0
+    }
+  ]
+}

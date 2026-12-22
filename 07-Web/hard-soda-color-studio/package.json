@@ -1,0 +1,8 @@
+{
+  "name": "steersman-hard-soda-color-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "python -m http.server 4317 --bind 127.0.0.1 --directory dist", "test": "node scripts/check.mjs" },
+  "dependencies": { "three": "0.186.1" }
+}

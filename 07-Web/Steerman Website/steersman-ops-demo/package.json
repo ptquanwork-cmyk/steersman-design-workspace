@@ -1,0 +1,11 @@
+{
+  "name": "steersman-ops-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Steersman Brewery — operations dashboard (static demo + live Odoo mode).",
+  "scripts": {
+    "generate": "node generate.mjs",
+    "live": "node server.mjs"
+  }
+}

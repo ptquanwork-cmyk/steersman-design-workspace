@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Steersman Brewery — Operations Dashboard</title>
+<style>
+  @font-face { font-family: "Bronco"; src: url("Bronco.ttf") format("truetype"); font-display: swap; }
+  :root {
+    --bg:#100F0D; --panel:#1A1815; --panel2:#221F1B; --border:#332F28;
+    --cream:#F4ECD8; --muted:#A99F8B; --yellow:#F7C600; --ink:#161310;
+    --green:#57B947; --red:#E0533F; --blue:#2E9BD6;
+    --display:"Bronco","Arial Narrow",system-ui,sans-serif; --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--cream);font-family:var(--sans);font-size:14px;line-height:1.5}
+  a{color:var(--yellow)}
+  h1,h2,h3,h4{font-family:var(--display);font-weight:400;letter-spacing:.5px;margin:0}
+  header{position:sticky;top:0;z-index:20;background:linear-gradient(180deg,#15130F,#100F0D);border-bottom:2px solid var(--yellow);padding:14px 24px;display:flex;align-items:center;gap:16px}
+  header img{height:42px}
+  header .title{font-family:var(--display);font-size:26px;letter-spacing:1px;line-height:1}
+  header .sub{color:var(--muted);font-size:12px}
+  header .status{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--panel);border:1px solid var(--border)}
+  header .status .dot{width:9px;height:9px;border-radius:999px;background:var(--muted)}
+  header .status.live .dot{background:var(--green);box-shadow:0 0 8px var(--green);animation:pulse 1.6s infinite}
+  header .status.live{color:var(--green)}
+  header .status.demo{color:var(--yellow)}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+  nav{position:sticky;top:72px;z-index:19;display:flex;gap:4px;flex-wrap:wrap;background:#14120F;border-bottom:1px solid var(--border);padding:8px 18px}
+  nav button{background:transparent;border:1px solid transparent;color:var(--muted);font-family:var(--sans);font-size:13px;padding:7px 13px;border-radius:8px;cursor:pointer;white-space:nowrap}
+  nav button:hover{color:var(--cream);background:var(--panel)}
+  nav button.active{color:var(--ink);background:var(--yellow);font-weight:700}
+  main{padding:22px;max-width:1200px;margin:0 auto}
+  section{display:none}
+  section.active{display:block;animation:fade .25s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin:4px 0 18px;flex-wrap:wrap}
+  .sec-head h2{font-size:30px}
+  .tag{font-size:11px;color:var(--muted);border:1px solid var(--border);padding:3px 9px;border-radius:6px;font-family:monospace}
+  .lead{color:var(--muted);margin:-8px 0 20px;max-width:75ch}
+  .grid{display:grid;gap:14px}
+  .kpis{grid-template-columns:repeat(auto-fit,minmax(175px,1fr))}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+  .kpi .label{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.6px}
+  .kpi .value{font-family:var(--display);font-size:28px;margin-top:6px;color:var(--cream)}
+  .kpi .value.y{color:var(--yellow)} .kpi .value.g{color:var(--green)} .kpi .value.r{color:#f0907f}
+  .kpi .foot{color:var(--muted);font-size:12px;margin-top:2px}
+  .cols2{grid-template-columns:1.6fr 1fr;align-items:start}
+  @media(max-width:860px){.cols2{grid-template-columns:1fr}}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--border)}
+  th{color:var(--muted);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.5px}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+  tbody tr:hover{background:var(--panel2)}
+  .pill{display:inline-block;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px}
+  .pill.done,.pill.paid{background:rgba(87,185,71,.16);color:#8fe07f}
+  .pill.sale{background:rgba(247,198,0,.16);color:var(--yellow)}
+  .pill.draft{background:rgba(169,159,139,.16);color:var(--muted)}
+  .pill.prog{background:rgba(46,155,214,.16);color:#6cc4f0}
+  .pill.open,.pill.low{background:rgba(224,83,63,.18);color:#f0907f}
+  .pill.hi{background:rgba(224,83,63,.18);color:#f0907f}
+  .pill.med{background:rgba(247,198,0,.16);color:var(--yellow)}
+  .pill.lo{background:rgba(169,159,139,.16);color:var(--muted)}
+  .barrow{display:flex;align-items:center;gap:10px;margin:7px 0}
+  .barrow .nm{width:130px;font-size:13px}
+  .bartrack{flex:1;background:var(--panel2);border-radius:6px;height:16px;overflow:hidden}
+  .barfill{height:100%;border-radius:6px}
+  .barrow .vl{width:120px;text-align:right;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .kanban{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+  .kanban.three{grid-template-columns:repeat(3,1fr)}
+  @media(max-width:980px){.kanban,.kanban.three{grid-template-columns:repeat(2,1fr)}}
+  .kcol{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:10px}
+  .kcol h4{font-family:var(--sans);font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);margin:2px 0 10px}
+  .kcard{background:var(--panel2);border:1px solid var(--border);border-left:3px solid var(--yellow);border-radius:8px;padding:9px 10px;margin-bottom:8px;font-size:12px}
+  .kcard b{font-size:13px}
+  .sched-row{display:grid;grid-template-columns:70px 1fr;gap:8px;align-items:center;margin:6px 0}
+  .sched-lane{position:relative;height:26px;background:var(--panel2);border-radius:6px}
+  .sched-bar{position:absolute;top:3px;height:20px;border-radius:5px;font-size:10px;color:#111;display:flex;align-items:center;padding:0 6px;overflow:hidden;white-space:nowrap;font-weight:700}
+  .weekgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+  @media(max-width:900px){.weekgrid{grid-template-columns:repeat(2,1fr)}}
+  .daycol{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:8px;min-height:120px}
+  .daycol.fest{border-color:var(--yellow);box-shadow:0 0 0 1px var(--yellow) inset}
+  .daycol h4{font-size:12px;color:var(--muted);margin-bottom:8px}
+  .shift{font-size:11px;border-radius:6px;padding:4px 6px;margin-bottom:5px;color:#111;font-weight:600}
+  .msg{display:flex;margin:8px 0}
+  .msg .bubble{max-width:80%;padding:9px 12px;border-radius:14px;background:var(--panel2);border:1px solid var(--border)}
+  .msg.out{justify-content:flex-end}.msg.out .bubble{background:#14301f;border-color:#1f5135}
+  .msg .meta{font-size:11px;color:var(--muted);margin-bottom:3px}
+  .msg .type{font-size:10px;font-weight:700;color:var(--yellow);text-transform:uppercase;letter-spacing:.4px}
+  .chan{margin-bottom:14px}
+  .chan .chead{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}
+  .chan .chead b{font-size:16px;color:var(--yellow)}
+  .evgrid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .evcard{border-left:4px solid var(--yellow)}
+  .evcard .when{color:var(--yellow);font-size:13px;font-weight:700}
+  .evcard .where{color:var(--muted);font-size:12px}
+  .muted{color:var(--muted)}
+  .btn{background:var(--yellow);color:var(--ink);border:none;font-weight:700;padding:9px 16px;border-radius:8px;cursor:pointer;font-family:var(--sans)}
+  .btn.ghost{background:transparent;color:var(--cream);border:1px solid var(--border)}
+  .report h3{margin:14px 0 4px}.report ul{margin:4px 0 4px 18px}.report li{margin:2px 0}
+  .report blockquote{border-left:3px solid var(--border);margin:10px 0;padding:6px 12px;color:var(--muted);background:var(--panel2);border-radius:0 8px 8px 0}
+  footer{color:var(--muted);font-size:12px;text-align:center;padding:30px 20px 50px;border-top:1px solid var(--border);margin-top:30px}
+  .chartwrap{overflow-x:auto}
+  .legend{display:flex;gap:16px;font-size:12px;color:var(--muted);margin-top:6px;flex-wrap:wrap}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:middle}
+</style>
+</head>
+<body>
+<header>
+  <img src="logo-steersman.png" alt="Steersman" />
+  <div><div class="title">STEERSMAN BREWERY</div><div class="sub">Operations Dashboard · powered by Odoo</div></div>
+  <div class="status demo" id="status"><span class="dot"></span><span id="statusText">DEMO DATA</span></div>
+</header>
+<nav id="nav"></nav>
+<main id="app"></main>
+<footer id="foot"></footer>
+
+<script src="data.js"></script>
+<script>
+let S = window.STEERSMAN;
+let LIVE = false;
+const VND = new Intl.NumberFormat("en-US");
+const fmt = (n) => VND.format(Math.round(n||0));
+const vnd = (n) => fmt(n) + " ₫";
+const short = (n) => n>=1e9?(n/1e9).toFixed(2)+"B":n>=1e6?(n/1e6).toFixed(0)+"M":fmt(n);
+const dlabel = (iso) => { const x=new Date(iso); return (x.getMonth()+1)+"/"+x.getDate(); };
+const wd = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+
+/* ---------- mini markdown ---------- */
+function md(s){
+  s=(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  const out=[];let inList=false;
+  const inl=(t)=>t.replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/_(.+?)_/g,"<i>$1</i>");
+  for(const line of s.split("\n")){
+    if(/^#{2,4} /.test(line)){if(inList){out.push("</ul>");inList=false;}out.push("<h3>"+inl(line.replace(/^#+ /,""))+"</h3>");}
+    else if(/^- /.test(line)){if(!inList){out.push("<ul>");inList=true;}out.push("<li>"+inl(line.slice(2))+"</li>");}
+    else if(/^> /.test(line)){if(inList){out.push("</ul>");inList=false;}out.push("<blockquote>"+inl(line.slice(2))+"</blockquote>");}
+    else if(line.trim()===""){if(inList){out.push("</ul>");inList=false;}}
+    else{if(inList){out.push("</ul>");inList=false;}out.push("<p>"+inl(line)+"</p>");}
+  }
+  if(inList)out.push("</ul>");
+  return out.join("");
+}
+
+/* ---------- SVG charts ---------- */
+function areaChart(series,{w=900,h=240,color="#F7C600"}={}){
+  const pad={l:54,r:12,t:14,b:26},iw=w-pad.l-pad.r,ih=h-pad.t-pad.b;
+  const max=Math.max(...series.map(s=>s.v))*1.1||1;
+  const X=i=>pad.l+(i/(series.length-1))*iw,Y=v=>pad.t+ih-(v/max)*ih;
+  let line="",area=`M ${X(0)} ${pad.t+ih}`;
+  series.forEach((s,i)=>{const x=X(i),y=Y(s.v);line+=(i?" L":"M")+` ${x.toFixed(1)} ${y.toFixed(1)}`;area+=` L ${x.toFixed(1)} ${y.toFixed(1)}`;});
+  area+=` L ${X(series.length-1)} ${pad.t+ih} Z`;
+  let grid="";for(let g=0;g<=4;g++){const v=max*g/4,y=Y(v);grid+=`<line x1="${pad.l}" y1="${y}" x2="${w-pad.r}" y2="${y}" stroke="#332F28"/><text x="${pad.l-8}" y="${y+4}" fill="#A99F8B" font-size="10" text-anchor="end">${short(v)}</text>`;}
+  let xl="";series.forEach((s,i)=>{if(i%10===0||i===series.length-1)xl+=`<text x="${X(i)}" y="${h-8}" fill="#A99F8B" font-size="10" text-anchor="middle">${dlabel(s.t)}</text>`;});
+  return `<svg viewBox="0 0 ${w} ${h}" width="100%">${grid}<path d="${area}" fill="${color}22"/><path d="${line}" fill="none" stroke="${color}" stroke-width="2.5"/>${xl}</svg>`;
+}
+function barsChart(series,{w=900,h=240}={}){
+  const pad={l:54,r:12,t:14,b:26},iw=w-pad.l-pad.r,ih=h-pad.t-pad.b;
+  const max=Math.max(...series.map(s=>s.v))*1.1||1,bw=iw/series.length,Y=v=>pad.t+ih-(v/max)*ih;
+  let grid="";for(let g=0;g<=4;g++){const v=max*g/4,y=Y(v);grid+=`<line x1="${pad.l}" y1="${y}" x2="${w-pad.r}" y2="${y}" stroke="#332F28"/><text x="${pad.l-8}" y="${y+4}" fill="#A99F8B" font-size="10" text-anchor="end">${short(v)}</text>`;}
+  let bars="";series.forEach((s,i)=>{const x=pad.l+i*bw+2,y=Y(s.v);bars+=`<rect x="${x}" y="${y}" width="${bw-4}" height="${pad.t+ih-y}" rx="2" fill="${s.c||'#F7C600'}"/>`;if(i%10===0||i===series.length-1)bars+=`<text x="${x+(bw-4)/2}" y="${h-8}" fill="#A99F8B" font-size="10" text-anchor="middle">${dlabel(s.t)}</text>`;});
+  return `<svg viewBox="0 0 ${w} ${h}" width="100%">${grid}${bars}</svg>`;
+}
+
+function head(title,model,lead){return `<div class="sec-head"><h2>${title}</h2><span class="tag">Odoo: ${model}</span></div>${lead?`<p class="lead">${lead}</p>`:""}`;}
+
+/* ---------- sections ---------- */
+const SECTIONS=[
+  ["overview","Overview",renderOverview],
+  ["wholesale","Wholesale",renderWholesale],
+  ["pos","POS / Taproom",renderPos],
+  ["production","Production",renderProduction],
+  ["inventory","Inventory",renderInventory],
+  ["purchase","Purchasing",renderPurchase],
+  ["accounting","Accounting",renderAccounting],
+  ["crm","CRM",renderCrm],
+  ["planning","Planning",renderPlanning],
+  ["todo","To-Do",renderTodo],
+  ["discuss","Team Chat",renderDiscuss],
+  ["events","Events",renderEvents],
+  ["messages","Messages",renderMessages],
+  ["report","AI Report",renderReport],
+];
+
+function renderOverview(){
+  const k=S.kpis;
+  const cards=[
+    ["Total revenue (2 mo)",vnd(k.totalRevenue),"01 May – 30 Jun 2026","y"],
+    ["Taproom (POS)",vnd(k.posRevenue),k.posOrders+" orders",""],
+    ["Wholesale",vnd(k.wholesaleRevenue),k.wholesaleOrders+" orders / "+k.wholesaleAccounts+" partners",""],
+    ["Brewed",k.litersBrewed+" L",k.cansProduced+" cans · "+k.batches+" batches",""],
+    ["Receivables open",vnd(k.arOpen||0),"to collect","r"],
+    ["Open tasks",(k.openTasks||0)+"","To-Do + In Progress",""],
+  ].map(([l,v,f,c])=>`<div class="card kpi"><div class="label">${l}</div><div class="value ${c}">${v}</div><div class="foot">${f}</div></div>`).join("");
+  const series=S.posDaily.map(p=>({t:p.date,v:p.revenue}));
+  const top=S.topProducts.slice(0,8),maxR=Math.max(...top.map(t=>t.revenue))||1;
+  const bars=top.map(t=>`<div class="barrow"><div class="nm">${t.name}</div><div class="bartrack"><div class="barfill" style="width:${(t.revenue/maxR*100).toFixed(0)}%;background:${t.accent}"></div></div><div class="vl">${short(t.revenue)} ₫</div></div>`).join("");
+  const ev=(S.events||[]).find(e=>e.status==="Upcoming");
+  return head("Overview","multiple models","A full snapshot of Steersman operations over two months (1 May – 30 Jun 2026). When the live server is running, these figures update in real time from Odoo.")
+    +`<div class="grid kpis" style="margin-bottom:16px">${cards}</div>`
+    +(ev?`<div class="card" style="border-color:var(--yellow);margin-bottom:16px">🎉 <b>${ev.title}</b> — ${ev.desc} <span class="muted">(${dlabel(ev.start)}–${dlabel(ev.end)} @ ${ev.location})</span></div>`:"")
+    +`<div class="grid cols2"><div class="card"><h3 style="font-size:16px;margin-bottom:8px">Taproom revenue by day</h3><div class="chartwrap">${areaChart(series)}</div><div class="legend"><span><i style="background:#F7C600"></i>Daily POS revenue</span></div></div><div class="card"><h3 style="font-size:16px;margin-bottom:12px">Top selling products</h3>${bars}</div></div>`;
+}
+function renderWholesale(){
+  const rows=S.wholesaleOrders.slice().reverse().map(o=>{
+    const items=o.lines.map(l=>`${l.product} ×${l.qty} ${l.unit}`).join("<br>");
+    const st={done:"Completed",sale:"Confirmed",draft:"Quotation"}[o.state],stc={done:"done",sale:"sale",draft:"draft"}[o.state];
+    const inv={paid:"Paid",open:"Unpaid",to_invoice:"To invoice",no:"—"}[o.invoiceState],invc={paid:"paid",open:"open",to_invoice:"sale",no:"draft"}[o.invoiceState];
+    return `<tr><td><b>${o.ref}</b></td><td>${o.partner}<div class="muted" style="font-size:11px">${o.city}</div></td><td>${dlabel(o.date)}</td><td style="font-size:12px">${items}</td><td class="num"><b>${vnd(o.total)}</b></td><td><span class="pill ${stc}">${st}</span></td><td><span class="pill ${invc}">${inv}</span></td></tr>`;
+  }).join("");
+  const total=S.wholesaleOrders.reduce((s,o)=>s+o.total,0);
+  return head("Wholesale Orders","sale.order","Orders from bar / restaurant / bottle-shop partners. Each row is a sale.order; payment status comes from account.move.")
+    +`<div class="grid kpis" style="margin-bottom:16px"><div class="card kpi"><div class="label">Orders</div><div class="value">${S.wholesaleOrders.length}</div></div><div class="card kpi"><div class="label">Total value</div><div class="value y">${short(total)} ₫</div></div><div class="card kpi"><div class="label">Active partners</div><div class="value">${S.wholesale.length}</div></div></div>`
+    +`<div class="card"><table><thead><tr><th>Order</th><th>Partner</th><th>Date</th><th>Products</th><th class="num">Value</th><th>Status</th><th>Payment</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+function renderPos(){
+  const series=S.posDaily.map(p=>({t:p.date,v:p.revenue,c:p.thursday?"#F7C600":p.weekend?"#EE7A30":"#57B947"}));
+  const recent=(S.posRecent||[]).slice(0,14).map(o=>`<tr><td><b>${o.ref}</b></td><td>${o.datetime.slice(11)}</td><td>${o.table}</td><td style="font-size:12px">${o.lines.map(l=>`${l.product} ×${l.qty}`).join(", ")}</td><td class="num">${vnd(o.total)}</td><td><span class="muted">${o.payment}</span></td></tr>`).join("");
+  return head("POS / Taproom","pos.order","Retail sales at the taproom — each order deducts stock and books revenue per session. Bar colors: green = weekday, orange = weekend, yellow = Thirsty Thursday.")
+    +`<div class="card" style="margin-bottom:16px"><h3 style="font-size:16px;margin-bottom:8px">Taproom revenue by day (61 days)</h3><div class="chartwrap">${barsChart(series)}</div><div class="legend"><span><i style="background:#57B947"></i>Weekday</span><span><i style="background:#EE7A30"></i>Weekend</span><span><i style="background:#F7C600"></i>Thirsty Thursday</span></div></div>`
+    +`<div class="card"><h3 style="font-size:16px;margin-bottom:6px">Recent orders</h3><table><thead><tr><th>Ref</th><th>Time</th><th>Table</th><th>Items</th><th class="num">Total</th><th>Payment</th></tr></thead><tbody>${recent}</tbody></table></div>`;
+}
+function renderProduction(){
+  const rows=S.batches.slice().reverse().map(b=>{
+    const st={done:"Packaged",progress:"Fermenting",confirmed:"Scheduled"}[b.state],stc={done:"done",progress:"prog",confirmed:"draft"}[b.state];
+    return `<tr><td><b>${b.ref}</b></td><td>${b.product}<div class="muted" style="font-size:11px">${b.style}</div></td><td>${b.lot}</td><td class="num">${b.liters} L</td><td class="num">${b.cans} cans${b.kegs?` · ${b.kegs} kegs`:""}</td><td>${b.tank}</td><td>${dlabel(b.brewDate)} → ${dlabel(b.packageDate)}</td><td class="num">${b.abvReal}%</td><td><span class="pill ${stc}">${st}</span></td></tr>`;
+  }).join("");
+  const start=new Date(S.meta.periodStart).getTime(),end=new Date(S.meta.today).getTime(),span=end-start;
+  const tanks=[...new Set(S.schedule.map(s=>s.tank))];
+  const lanes=tanks.map(tk=>{const bars=S.schedule.filter(s=>s.tank===tk).map(s=>{const l=(new Date(s.start).getTime()-start)/span*100,w=Math.max((new Date(s.end).getTime()-new Date(s.start).getTime())/span*100,4);return `<div class="sched-bar" style="left:${l.toFixed(1)}%;width:${w.toFixed(1)}%;background:${s.accent}" title="${s.product} (${s.stage})">${s.product}</div>`;}).join("");return `<div class="sched-row"><div class="muted" style="font-size:12px">${tk}</div><div class="sched-lane">${bars}</div></div>`;}).join("");
+  return head("Production","mrp.production","Each batch is an mrp.production with its own lot and best-before. The tank timeline shows which fermenter is busy when.")
+    +`<div class="card" style="margin-bottom:16px"><h3 style="font-size:16px;margin-bottom:10px">Fermentation tank schedule (1 May → now)</h3>${lanes}</div>`
+    +`<div class="card"><h3 style="font-size:16px;margin-bottom:8px">Batches</h3><table><thead><tr><th>MO</th><th>Product</th><th>Lot</th><th class="num">Volume</th><th class="num">Output</th><th>Tank</th><th>Brew → Pack</th><th class="num">ABV</th><th>Status</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+function renderInventory(){
+  const fin=S.inventory,maxOn=Math.max(...fin.map(i=>i.onHand),1);
+  const bars=fin.map(i=>`<div class="barrow"><div class="nm">${i.name}</div><div class="bartrack"><div class="barfill" style="width:${(i.onHand/maxOn*100).toFixed(0)}%;background:${i.low?'var(--red)':i.accent}"></div></div><div class="vl">${i.onHand} cans ${i.low?'<span class="pill low">low</span>':''}</div></div>`).join("");
+  const mats=(S.matInventory||[]).map(m=>`<tr><td>${m.name}</td><td class="num">${m.onHand} ${m.uom}</td><td>${m.low?'<span class="pill low">reorder</span>':'<span class="muted">ok</span>'}</td></tr>`).join("");
+  return head("Inventory","stock.quant","Finished-goods stock (cold store, in 330ml cans) and raw materials. Red bars are below the reorder point — they trigger purchasing or a brew.")
+    +`<div class="grid cols2"><div class="card"><h3 style="font-size:16px;margin-bottom:12px">Finished goods</h3>${bars}</div><div class="card"><h3 style="font-size:16px;margin-bottom:8px">Raw materials</h3><table><thead><tr><th>Material</th><th class="num">On hand</th><th>Status</th></tr></thead><tbody>${mats}</tbody></table></div></div>`;
+}
+function renderPurchase(){
+  const rows=S.purchases.slice().reverse().map(p=>`<tr><td><b>${p.ref}</b></td><td>${p.vendor}</td><td>${dlabel(p.date)}</td><td style="font-size:12px">${p.lines.map(l=>`${l.material} ×${VND.format(l.qty)} ${l.uom}`).join("<br>")}</td><td class="num"><b>${vnd(p.total)}</b></td><td>${p.state==="purchase"?'<span class="pill done">Ordered</span>':'<span class="pill draft">Draft (RFQ)</span>'}</td><td>${p.received?'<span class="pill paid">Received</span>':'<span class="muted">Pending</span>'}</td></tr>`).join("");
+  const total=S.purchases.reduce((s,p)=>s+p.total,0);
+  return head("Purchasing","purchase.order","Raw material & packaging orders from suppliers. When raw stock hits its reorder point, Odoo proposes an RFQ.")
+    +`<div class="grid kpis" style="margin-bottom:16px"><div class="card kpi"><div class="label">Purchase orders</div><div class="value">${S.purchases.length}</div></div><div class="card kpi"><div class="label">Total spend</div><div class="value y">${short(total)} ₫</div></div><div class="card kpi"><div class="label">Suppliers</div><div class="value">${S.vendors.length}</div></div></div>`
+    +`<div class="card"><table><thead><tr><th>Ref</th><th>Supplier</th><th>Date</th><th>Items</th><th class="num">Value</th><th>Status</th><th>Receipt</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+function renderAccounting(){
+  const a=S.accounting||{invoices:[],bills:[],arOpen:{},apOpen:{}};
+  const cards=[["A/R open",vnd(a.arOpen.amount||0),(a.arOpen.count||0)+" customer invoices","r"],
+    ["A/P open",vnd(a.apOpen.amount||0),(a.apOpen.count||0)+" vendor bills",""],
+    ["Cash in",vnd(a.cashIn||0),"paid invoices + POS","g"],
+    ["VAT collected",vnd(a.vatCollected||0),"output VAT (illustrative)","y"]]
+    .map(([l,v,f,c])=>`<div class="card kpi"><div class="label">${l}</div><div class="value ${c}">${v}</div><div class="foot">${f}</div></div>`).join("");
+  const inv=(a.invoices||[]).slice().reverse().slice(0,12).map(i=>`<tr><td><b>${i.number}</b></td><td>${i.partner}</td><td>${dlabel(i.invoiceDate)}</td><td>${dlabel(i.dueDate)}</td><td class="num">${vnd(i.amount)}</td><td><span class="pill ${i.paymentState==="paid"?"paid":"open"}">${i.paymentState==="paid"?"Paid":"Unpaid"}</span></td></tr>`).join("");
+  const bil=(a.bills||[]).slice().reverse().slice(0,8).map(b=>`<tr><td><b>${b.number}</b></td><td>${b.vendor}</td><td class="num">${vnd(b.amount)}</td><td><span class="pill ${b.paymentState==="paid"?"paid":"open"}">${b.paymentState==="paid"?"Paid":"Unpaid"}</span></td></tr>`).join("");
+  return head("Accounting","account.move","Customer invoices and vendor bills flow automatically from sales and purchases. Receivables/payables and VAT roll up here, ready for Vietnam tax filing.")
+    +`<div class="grid kpis" style="margin-bottom:16px">${cards}</div>`
+    +`<div class="grid cols2"><div class="card"><h3 style="font-size:16px;margin-bottom:8px">Customer invoices</h3><table><thead><tr><th>Number</th><th>Customer</th><th>Date</th><th>Due</th><th class="num">Amount</th><th>Status</th></tr></thead><tbody>${inv}</tbody></table></div><div class="card"><h3 style="font-size:16px;margin-bottom:8px">Vendor bills</h3><table><thead><tr><th>Number</th><th>Vendor</th><th class="num">Amount</th><th>Status</th></tr></thead><tbody>${bil}</tbody></table></div></div>`;
+}
+function renderCrm(){
+  const stages=["New","Qualified","Proposal","Negotiation","Won"];
+  const cols=stages.map(stg=>{const cards=S.crm.filter(c=>c.stage===stg).map(c=>`<div class="kcard"><b>${c.partnerName}</b><div class="muted">${c.city} · ${c.venueType}</div><div style="margin-top:5px">${vnd(c.expectedRevenue)}</div><div class="muted" style="font-size:11px;margin-top:3px">${c.source}</div></div>`).join("")||'<div class="muted" style="font-size:12px">—</div>';return `<div class="kcol"><h4>${stg}</h4>${cards}</div>`;}).join("");
+  const pipe=S.crm.filter(c=>c.stage!=="Won").reduce((s,c)=>s+c.expectedRevenue,0);
+  return head("CRM — Wholesale Pipeline","crm.lead","New wholesale opportunities. Leads from the website Wholesale form drop straight into the “New” column (wired & verified).")
+    +`<div class="card kpi" style="margin-bottom:16px;max-width:320px"><div class="label">Open pipeline value</div><div class="value y">${vnd(pipe)}</div></div><div class="kanban">${cols}</div>`;
+}
+function renderPlanning(){
+  const days=[...new Set(S.planning.map(p=>p.date))];
+  const cols=days.map(date=>{const dd=new Date(date);const fest=S.planning.find(p=>p.date===date&&p.fest);const shifts=S.planning.filter(p=>p.date===date).map(p=>`<div class="shift" style="background:${p.color}">${p.role} · ${p.person}<div style="font-weight:400;font-size:10px">${p.start}–${p.end}</div></div>`).join("");return `<div class="daycol ${fest?'fest':''}"><h4>${wd[dd.getDay()]} ${dd.getDate()}/${dd.getMonth()+1}${fest?' 🎉':''}</h4>${shifts}</div>`;}).join("");
+  return head("Planning — Staff Shifts","planning.slot","Upcoming-week shift plan across roles. The BBQ & Brews Fest weekend is staffed up (highlighted).")
+    +`<div class="weekgrid">${cols}</div>`;
+}
+function renderTodo(){
+  const stages=["To Do","In Progress","Done"];
+  const cols=stages.map(stg=>{const cards=S.todos.filter(t=>t.stage===stg).map(t=>{const pc={High:"hi",Medium:"med",Low:"lo"}[t.priority];return `<div class="kcard"><b>${t.title}</b><div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap"><span class="pill ${pc}">${t.priority}</span><span class="muted">${t.project}</span></div><div class="muted" style="font-size:11px;margin-top:4px">👤 ${t.assignee} · due ${dlabel(t.due)}</div></div>`;}).join("")||'<div class="muted" style="font-size:12px">—</div>';return `<div class="kcol"><h4>${stg} (${S.todos.filter(t=>t.stage===stg).length})</h4>${cards}</div>`;}).join("");
+  return head("To-Do — Team Tasks","project.task","Operational tasks across Brewery, Sales, Finance, Marketing and Taproom — a shared backlog the whole team works from.")
+    +`<div class="kanban three">${cols}</div>`;
+}
+function renderDiscuss(){
+  const chans=(S.discuss||[]).map(c=>{const msgs=c.messages.map(m=>`<div class="msg"><div class="bubble"><div class="meta"><b>${m.author}</b> · ${m.time}</div>${m.text}</div></div>`).join("");return `<div class="card chan"><div class="chead"><b>#${c.name}</b><span class="muted">${c.desc} · ${c.members} members</span></div>${msgs}</div>`;}).join("");
+  return head("Team Chat","discuss.channel","Internal Odoo Discuss channels, one per team. Keeps brewing, taproom, sales, finance and management talking in one place.")+chans;
+}
+function renderEvents(){
+  const cards=(S.events||[]).map(e=>`<div class="card evcard"><div class="type" style="font-size:10px;font-weight:700;color:var(--yellow);text-transform:uppercase">${e.type}</div><h3 style="font-size:20px;margin:4px 0">${e.title}</h3><div class="when">${dlabel(e.start)}${e.end&&e.end.slice(0,10)!==e.start.slice(0,10)?'–'+dlabel(e.end):''} · ${e.status}</div><div class="where">📍 ${e.location}</div><p style="font-size:13px;margin:8px 0 0">${e.desc}</p></div>`).join("");
+  return head("Events & Calendar","event.event","Marketing events & promotions. BBQ & Brews Fest on Jul 4–5 is the next big one.")+`<div class="grid evgrid">${cards}</div>`;
+}
+function renderMessages(){
+  const list=S.messages.slice().reverse().map(m=>`<div class="msg ${m.direction}"><div class="bubble"><div class="meta"><span class="type">${m.type}</span> · ${m.party} · ${m.datetime} · ${m.status}</div>${m.text}</div></div>`).join("");
+  return head("Messages / WhatsApp","whatsapp.message","WhatsApp automation: order confirmations, payment reminders, Beer Club promos, and the daily AI report to the owner.")+`<div class="card">${list}</div>`;
+}
+const SAMPLE_REPORT="## Summary\nThis is a sample brief. Run the live server (see footer) to generate a **real** report from live Odoo data via OpenAI.\n\n## Recommended Actions\n- Start the live server, then click **Generate from Odoo**.";
+function renderReport(){
+  return head("AI Operations Report","OpenAI + Odoo","An English operations brief generated from live Odoo data. In live mode it calls OpenAI; if the LLM is unavailable it shows a data-driven fallback.")
+    +`<div class="card"><div style="display:flex;gap:10px;align-items:center;margin-bottom:12px"><button class="btn" id="genBtn">Generate from Odoo</button><span class="muted" id="repStatus"></span></div><div class="report" id="repBody">${md(SAMPLE_REPORT)}</div></div>`;
+}
+function wireReport(){
+  const btn=document.getElementById("genBtn"),body=document.getElementById("repBody"),st=document.getElementById("repStatus");
+  if(!btn)return;
+  btn.onclick=async()=>{
+    if(!LIVE){st.textContent="Live server not detected — start it to generate a real report.";return;}
+    st.textContent="Generating…";btn.disabled=true;
+    try{const r=await fetch("./api/report",{cache:"no-store"});const j=await r.json();body.innerHTML=md(j.markdown);st.textContent="Model: "+(j.model||"?")+" · "+new Date().toLocaleTimeString();}
+    catch(e){st.textContent="Failed: "+e.message;}
+    btn.disabled=false;
+  };
+  if(LIVE)btn.click();
+}
+
+/* ---------- router + live ---------- */
+const nav=document.getElementById("nav"),app=document.getElementById("app");
+SECTIONS.forEach(([id,label],i)=>{
+  const b=document.createElement("button");b.textContent=label;b.dataset.id=id;if(i===0)b.classList.add("active");
+  b.onclick=()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.remove("active"));b.classList.add("active");show(id);};
+  nav.appendChild(b);
+  const sec=document.createElement("section");sec.id="sec-"+id;if(i===0)sec.classList.add("active");app.appendChild(sec);
+});
+function renderInto(id){const sec=document.getElementById("sec-"+id);sec.innerHTML=SECTIONS.find(s=>s[0]===id)[2]();sec.dataset.rendered="1";if(id==="report")wireReport();}
+function show(id){document.querySelectorAll("section").forEach(s=>s.classList.remove("active"));const sec=document.getElementById("sec-"+id);sec.classList.add("active");if(!sec.dataset.rendered)renderInto(id);}
+function rerenderActive(){const act=document.querySelector("nav button.active");if(act){const id=act.dataset.id;if(id!=="report")renderInto(id);}}
+function setStatus(){const el=document.getElementById("status"),t=document.getElementById("statusText");if(LIVE){el.className="status live";t.textContent="LIVE · "+new Date().toLocaleTimeString();}else{el.className="status demo";t.textContent="DEMO DATA";}}
+function foot(){document.getElementById("foot").innerHTML=(LIVE?"Live data from Odoo (steerman.odoo.com).":"Static demo data (run <code>node server.mjs</code> for live mode).")+" · Steersman Brewery operations dashboard · generated "+new Date(S.meta.generatedAt).toLocaleString();}
+
+async function boot(){
+  try{const res=await fetch("./api/live",{cache:"no-store"});if(res.ok){const j=await res.json();if(j&&j.kpis){S=j;LIVE=true;}}}catch(e){}
+  setStatus();foot();renderInto("overview");
+  if(LIVE)setInterval(async()=>{try{const r=await fetch("./api/live",{cache:"no-store"});if(r.ok){const j=await r.json();if(j&&j.kpis){S=j;setStatus();rerenderActive();}}}catch(e){}},20000);
+}
+boot();
+</script>
+</body>
+</html>

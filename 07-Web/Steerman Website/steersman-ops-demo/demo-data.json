@@ -1,0 +1,5785 @@
+{
+  "meta": {
+    "generatedAt": "2026-06-30T18:20:37.851Z",
+    "periodStart": "2026-05-01",
+    "periodEnd": "2026-06-30",
+    "today": "2026-07-01",
+    "company": {
+      "name": "Steersman Brewery",
+      "founded": 2019,
+      "address": "84 Pham Viet Chanh, Thanh My Tay, Ho Chi Minh City",
+      "phone": "+84 76 760 1869",
+      "email": "info@steersman-brewery.com",
+      "currency": "VND"
+    },
+    "source": "mock"
+  },
+  "kpis": {
+    "totalRevenue": 954873000,
+    "posRevenue": 674177000,
+    "wholesaleRevenue": 280696000,
+    "posOrders": 1361,
+    "wholesaleOrders": 23,
+    "batches": 16,
+    "litersBrewed": 2500,
+    "cansProduced": 7200,
+    "wholesaleAccounts": 10,
+    "clubMembers": 42,
+    "openLeads": 7,
+    "lowStock": 11,
+    "arOpen": 44556000,
+    "apOpen": 36480000,
+    "openTasks": 9
+  },
+  "topProducts": [
+    {
+      "name": "Flying Bees",
+      "sku": "BEER-FLYBEE",
+      "accent": "#F7C600",
+      "category": "beer",
+      "units": 2078,
+      "revenue": 114290000
+    },
+    {
+      "name": "Dark Horse",
+      "sku": "BEER-DRKHRS",
+      "accent": "#EE7A30",
+      "category": "beer",
+      "units": 1817,
+      "revenue": 99935000
+    },
+    {
+      "name": "Hoppy Monster",
+      "sku": "BEER-HPMNST",
+      "accent": "#57B947",
+      "category": "beer",
+      "units": 1556,
+      "revenue": 93360000
+    },
+    {
+      "name": "Space Pirate",
+      "sku": "BEER-SPCPRT",
+      "accent": "#8E5CC4",
+      "category": "beer",
+      "units": 1432,
+      "revenue": 85920000
+    },
+    {
+      "name": "Mango",
+      "sku": "SODA-MANGO",
+      "accent": "#D8392F",
+      "category": "soda",
+      "units": 1297,
+      "revenue": 64850000
+    },
+    {
+      "name": "Tropical Punch",
+      "sku": "SODA-TRPNCH",
+      "accent": "#2E9BD6",
+      "category": "soda",
+      "units": 1040,
+      "revenue": 57200000
+    },
+    {
+      "name": "Easy Voyage",
+      "sku": "BEER-EZVOYG",
+      "accent": "#E9CE6B",
+      "category": "beer",
+      "units": 1167,
+      "revenue": 46680000
+    },
+    {
+      "name": "Pink Guava",
+      "sku": "SODA-PNKGUA",
+      "accent": "#E8557E",
+      "category": "soda",
+      "units": 910,
+      "revenue": 45500000
+    },
+    {
+      "name": "Peach",
+      "sku": "SODA-PEACH",
+      "accent": "#F2934F",
+      "category": "soda",
+      "units": 778,
+      "revenue": 38900000
+    },
+    {
+      "name": "Yuzu Lemon",
+      "sku": "SODA-YUZLEM",
+      "accent": "#E4D24A",
+      "category": "soda",
+      "units": 651,
+      "revenue": 35805000
+    },
+    {
+      "name": "Hop Water",
+      "sku": "NA-HOPWTR",
+      "accent": "#7FB7A6",
+      "category": "water",
+      "units": 260,
+      "revenue": 7800000
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "odooModel": "product.template",
+      "sku": "BEER-FLYBEE",
+      "name": "Flying Bees",
+      "category": "beer",
+      "style": "Honey Ale",
+      "abv": 4.9,
+      "ibu": 13,
+      "available": "distributed",
+      "accent": "#F7C600",
+      "priceGlass": 55000,
+      "priceWholesaleCan": 30000,
+      "priceKeg20": 1634000,
+      "costCan": 17000,
+      "popularity": 16
+    },
+    {
+      "id": 2,
+      "odooModel": "product.template",
+      "sku": "BEER-DRKHRS",
+      "name": "Dark Horse",
+      "category": "beer",
+      "style": "Brown Ale",
+      "abv": 5.5,
+      "ibu": 25,
+      "available": "distributed",
+      "accent": "#EE7A30",
+      "priceGlass": 55000,
+      "priceWholesaleCan": 30000,
+      "priceKeg20": 1634000,
+      "costCan": 17000,
+      "popularity": 14
+    },
+    {
+      "id": 3,
+      "odooModel": "product.template",
+      "sku": "BEER-HPMNST",
+      "name": "Hoppy Monster",
+      "category": "beer",
+      "style": "Session IPA",
+      "abv": 6,
+      "ibu": 45,
+      "available": "distributed",
+      "accent": "#57B947",
+      "priceGlass": 60000,
+      "priceWholesaleCan": 33000,
+      "priceKeg20": 1782000,
+      "costCan": 18000,
+      "popularity": 12
+    },
+    {
+      "id": 4,
+      "odooModel": "product.template",
+      "sku": "BEER-SPCPRT",
+      "name": "Space Pirate",
+      "category": "beer",
+      "style": "Galaxy Hopped Lager",
+      "abv": 4.2,
+      "ibu": 20,
+      "available": "distributed",
+      "accent": "#8E5CC4",
+      "priceGlass": 60000,
+      "priceWholesaleCan": 33000,
+      "priceKeg20": 1782000,
+      "costCan": 18000,
+      "popularity": 11
+    },
+    {
+      "id": 5,
+      "odooModel": "product.template",
+      "sku": "BEER-EZVOYG",
+      "name": "Easy Voyage",
+      "category": "beer",
+      "style": "Pilsner",
+      "abv": 5,
+      "ibu": 16,
+      "available": "taproom",
+      "accent": "#E9CE6B",
+      "priceGlass": 40000,
+      "priceWholesaleCan": 22000,
+      "priceKeg20": 1188000,
+      "costCan": 12000,
+      "popularity": 9
+    },
+    {
+      "id": 6,
+      "odooModel": "product.template",
+      "sku": "SODA-MANGO",
+      "name": "Mango",
+      "category": "soda",
+      "style": "Hard Soda",
+      "abv": 5,
+      "ibu": null,
+      "available": "distributed",
+      "accent": "#D8392F",
+      "priceGlass": 50000,
+      "priceWholesaleCan": 28000,
+      "priceKeg20": 1485000,
+      "costCan": 15000,
+      "popularity": 10
+    },
+    {
+      "id": 7,
+      "odooModel": "product.template",
+      "sku": "SODA-PNKGUA",
+      "name": "Pink Guava",
+      "category": "soda",
+      "style": "Hard Soda",
+      "abv": 5,
+      "ibu": null,
+      "available": "distributed",
+      "accent": "#E8557E",
+      "priceGlass": 50000,
+      "priceWholesaleCan": 28000,
+      "priceKeg20": 1485000,
+      "costCan": 15000,
+      "popularity": 7
+    },
+    {
+      "id": 8,
+      "odooModel": "product.template",
+      "sku": "SODA-TRPNCH",
+      "name": "Tropical Punch",
+      "category": "soda",
+      "style": "Hard Soda",
+      "abv": 6.9,
+      "ibu": null,
+      "available": "distributed",
+      "accent": "#2E9BD6",
+      "priceGlass": 55000,
+      "priceWholesaleCan": 30000,
+      "priceKeg20": 1634000,
+      "costCan": 17000,
+      "popularity": 8
+    },
+    {
+      "id": 9,
+      "odooModel": "product.template",
+      "sku": "SODA-PEACH",
+      "name": "Peach",
+      "category": "soda",
+      "style": "Hard Soda",
+      "abv": 5.5,
+      "ibu": null,
+      "available": "distributed",
+      "accent": "#F2934F",
+      "priceGlass": 50000,
+      "priceWholesaleCan": 28000,
+      "priceKeg20": 1485000,
+      "costCan": 15000,
+      "popularity": 6
+    },
+    {
+      "id": 10,
+      "odooModel": "product.template",
+      "sku": "SODA-YUZLEM",
+      "name": "Yuzu Lemon",
+      "category": "soda",
+      "style": "Hard Soda",
+      "abv": 7.9,
+      "ibu": null,
+      "available": "taproom",
+      "accent": "#E4D24A",
+      "priceGlass": 55000,
+      "priceWholesaleCan": 30000,
+      "priceKeg20": 1634000,
+      "costCan": 17000,
+      "popularity": 5
+    },
+    {
+      "id": 11,
+      "odooModel": "product.template",
+      "sku": "NA-HOPWTR",
+      "name": "Hop Water",
+      "category": "water",
+      "style": "Seltzer (Non-Alcoholic)",
+      "abv": 0,
+      "ibu": null,
+      "available": "taproom",
+      "accent": "#7FB7A6",
+      "priceGlass": 30000,
+      "priceWholesaleCan": 17000,
+      "priceKeg20": 891000,
+      "costCan": 9000,
+      "popularity": 2
+    }
+  ],
+  "partners": [
+    {
+      "id": 1,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Midway Saigon",
+      "city": "Ho Chi Minh City",
+      "area": "District 1",
+      "venueType": "Bar",
+      "contact": "Linh Le",
+      "phone": "0974 758 600",
+      "email": "order@midwaysaigon.vn",
+      "since": "2025-11-07",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Roadhouse Da Nang",
+      "city": "Da Nang",
+      "area": "My Khe Beachfront",
+      "venueType": "Bar & Grill",
+      "contact": "An Pham",
+      "phone": "0993 425 391",
+      "email": "order@roadhousedanang.vn",
+      "since": "2025-03-31",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Sailaway Bar",
+      "city": "Ho Chi Minh City",
+      "area": "District 1",
+      "venueType": "Cocktail Bar",
+      "contact": "Lan Do",
+      "phone": "0932 513 566",
+      "email": "order@sailawaybar.vn",
+      "since": "2025-11-29",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Anchor Tap House",
+      "city": "Ho Chi Minh City",
+      "area": "Thao Dien, District 2",
+      "venueType": "Tap House",
+      "contact": "Phuc Hoang",
+      "phone": "0948 373 450",
+      "email": "order@anchortaphouse.vn",
+      "since": "2026-01-09",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Harbor 76",
+      "city": "Ho Chi Minh City",
+      "area": "District 7",
+      "venueType": "Gastropub",
+      "contact": "Nam Tran",
+      "phone": "0991 969 982",
+      "email": "order@harbor.vn",
+      "since": "2025-12-16",
+      "featured": false
+    },
+    {
+      "id": 6,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Mariner Bottle Shop",
+      "city": "Ho Chi Minh City",
+      "area": "District 3",
+      "venueType": "Bottle Shop",
+      "contact": "Tu Bui",
+      "phone": "0994 160 296",
+      "email": "order@marinerbottleshop.vn",
+      "since": "2026-02-06",
+      "featured": false
+    },
+    {
+      "id": 7,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Lighthouse Bistro",
+      "city": "Da Nang",
+      "area": "Son Tra",
+      "venueType": "Bistro",
+      "contact": "Nam Ho",
+      "phone": "0993 825 984",
+      "email": "order@lighthousebistro.vn",
+      "since": "2026-01-10",
+      "featured": false
+    },
+    {
+      "id": 8,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Dockside Grill",
+      "city": "Da Nang",
+      "area": "An Thuong",
+      "venueType": "Restaurant",
+      "contact": "Lan Nguyen",
+      "phone": "0948 912 199",
+      "email": "order@docksidegrill.vn",
+      "since": "2026-02-27",
+      "featured": false
+    },
+    {
+      "id": 9,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "The Galley Pub",
+      "city": "Hanoi",
+      "area": "Tay Ho",
+      "venueType": "Pub",
+      "contact": "Mai Hoang",
+      "phone": "0965 193 293",
+      "email": "order@thegalleypub.vn",
+      "since": "2025-12-22",
+      "featured": false
+    },
+    {
+      "id": 10,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Compass Lounge",
+      "city": "Hanoi",
+      "area": "Hoan Kiem",
+      "venueType": "Lounge",
+      "contact": "Vy Do",
+      "phone": "0983 269 201",
+      "email": "order@compasslounge.vn",
+      "since": "2025-06-19",
+      "featured": false
+    },
+    {
+      "id": 11,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Khoa Tran",
+      "city": "Da Nang",
+      "email": "khoa.tran28@gmail.com",
+      "phone": "0938504889",
+      "joinedAt": "2026-06-21",
+      "consent": true
+    },
+    {
+      "id": 12,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Quan Tran",
+      "city": "Ho Chi Minh City",
+      "email": "quan.tran47@gmail.com",
+      "phone": "0931494209",
+      "joinedAt": "2026-05-25",
+      "consent": true
+    },
+    {
+      "id": 13,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Ha Do",
+      "city": "Da Nang",
+      "email": "ha.do21@gmail.com",
+      "phone": "0934143138",
+      "joinedAt": "2026-05-29",
+      "consent": true
+    },
+    {
+      "id": 14,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "An Dang",
+      "city": "Ho Chi Minh City",
+      "email": "an.dang81@gmail.com",
+      "phone": "0962913631",
+      "joinedAt": "2026-05-21",
+      "consent": true
+    },
+    {
+      "id": 15,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Tu Le",
+      "city": "Ho Chi Minh City",
+      "email": "tu.le63@gmail.com",
+      "phone": "0975168081",
+      "joinedAt": "2026-05-24",
+      "consent": true
+    },
+    {
+      "id": 16,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Nam Tran",
+      "city": "Ho Chi Minh City",
+      "email": "nam.tran95@gmail.com",
+      "phone": "0955961487",
+      "joinedAt": "2026-06-25",
+      "consent": true
+    },
+    {
+      "id": 17,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Trang Do",
+      "city": "Da Nang",
+      "email": "trang.do81@gmail.com",
+      "phone": "0971915411",
+      "joinedAt": "2026-06-07",
+      "consent": true
+    },
+    {
+      "id": 18,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Quan Hoang",
+      "city": "Ho Chi Minh City",
+      "email": "quan.hoang23@gmail.com",
+      "phone": "0981301311",
+      "joinedAt": "2026-05-24",
+      "consent": true
+    },
+    {
+      "id": 19,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Quan Tran",
+      "city": "Ho Chi Minh City",
+      "email": "quan.tran4@gmail.com",
+      "phone": "0934107176",
+      "joinedAt": "2026-06-14",
+      "consent": true
+    },
+    {
+      "id": 20,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Linh Hoang",
+      "city": "Da Nang",
+      "email": "linh.hoang49@gmail.com",
+      "phone": "0951674566",
+      "joinedAt": "2026-05-13",
+      "consent": true
+    },
+    {
+      "id": 21,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Mai Ho",
+      "city": "Ho Chi Minh City",
+      "email": "mai.ho50@gmail.com",
+      "phone": "0920812456",
+      "joinedAt": "2026-06-14",
+      "consent": true
+    },
+    {
+      "id": 22,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Ha Dang",
+      "city": "Ho Chi Minh City",
+      "email": "ha.dang34@gmail.com",
+      "phone": "0999557732",
+      "joinedAt": "2026-05-04",
+      "consent": true
+    },
+    {
+      "id": 23,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Khoa Tran",
+      "city": "Ho Chi Minh City",
+      "email": "khoa.tran55@gmail.com",
+      "phone": "0983352007",
+      "joinedAt": "2026-05-07",
+      "consent": true
+    },
+    {
+      "id": 24,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Trang Bui",
+      "city": "Ho Chi Minh City",
+      "email": "trang.bui30@gmail.com",
+      "phone": "0997193097",
+      "joinedAt": "2026-05-05",
+      "consent": true
+    },
+    {
+      "id": 25,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Trang Ho",
+      "city": "Ho Chi Minh City",
+      "email": "trang.ho36@gmail.com",
+      "phone": "0979229948",
+      "joinedAt": "2026-06-18",
+      "consent": true
+    },
+    {
+      "id": 26,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Phuc Nguyen",
+      "city": "Da Nang",
+      "email": "phuc.nguyen22@gmail.com",
+      "phone": "0970936791",
+      "joinedAt": "2026-05-31",
+      "consent": true
+    },
+    {
+      "id": 27,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Linh Do",
+      "city": "Ho Chi Minh City",
+      "email": "linh.do3@gmail.com",
+      "phone": "0934966274",
+      "joinedAt": "2026-05-05",
+      "consent": true
+    },
+    {
+      "id": 28,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Ha Dang",
+      "city": "Ho Chi Minh City",
+      "email": "ha.dang37@gmail.com",
+      "phone": "0998492458",
+      "joinedAt": "2026-06-16",
+      "consent": true
+    },
+    {
+      "id": 29,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Long Hoang",
+      "city": "Da Nang",
+      "email": "long.hoang21@gmail.com",
+      "phone": "0994151473",
+      "joinedAt": "2026-05-01",
+      "consent": true
+    },
+    {
+      "id": 30,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Trang Pham",
+      "city": "Ho Chi Minh City",
+      "email": "trang.pham74@gmail.com",
+      "phone": "0949227351",
+      "joinedAt": "2026-05-04",
+      "consent": true
+    },
+    {
+      "id": 31,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Trang Ho",
+      "city": "Hanoi",
+      "email": "trang.ho60@gmail.com",
+      "phone": "0933673872",
+      "joinedAt": "2026-06-04",
+      "consent": true
+    },
+    {
+      "id": 32,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Long Bui",
+      "city": "Ho Chi Minh City",
+      "email": "long.bui41@gmail.com",
+      "phone": "0959657571",
+      "joinedAt": "2026-06-08",
+      "consent": true
+    },
+    {
+      "id": 33,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Thao Bui",
+      "city": "Ho Chi Minh City",
+      "email": "thao.bui52@gmail.com",
+      "phone": "0928917549",
+      "joinedAt": "2026-05-31",
+      "consent": true
+    },
+    {
+      "id": 34,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "An Dang",
+      "city": "Hanoi",
+      "email": "an.dang10@gmail.com",
+      "phone": "0913286946",
+      "joinedAt": "2026-05-26",
+      "consent": true
+    },
+    {
+      "id": 35,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Quan Ho",
+      "city": "Da Nang",
+      "email": "quan.ho46@gmail.com",
+      "phone": "0967405798",
+      "joinedAt": "2026-06-08",
+      "consent": true
+    },
+    {
+      "id": 36,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Mai Vu",
+      "city": "Ho Chi Minh City",
+      "email": "mai.vu50@gmail.com",
+      "phone": "0942212491",
+      "joinedAt": "2026-06-07",
+      "consent": true
+    },
+    {
+      "id": 37,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Thao Ho",
+      "city": "Da Nang",
+      "email": "thao.ho83@gmail.com",
+      "phone": "0924473064",
+      "joinedAt": "2026-05-16",
+      "consent": true
+    },
+    {
+      "id": 38,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Ha Pham",
+      "city": "Ho Chi Minh City",
+      "email": "ha.pham71@gmail.com",
+      "phone": "0936355349",
+      "joinedAt": "2026-05-23",
+      "consent": true
+    },
+    {
+      "id": 39,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Quan Nguyen",
+      "city": "Ho Chi Minh City",
+      "email": "quan.nguyen74@gmail.com",
+      "phone": "0983899795",
+      "joinedAt": "2026-06-13",
+      "consent": true
+    },
+    {
+      "id": 40,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Nam Do",
+      "city": "Hanoi",
+      "email": "nam.do86@gmail.com",
+      "phone": "0932370541",
+      "joinedAt": "2026-05-10",
+      "consent": true
+    },
+    {
+      "id": 41,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Vy Hoang",
+      "city": "Ho Chi Minh City",
+      "email": "vy.hoang6@gmail.com",
+      "phone": "0938686303",
+      "joinedAt": "2026-06-16",
+      "consent": true
+    },
+    {
+      "id": 42,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Minh Nguyen",
+      "city": "Ho Chi Minh City",
+      "email": "minh.nguyen1@gmail.com",
+      "phone": "0917982226",
+      "joinedAt": "2026-05-22",
+      "consent": true
+    },
+    {
+      "id": 43,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "An Hoang",
+      "city": "Ho Chi Minh City",
+      "email": "an.hoang27@gmail.com",
+      "phone": "0925891039",
+      "joinedAt": "2026-05-04",
+      "consent": true
+    },
+    {
+      "id": 44,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Nam Dang",
+      "city": "Ho Chi Minh City",
+      "email": "nam.dang73@gmail.com",
+      "phone": "0919854931",
+      "joinedAt": "2026-05-04",
+      "consent": true
+    },
+    {
+      "id": 45,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Phuc Do",
+      "city": "Ho Chi Minh City",
+      "email": "phuc.do31@gmail.com",
+      "phone": "0963678825",
+      "joinedAt": "2026-06-17",
+      "consent": true
+    },
+    {
+      "id": 46,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "An Hoang",
+      "city": "Ho Chi Minh City",
+      "email": "an.hoang80@gmail.com",
+      "phone": "0911585514",
+      "joinedAt": "2026-06-03",
+      "consent": true
+    },
+    {
+      "id": 47,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Trang Ho",
+      "city": "Ho Chi Minh City",
+      "email": "trang.ho52@gmail.com",
+      "phone": "0912849556",
+      "joinedAt": "2026-06-21",
+      "consent": true
+    },
+    {
+      "id": 48,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Khoa Hoang",
+      "city": "Da Nang",
+      "email": "khoa.hoang49@gmail.com",
+      "phone": "0926822828",
+      "joinedAt": "2026-06-13",
+      "consent": true
+    },
+    {
+      "id": 49,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Khoa Dang",
+      "city": "Ho Chi Minh City",
+      "email": "khoa.dang97@gmail.com",
+      "phone": "0983642087",
+      "joinedAt": "2026-05-24",
+      "consent": true
+    },
+    {
+      "id": 50,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Vy Pham",
+      "city": "Ho Chi Minh City",
+      "email": "vy.pham87@gmail.com",
+      "phone": "0995596363",
+      "joinedAt": "2026-05-30",
+      "consent": true
+    },
+    {
+      "id": 51,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Nam Nguyen",
+      "city": "Ho Chi Minh City",
+      "email": "nam.nguyen60@gmail.com",
+      "phone": "0992426749",
+      "joinedAt": "2026-05-05",
+      "consent": true
+    },
+    {
+      "id": 52,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Phuc Vu",
+      "city": "Ho Chi Minh City",
+      "email": "phuc.vu93@gmail.com",
+      "phone": "0999383230",
+      "joinedAt": "2026-05-17",
+      "consent": true
+    },
+    {
+      "id": 53,
+      "odooModel": "res.partner",
+      "kind": "vendor",
+      "isCompany": true,
+      "name": "Weyermann Malt VN",
+      "desc": "Malt supplier",
+      "vendorKind": "malt"
+    },
+    {
+      "id": 54,
+      "odooModel": "res.partner",
+      "kind": "vendor",
+      "isCompany": true,
+      "name": "Yakima Hops Imports",
+      "desc": "Imported hops",
+      "vendorKind": "hops"
+    },
+    {
+      "id": 55,
+      "odooModel": "res.partner",
+      "kind": "vendor",
+      "isCompany": true,
+      "name": "Lallemand Yeast Asia",
+      "desc": "Brewing yeast",
+      "vendorKind": "yeast"
+    },
+    {
+      "id": 56,
+      "odooModel": "res.partner",
+      "kind": "vendor",
+      "isCompany": true,
+      "name": "Crown Cans & Packaging",
+      "desc": "Cans, lids, cartons",
+      "vendorKind": "packaging"
+    },
+    {
+      "id": 57,
+      "odooModel": "res.partner",
+      "kind": "vendor",
+      "isCompany": true,
+      "name": "SaigonGas CO2",
+      "desc": "Food-grade CO2",
+      "vendorKind": "co2"
+    }
+  ],
+  "wholesale": [
+    {
+      "id": 1,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Midway Saigon",
+      "city": "Ho Chi Minh City",
+      "area": "District 1",
+      "venueType": "Bar",
+      "contact": "Linh Le",
+      "phone": "0974 758 600",
+      "email": "order@midwaysaigon.vn",
+      "since": "2025-11-07",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Roadhouse Da Nang",
+      "city": "Da Nang",
+      "area": "My Khe Beachfront",
+      "venueType": "Bar & Grill",
+      "contact": "An Pham",
+      "phone": "0993 425 391",
+      "email": "order@roadhousedanang.vn",
+      "since": "2025-03-31",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Sailaway Bar",
+      "city": "Ho Chi Minh City",
+      "area": "District 1",
+      "venueType": "Cocktail Bar",
+      "contact": "Lan Do",
+      "phone": "0932 513 566",
+      "email": "order@sailawaybar.vn",
+      "since": "2025-11-29",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Anchor Tap House",
+      "city": "Ho Chi Minh City",
+      "area": "Thao Dien, District 2",
+      "venueType": "Tap House",
+      "contact": "Phuc Hoang",
+      "phone": "0948 373 450",
+      "email": "order@anchortaphouse.vn",
+      "since": "2026-01-09",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Harbor 76",
+      "city": "Ho Chi Minh City",
+      "area": "District 7",
+      "venueType": "Gastropub",
+      "contact": "Nam Tran",
+      "phone": "0991 969 982",
+      "email": "order@harbor.vn",
+      "since": "2025-12-16",
+      "featured": false
+    },
+    {
+      "id": 6,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Mariner Bottle Shop",
+      "city": "Ho Chi Minh City",
+      "area": "District 3",
+      "venueType": "Bottle Shop",
+      "contact": "Tu Bui",
+      "phone": "0994 160 296",
+      "email": "order@marinerbottleshop.vn",
+      "since": "2026-02-06",
+      "featured": false
+    },
+    {
+      "id": 7,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Lighthouse Bistro",
+      "city": "Da Nang",
+      "area": "Son Tra",
+      "venueType": "Bistro",
+      "contact": "Nam Ho",
+      "phone": "0993 825 984",
+      "email": "order@lighthousebistro.vn",
+      "since": "2026-01-10",
+      "featured": false
+    },
+    {
+      "id": 8,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Dockside Grill",
+      "city": "Da Nang",
+      "area": "An Thuong",
+      "venueType": "Restaurant",
+      "contact": "Lan Nguyen",
+      "phone": "0948 912 199",
+      "email": "order@docksidegrill.vn",
+      "since": "2026-02-27",
+      "featured": false
+    },
+    {
+      "id": 9,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "The Galley Pub",
+      "city": "Hanoi",
+      "area": "Tay Ho",
+      "venueType": "Pub",
+      "contact": "Mai Hoang",
+      "phone": "0965 193 293",
+      "email": "order@thegalleypub.vn",
+      "since": "2025-12-22",
+      "featured": false
+    },
+    {
+      "id": 10,
+      "odooModel": "res.partner",
+      "kind": "wholesale",
+      "isCompany": true,
+      "name": "Compass Lounge",
+      "city": "Hanoi",
+      "area": "Hoan Kiem",
+      "venueType": "Lounge",
+      "contact": "Vy Do",
+      "phone": "0983 269 201",
+      "email": "order@compasslounge.vn",
+      "since": "2025-06-19",
+      "featured": false
+    }
+  ],
+  "clubMembers": [
+    {
+      "id": 11,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Khoa Tran",
+      "city": "Da Nang",
+      "email": "khoa.tran28@gmail.com",
+      "phone": "0938504889",
+      "joinedAt": "2026-06-21",
+      "consent": true
+    },
+    {
+      "id": 12,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Quan Tran",
+      "city": "Ho Chi Minh City",
+      "email": "quan.tran47@gmail.com",
+      "phone": "0931494209",
+      "joinedAt": "2026-05-25",
+      "consent": true
+    },
+    {
+      "id": 13,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Ha Do",
+      "city": "Da Nang",
+      "email": "ha.do21@gmail.com",
+      "phone": "0934143138",
+      "joinedAt": "2026-05-29",
+      "consent": true
+    },
+    {
+      "id": 14,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "An Dang",
+      "city": "Ho Chi Minh City",
+      "email": "an.dang81@gmail.com",
+      "phone": "0962913631",
+      "joinedAt": "2026-05-21",
+      "consent": true
+    },
+    {
+      "id": 15,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Tu Le",
+      "city": "Ho Chi Minh City",
+      "email": "tu.le63@gmail.com",
+      "phone": "0975168081",
+      "joinedAt": "2026-05-24",
+      "consent": true
+    },
+    {
+      "id": 16,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Nam Tran",
+      "city": "Ho Chi Minh City",
+      "email": "nam.tran95@gmail.com",
+      "phone": "0955961487",
+      "joinedAt": "2026-06-25",
+      "consent": true
+    },
+    {
+      "id": 17,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Trang Do",
+      "city": "Da Nang",
+      "email": "trang.do81@gmail.com",
+      "phone": "0971915411",
+      "joinedAt": "2026-06-07",
+      "consent": true
+    },
+    {
+      "id": 18,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Quan Hoang",
+      "city": "Ho Chi Minh City",
+      "email": "quan.hoang23@gmail.com",
+      "phone": "0981301311",
+      "joinedAt": "2026-05-24",
+      "consent": true
+    },
+    {
+      "id": 19,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Quan Tran",
+      "city": "Ho Chi Minh City",
+      "email": "quan.tran4@gmail.com",
+      "phone": "0934107176",
+      "joinedAt": "2026-06-14",
+      "consent": true
+    },
+    {
+      "id": 20,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Linh Hoang",
+      "city": "Da Nang",
+      "email": "linh.hoang49@gmail.com",
+      "phone": "0951674566",
+      "joinedAt": "2026-05-13",
+      "consent": true
+    },
+    {
+      "id": 21,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Mai Ho",
+      "city": "Ho Chi Minh City",
+      "email": "mai.ho50@gmail.com",
+      "phone": "0920812456",
+      "joinedAt": "2026-06-14",
+      "consent": true
+    },
+    {
+      "id": 22,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Ha Dang",
+      "city": "Ho Chi Minh City",
+      "email": "ha.dang34@gmail.com",
+      "phone": "0999557732",
+      "joinedAt": "2026-05-04",
+      "consent": true
+    },
+    {
+      "id": 23,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Khoa Tran",
+      "city": "Ho Chi Minh City",
+      "email": "khoa.tran55@gmail.com",
+      "phone": "0983352007",
+      "joinedAt": "2026-05-07",
+      "consent": true
+    },
+    {
+      "id": 24,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Trang Bui",
+      "city": "Ho Chi Minh City",
+      "email": "trang.bui30@gmail.com",
+      "phone": "0997193097",
+      "joinedAt": "2026-05-05",
+      "consent": true
+    },
+    {
+      "id": 25,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Trang Ho",
+      "city": "Ho Chi Minh City",
+      "email": "trang.ho36@gmail.com",
+      "phone": "0979229948",
+      "joinedAt": "2026-06-18",
+      "consent": true
+    },
+    {
+      "id": 26,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Phuc Nguyen",
+      "city": "Da Nang",
+      "email": "phuc.nguyen22@gmail.com",
+      "phone": "0970936791",
+      "joinedAt": "2026-05-31",
+      "consent": true
+    },
+    {
+      "id": 27,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Linh Do",
+      "city": "Ho Chi Minh City",
+      "email": "linh.do3@gmail.com",
+      "phone": "0934966274",
+      "joinedAt": "2026-05-05",
+      "consent": true
+    },
+    {
+      "id": 28,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Ha Dang",
+      "city": "Ho Chi Minh City",
+      "email": "ha.dang37@gmail.com",
+      "phone": "0998492458",
+      "joinedAt": "2026-06-16",
+      "consent": true
+    },
+    {
+      "id": 29,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Long Hoang",
+      "city": "Da Nang",
+      "email": "long.hoang21@gmail.com",
+      "phone": "0994151473",
+      "joinedAt": "2026-05-01",
+      "consent": true
+    },
+    {
+      "id": 30,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Trang Pham",
+      "city": "Ho Chi Minh City",
+      "email": "trang.pham74@gmail.com",
+      "phone": "0949227351",
+      "joinedAt": "2026-05-04",
+      "consent": true
+    },
+    {
+      "id": 31,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Trang Ho",
+      "city": "Hanoi",
+      "email": "trang.ho60@gmail.com",
+      "phone": "0933673872",
+      "joinedAt": "2026-06-04",
+      "consent": true
+    },
+    {
+      "id": 32,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Long Bui",
+      "city": "Ho Chi Minh City",
+      "email": "long.bui41@gmail.com",
+      "phone": "0959657571",
+      "joinedAt": "2026-06-08",
+      "consent": true
+    },
+    {
+      "id": 33,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Thao Bui",
+      "city": "Ho Chi Minh City",
+      "email": "thao.bui52@gmail.com",
+      "phone": "0928917549",
+      "joinedAt": "2026-05-31",
+      "consent": true
+    },
+    {
+      "id": 34,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "An Dang",
+      "city": "Hanoi",
+      "email": "an.dang10@gmail.com",
+      "phone": "0913286946",
+      "joinedAt": "2026-05-26",
+      "consent": true
+    },
+    {
+      "id": 35,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Quan Ho",
+      "city": "Da Nang",
+      "email": "quan.ho46@gmail.com",
+      "phone": "0967405798",
+      "joinedAt": "2026-06-08",
+      "consent": true
+    },
+    {
+      "id": 36,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Mai Vu",
+      "city": "Ho Chi Minh City",
+      "email": "mai.vu50@gmail.com",
+      "phone": "0942212491",
+      "joinedAt": "2026-06-07",
+      "consent": true
+    },
+    {
+      "id": 37,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Thao Ho",
+      "city": "Da Nang",
+      "email": "thao.ho83@gmail.com",
+      "phone": "0924473064",
+      "joinedAt": "2026-05-16",
+      "consent": true
+    },
+    {
+      "id": 38,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Ha Pham",
+      "city": "Ho Chi Minh City",
+      "email": "ha.pham71@gmail.com",
+      "phone": "0936355349",
+      "joinedAt": "2026-05-23",
+      "consent": true
+    },
+    {
+      "id": 39,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Quan Nguyen",
+      "city": "Ho Chi Minh City",
+      "email": "quan.nguyen74@gmail.com",
+      "phone": "0983899795",
+      "joinedAt": "2026-06-13",
+      "consent": true
+    },
+    {
+      "id": 40,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Nam Do",
+      "city": "Hanoi",
+      "email": "nam.do86@gmail.com",
+      "phone": "0932370541",
+      "joinedAt": "2026-05-10",
+      "consent": true
+    },
+    {
+      "id": 41,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Vy Hoang",
+      "city": "Ho Chi Minh City",
+      "email": "vy.hoang6@gmail.com",
+      "phone": "0938686303",
+      "joinedAt": "2026-06-16",
+      "consent": true
+    },
+    {
+      "id": 42,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Minh Nguyen",
+      "city": "Ho Chi Minh City",
+      "email": "minh.nguyen1@gmail.com",
+      "phone": "0917982226",
+      "joinedAt": "2026-05-22",
+      "consent": true
+    },
+    {
+      "id": 43,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "An Hoang",
+      "city": "Ho Chi Minh City",
+      "email": "an.hoang27@gmail.com",
+      "phone": "0925891039",
+      "joinedAt": "2026-05-04",
+      "consent": true
+    },
+    {
+      "id": 44,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Nam Dang",
+      "city": "Ho Chi Minh City",
+      "email": "nam.dang73@gmail.com",
+      "phone": "0919854931",
+      "joinedAt": "2026-05-04",
+      "consent": true
+    },
+    {
+      "id": 45,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Phuc Do",
+      "city": "Ho Chi Minh City",
+      "email": "phuc.do31@gmail.com",
+      "phone": "0963678825",
+      "joinedAt": "2026-06-17",
+      "consent": true
+    },
+    {
+      "id": 46,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "An Hoang",
+      "city": "Ho Chi Minh City",
+      "email": "an.hoang80@gmail.com",
+      "phone": "0911585514",
+      "joinedAt": "2026-06-03",
+      "consent": true
+    },
+    {
+      "id": 47,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Trang Ho",
+      "city": "Ho Chi Minh City",
+      "email": "trang.ho52@gmail.com",
+      "phone": "0912849556",
+      "joinedAt": "2026-06-21",
+      "consent": true
+    },
+    {
+      "id": 48,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Khoa Hoang",
+      "city": "Da Nang",
+      "email": "khoa.hoang49@gmail.com",
+      "phone": "0926822828",
+      "joinedAt": "2026-06-13",
+      "consent": true
+    },
+    {
+      "id": 49,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Khoa Dang",
+      "city": "Ho Chi Minh City",
+      "email": "khoa.dang97@gmail.com",
+      "phone": "0983642087",
+      "joinedAt": "2026-05-24",
+      "consent": true
+    },
+    {
+      "id": 50,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Vy Pham",
+      "city": "Ho Chi Minh City",
+      "email": "vy.pham87@gmail.com",
+      "phone": "0995596363",
+      "joinedAt": "2026-05-30",
+      "consent": true
+    },
+    {
+      "id": 51,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Nam Nguyen",
+      "city": "Ho Chi Minh City",
+      "email": "nam.nguyen60@gmail.com",
+      "phone": "0992426749",
+      "joinedAt": "2026-05-05",
+      "consent": true
+    },
+    {
+      "id": 52,
+      "odooModel": "res.partner",
+      "kind": "club",
+      "isCompany": false,
+      "name": "Phuc Vu",
+      "city": "Ho Chi Minh City",
+      "email": "phuc.vu93@gmail.com",
+      "phone": "0999383230",
+      "joinedAt": "2026-05-17",
+      "consent": true
+    }
+  ],
+  "vendors": [
+    {
+      "id": 53,
+      "odooModel": "res.partner",
+      "kind": "vendor",
+      "isCompany": true,
+      "name": "Weyermann Malt VN",
+      "desc": "Malt supplier",
+      "vendorKind": "malt"
+    },
+    {
+      "id": 54,
+      "odooModel": "res.partner",
+      "kind": "vendor",
+      "isCompany": true,
+      "name": "Yakima Hops Imports",
+      "desc": "Imported hops",
+      "vendorKind": "hops"
+    },
+    {
+      "id": 55,
+      "odooModel": "res.partner",
+      "kind": "vendor",
+      "isCompany": true,
+      "name": "Lallemand Yeast Asia",
+      "desc": "Brewing yeast",
+      "vendorKind": "yeast"
+    },
+    {
+      "id": 56,
+      "odooModel": "res.partner",
+      "kind": "vendor",
+      "isCompany": true,
+      "name": "Crown Cans & Packaging",
+      "desc": "Cans, lids, cartons",
+      "vendorKind": "packaging"
+    },
+    {
+      "id": 57,
+      "odooModel": "res.partner",
+      "kind": "vendor",
+      "isCompany": true,
+      "name": "SaigonGas CO2",
+      "desc": "Food-grade CO2",
+      "vendorKind": "co2"
+    }
+  ],
+  "batches": [
+    {
+      "id": 1,
+      "odooModel": "mrp.production",
+      "ref": "WH/MO/001",
+      "productId": 1,
+      "product": "Flying Bees",
+      "style": "Honey Ale",
+      "sku": "BEER-FLYBEE",
+      "liters": 200,
+      "cans": 576,
+      "kegs": 2,
+      "tank": "FV1",
+      "lot": "L-FLYBEE-260430",
+      "brewDate": "2026-04-30",
+      "packageDate": "2026-05-22",
+      "state": "done",
+      "fg": 1.012,
+      "abvReal": 5,
+      "expiry": "2027-02-15",
+      "costPerLiter": 52000
+    },
+    {
+      "id": 2,
+      "odooModel": "mrp.production",
+      "ref": "WH/MO/002",
+      "productId": 2,
+      "product": "Dark Horse",
+      "style": "Brown Ale",
+      "sku": "BEER-DRKHRS",
+      "liters": 200,
+      "cans": 576,
+      "kegs": 0,
+      "tank": "FV2",
+      "lot": "L-DRKHRS-260504",
+      "brewDate": "2026-05-04",
+      "packageDate": "2026-05-26",
+      "state": "done",
+      "fg": 1.013,
+      "abvReal": 5.5,
+      "expiry": "2027-02-19",
+      "costPerLiter": 52000
+    },
+    {
+      "id": 3,
+      "odooModel": "mrp.production",
+      "ref": "WH/MO/003",
+      "productId": 3,
+      "product": "Hoppy Monster",
+      "style": "Session IPA",
+      "sku": "BEER-HPMNST",
+      "liters": 200,
+      "cans": 576,
+      "kegs": 0,
+      "tank": "FV3",
+      "lot": "L-HPMNST-260508",
+      "brewDate": "2026-05-08",
+      "packageDate": "2026-05-26",
+      "state": "done",
+      "fg": 1.009,
+      "abvReal": 5.9,
+      "expiry": "2027-02-19",
+      "costPerLiter": 55000
+    },
+    {
+      "id": 4,
+      "odooModel": "mrp.production",
+      "ref": "WH/MO/004",
+      "productId": 4,
+      "product": "Space Pirate",
+      "style": "Galaxy Hopped Lager",
+      "sku": "BEER-SPCPRT",
+      "liters": 200,
+      "cans": 576,
+      "kegs": 4,
+      "tank": "FV4",
+      "lot": "L-SPCPRT-260512",
+      "brewDate": "2026-05-12",
+      "packageDate": "2026-05-30",
+      "state": "done",
+      "fg": 1.012,
+      "abvReal": 4.1,
+      "expiry": "2027-02-23",
+      "costPerLiter": 55000
+    },
+    {
+      "id": 5,
+      "odooModel": "mrp.production",
+      "ref": "WH/MO/005",
+      "productId": 6,
+      "product": "Mango",
+      "style": "Hard Soda",
+      "sku": "SODA-MANGO",
+      "liters": 200,
+      "cans": 576,
+      "kegs": 3,
+      "tank": "Brite-1",
+      "lot": "L-MANGO-260516",
+      "brewDate": "2026-05-16",
+      "packageDate": "2026-06-04",
+      "state": "done",
+      "fg": 1.01,
+      "abvReal": 5.1,
+      "expiry": "2027-02-28",
+      "costPerLiter": 45000
+    },
+    {
+      "id": 6,
+      "odooModel": "mrp.production",
+      "ref": "WH/MO/006",
+      "productId": 7,
+      "product": "Pink Guava",
+      "style": "Hard Soda",
+      "sku": "SODA-PNKGUA",
+      "liters": 400,
+      "cans": 1152,
+      "kegs": 4,
+      "tank": "FV1",
+      "lot": "L-PNKGUA-260520",
+      "brewDate": "2026-05-20",
+      "packageDate": "2026-06-05",
+      "state": "done",
+      "fg": 1.012,
+      "abvReal": 4.9,
+      "expiry": "2027-03-01",
+      "costPerLiter": 45000
+    },
+    {
+      "id": 7,
+      "odooModel": "mrp.production",
+      "ref": "WH/MO/007",
+      "productId": 8,
+      "product": "Tropical Punch",
+      "style": "Hard Soda",
+      "sku": "SODA-TRPNCH",
+      "liters": 200,
+      "cans": 576,
+      "kegs": 3,
+      "tank": "FV2",
+      "lot": "L-TRPNCH-260524",
+      "brewDate": "2026-05-24",
+      "packageDate": "2026-06-12",
+      "state": "done",
+      "fg": 1.011,
+      "abvReal": 7,
+      "expiry": "2027-03-08",
+      "costPerLiter": 52000
+    },
+    {
+      "id": 8,
+      "odooModel": "mrp.production",
+      "ref": "WH/MO/008",
+      "productId": 9,
+      "product": "Peach",
+      "style": "Hard Soda",
+      "sku": "SODA-PEACH",
+      "liters": 200,
+      "cans": 576,
+      "kegs": 0,
+      "tank": "FV3",
+      "lot": "L-PEACH-260528",
+      "brewDate": "2026-05-28",
+      "packageDate": "2026-06-14",
+      "state": "done",
+      "fg": 1.009,
+      "abvReal": 5.4,
+      "expiry": "2027-03-10",
+      "costPerLiter": 45000
+    },
+    {
+      "id": 9,
+      "odooModel": "mrp.production",
+      "ref": "WH/MO/009",
+      "productId": 1,
+      "product": "Flying Bees",
+      "style": "Honey Ale",
+      "sku": "BEER-FLYBEE",
+      "liters": 300,
+      "cans": 864,
+      "kegs": 3,
+      "tank": "FV4",
+      "lot": "L-FLYBEE-260601",
+      "brewDate": "2026-06-01",
+      "packageDate": "2026-06-19",
+      "state": "done",
+      "fg": 1.011,
+      "abvReal": 4.9,
+      "expiry": "2027-03-15",
+      "costPerLiter": 52000
+    },
+    {
+      "id": 10,
+      "odooModel": "mrp.production",
+      "ref": "WH/MO/010",
+      "productId": 2,
+      "product": "Dark Horse",
+      "style": "Brown Ale",
+      "sku": "BEER-DRKHRS",
+      "liters": 200,
+      "cans": 576,
+      "kegs": 0,
+      "tank": "Brite-1",
+      "lot": "L-DRKHRS-260605",
+      "brewDate": "2026-06-05",
+      "packageDate": "2026-06-25",
+      "state": "done",
+      "fg": 1.009,
+      "abvReal": 5.6,
+      "expiry": "2027-03-21",
+      "costPerLiter": 52000
+    },
+    {
+      "id": 11,
+      "odooModel": "mrp.production",
+      "ref": "WH/MO/011",
+      "productId": 3,
+      "product": "Hoppy Monster",
+      "style": "Session IPA",
+      "sku": "BEER-HPMNST",
+      "liters": 200,
+      "cans": 576,
+      "kegs": 3,
+      "tank": "FV1",
+      "lot": "L-HPMNST-260609",
+      "brewDate": "2026-06-09",
+      "packageDate": "2026-06-29",
+      "state": "done",
+      "fg": 1.011,
+      "abvReal": 6.1,
+      "expiry": "2027-03-25",
+      "costPerLiter": 55000
+    },
+    {
+      "id": 12,
+      "odooModel": "mrp.production",
+      "ref": "WH/MO/012",
+      "productId": 4,
+      "product": "Space Pirate",
+      "style": "Galaxy Hopped Lager",
+      "sku": "BEER-SPCPRT",
+      "liters": 200,
+      "cans": 576,
+      "kegs": 3,
+      "tank": "FV2",
+      "lot": "L-SPCPRT-260613",
+      "brewDate": "2026-06-13",
+      "packageDate": "2026-07-03",
+      "state": "progress",
+      "fg": 1.014,
+      "abvReal": 4.3,
+      "expiry": "2027-03-29",
+      "costPerLiter": 55000
+    },
+    {
+      "id": 13,
+      "odooModel": "mrp.production",
+      "ref": "WH/MO/013",
+      "productId": 6,
+      "product": "Mango",
+      "style": "Hard Soda",
+      "sku": "SODA-MANGO",
+      "liters": 300,
+      "cans": 864,
+      "kegs": 0,
+      "tank": "FV3",
+      "lot": "L-MANGO-260617",
+      "brewDate": "2026-06-17",
+      "packageDate": "2026-07-04",
+      "state": "progress",
+      "fg": 1.009,
+      "abvReal": 5.1,
+      "expiry": "2027-03-30",
+      "costPerLiter": 45000
+    },
+    {
+      "id": 14,
+      "odooModel": "mrp.production",
+      "ref": "WH/MO/014",
+      "productId": 7,
+      "product": "Pink Guava",
+      "style": "Hard Soda",
+      "sku": "SODA-PNKGUA",
+      "liters": 400,
+      "cans": 1152,
+      "kegs": 0,
+      "tank": "FV4",
+      "lot": "L-PNKGUA-260621",
+      "brewDate": "2026-06-21",
+      "packageDate": "2026-07-11",
+      "state": "progress",
+      "fg": 1.009,
+      "abvReal": 5.1,
+      "expiry": "2027-04-06",
+      "costPerLiter": 45000
+    },
+    {
+      "id": 15,
+      "odooModel": "mrp.production",
+      "ref": "WH/MO/015",
+      "productId": 8,
+      "product": "Tropical Punch",
+      "style": "Hard Soda",
+      "sku": "SODA-TRPNCH",
+      "liters": 200,
+      "cans": 576,
+      "kegs": 4,
+      "tank": "Brite-1",
+      "lot": "L-TRPNCH-260625",
+      "brewDate": "2026-06-25",
+      "packageDate": "2026-07-10",
+      "state": "progress",
+      "fg": 1.011,
+      "abvReal": 6.9,
+      "expiry": "2027-04-05",
+      "costPerLiter": 52000
+    },
+    {
+      "id": 16,
+      "odooModel": "mrp.production",
+      "ref": "WH/MO/016",
+      "productId": 9,
+      "product": "Peach",
+      "style": "Hard Soda",
+      "sku": "SODA-PEACH",
+      "liters": 200,
+      "cans": 576,
+      "kegs": 2,
+      "tank": "FV1",
+      "lot": "L-PEACH-260629",
+      "brewDate": "2026-06-29",
+      "packageDate": "2026-07-18",
+      "state": "progress",
+      "fg": 1.011,
+      "abvReal": 5.6,
+      "expiry": "2027-04-13",
+      "costPerLiter": 45000
+    }
+  ],
+  "schedule": [
+    {
+      "tank": "FV1",
+      "productId": 1,
+      "product": "Flying Bees",
+      "accent": "#F7C600",
+      "start": "2026-04-30",
+      "end": "2026-05-22",
+      "stage": "Packaged"
+    },
+    {
+      "tank": "FV2",
+      "productId": 2,
+      "product": "Dark Horse",
+      "accent": "#EE7A30",
+      "start": "2026-05-04",
+      "end": "2026-05-26",
+      "stage": "Packaged"
+    },
+    {
+      "tank": "FV3",
+      "productId": 3,
+      "product": "Hoppy Monster",
+      "accent": "#57B947",
+      "start": "2026-05-08",
+      "end": "2026-05-26",
+      "stage": "Packaged"
+    },
+    {
+      "tank": "FV4",
+      "productId": 4,
+      "product": "Space Pirate",
+      "accent": "#8E5CC4",
+      "start": "2026-05-12",
+      "end": "2026-05-30",
+      "stage": "Packaged"
+    },
+    {
+      "tank": "Brite-1",
+      "productId": 6,
+      "product": "Mango",
+      "accent": "#D8392F",
+      "start": "2026-05-16",
+      "end": "2026-06-04",
+      "stage": "Packaged"
+    },
+    {
+      "tank": "FV1",
+      "productId": 7,
+      "product": "Pink Guava",
+      "accent": "#E8557E",
+      "start": "2026-05-20",
+      "end": "2026-06-05",
+      "stage": "Packaged"
+    },
+    {
+      "tank": "FV2",
+      "productId": 8,
+      "product": "Tropical Punch",
+      "accent": "#2E9BD6",
+      "start": "2026-05-24",
+      "end": "2026-06-12",
+      "stage": "Packaged"
+    },
+    {
+      "tank": "FV3",
+      "productId": 9,
+      "product": "Peach",
+      "accent": "#F2934F",
+      "start": "2026-05-28",
+      "end": "2026-06-14",
+      "stage": "Packaged"
+    },
+    {
+      "tank": "FV4",
+      "productId": 1,
+      "product": "Flying Bees",
+      "accent": "#F7C600",
+      "start": "2026-06-01",
+      "end": "2026-06-19",
+      "stage": "Packaged"
+    },
+    {
+      "tank": "Brite-1",
+      "productId": 2,
+      "product": "Dark Horse",
+      "accent": "#EE7A30",
+      "start": "2026-06-05",
+      "end": "2026-06-25",
+      "stage": "Packaged"
+    },
+    {
+      "tank": "FV1",
+      "productId": 3,
+      "product": "Hoppy Monster",
+      "accent": "#57B947",
+      "start": "2026-06-09",
+      "end": "2026-06-29",
+      "stage": "Packaged"
+    },
+    {
+      "tank": "FV2",
+      "productId": 4,
+      "product": "Space Pirate",
+      "accent": "#8E5CC4",
+      "start": "2026-06-13",
+      "end": "2026-07-03",
+      "stage": "Fermenting"
+    },
+    {
+      "tank": "FV3",
+      "productId": 6,
+      "product": "Mango",
+      "accent": "#D8392F",
+      "start": "2026-06-17",
+      "end": "2026-07-04",
+      "stage": "Fermenting"
+    },
+    {
+      "tank": "FV4",
+      "productId": 7,
+      "product": "Pink Guava",
+      "accent": "#E8557E",
+      "start": "2026-06-21",
+      "end": "2026-07-11",
+      "stage": "Fermenting"
+    },
+    {
+      "tank": "Brite-1",
+      "productId": 8,
+      "product": "Tropical Punch",
+      "accent": "#2E9BD6",
+      "start": "2026-06-25",
+      "end": "2026-07-10",
+      "stage": "Fermenting"
+    },
+    {
+      "tank": "FV1",
+      "productId": 9,
+      "product": "Peach",
+      "accent": "#F2934F",
+      "start": "2026-06-29",
+      "end": "2026-07-18",
+      "stage": "Fermenting"
+    }
+  ],
+  "wholesaleOrders": [
+    {
+      "id": 1,
+      "odooModel": "sale.order",
+      "ref": "S0001",
+      "partnerId": 5,
+      "partner": "Harbor 76",
+      "city": "Ho Chi Minh City",
+      "date": "2026-05-02",
+      "deliveryDate": "2026-05-03",
+      "lines": [
+        {
+          "productId": 9,
+          "product": "Peach",
+          "unit": "Can 330ml",
+          "qty": 144,
+          "price": 28000,
+          "subtotal": 4032000
+        },
+        {
+          "productId": 1,
+          "product": "Flying Bees",
+          "unit": "Keg 20L",
+          "qty": 2,
+          "price": 1634000,
+          "subtotal": 3268000
+        }
+      ],
+      "total": 7300000,
+      "state": "done",
+      "invoiceState": "paid"
+    },
+    {
+      "id": 2,
+      "odooModel": "sale.order",
+      "ref": "S0002",
+      "partnerId": 7,
+      "partner": "Lighthouse Bistro",
+      "city": "Da Nang",
+      "date": "2026-05-04",
+      "deliveryDate": "2026-05-04",
+      "lines": [
+        {
+          "productId": 2,
+          "product": "Dark Horse",
+          "unit": "Can 330ml",
+          "qty": 72,
+          "price": 30000,
+          "subtotal": 2160000
+        },
+        {
+          "productId": 1,
+          "product": "Flying Bees",
+          "unit": "Can 330ml",
+          "qty": 216,
+          "price": 30000,
+          "subtotal": 6480000
+        }
+      ],
+      "total": 8640000,
+      "state": "done",
+      "invoiceState": "paid"
+    },
+    {
+      "id": 3,
+      "odooModel": "sale.order",
+      "ref": "S0003",
+      "partnerId": 1,
+      "partner": "Midway Saigon",
+      "city": "Ho Chi Minh City",
+      "date": "2026-05-06",
+      "deliveryDate": "2026-05-09",
+      "lines": [
+        {
+          "productId": 6,
+          "product": "Mango",
+          "unit": "Can 330ml",
+          "qty": 216,
+          "price": 28000,
+          "subtotal": 6048000
+        },
+        {
+          "productId": 9,
+          "product": "Peach",
+          "unit": "Can 330ml",
+          "qty": 216,
+          "price": 28000,
+          "subtotal": 6048000
+        }
+      ],
+      "total": 12096000,
+      "state": "done",
+      "invoiceState": "paid"
+    },
+    {
+      "id": 4,
+      "odooModel": "sale.order",
+      "ref": "S0004",
+      "partnerId": 9,
+      "partner": "The Galley Pub",
+      "city": "Hanoi",
+      "date": "2026-05-09",
+      "deliveryDate": "2026-05-10",
+      "lines": [
+        {
+          "productId": 7,
+          "product": "Pink Guava",
+          "unit": "Can 330ml",
+          "qty": 240,
+          "price": 28000,
+          "subtotal": 6720000
+        },
+        {
+          "productId": 8,
+          "product": "Tropical Punch",
+          "unit": "Can 330ml",
+          "qty": 144,
+          "price": 30000,
+          "subtotal": 4320000
+        }
+      ],
+      "total": 11040000,
+      "state": "done",
+      "invoiceState": "open"
+    },
+    {
+      "id": 5,
+      "odooModel": "sale.order",
+      "ref": "S0005",
+      "partnerId": 10,
+      "partner": "Compass Lounge",
+      "city": "Hanoi",
+      "date": "2026-05-12",
+      "deliveryDate": "2026-05-14",
+      "lines": [
+        {
+          "productId": 9,
+          "product": "Peach",
+          "unit": "Can 330ml",
+          "qty": 240,
+          "price": 28000,
+          "subtotal": 6720000
+        },
+        {
+          "productId": 6,
+          "product": "Mango",
+          "unit": "Can 330ml",
+          "qty": 96,
+          "price": 28000,
+          "subtotal": 2688000
+        }
+      ],
+      "total": 9408000,
+      "state": "done",
+      "invoiceState": "paid"
+    },
+    {
+      "id": 6,
+      "odooModel": "sale.order",
+      "ref": "S0006",
+      "partnerId": 10,
+      "partner": "Compass Lounge",
+      "city": "Hanoi",
+      "date": "2026-05-14",
+      "deliveryDate": "2026-05-14",
+      "lines": [
+        {
+          "productId": 9,
+          "product": "Peach",
+          "unit": "Can 330ml",
+          "qty": 216,
+          "price": 28000,
+          "subtotal": 6048000
+        },
+        {
+          "productId": 8,
+          "product": "Tropical Punch",
+          "unit": "Can 330ml",
+          "qty": 216,
+          "price": 30000,
+          "subtotal": 6480000
+        },
+        {
+          "productId": 4,
+          "product": "Space Pirate",
+          "unit": "Keg 20L",
+          "qty": 5,
+          "price": 1782000,
+          "subtotal": 8910000
+        }
+      ],
+      "total": 21438000,
+      "state": "done",
+      "invoiceState": "paid"
+    },
+    {
+      "id": 7,
+      "odooModel": "sale.order",
+      "ref": "S0007",
+      "partnerId": 7,
+      "partner": "Lighthouse Bistro",
+      "city": "Da Nang",
+      "date": "2026-05-16",
+      "deliveryDate": "2026-05-16",
+      "lines": [
+        {
+          "productId": 4,
+          "product": "Space Pirate",
+          "unit": "Can 330ml",
+          "qty": 120,
+          "price": 33000,
+          "subtotal": 3960000
+        },
+        {
+          "productId": 6,
+          "product": "Mango",
+          "unit": "Can 330ml",
+          "qty": 288,
+          "price": 28000,
+          "subtotal": 8064000
+        }
+      ],
+      "total": 12024000,
+      "state": "done",
+      "invoiceState": "paid"
+    },
+    {
+      "id": 8,
+      "odooModel": "sale.order",
+      "ref": "S0008",
+      "partnerId": 8,
+      "partner": "Dockside Grill",
+      "city": "Da Nang",
+      "date": "2026-05-19",
+      "deliveryDate": "2026-05-21",
+      "lines": [
+        {
+          "productId": 7,
+          "product": "Pink Guava",
+          "unit": "Can 330ml",
+          "qty": 48,
+          "price": 28000,
+          "subtotal": 1344000
+        },
+        {
+          "productId": 8,
+          "product": "Tropical Punch",
+          "unit": "Can 330ml",
+          "qty": 72,
+          "price": 30000,
+          "subtotal": 2160000
+        },
+        {
+          "productId": 3,
+          "product": "Hoppy Monster",
+          "unit": "Can 330ml",
+          "qty": 120,
+          "price": 33000,
+          "subtotal": 3960000
+        }
+      ],
+      "total": 7464000,
+      "state": "done",
+      "invoiceState": "paid"
+    },
+    {
+      "id": 9,
+      "odooModel": "sale.order",
+      "ref": "S0009",
+      "partnerId": 2,
+      "partner": "Roadhouse Da Nang",
+      "city": "Da Nang",
+      "date": "2026-05-21",
+      "deliveryDate": "2026-05-21",
+      "lines": [
+        {
+          "productId": 4,
+          "product": "Space Pirate",
+          "unit": "Keg 20L",
+          "qty": 6,
+          "price": 1782000,
+          "subtotal": 10692000
+        },
+        {
+          "productId": 7,
+          "product": "Pink Guava",
+          "unit": "Can 330ml",
+          "qty": 192,
+          "price": 28000,
+          "subtotal": 5376000
+        },
+        {
+          "productId": 8,
+          "product": "Tropical Punch",
+          "unit": "Can 330ml",
+          "qty": 264,
+          "price": 30000,
+          "subtotal": 7920000
+        }
+      ],
+      "total": 23988000,
+      "state": "done",
+      "invoiceState": "paid"
+    },
+    {
+      "id": 10,
+      "odooModel": "sale.order",
+      "ref": "S0010",
+      "partnerId": 1,
+      "partner": "Midway Saigon",
+      "city": "Ho Chi Minh City",
+      "date": "2026-05-23",
+      "deliveryDate": "2026-05-26",
+      "lines": [
+        {
+          "productId": 9,
+          "product": "Peach",
+          "unit": "Can 330ml",
+          "qty": 144,
+          "price": 28000,
+          "subtotal": 4032000
+        },
+        {
+          "productId": 6,
+          "product": "Mango",
+          "unit": "Can 330ml",
+          "qty": 72,
+          "price": 28000,
+          "subtotal": 2016000
+        },
+        {
+          "productId": 2,
+          "product": "Dark Horse",
+          "unit": "Keg 20L",
+          "qty": 2,
+          "price": 1634000,
+          "subtotal": 3268000
+        }
+      ],
+      "total": 9316000,
+      "state": "done",
+      "invoiceState": "paid"
+    },
+    {
+      "id": 11,
+      "odooModel": "sale.order",
+      "ref": "S0011",
+      "partnerId": 6,
+      "partner": "Mariner Bottle Shop",
+      "city": "Ho Chi Minh City",
+      "date": "2026-05-26",
+      "deliveryDate": "2026-05-29",
+      "lines": [
+        {
+          "productId": 1,
+          "product": "Flying Bees",
+          "unit": "Can 330ml",
+          "qty": 72,
+          "price": 30000,
+          "subtotal": 2160000
+        },
+        {
+          "productId": 3,
+          "product": "Hoppy Monster",
+          "unit": "Can 330ml",
+          "qty": 168,
+          "price": 33000,
+          "subtotal": 5544000
+        },
+        {
+          "productId": 8,
+          "product": "Tropical Punch",
+          "unit": "Can 330ml",
+          "qty": 216,
+          "price": 30000,
+          "subtotal": 6480000
+        }
+      ],
+      "total": 14184000,
+      "state": "done",
+      "invoiceState": "open"
+    },
+    {
+      "id": 12,
+      "odooModel": "sale.order",
+      "ref": "S0012",
+      "partnerId": 4,
+      "partner": "Anchor Tap House",
+      "city": "Ho Chi Minh City",
+      "date": "2026-05-28",
+      "deliveryDate": "2026-05-29",
+      "lines": [
+        {
+          "productId": 4,
+          "product": "Space Pirate",
+          "unit": "Keg 20L",
+          "qty": 4,
+          "price": 1782000,
+          "subtotal": 7128000
+        },
+        {
+          "productId": 6,
+          "product": "Mango",
+          "unit": "Can 330ml",
+          "qty": 48,
+          "price": 28000,
+          "subtotal": 1344000
+        },
+        {
+          "productId": 2,
+          "product": "Dark Horse",
+          "unit": "Can 330ml",
+          "qty": 240,
+          "price": 30000,
+          "subtotal": 7200000
+        },
+        {
+          "productId": 1,
+          "product": "Flying Bees",
+          "unit": "Keg 20L",
+          "qty": 5,
+          "price": 1634000,
+          "subtotal": 8170000
+        }
+      ],
+      "total": 23842000,
+      "state": "done",
+      "invoiceState": "paid"
+    },
+    {
+      "id": 13,
+      "odooModel": "sale.order",
+      "ref": "S0013",
+      "partnerId": 9,
+      "partner": "The Galley Pub",
+      "city": "Hanoi",
+      "date": "2026-05-31",
+      "deliveryDate": "2026-06-03",
+      "lines": [
+        {
+          "productId": 3,
+          "product": "Hoppy Monster",
+          "unit": "Keg 20L",
+          "qty": 5,
+          "price": 1782000,
+          "subtotal": 8910000
+        },
+        {
+          "productId": 8,
+          "product": "Tropical Punch",
+          "unit": "Can 330ml",
+          "qty": 48,
+          "price": 30000,
+          "subtotal": 1440000
+        }
+      ],
+      "total": 10350000,
+      "state": "done",
+      "invoiceState": "paid"
+    },
+    {
+      "id": 14,
+      "odooModel": "sale.order",
+      "ref": "S0014",
+      "partnerId": 6,
+      "partner": "Mariner Bottle Shop",
+      "city": "Ho Chi Minh City",
+      "date": "2026-06-03",
+      "deliveryDate": "2026-06-04",
+      "lines": [
+        {
+          "productId": 6,
+          "product": "Mango",
+          "unit": "Can 330ml",
+          "qty": 216,
+          "price": 28000,
+          "subtotal": 6048000
+        },
+        {
+          "productId": 7,
+          "product": "Pink Guava",
+          "unit": "Can 330ml",
+          "qty": 240,
+          "price": 28000,
+          "subtotal": 6720000
+        }
+      ],
+      "total": 12768000,
+      "state": "done",
+      "invoiceState": "paid"
+    },
+    {
+      "id": 15,
+      "odooModel": "sale.order",
+      "ref": "S0015",
+      "partnerId": 10,
+      "partner": "Compass Lounge",
+      "city": "Hanoi",
+      "date": "2026-06-06",
+      "deliveryDate": "2026-06-06",
+      "lines": [
+        {
+          "productId": 2,
+          "product": "Dark Horse",
+          "unit": "Can 330ml",
+          "qty": 168,
+          "price": 30000,
+          "subtotal": 5040000
+        },
+        {
+          "productId": 1,
+          "product": "Flying Bees",
+          "unit": "Can 330ml",
+          "qty": 216,
+          "price": 30000,
+          "subtotal": 6480000
+        }
+      ],
+      "total": 11520000,
+      "state": "done",
+      "invoiceState": "paid"
+    },
+    {
+      "id": 16,
+      "odooModel": "sale.order",
+      "ref": "S0016",
+      "partnerId": 7,
+      "partner": "Lighthouse Bistro",
+      "city": "Da Nang",
+      "date": "2026-06-09",
+      "deliveryDate": "2026-06-10",
+      "lines": [
+        {
+          "productId": 6,
+          "product": "Mango",
+          "unit": "Can 330ml",
+          "qty": 144,
+          "price": 28000,
+          "subtotal": 4032000
+        },
+        {
+          "productId": 2,
+          "product": "Dark Horse",
+          "unit": "Keg 20L",
+          "qty": 2,
+          "price": 1634000,
+          "subtotal": 3268000
+        },
+        {
+          "productId": 3,
+          "product": "Hoppy Monster",
+          "unit": "Can 330ml",
+          "qty": 240,
+          "price": 33000,
+          "subtotal": 7920000
+        }
+      ],
+      "total": 15220000,
+      "state": "done",
+      "invoiceState": "paid"
+    },
+    {
+      "id": 17,
+      "odooModel": "sale.order",
+      "ref": "S0017",
+      "partnerId": 8,
+      "partner": "Dockside Grill",
+      "city": "Da Nang",
+      "date": "2026-06-11",
+      "deliveryDate": "2026-06-14",
+      "lines": [
+        {
+          "productId": 9,
+          "product": "Peach",
+          "unit": "Can 330ml",
+          "qty": 96,
+          "price": 28000,
+          "subtotal": 2688000
+        },
+        {
+          "productId": 7,
+          "product": "Pink Guava",
+          "unit": "Can 330ml",
+          "qty": 96,
+          "price": 28000,
+          "subtotal": 2688000
+        },
+        {
+          "productId": 3,
+          "product": "Hoppy Monster",
+          "unit": "Keg 20L",
+          "qty": 3,
+          "price": 1782000,
+          "subtotal": 5346000
+        }
+      ],
+      "total": 10722000,
+      "state": "sale",
+      "invoiceState": "to_invoice"
+    },
+    {
+      "id": 18,
+      "odooModel": "sale.order",
+      "ref": "S0018",
+      "partnerId": 6,
+      "partner": "Mariner Bottle Shop",
+      "city": "Ho Chi Minh City",
+      "date": "2026-06-13",
+      "deliveryDate": "2026-06-13",
+      "lines": [
+        {
+          "productId": 6,
+          "product": "Mango",
+          "unit": "Can 330ml",
+          "qty": 288,
+          "price": 28000,
+          "subtotal": 8064000
+        },
+        {
+          "productId": 4,
+          "product": "Space Pirate",
+          "unit": "Can 330ml",
+          "qty": 240,
+          "price": 33000,
+          "subtotal": 7920000
+        }
+      ],
+      "total": 15984000,
+      "state": "sale",
+      "invoiceState": "to_invoice"
+    },
+    {
+      "id": 19,
+      "odooModel": "sale.order",
+      "ref": "S0019",
+      "partnerId": 4,
+      "partner": "Anchor Tap House",
+      "city": "Ho Chi Minh City",
+      "date": "2026-06-16",
+      "deliveryDate": "2026-06-16",
+      "lines": [
+        {
+          "productId": 1,
+          "product": "Flying Bees",
+          "unit": "Can 330ml",
+          "qty": 120,
+          "price": 30000,
+          "subtotal": 3600000
+        },
+        {
+          "productId": 3,
+          "product": "Hoppy Monster",
+          "unit": "Keg 20L",
+          "qty": 6,
+          "price": 1782000,
+          "subtotal": 10692000
+        },
+        {
+          "productId": 2,
+          "product": "Dark Horse",
+          "unit": "Can 330ml",
+          "qty": 168,
+          "price": 30000,
+          "subtotal": 5040000
+        }
+      ],
+      "total": 19332000,
+      "state": "sale",
+      "invoiceState": "open"
+    },
+    {
+      "id": 20,
+      "odooModel": "sale.order",
+      "ref": "S0020",
+      "partnerId": 6,
+      "partner": "Mariner Bottle Shop",
+      "city": "Ho Chi Minh City",
+      "date": "2026-06-18",
+      "deliveryDate": "2026-06-18",
+      "lines": [
+        {
+          "productId": 3,
+          "product": "Hoppy Monster",
+          "unit": "Keg 20L",
+          "qty": 2,
+          "price": 1782000,
+          "subtotal": 3564000
+        },
+        {
+          "productId": 2,
+          "product": "Dark Horse",
+          "unit": "Can 330ml",
+          "qty": 144,
+          "price": 30000,
+          "subtotal": 4320000
+        }
+      ],
+      "total": 7884000,
+      "state": "sale",
+      "invoiceState": "to_invoice"
+    },
+    {
+      "id": 21,
+      "odooModel": "sale.order",
+      "ref": "S0021",
+      "partnerId": 3,
+      "partner": "Sailaway Bar",
+      "city": "Ho Chi Minh City",
+      "date": "2026-06-21",
+      "deliveryDate": "2026-06-21",
+      "lines": [
+        {
+          "productId": 8,
+          "product": "Tropical Punch",
+          "unit": "Can 330ml",
+          "qty": 168,
+          "price": 30000,
+          "subtotal": 5040000
+        },
+        {
+          "productId": 6,
+          "product": "Mango",
+          "unit": "Can 330ml",
+          "qty": 192,
+          "price": 28000,
+          "subtotal": 5376000
+        },
+        {
+          "productId": 1,
+          "product": "Flying Bees",
+          "unit": "Can 330ml",
+          "qty": 192,
+          "price": 30000,
+          "subtotal": 5760000
+        }
+      ],
+      "total": 16176000,
+      "state": "sale",
+      "invoiceState": "to_invoice"
+    },
+    {
+      "id": 22,
+      "odooModel": "sale.order",
+      "ref": "S0022",
+      "partnerId": 2,
+      "partner": "Roadhouse Da Nang",
+      "city": "Da Nang",
+      "date": "2026-06-24",
+      "deliveryDate": "2026-06-25",
+      "lines": [
+        {
+          "productId": 2,
+          "product": "Dark Horse",
+          "unit": "Keg 20L",
+          "qty": 4,
+          "price": 1634000,
+          "subtotal": 6536000
+        },
+        {
+          "productId": 7,
+          "product": "Pink Guava",
+          "unit": "Can 330ml",
+          "qty": 216,
+          "price": 28000,
+          "subtotal": 6048000
+        }
+      ],
+      "total": 12584000,
+      "state": "draft",
+      "invoiceState": "no"
+    },
+    {
+      "id": 23,
+      "odooModel": "sale.order",
+      "ref": "S0023",
+      "partnerId": 8,
+      "partner": "Dockside Grill",
+      "city": "Da Nang",
+      "date": "2026-06-27",
+      "deliveryDate": "2026-06-29",
+      "lines": [
+        {
+          "productId": 7,
+          "product": "Pink Guava",
+          "unit": "Can 330ml",
+          "qty": 192,
+          "price": 28000,
+          "subtotal": 5376000
+        },
+        {
+          "productId": 9,
+          "product": "Peach",
+          "unit": "Can 330ml",
+          "qty": 264,
+          "price": 28000,
+          "subtotal": 7392000
+        },
+        {
+          "productId": 6,
+          "product": "Mango",
+          "unit": "Can 330ml",
+          "qty": 240,
+          "price": 28000,
+          "subtotal": 6720000
+        }
+      ],
+      "total": 19488000,
+      "state": "draft",
+      "invoiceState": "no"
+    }
+  ],
+  "posDaily": [
+    {
+      "date": "2026-04-30",
+      "dow": 4,
+      "weekend": false,
+      "thursday": true,
+      "covers": 57,
+      "orders": 19,
+      "revenue": 12254000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-01",
+      "dow": 5,
+      "weekend": true,
+      "thursday": false,
+      "covers": 63,
+      "orders": 21,
+      "revenue": 10152000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-02",
+      "dow": 6,
+      "weekend": true,
+      "thursday": false,
+      "covers": 67,
+      "orders": 22,
+      "revenue": 14191000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-03",
+      "dow": 0,
+      "weekend": true,
+      "thursday": false,
+      "covers": 67,
+      "orders": 22,
+      "revenue": 10190000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-04",
+      "dow": 1,
+      "weekend": false,
+      "thursday": false,
+      "covers": 33,
+      "orders": 17,
+      "revenue": 6566000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-05",
+      "dow": 2,
+      "weekend": false,
+      "thursday": false,
+      "covers": 31,
+      "orders": 16,
+      "revenue": 7080000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-06",
+      "dow": 3,
+      "weekend": false,
+      "thursday": false,
+      "covers": 41,
+      "orders": 21,
+      "revenue": 9372000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-07",
+      "dow": 4,
+      "weekend": false,
+      "thursday": true,
+      "covers": 56,
+      "orders": 28,
+      "revenue": 9586000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-08",
+      "dow": 5,
+      "weekend": true,
+      "thursday": false,
+      "covers": 80,
+      "orders": 40,
+      "revenue": 14534000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-09",
+      "dow": 6,
+      "weekend": true,
+      "thursday": false,
+      "covers": 62,
+      "orders": 21,
+      "revenue": 15501000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-10",
+      "dow": 0,
+      "weekend": true,
+      "thursday": false,
+      "covers": 84,
+      "orders": 28,
+      "revenue": 23233000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-11",
+      "dow": 1,
+      "weekend": false,
+      "thursday": false,
+      "covers": 33,
+      "orders": 17,
+      "revenue": 8996000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-12",
+      "dow": 2,
+      "weekend": false,
+      "thursday": false,
+      "covers": 28,
+      "orders": 14,
+      "revenue": 6976000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-13",
+      "dow": 3,
+      "weekend": false,
+      "thursday": false,
+      "covers": 47,
+      "orders": 24,
+      "revenue": 7720000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-14",
+      "dow": 4,
+      "weekend": false,
+      "thursday": true,
+      "covers": 49,
+      "orders": 25,
+      "revenue": 9233000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-15",
+      "dow": 5,
+      "weekend": true,
+      "thursday": false,
+      "covers": 55,
+      "orders": 18,
+      "revenue": 14498000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-16",
+      "dow": 6,
+      "weekend": true,
+      "thursday": false,
+      "covers": 55,
+      "orders": 18,
+      "revenue": 10590000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-17",
+      "dow": 0,
+      "weekend": true,
+      "thursday": false,
+      "covers": 55,
+      "orders": 18,
+      "revenue": 12268000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-18",
+      "dow": 1,
+      "weekend": false,
+      "thursday": false,
+      "covers": 44,
+      "orders": 15,
+      "revenue": 11128000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-19",
+      "dow": 2,
+      "weekend": false,
+      "thursday": false,
+      "covers": 38,
+      "orders": 19,
+      "revenue": 6396000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-20",
+      "dow": 3,
+      "weekend": false,
+      "thursday": false,
+      "covers": 39,
+      "orders": 13,
+      "revenue": 6196000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-21",
+      "dow": 4,
+      "weekend": false,
+      "thursday": true,
+      "covers": 50,
+      "orders": 25,
+      "revenue": 7908000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-22",
+      "dow": 5,
+      "weekend": true,
+      "thursday": false,
+      "covers": 78,
+      "orders": 26,
+      "revenue": 14725000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-23",
+      "dow": 6,
+      "weekend": true,
+      "thursday": false,
+      "covers": 76,
+      "orders": 38,
+      "revenue": 17597000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-24",
+      "dow": 0,
+      "weekend": true,
+      "thursday": false,
+      "covers": 77,
+      "orders": 26,
+      "revenue": 16239000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-25",
+      "dow": 1,
+      "weekend": false,
+      "thursday": false,
+      "covers": 38,
+      "orders": 13,
+      "revenue": 7881000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-26",
+      "dow": 2,
+      "weekend": false,
+      "thursday": false,
+      "covers": 38,
+      "orders": 13,
+      "revenue": 7357000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-27",
+      "dow": 3,
+      "weekend": false,
+      "thursday": false,
+      "covers": 36,
+      "orders": 12,
+      "revenue": 6157000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-28",
+      "dow": 4,
+      "weekend": false,
+      "thursday": true,
+      "covers": 46,
+      "orders": 23,
+      "revenue": 9324000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-29",
+      "dow": 5,
+      "weekend": true,
+      "thursday": false,
+      "covers": 84,
+      "orders": 28,
+      "revenue": 11617000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-30",
+      "dow": 6,
+      "weekend": true,
+      "thursday": false,
+      "covers": 73,
+      "orders": 24,
+      "revenue": 16314000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-05-31",
+      "dow": 0,
+      "weekend": true,
+      "thursday": false,
+      "covers": 76,
+      "orders": 25,
+      "revenue": 13728000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-01",
+      "dow": 1,
+      "weekend": false,
+      "thursday": false,
+      "covers": 35,
+      "orders": 12,
+      "revenue": 6874000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-02",
+      "dow": 2,
+      "weekend": false,
+      "thursday": false,
+      "covers": 41,
+      "orders": 14,
+      "revenue": 7644000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-03",
+      "dow": 3,
+      "weekend": false,
+      "thursday": false,
+      "covers": 38,
+      "orders": 19,
+      "revenue": 9851000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-04",
+      "dow": 4,
+      "weekend": false,
+      "thursday": true,
+      "covers": 63,
+      "orders": 32,
+      "revenue": 11363000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-05",
+      "dow": 5,
+      "weekend": true,
+      "thursday": false,
+      "covers": 71,
+      "orders": 36,
+      "revenue": 12336000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-06",
+      "dow": 6,
+      "weekend": true,
+      "thursday": false,
+      "covers": 76,
+      "orders": 25,
+      "revenue": 11601000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-07",
+      "dow": 0,
+      "weekend": true,
+      "thursday": false,
+      "covers": 55,
+      "orders": 18,
+      "revenue": 8378000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-08",
+      "dow": 1,
+      "weekend": false,
+      "thursday": false,
+      "covers": 28,
+      "orders": 9,
+      "revenue": 5075000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-09",
+      "dow": 2,
+      "weekend": false,
+      "thursday": false,
+      "covers": 44,
+      "orders": 15,
+      "revenue": 12535000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-10",
+      "dow": 3,
+      "weekend": false,
+      "thursday": false,
+      "covers": 35,
+      "orders": 12,
+      "revenue": 5188000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-11",
+      "dow": 4,
+      "weekend": false,
+      "thursday": true,
+      "covers": 58,
+      "orders": 29,
+      "revenue": 15706000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-12",
+      "dow": 5,
+      "weekend": true,
+      "thursday": false,
+      "covers": 76,
+      "orders": 25,
+      "revenue": 18567000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-13",
+      "dow": 6,
+      "weekend": true,
+      "thursday": false,
+      "covers": 85,
+      "orders": 28,
+      "revenue": 20658000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-14",
+      "dow": 0,
+      "weekend": true,
+      "thursday": false,
+      "covers": 85,
+      "orders": 43,
+      "revenue": 18098000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-15",
+      "dow": 1,
+      "weekend": false,
+      "thursday": false,
+      "covers": 36,
+      "orders": 12,
+      "revenue": 7608000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-16",
+      "dow": 2,
+      "weekend": false,
+      "thursday": false,
+      "covers": 41,
+      "orders": 14,
+      "revenue": 8540000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-17",
+      "dow": 3,
+      "weekend": false,
+      "thursday": false,
+      "covers": 47,
+      "orders": 24,
+      "revenue": 8831000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-18",
+      "dow": 4,
+      "weekend": false,
+      "thursday": true,
+      "covers": 53,
+      "orders": 18,
+      "revenue": 10899000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-19",
+      "dow": 5,
+      "weekend": true,
+      "thursday": false,
+      "covers": 56,
+      "orders": 28,
+      "revenue": 11007000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-20",
+      "dow": 6,
+      "weekend": true,
+      "thursday": false,
+      "covers": 61,
+      "orders": 31,
+      "revenue": 9723000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-21",
+      "dow": 0,
+      "weekend": true,
+      "thursday": false,
+      "covers": 56,
+      "orders": 28,
+      "revenue": 13032000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-22",
+      "dow": 1,
+      "weekend": false,
+      "thursday": false,
+      "covers": 30,
+      "orders": 15,
+      "revenue": 5475000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-23",
+      "dow": 2,
+      "weekend": false,
+      "thursday": false,
+      "covers": 35,
+      "orders": 18,
+      "revenue": 5573000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-24",
+      "dow": 3,
+      "weekend": false,
+      "thursday": false,
+      "covers": 31,
+      "orders": 16,
+      "revenue": 5723000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-25",
+      "dow": 4,
+      "weekend": false,
+      "thursday": true,
+      "covers": 49,
+      "orders": 25,
+      "revenue": 9503000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-26",
+      "dow": 5,
+      "weekend": true,
+      "thursday": false,
+      "covers": 56,
+      "orders": 28,
+      "revenue": 14306000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-27",
+      "dow": 6,
+      "weekend": true,
+      "thursday": false,
+      "covers": 81,
+      "orders": 41,
+      "revenue": 19380000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-28",
+      "dow": 0,
+      "weekend": true,
+      "thursday": false,
+      "covers": 77,
+      "orders": 39,
+      "revenue": 17825000,
+      "odooModel": "pos.order"
+    },
+    {
+      "date": "2026-06-29",
+      "dow": 1,
+      "weekend": false,
+      "thursday": false,
+      "covers": 35,
+      "orders": 18,
+      "revenue": 7371000,
+      "odooModel": "pos.order"
+    }
+  ],
+  "posRecent": [
+    {
+      "id": 1,
+      "odooModel": "pos.order",
+      "ref": "POS/0627/01",
+      "datetime": "2026-06-27 21:39",
+      "table": "Table 3",
+      "lines": [
+        {
+          "product": "Dark Horse",
+          "qty": 2,
+          "price": 55000,
+          "subtotal": 110000
+        },
+        {
+          "product": "Flying Bees",
+          "qty": 3,
+          "price": 55000,
+          "subtotal": 165000
+        },
+        {
+          "product": "Pink Guava",
+          "qty": 4,
+          "price": 50000,
+          "subtotal": 200000
+        }
+      ],
+      "total": 475000,
+      "payment": "Card"
+    },
+    {
+      "id": 2,
+      "odooModel": "pos.order",
+      "ref": "POS/0627/02",
+      "datetime": "2026-06-27 23:58",
+      "table": "Table 11",
+      "lines": [
+        {
+          "product": "Flying Bees",
+          "qty": 4,
+          "price": 55000,
+          "subtotal": 220000
+        },
+        {
+          "product": "Tropical Punch",
+          "qty": 2,
+          "price": 55000,
+          "subtotal": 110000
+        },
+        {
+          "product": "Dark Horse",
+          "qty": 1,
+          "price": 55000,
+          "subtotal": 55000
+        },
+        {
+          "product": "Space Pirate",
+          "qty": 2,
+          "price": 60000,
+          "subtotal": 120000
+        }
+      ],
+      "total": 505000,
+      "payment": "QR transfer"
+    },
+    {
+      "id": 3,
+      "odooModel": "pos.order",
+      "ref": "POS/0627/03",
+      "datetime": "2026-06-27 22:53",
+      "table": "Table 2",
+      "lines": [
+        {
+          "product": "Pink Guava",
+          "qty": 3,
+          "price": 50000,
+          "subtotal": 150000
+        },
+        {
+          "product": "Dark Horse",
+          "qty": 2,
+          "price": 55000,
+          "subtotal": 110000
+        },
+        {
+          "product": "Flying Bees",
+          "qty": 1,
+          "price": 55000,
+          "subtotal": 55000
+        }
+      ],
+      "total": 315000,
+      "payment": "Cash"
+    },
+    {
+      "id": 4,
+      "odooModel": "pos.order",
+      "ref": "POS/0627/04",
+      "datetime": "2026-06-27 22:55",
+      "table": "Table 13",
+      "lines": [
+        {
+          "product": "Easy Voyage",
+          "qty": 4,
+          "price": 40000,
+          "subtotal": 160000
+        },
+        {
+          "product": "Space Pirate",
+          "qty": 4,
+          "price": 60000,
+          "subtotal": 240000
+        }
+      ],
+      "total": 400000,
+      "payment": "Cash"
+    },
+    {
+      "id": 5,
+      "odooModel": "pos.order",
+      "ref": "POS/0628/05",
+      "datetime": "2026-06-28 18:06",
+      "table": "Table 6",
+      "lines": [
+        {
+          "product": "Space Pirate",
+          "qty": 4,
+          "price": 60000,
+          "subtotal": 240000
+        },
+        {
+          "product": "Yuzu Lemon",
+          "qty": 4,
+          "price": 55000,
+          "subtotal": 220000
+        }
+      ],
+      "total": 460000,
+      "payment": "QR transfer"
+    },
+    {
+      "id": 6,
+      "odooModel": "pos.order",
+      "ref": "POS/0628/06",
+      "datetime": "2026-06-28 19:49",
+      "table": "Table 1",
+      "lines": [
+        {
+          "product": "Easy Voyage",
+          "qty": 2,
+          "price": 40000,
+          "subtotal": 80000
+        },
+        {
+          "product": "Flying Bees",
+          "qty": 4,
+          "price": 55000,
+          "subtotal": 220000
+        }
+      ],
+      "total": 300000,
+      "payment": "Card"
+    },
+    {
+      "id": 7,
+      "odooModel": "pos.order",
+      "ref": "POS/0628/07",
+      "datetime": "2026-06-28 18:57",
+      "table": "Table 6",
+      "lines": [
+        {
+          "product": "Space Pirate",
+          "qty": 3,
+          "price": 60000,
+          "subtotal": 180000
+        }
+      ],
+      "total": 180000,
+      "payment": "QR transfer"
+    },
+    {
+      "id": 8,
+      "odooModel": "pos.order",
+      "ref": "POS/0628/08",
+      "datetime": "2026-06-28 17:05",
+      "table": "Table 14",
+      "lines": [
+        {
+          "product": "Peach",
+          "qty": 2,
+          "price": 50000,
+          "subtotal": 100000
+        }
+      ],
+      "total": 100000,
+      "payment": "QR transfer"
+    },
+    {
+      "id": 9,
+      "odooModel": "pos.order",
+      "ref": "POS/0628/09",
+      "datetime": "2026-06-28 22:08",
+      "table": "Table 1",
+      "lines": [
+        {
+          "product": "Hoppy Monster",
+          "qty": 2,
+          "price": 60000,
+          "subtotal": 120000
+        },
+        {
+          "product": "Tropical Punch",
+          "qty": 4,
+          "price": 55000,
+          "subtotal": 220000
+        }
+      ],
+      "total": 340000,
+      "payment": "QR transfer"
+    },
+    {
+      "id": 10,
+      "odooModel": "pos.order",
+      "ref": "POS/0629/10",
+      "datetime": "2026-06-29 20:07",
+      "table": "Table 3",
+      "lines": [
+        {
+          "product": "Peach",
+          "qty": 1,
+          "price": 50000,
+          "subtotal": 50000
+        },
+        {
+          "product": "Space Pirate",
+          "qty": 4,
+          "price": 60000,
+          "subtotal": 240000
+        }
+      ],
+      "total": 290000,
+      "payment": "Card"
+    },
+    {
+      "id": 11,
+      "odooModel": "pos.order",
+      "ref": "POS/0629/11",
+      "datetime": "2026-06-29 19:11",
+      "table": "Table 3",
+      "lines": [
+        {
+          "product": "Flying Bees",
+          "qty": 3,
+          "price": 55000,
+          "subtotal": 165000
+        },
+        {
+          "product": "Hoppy Monster",
+          "qty": 2,
+          "price": 60000,
+          "subtotal": 120000
+        }
+      ],
+      "total": 285000,
+      "payment": "QR transfer"
+    },
+    {
+      "id": 12,
+      "odooModel": "pos.order",
+      "ref": "POS/0629/12",
+      "datetime": "2026-06-29 22:05",
+      "table": "Table 14",
+      "lines": [
+        {
+          "product": "Space Pirate",
+          "qty": 1,
+          "price": 60000,
+          "subtotal": 60000
+        },
+        {
+          "product": "Yuzu Lemon",
+          "qty": 3,
+          "price": 55000,
+          "subtotal": 165000
+        }
+      ],
+      "total": 225000,
+      "payment": "QR transfer"
+    },
+    {
+      "id": 13,
+      "odooModel": "pos.order",
+      "ref": "POS/0629/13",
+      "datetime": "2026-06-29 19:30",
+      "table": "Table 8",
+      "lines": [
+        {
+          "product": "Pink Guava",
+          "qty": 2,
+          "price": 50000,
+          "subtotal": 100000
+        },
+        {
+          "product": "Peach",
+          "qty": 4,
+          "price": 50000,
+          "subtotal": 200000
+        },
+        {
+          "product": "Hoppy Monster",
+          "qty": 2,
+          "price": 60000,
+          "subtotal": 120000
+        }
+      ],
+      "total": 420000,
+      "payment": "QR transfer"
+    },
+    {
+      "id": 14,
+      "odooModel": "pos.order",
+      "ref": "POS/0629/14",
+      "datetime": "2026-06-29 20:36",
+      "table": "Table 3",
+      "lines": [
+        {
+          "product": "Flying Bees",
+          "qty": 2,
+          "price": 55000,
+          "subtotal": 110000
+        }
+      ],
+      "total": 110000,
+      "payment": "Card"
+    }
+  ],
+  "purchases": [
+    {
+      "id": 1,
+      "odooModel": "purchase.order",
+      "ref": "P0001",
+      "vendorId": 53,
+      "vendor": "Weyermann Malt VN",
+      "date": "2026-04-30",
+      "lines": [
+        {
+          "material": "Pale Malt",
+          "uom": "kg",
+          "qty": 111,
+          "price": 28000,
+          "subtotal": 3108000
+        },
+        {
+          "material": "Munich Malt",
+          "uom": "kg",
+          "qty": 111,
+          "price": 32000,
+          "subtotal": 3552000
+        },
+        {
+          "material": "Crystal Malt 60L",
+          "uom": "kg",
+          "qty": 91,
+          "price": 38000,
+          "subtotal": 3458000
+        }
+      ],
+      "total": 10118000,
+      "state": "purchase",
+      "received": true
+    },
+    {
+      "id": 2,
+      "odooModel": "purchase.order",
+      "ref": "P0002",
+      "vendorId": 57,
+      "vendor": "SaigonGas CO2",
+      "date": "2026-05-05",
+      "lines": [
+        {
+          "material": "CO2 Cylinder",
+          "uom": "cyl",
+          "qty": 62,
+          "price": 480000,
+          "subtotal": 29760000
+        }
+      ],
+      "total": 29760000,
+      "state": "purchase",
+      "received": true
+    },
+    {
+      "id": 3,
+      "odooModel": "purchase.order",
+      "ref": "P0003",
+      "vendorId": 57,
+      "vendor": "SaigonGas CO2",
+      "date": "2026-05-10",
+      "lines": [
+        {
+          "material": "CO2 Cylinder",
+          "uom": "cyl",
+          "qty": 109,
+          "price": 480000,
+          "subtotal": 52320000
+        }
+      ],
+      "total": 52320000,
+      "state": "purchase",
+      "received": true
+    },
+    {
+      "id": 4,
+      "odooModel": "purchase.order",
+      "ref": "P0004",
+      "vendorId": 55,
+      "vendor": "Lallemand Yeast Asia",
+      "date": "2026-05-15",
+      "lines": [
+        {
+          "material": "English Ale Yeast",
+          "uom": "pack",
+          "qty": 91,
+          "price": 320000,
+          "subtotal": 29120000
+        }
+      ],
+      "total": 29120000,
+      "state": "purchase",
+      "received": true
+    },
+    {
+      "id": 5,
+      "odooModel": "purchase.order",
+      "ref": "P0005",
+      "vendorId": 56,
+      "vendor": "Crown Cans & Packaging",
+      "date": "2026-05-21",
+      "lines": [
+        {
+          "material": "Empty Can 330ml",
+          "uom": "can",
+          "qty": 4100,
+          "price": 2600,
+          "subtotal": 10660000
+        },
+        {
+          "material": "Can Lid",
+          "uom": "pc",
+          "qty": 3300,
+          "price": 350,
+          "subtotal": 1155000
+        },
+        {
+          "material": "Carton (24)",
+          "uom": "carton",
+          "qty": 85,
+          "price": 9000,
+          "subtotal": 765000
+        }
+      ],
+      "total": 12580000,
+      "state": "purchase",
+      "received": true
+    },
+    {
+      "id": 6,
+      "odooModel": "purchase.order",
+      "ref": "P0006",
+      "vendorId": 54,
+      "vendor": "Yakima Hops Imports",
+      "date": "2026-05-27",
+      "lines": [
+        {
+          "material": "Galaxy Hops",
+          "uom": "kg",
+          "qty": 61,
+          "price": 1250000,
+          "subtotal": 76250000
+        },
+        {
+          "material": "Citra Hops",
+          "uom": "kg",
+          "qty": 27,
+          "price": 1400000,
+          "subtotal": 37800000
+        }
+      ],
+      "total": 114050000,
+      "state": "purchase",
+      "received": true
+    },
+    {
+      "id": 7,
+      "odooModel": "purchase.order",
+      "ref": "P0007",
+      "vendorId": 56,
+      "vendor": "Crown Cans & Packaging",
+      "date": "2026-06-03",
+      "lines": [
+        {
+          "material": "Empty Can 330ml",
+          "uom": "can",
+          "qty": 3000,
+          "price": 2600,
+          "subtotal": 7800000
+        }
+      ],
+      "total": 7800000,
+      "state": "purchase",
+      "received": true
+    },
+    {
+      "id": 8,
+      "odooModel": "purchase.order",
+      "ref": "P0008",
+      "vendorId": 54,
+      "vendor": "Yakima Hops Imports",
+      "date": "2026-06-10",
+      "lines": [
+        {
+          "material": "Galaxy Hops",
+          "uom": "kg",
+          "qty": 53,
+          "price": 1250000,
+          "subtotal": 66250000
+        },
+        {
+          "material": "Citra Hops",
+          "uom": "kg",
+          "qty": 27,
+          "price": 1400000,
+          "subtotal": 37800000
+        }
+      ],
+      "total": 104050000,
+      "state": "purchase",
+      "received": true
+    },
+    {
+      "id": 9,
+      "odooModel": "purchase.order",
+      "ref": "P0009",
+      "vendorId": 55,
+      "vendor": "Lallemand Yeast Asia",
+      "date": "2026-06-15",
+      "lines": [
+        {
+          "material": "English Ale Yeast",
+          "uom": "pack",
+          "qty": 50,
+          "price": 320000,
+          "subtotal": 16000000
+        }
+      ],
+      "total": 16000000,
+      "state": "purchase",
+      "received": true
+    },
+    {
+      "id": 10,
+      "odooModel": "purchase.order",
+      "ref": "P0010",
+      "vendorId": 55,
+      "vendor": "Lallemand Yeast Asia",
+      "date": "2026-06-20",
+      "lines": [
+        {
+          "material": "English Ale Yeast",
+          "uom": "pack",
+          "qty": 64,
+          "price": 320000,
+          "subtotal": 20480000
+        }
+      ],
+      "total": 20480000,
+      "state": "purchase",
+      "received": true
+    },
+    {
+      "id": 11,
+      "odooModel": "purchase.order",
+      "ref": "P0011",
+      "vendorId": 53,
+      "vendor": "Weyermann Malt VN",
+      "date": "2026-06-27",
+      "lines": [
+        {
+          "material": "Pale Malt",
+          "uom": "kg",
+          "qty": 94,
+          "price": 28000,
+          "subtotal": 2632000
+        },
+        {
+          "material": "Munich Malt",
+          "uom": "kg",
+          "qty": 65,
+          "price": 32000,
+          "subtotal": 2080000
+        },
+        {
+          "material": "Crystal Malt 60L",
+          "uom": "kg",
+          "qty": 32,
+          "price": 38000,
+          "subtotal": 1216000
+        },
+        {
+          "material": "Chocolate Malt",
+          "uom": "kg",
+          "qty": 31,
+          "price": 42000,
+          "subtotal": 1302000
+        }
+      ],
+      "total": 7230000,
+      "state": "purchase",
+      "received": false
+    }
+  ],
+  "inventory": [
+    {
+      "productId": 1,
+      "odooModel": "stock.quant",
+      "sku": "BEER-FLYBEE",
+      "name": "Flying Bees",
+      "category": "beer",
+      "accent": "#F7C600",
+      "onHand": 22,
+      "uom": "Can 330ml",
+      "reorderMin": 120,
+      "low": true,
+      "location": "Finished Goods Cold Store"
+    },
+    {
+      "productId": 2,
+      "odooModel": "stock.quant",
+      "sku": "BEER-DRKHRS",
+      "name": "Dark Horse",
+      "category": "beer",
+      "accent": "#EE7A30",
+      "onHand": 28,
+      "uom": "Can 330ml",
+      "reorderMin": 120,
+      "low": true,
+      "location": "Finished Goods Cold Store"
+    },
+    {
+      "productId": 3,
+      "odooModel": "stock.quant",
+      "sku": "BEER-HPMNST",
+      "name": "Hoppy Monster",
+      "category": "beer",
+      "accent": "#57B947",
+      "onHand": 25,
+      "uom": "Can 330ml",
+      "reorderMin": 120,
+      "low": true,
+      "location": "Finished Goods Cold Store"
+    },
+    {
+      "productId": 4,
+      "odooModel": "stock.quant",
+      "sku": "BEER-SPCPRT",
+      "name": "Space Pirate",
+      "category": "beer",
+      "accent": "#8E5CC4",
+      "onHand": 21,
+      "uom": "Can 330ml",
+      "reorderMin": 120,
+      "low": true,
+      "location": "Finished Goods Cold Store"
+    },
+    {
+      "productId": 5,
+      "odooModel": "stock.quant",
+      "sku": "BEER-EZVOYG",
+      "name": "Easy Voyage",
+      "category": "beer",
+      "accent": "#E9CE6B",
+      "onHand": 66,
+      "uom": "Can 330ml",
+      "reorderMin": 120,
+      "low": true,
+      "location": "Finished Goods Cold Store"
+    },
+    {
+      "productId": 6,
+      "odooModel": "stock.quant",
+      "sku": "SODA-MANGO",
+      "name": "Mango",
+      "category": "soda",
+      "accent": "#D8392F",
+      "onHand": 25,
+      "uom": "Can 330ml",
+      "reorderMin": 96,
+      "low": true,
+      "location": "Finished Goods Cold Store"
+    },
+    {
+      "productId": 7,
+      "odooModel": "stock.quant",
+      "sku": "SODA-PNKGUA",
+      "name": "Pink Guava",
+      "category": "soda",
+      "accent": "#E8557E",
+      "onHand": 12,
+      "uom": "Can 330ml",
+      "reorderMin": 96,
+      "low": true,
+      "location": "Finished Goods Cold Store"
+    },
+    {
+      "productId": 8,
+      "odooModel": "stock.quant",
+      "sku": "SODA-TRPNCH",
+      "name": "Tropical Punch",
+      "category": "soda",
+      "accent": "#2E9BD6",
+      "onHand": 10,
+      "uom": "Can 330ml",
+      "reorderMin": 96,
+      "low": true,
+      "location": "Finished Goods Cold Store"
+    },
+    {
+      "productId": 9,
+      "odooModel": "stock.quant",
+      "sku": "SODA-PEACH",
+      "name": "Peach",
+      "category": "soda",
+      "accent": "#F2934F",
+      "onHand": 20,
+      "uom": "Can 330ml",
+      "reorderMin": 96,
+      "low": true,
+      "location": "Finished Goods Cold Store"
+    },
+    {
+      "productId": 10,
+      "odooModel": "stock.quant",
+      "sku": "SODA-YUZLEM",
+      "name": "Yuzu Lemon",
+      "category": "soda",
+      "accent": "#E4D24A",
+      "onHand": 77,
+      "uom": "Can 330ml",
+      "reorderMin": 96,
+      "low": true,
+      "location": "Finished Goods Cold Store"
+    },
+    {
+      "productId": 11,
+      "odooModel": "stock.quant",
+      "sku": "NA-HOPWTR",
+      "name": "Hop Water",
+      "category": "water",
+      "accent": "#7FB7A6",
+      "onHand": 44,
+      "uom": "Can 330ml",
+      "reorderMin": 96,
+      "low": true,
+      "location": "Finished Goods Cold Store"
+    }
+  ],
+  "matInventory": [
+    {
+      "productId": 1000,
+      "odooModel": "stock.quant",
+      "name": "Pale Malt",
+      "uom": "kg",
+      "onHand": 184,
+      "reorderMin": 40,
+      "low": true,
+      "location": "Raw Materials",
+      "category": "material"
+    },
+    {
+      "productId": 1001,
+      "odooModel": "stock.quant",
+      "name": "Munich Malt",
+      "uom": "kg",
+      "onHand": 187,
+      "reorderMin": 40,
+      "low": true,
+      "location": "Raw Materials",
+      "category": "material"
+    },
+    {
+      "productId": 1002,
+      "odooModel": "stock.quant",
+      "name": "Crystal Malt 60L",
+      "uom": "kg",
+      "onHand": 108,
+      "reorderMin": 40,
+      "low": false,
+      "location": "Raw Materials",
+      "category": "material"
+    },
+    {
+      "productId": 1003,
+      "odooModel": "stock.quant",
+      "name": "Chocolate Malt",
+      "uom": "kg",
+      "onHand": 151,
+      "reorderMin": 40,
+      "low": true,
+      "location": "Raw Materials",
+      "category": "material"
+    },
+    {
+      "productId": 1004,
+      "odooModel": "stock.quant",
+      "name": "Galaxy Hops",
+      "uom": "kg",
+      "onHand": 72,
+      "reorderMin": 40,
+      "low": false,
+      "location": "Raw Materials",
+      "category": "material"
+    },
+    {
+      "productId": 1005,
+      "odooModel": "stock.quant",
+      "name": "Citra Hops",
+      "uom": "kg",
+      "onHand": 65,
+      "reorderMin": 40,
+      "low": false,
+      "location": "Raw Materials",
+      "category": "material"
+    },
+    {
+      "productId": 1006,
+      "odooModel": "stock.quant",
+      "name": "EKG Hops",
+      "uom": "kg",
+      "onHand": 88,
+      "reorderMin": 40,
+      "low": false,
+      "location": "Raw Materials",
+      "category": "material"
+    },
+    {
+      "productId": 1007,
+      "odooModel": "stock.quant",
+      "name": "English Ale Yeast",
+      "uom": "pack",
+      "onHand": 84,
+      "reorderMin": 40,
+      "low": true,
+      "location": "Raw Materials",
+      "category": "material"
+    }
+  ],
+  "crm": [
+    {
+      "id": 1,
+      "odooModel": "crm.lead",
+      "name": "[Wholesale] Coastline Beer Garden",
+      "partnerName": "Coastline Beer Garden",
+      "city": "Da Nang",
+      "venueType": "Bar",
+      "contact": "Vy Do",
+      "email": "sales@coastlinebeergarden.vn",
+      "stage": "New",
+      "expectedRevenue": 32000000,
+      "source": "Website (Wholesale form)",
+      "createdAt": "2026-05-18"
+    },
+    {
+      "id": 2,
+      "odooModel": "crm.lead",
+      "name": "[Wholesale] Saigon Rooftop 23",
+      "partnerName": "Saigon Rooftop 23",
+      "city": "Ho Chi Minh City",
+      "venueType": "Rooftop Bar",
+      "contact": "Minh Do",
+      "email": "sales@saigonrooftop.vn",
+      "stage": "Qualified",
+      "expectedRevenue": 48000000,
+      "source": "Instagram",
+      "createdAt": "2026-05-24"
+    },
+    {
+      "id": 3,
+      "odooModel": "crm.lead",
+      "name": "[Wholesale] West Lake Taproom",
+      "partnerName": "West Lake Taproom",
+      "city": "Hanoi",
+      "venueType": "Tap House",
+      "contact": "Thao Vu",
+      "email": "sales@westlaketaproom.vn",
+      "stage": "Proposal",
+      "expectedRevenue": 28000000,
+      "source": "Instagram",
+      "createdAt": "2026-05-15"
+    },
+    {
+      "id": 4,
+      "odooModel": "crm.lead",
+      "name": "[Wholesale] The Local Pour",
+      "partnerName": "The Local Pour",
+      "city": "Ho Chi Minh City",
+      "venueType": "Gastropub",
+      "contact": "Mai Tran",
+      "email": "sales@thelocalpour.vn",
+      "stage": "Negotiation",
+      "expectedRevenue": 22000000,
+      "source": "Website (Wholesale form)",
+      "createdAt": "2026-06-02"
+    },
+    {
+      "id": 5,
+      "odooModel": "crm.lead",
+      "name": "[Wholesale] Beachcomber Hoi An",
+      "partnerName": "Beachcomber Hoi An",
+      "city": "Hoi An",
+      "venueType": "Beach Bar",
+      "contact": "Minh Pham",
+      "email": "sales@beachcomberhoian.vn",
+      "stage": "Won",
+      "expectedRevenue": 18000000,
+      "source": "Event",
+      "createdAt": "2026-06-24"
+    },
+    {
+      "id": 6,
+      "odooModel": "crm.lead",
+      "name": "[Wholesale] Hub Nguyen Hue",
+      "partnerName": "Hub Nguyen Hue",
+      "city": "Ho Chi Minh City",
+      "venueType": "Lounge",
+      "contact": "Vy Hoang",
+      "email": "sales@hubnguyenhue.vn",
+      "stage": "New",
+      "expectedRevenue": 55000000,
+      "source": "Event",
+      "createdAt": "2026-06-20"
+    },
+    {
+      "id": 7,
+      "odooModel": "crm.lead",
+      "name": "[Wholesale] Mekong Brews & Bites",
+      "partnerName": "Mekong Brews & Bites",
+      "city": "Can Tho",
+      "venueType": "Restaurant",
+      "contact": "Quan Dang",
+      "email": "sales@mekongbrewsbites.vn",
+      "stage": "Qualified",
+      "expectedRevenue": 15000000,
+      "source": "Instagram",
+      "createdAt": "2026-06-24"
+    },
+    {
+      "id": 8,
+      "odooModel": "crm.lead",
+      "name": "[Wholesale] Northside Bottle Co.",
+      "partnerName": "Northside Bottle Co.",
+      "city": "Hanoi",
+      "venueType": "Bottle Shop",
+      "contact": "Tu Pham",
+      "email": "sales@northsidebottleco.vn",
+      "stage": "Proposal",
+      "expectedRevenue": 26000000,
+      "source": "Instagram",
+      "createdAt": "2026-05-15"
+    }
+  ],
+  "accounting": {
+    "invoices": [
+      {
+        "id": 1,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/001",
+        "partner": "Harbor 76",
+        "partnerId": 5,
+        "invoiceDate": "2026-05-02",
+        "dueDate": "2026-05-16",
+        "amount": 7300000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 2,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/002",
+        "partner": "Lighthouse Bistro",
+        "partnerId": 7,
+        "invoiceDate": "2026-05-04",
+        "dueDate": "2026-05-18",
+        "amount": 8640000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 3,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/003",
+        "partner": "Midway Saigon",
+        "partnerId": 1,
+        "invoiceDate": "2026-05-06",
+        "dueDate": "2026-05-20",
+        "amount": 12096000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 4,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/004",
+        "partner": "The Galley Pub",
+        "partnerId": 9,
+        "invoiceDate": "2026-05-09",
+        "dueDate": "2026-05-23",
+        "amount": 11040000,
+        "residual": 11040000,
+        "state": "posted",
+        "paymentState": "not_paid"
+      },
+      {
+        "id": 5,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/005",
+        "partner": "Compass Lounge",
+        "partnerId": 10,
+        "invoiceDate": "2026-05-12",
+        "dueDate": "2026-05-26",
+        "amount": 9408000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 6,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/006",
+        "partner": "Compass Lounge",
+        "partnerId": 10,
+        "invoiceDate": "2026-05-14",
+        "dueDate": "2026-05-28",
+        "amount": 21438000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 7,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/007",
+        "partner": "Lighthouse Bistro",
+        "partnerId": 7,
+        "invoiceDate": "2026-05-16",
+        "dueDate": "2026-05-30",
+        "amount": 12024000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 8,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/008",
+        "partner": "Dockside Grill",
+        "partnerId": 8,
+        "invoiceDate": "2026-05-19",
+        "dueDate": "2026-06-02",
+        "amount": 7464000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 9,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/009",
+        "partner": "Roadhouse Da Nang",
+        "partnerId": 2,
+        "invoiceDate": "2026-05-21",
+        "dueDate": "2026-06-04",
+        "amount": 23988000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 10,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/010",
+        "partner": "Midway Saigon",
+        "partnerId": 1,
+        "invoiceDate": "2026-05-23",
+        "dueDate": "2026-06-06",
+        "amount": 9316000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 11,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/011",
+        "partner": "Mariner Bottle Shop",
+        "partnerId": 6,
+        "invoiceDate": "2026-05-26",
+        "dueDate": "2026-06-09",
+        "amount": 14184000,
+        "residual": 14184000,
+        "state": "posted",
+        "paymentState": "not_paid"
+      },
+      {
+        "id": 12,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/012",
+        "partner": "Anchor Tap House",
+        "partnerId": 4,
+        "invoiceDate": "2026-05-28",
+        "dueDate": "2026-06-11",
+        "amount": 23842000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 13,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/013",
+        "partner": "The Galley Pub",
+        "partnerId": 9,
+        "invoiceDate": "2026-05-31",
+        "dueDate": "2026-06-14",
+        "amount": 10350000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 14,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/014",
+        "partner": "Mariner Bottle Shop",
+        "partnerId": 6,
+        "invoiceDate": "2026-06-03",
+        "dueDate": "2026-06-17",
+        "amount": 12768000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 15,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/015",
+        "partner": "Compass Lounge",
+        "partnerId": 10,
+        "invoiceDate": "2026-06-06",
+        "dueDate": "2026-06-20",
+        "amount": 11520000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 16,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/016",
+        "partner": "Lighthouse Bistro",
+        "partnerId": 7,
+        "invoiceDate": "2026-06-09",
+        "dueDate": "2026-06-23",
+        "amount": 15220000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 17,
+        "odooModel": "account.move",
+        "moveType": "out_invoice",
+        "number": "INV/2026/017",
+        "partner": "Anchor Tap House",
+        "partnerId": 4,
+        "invoiceDate": "2026-06-16",
+        "dueDate": "2026-06-30",
+        "amount": 19332000,
+        "residual": 19332000,
+        "state": "posted",
+        "paymentState": "not_paid"
+      }
+    ],
+    "bills": [
+      {
+        "id": 1,
+        "odooModel": "account.move",
+        "moveType": "in_invoice",
+        "number": "BILL/2026/001",
+        "vendor": "Weyermann Malt VN",
+        "invoiceDate": "2026-05-01",
+        "dueDate": "2026-05-29",
+        "amount": 10118000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 2,
+        "odooModel": "account.move",
+        "moveType": "in_invoice",
+        "number": "BILL/2026/002",
+        "vendor": "SaigonGas CO2",
+        "invoiceDate": "2026-05-06",
+        "dueDate": "2026-06-03",
+        "amount": 29760000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 3,
+        "odooModel": "account.move",
+        "moveType": "in_invoice",
+        "number": "BILL/2026/003",
+        "vendor": "SaigonGas CO2",
+        "invoiceDate": "2026-05-11",
+        "dueDate": "2026-06-08",
+        "amount": 52320000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 4,
+        "odooModel": "account.move",
+        "moveType": "in_invoice",
+        "number": "BILL/2026/004",
+        "vendor": "Lallemand Yeast Asia",
+        "invoiceDate": "2026-05-16",
+        "dueDate": "2026-06-13",
+        "amount": 29120000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 5,
+        "odooModel": "account.move",
+        "moveType": "in_invoice",
+        "number": "BILL/2026/005",
+        "vendor": "Crown Cans & Packaging",
+        "invoiceDate": "2026-05-22",
+        "dueDate": "2026-06-19",
+        "amount": 12580000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 6,
+        "odooModel": "account.move",
+        "moveType": "in_invoice",
+        "number": "BILL/2026/006",
+        "vendor": "Yakima Hops Imports",
+        "invoiceDate": "2026-05-28",
+        "dueDate": "2026-06-25",
+        "amount": 114050000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 7,
+        "odooModel": "account.move",
+        "moveType": "in_invoice",
+        "number": "BILL/2026/007",
+        "vendor": "Crown Cans & Packaging",
+        "invoiceDate": "2026-06-04",
+        "dueDate": "2026-07-02",
+        "amount": 7800000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 8,
+        "odooModel": "account.move",
+        "moveType": "in_invoice",
+        "number": "BILL/2026/008",
+        "vendor": "Yakima Hops Imports",
+        "invoiceDate": "2026-06-11",
+        "dueDate": "2026-07-09",
+        "amount": 104050000,
+        "residual": 0,
+        "state": "posted",
+        "paymentState": "paid"
+      },
+      {
+        "id": 9,
+        "odooModel": "account.move",
+        "moveType": "in_invoice",
+        "number": "BILL/2026/009",
+        "vendor": "Lallemand Yeast Asia",
+        "invoiceDate": "2026-06-16",
+        "dueDate": "2026-07-14",
+        "amount": 16000000,
+        "residual": 16000000,
+        "state": "posted",
+        "paymentState": "not_paid"
+      },
+      {
+        "id": 10,
+        "odooModel": "account.move",
+        "moveType": "in_invoice",
+        "number": "BILL/2026/010",
+        "vendor": "Lallemand Yeast Asia",
+        "invoiceDate": "2026-06-21",
+        "dueDate": "2026-07-19",
+        "amount": 20480000,
+        "residual": 20480000,
+        "state": "posted",
+        "paymentState": "not_paid"
+      }
+    ],
+    "arOpen": {
+      "count": 3,
+      "amount": 44556000
+    },
+    "apOpen": {
+      "count": 2,
+      "amount": 36480000
+    },
+    "cashIn": 859551000,
+    "cashOut": 359798000,
+    "vatCollected": 76390000
+  },
+  "planning": [
+    {
+      "id": 1,
+      "odooModel": "planning.slot",
+      "date": "2026-06-30",
+      "role": "Bartender",
+      "person": "Phuc",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#F7C600",
+      "fest": false
+    },
+    {
+      "id": 2,
+      "odooModel": "planning.slot",
+      "date": "2026-06-30",
+      "role": "Server",
+      "person": "Tu",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#57B947",
+      "fest": false
+    },
+    {
+      "id": 3,
+      "odooModel": "planning.slot",
+      "date": "2026-06-30",
+      "role": "Kitchen",
+      "person": "Phuc",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#EE7A30",
+      "fest": false
+    },
+    {
+      "id": 4,
+      "odooModel": "planning.slot",
+      "date": "2026-06-30",
+      "role": "Manager",
+      "person": "Linh",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#8E5CC4",
+      "fest": false
+    },
+    {
+      "id": 5,
+      "odooModel": "planning.slot",
+      "date": "2026-07-01",
+      "role": "Bartender",
+      "person": "Vy",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#F7C600",
+      "fest": false
+    },
+    {
+      "id": 6,
+      "odooModel": "planning.slot",
+      "date": "2026-07-01",
+      "role": "Server",
+      "person": "Khoa",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#57B947",
+      "fest": false
+    },
+    {
+      "id": 7,
+      "odooModel": "planning.slot",
+      "date": "2026-07-01",
+      "role": "Kitchen",
+      "person": "Khoa",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#EE7A30",
+      "fest": false
+    },
+    {
+      "id": 8,
+      "odooModel": "planning.slot",
+      "date": "2026-07-01",
+      "role": "Manager",
+      "person": "Mai",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#8E5CC4",
+      "fest": false
+    },
+    {
+      "id": 9,
+      "odooModel": "planning.slot",
+      "date": "2026-07-02",
+      "role": "Bartender",
+      "person": "Vy",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#F7C600",
+      "fest": false
+    },
+    {
+      "id": 10,
+      "odooModel": "planning.slot",
+      "date": "2026-07-02",
+      "role": "Server",
+      "person": "Tu",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#57B947",
+      "fest": false
+    },
+    {
+      "id": 11,
+      "odooModel": "planning.slot",
+      "date": "2026-07-02",
+      "role": "Kitchen",
+      "person": "Linh",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#EE7A30",
+      "fest": false
+    },
+    {
+      "id": 12,
+      "odooModel": "planning.slot",
+      "date": "2026-07-02",
+      "role": "Manager",
+      "person": "Phuc",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#8E5CC4",
+      "fest": false
+    },
+    {
+      "id": 13,
+      "odooModel": "planning.slot",
+      "date": "2026-07-03",
+      "role": "Bartender",
+      "person": "Lan",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#F7C600",
+      "fest": false
+    },
+    {
+      "id": 14,
+      "odooModel": "planning.slot",
+      "date": "2026-07-03",
+      "role": "Server",
+      "person": "Trang",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#57B947",
+      "fest": false
+    },
+    {
+      "id": 15,
+      "odooModel": "planning.slot",
+      "date": "2026-07-03",
+      "role": "Kitchen",
+      "person": "Nam",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#EE7A30",
+      "fest": false
+    },
+    {
+      "id": 16,
+      "odooModel": "planning.slot",
+      "date": "2026-07-03",
+      "role": "Manager",
+      "person": "Lan",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#8E5CC4",
+      "fest": false
+    },
+    {
+      "id": 17,
+      "odooModel": "planning.slot",
+      "date": "2026-07-04",
+      "role": "Bartender",
+      "person": "Nam",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#F7C600",
+      "fest": true
+    },
+    {
+      "id": 18,
+      "odooModel": "planning.slot",
+      "date": "2026-07-04",
+      "role": "Bartender",
+      "person": "Long",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#F7C600",
+      "fest": true
+    },
+    {
+      "id": 19,
+      "odooModel": "planning.slot",
+      "date": "2026-07-04",
+      "role": "Server",
+      "person": "Nam",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#57B947",
+      "fest": true
+    },
+    {
+      "id": 20,
+      "odooModel": "planning.slot",
+      "date": "2026-07-04",
+      "role": "Server",
+      "person": "Phuc",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#57B947",
+      "fest": true
+    },
+    {
+      "id": 21,
+      "odooModel": "planning.slot",
+      "date": "2026-07-04",
+      "role": "Server",
+      "person": "Khoa",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#57B947",
+      "fest": true
+    },
+    {
+      "id": 22,
+      "odooModel": "planning.slot",
+      "date": "2026-07-04",
+      "role": "Brewer",
+      "person": "Khoa",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#2E9BD6",
+      "fest": true
+    },
+    {
+      "id": 23,
+      "odooModel": "planning.slot",
+      "date": "2026-07-04",
+      "role": "Kitchen",
+      "person": "Linh",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#EE7A30",
+      "fest": true
+    },
+    {
+      "id": 24,
+      "odooModel": "planning.slot",
+      "date": "2026-07-04",
+      "role": "Kitchen",
+      "person": "Mai",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#EE7A30",
+      "fest": true
+    },
+    {
+      "id": 25,
+      "odooModel": "planning.slot",
+      "date": "2026-07-04",
+      "role": "Manager",
+      "person": "Linh",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#8E5CC4",
+      "fest": true
+    },
+    {
+      "id": 26,
+      "odooModel": "planning.slot",
+      "date": "2026-07-05",
+      "role": "Bartender",
+      "person": "Linh",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#F7C600",
+      "fest": true
+    },
+    {
+      "id": 27,
+      "odooModel": "planning.slot",
+      "date": "2026-07-05",
+      "role": "Bartender",
+      "person": "Khoa",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#F7C600",
+      "fest": true
+    },
+    {
+      "id": 28,
+      "odooModel": "planning.slot",
+      "date": "2026-07-05",
+      "role": "Server",
+      "person": "Trang",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#57B947",
+      "fest": true
+    },
+    {
+      "id": 29,
+      "odooModel": "planning.slot",
+      "date": "2026-07-05",
+      "role": "Server",
+      "person": "Khoa",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#57B947",
+      "fest": true
+    },
+    {
+      "id": 30,
+      "odooModel": "planning.slot",
+      "date": "2026-07-05",
+      "role": "Server",
+      "person": "Khoa",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#57B947",
+      "fest": true
+    },
+    {
+      "id": 31,
+      "odooModel": "planning.slot",
+      "date": "2026-07-05",
+      "role": "Brewer",
+      "person": "Trang",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#2E9BD6",
+      "fest": true
+    },
+    {
+      "id": 32,
+      "odooModel": "planning.slot",
+      "date": "2026-07-05",
+      "role": "Kitchen",
+      "person": "Khoa",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#EE7A30",
+      "fest": true
+    },
+    {
+      "id": 33,
+      "odooModel": "planning.slot",
+      "date": "2026-07-05",
+      "role": "Kitchen",
+      "person": "Tu",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#EE7A30",
+      "fest": true
+    },
+    {
+      "id": 34,
+      "odooModel": "planning.slot",
+      "date": "2026-07-05",
+      "role": "Manager",
+      "person": "Khoa",
+      "start": "12:00",
+      "end": "23:00",
+      "color": "#8E5CC4",
+      "fest": true
+    },
+    {
+      "id": 35,
+      "odooModel": "planning.slot",
+      "date": "2026-07-06",
+      "role": "Bartender",
+      "person": "Khoa",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#F7C600",
+      "fest": false
+    },
+    {
+      "id": 36,
+      "odooModel": "planning.slot",
+      "date": "2026-07-06",
+      "role": "Server",
+      "person": "Long",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#57B947",
+      "fest": false
+    },
+    {
+      "id": 37,
+      "odooModel": "planning.slot",
+      "date": "2026-07-06",
+      "role": "Kitchen",
+      "person": "Lan",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#EE7A30",
+      "fest": false
+    },
+    {
+      "id": 38,
+      "odooModel": "planning.slot",
+      "date": "2026-07-06",
+      "role": "Manager",
+      "person": "Tu",
+      "start": "16:00",
+      "end": "23:00",
+      "color": "#8E5CC4",
+      "fest": false
+    }
+  ],
+  "todos": [
+    {
+      "id": 1,
+      "odooModel": "project.task",
+      "title": "Order Citra & Galaxy hops for July brews",
+      "project": "Procurement",
+      "priority": "High",
+      "assignee": "Khoa",
+      "stage": "In Progress",
+      "due": "2026-06-27"
+    },
+    {
+      "id": 2,
+      "odooModel": "project.task",
+      "title": "Reply to Coastline Beer Garden wholesale enquiry",
+      "project": "Sales",
+      "priority": "High",
+      "assignee": "Tu",
+      "stage": "In Progress",
+      "due": "2026-07-03"
+    },
+    {
+      "id": 3,
+      "odooModel": "project.task",
+      "title": "Design BBQ & Brews Fest poster",
+      "project": "Marketing",
+      "priority": "Medium",
+      "assignee": "Long",
+      "stage": "In Progress",
+      "due": "2026-07-11"
+    },
+    {
+      "id": 4,
+      "odooModel": "project.task",
+      "title": "Service FV3 glycol cooling",
+      "project": "Brewery Ops",
+      "priority": "High",
+      "assignee": "Lan",
+      "stage": "In Progress",
+      "due": "2026-07-11"
+    },
+    {
+      "id": 5,
+      "odooModel": "project.task",
+      "title": "Restock 330ml cans (below reorder point)",
+      "project": "Procurement",
+      "priority": "Medium",
+      "assignee": "Long",
+      "stage": "In Progress",
+      "due": "2026-06-28"
+    },
+    {
+      "id": 6,
+      "odooModel": "project.task",
+      "title": "Schedule Space Pirate brew (low stock)",
+      "project": "Brewery Ops",
+      "priority": "High",
+      "assignee": "Trang",
+      "stage": "To Do",
+      "due": "2026-07-03"
+    },
+    {
+      "id": 7,
+      "odooModel": "project.task",
+      "title": "Reconcile June bank statement",
+      "project": "Finance",
+      "priority": "Medium",
+      "assignee": "Linh",
+      "stage": "To Do",
+      "due": "2026-06-28"
+    },
+    {
+      "id": 8,
+      "odooModel": "project.task",
+      "title": "Follow up unpaid invoices (Roadhouse, Harbor 76)",
+      "project": "Finance",
+      "priority": "High",
+      "assignee": "Trang",
+      "stage": "To Do",
+      "due": "2026-06-27"
+    },
+    {
+      "id": 9,
+      "odooModel": "project.task",
+      "title": "Update taproom menu boards",
+      "project": "Taproom",
+      "priority": "Low",
+      "assignee": "Vy",
+      "stage": "To Do",
+      "due": "2026-07-06"
+    },
+    {
+      "id": 10,
+      "odooModel": "project.task",
+      "title": "Onboard new bartender",
+      "project": "Taproom",
+      "priority": "Low",
+      "assignee": "Linh",
+      "stage": "Done",
+      "due": "2026-06-30"
+    },
+    {
+      "id": 11,
+      "odooModel": "project.task",
+      "title": "Send Beer Club July newsletter",
+      "project": "Marketing",
+      "priority": "Medium",
+      "assignee": "Lan",
+      "stage": "Done",
+      "due": "2026-07-12"
+    },
+    {
+      "id": 12,
+      "odooModel": "project.task",
+      "title": "Submit e-invoice provider paperwork",
+      "project": "Finance",
+      "priority": "Medium",
+      "assignee": "Tu",
+      "stage": "Done",
+      "due": "2026-07-02"
+    }
+  ],
+  "discuss": [
+    {
+      "name": "general",
+      "desc": "Whole-team announcements",
+      "members": 14,
+      "messages": [
+        {
+          "author": "Quan (Owner)",
+          "time": "2026-06-30 18:20",
+          "text": "Great month, team! BBQ & Brews Fest this weekend — let's make it the best one yet."
+        },
+        {
+          "author": "Mai (Manager)",
+          "time": "2026-06-30 18:25",
+          "text": "Shifts are posted in Planning. Extra hands Fri–Sun."
+        }
+      ]
+    },
+    {
+      "name": "brewing",
+      "desc": "Brewery operations & batches",
+      "members": 4,
+      "messages": [
+        {
+          "author": "Khoa (Brewer)",
+          "time": "2026-06-29 09:10",
+          "text": "FV1 Dark Horse hit FG 1.012 — packaging Thursday."
+        },
+        {
+          "author": "Long (Brewer)",
+          "time": "2026-06-29 09:30",
+          "text": "Space Pirate stock is low — scheduling a 400L batch Monday."
+        }
+      ]
+    },
+    {
+      "name": "taproom-pos",
+      "desc": "Taproom & POS floor",
+      "members": 6,
+      "messages": [
+        {
+          "author": "Lan (Bar)",
+          "time": "2026-06-30 22:50",
+          "text": "Closed session: 11.8M VND, cash counted & matched."
+        },
+        {
+          "author": "Tu (Bar)",
+          "time": "2026-06-30 23:02",
+          "text": "QR self-order working great at tables 5–9."
+        }
+      ]
+    },
+    {
+      "name": "sales-wholesale",
+      "desc": "Wholesale accounts & pipeline",
+      "members": 3,
+      "messages": [
+        {
+          "author": "Nam (Sales)",
+          "time": "2026-06-29 14:15",
+          "text": "Anchor Tap House wants 4 kegs Hoppy Monster + 5 cases Mango this week."
+        },
+        {
+          "author": "Trang (Sales)",
+          "time": "2026-06-29 15:00",
+          "text": "Coastline Beer Garden moved to Proposal — sending samples."
+        }
+      ]
+    },
+    {
+      "name": "management",
+      "desc": "Owners & managers",
+      "members": 3,
+      "messages": [
+        {
+          "author": "Mai (Manager)",
+          "time": "2026-06-30 21:05",
+          "text": "AI daily report is in. Receivables to chase: Roadhouse, Harbor 76."
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "odooModel": "event.event",
+      "title": "BBQ & Brews Fest",
+      "start": "2026-07-04T16:00:00+07:00",
+      "end": "2026-07-05T23:00:00+07:00",
+      "location": "Steersman Taproom, 84 Pham Viet Chanh",
+      "type": "Festival",
+      "status": "Upcoming",
+      "desc": "Two days of low-and-slow BBQ, the full beer & hard-soda lineup on tap (including taproom exclusives), and live music both nights. Free entry."
+    },
+    {
+      "id": 2,
+      "odooModel": "event.event",
+      "title": "Tap Takeover @ Sailaway Bar",
+      "start": "2026-06-20T18:00:00+07:00",
+      "end": "2026-06-20T23:00:00+07:00",
+      "location": "Sailaway Bar, District 1",
+      "type": "Tap Takeover",
+      "status": "Past",
+      "desc": "Six Steersman lines on tap at Sailaway, first-pint specials."
+    },
+    {
+      "id": 3,
+      "odooModel": "event.event",
+      "title": "Brewery Tour & Tasting",
+      "start": "2026-06-07T15:00:00+07:00",
+      "end": "2026-06-07T17:00:00+07:00",
+      "location": "Steersman Brewery",
+      "type": "Tour",
+      "status": "Past",
+      "desc": "Brewery tour + tasting of 5 lines, the dorm-room-2019 origin story."
+    },
+    {
+      "id": 4,
+      "odooModel": "event.event",
+      "title": "Thirsty Thursday (weekly)",
+      "start": "2026-05-01T16:00:00+07:00",
+      "end": "2026-12-31T23:59:59+07:00",
+      "location": "Steersman Taproom",
+      "type": "Promotion",
+      "status": "Recurring",
+      "desc": "Every Thursday: 20% off all 900ml growlers to take home."
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "odooModel": "whatsapp.message",
+      "channel": "WhatsApp",
+      "direction": "out",
+      "party": "Mariner Bottle Shop",
+      "datetime": "2026-06-13 09:50",
+      "type": "Order confirmation",
+      "status": "Sent",
+      "text": "Hi Mariner Bottle Shop! Steersman confirms order S0018 for 15,984,000 VND. Delivery expected 2026-06-13. Thank you!"
+    },
+    {
+      "id": 2,
+      "odooModel": "whatsapp.message",
+      "channel": "WhatsApp",
+      "direction": "out",
+      "party": "Anchor Tap House",
+      "datetime": "2026-06-16 09:04",
+      "type": "Order confirmation",
+      "status": "Sent",
+      "text": "Hi Anchor Tap House! Steersman confirms order S0019 for 19,332,000 VND. Delivery expected 2026-06-16. Thank you!"
+    },
+    {
+      "id": 3,
+      "odooModel": "whatsapp.message",
+      "channel": "WhatsApp",
+      "direction": "out",
+      "party": "Mariner Bottle Shop",
+      "datetime": "2026-06-18 09:54",
+      "type": "Order confirmation",
+      "status": "Sent",
+      "text": "Hi Mariner Bottle Shop! Steersman confirms order S0020 for 7,884,000 VND. Delivery expected 2026-06-18. Thank you!"
+    },
+    {
+      "id": 4,
+      "odooModel": "whatsapp.message",
+      "channel": "WhatsApp",
+      "direction": "out",
+      "party": "Sailaway Bar",
+      "datetime": "2026-06-21 09:40",
+      "type": "Order confirmation",
+      "status": "Sent",
+      "text": "Hi Sailaway Bar! Steersman confirms order S0021 for 16,176,000 VND. Delivery expected 2026-06-21. Thank you!"
+    },
+    {
+      "id": 5,
+      "odooModel": "whatsapp.message",
+      "channel": "WhatsApp",
+      "direction": "out",
+      "party": "Roadhouse Da Nang",
+      "datetime": "2026-06-24 09:22",
+      "type": "Order confirmation",
+      "status": "Sent",
+      "text": "Hi Roadhouse Da Nang! Steersman confirms order S0022 for 12,584,000 VND. Delivery expected 2026-06-25. Thank you!"
+    },
+    {
+      "id": 6,
+      "odooModel": "whatsapp.message",
+      "channel": "WhatsApp",
+      "direction": "out",
+      "party": "Dockside Grill",
+      "datetime": "2026-06-27 09:29",
+      "type": "Order confirmation",
+      "status": "Sent",
+      "text": "Hi Dockside Grill! Steersman confirms order S0023 for 19,488,000 VND. Delivery expected 2026-06-29. Thank you!"
+    },
+    {
+      "id": 7,
+      "odooModel": "whatsapp.message",
+      "channel": "WhatsApp",
+      "direction": "out",
+      "party": "The Galley Pub",
+      "datetime": "2026-05-23 10:30",
+      "type": "Payment reminder",
+      "status": "Sent",
+      "text": "Dear The Galley Pub, the invoice for order S0004 (11,040,000 VND) is now due. Kindly arrange payment. Thank you!"
+    },
+    {
+      "id": 8,
+      "odooModel": "whatsapp.message",
+      "channel": "WhatsApp",
+      "direction": "out",
+      "party": "Mariner Bottle Shop",
+      "datetime": "2026-06-09 10:30",
+      "type": "Payment reminder",
+      "status": "Sent",
+      "text": "Dear Mariner Bottle Shop, the invoice for order S0011 (14,184,000 VND) is now due. Kindly arrange payment. Thank you!"
+    },
+    {
+      "id": 9,
+      "odooModel": "whatsapp.message",
+      "channel": "WhatsApp",
+      "direction": "out",
+      "party": "Anchor Tap House",
+      "datetime": "2026-06-30 10:30",
+      "type": "Payment reminder",
+      "status": "Sent",
+      "text": "Dear Anchor Tap House, the invoice for order S0019 (19,332,000 VND) is now due. Kindly arrange payment. Thank you!"
+    },
+    {
+      "id": 10,
+      "odooModel": "whatsapp.message",
+      "channel": "WhatsApp",
+      "direction": "out",
+      "party": "Beer Club (42 members)",
+      "datetime": "2026-06-28 17:00",
+      "type": "Promotion",
+      "status": "Sent",
+      "text": "BBQ & Brews Fest Jul 4–5 at the taproom! Live music, low-and-slow BBQ, full beer lineup. Free entry — see you there!"
+    },
+    {
+      "id": 11,
+      "odooModel": "whatsapp.message",
+      "channel": "WhatsApp",
+      "direction": "in",
+      "party": "Anchor Tap House",
+      "datetime": "2026-06-29 14:12",
+      "type": "Order enquiry",
+      "status": "Received",
+      "text": "Do you have Hoppy Monster 20L kegs in stock? We'll take 4 kegs + 5 cases of Mango this week."
+    },
+    {
+      "id": 12,
+      "odooModel": "whatsapp.message",
+      "channel": "WhatsApp",
+      "direction": "out",
+      "party": "Owner (AI report)",
+      "datetime": "2026-06-30 21:00",
+      "type": "AI daily report",
+      "status": "Sent",
+      "text": "Jun 30 report: Taproom revenue 11.8M (+9% d/d). Top sellers: Flying Bees, Dark Horse, Mango. Space Pirate low (18 cans). Suggest scheduling a Space Pirate brew next week."
+    }
+  ]
+}

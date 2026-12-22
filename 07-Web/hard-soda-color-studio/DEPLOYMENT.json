@@ -1,0 +1,39 @@
+{
+  "platform": "Vercel",
+  "productionURL": "https://steersman-hard-soda-color-studio.vercel.app",
+  "deploymentURL": "https://steersman-hard-soda-color-studio-jhd57vmju-jayson3.vercel.app",
+  "deploymentID": "dpl_BFDG9N5MvQEMFDCMYzpLPSrydrjy",
+  "project": "jayson3/steersman-hard-soda-color-studio",
+  "directory": "dist",
+  "verifiedDate": "2026-10-25",
+  "browserChecks": [
+    "English default on new origin",
+    "Dark/light theme",
+    "English/Vietnamese switch",
+    "Reduced studio and fridge glare",
+    "Desktop 1440x1000",
+    "Mobile 390x844",
+    "Production loaded without login",
+    "No browser console errors",
+    "Palette family filters and 216-color grid",
+    "Ink HEX edit survives reload",
+    "Background and ink HSL controls",
+    "Whole-label hue adjustment and restore",
+    "Downloaded SVG geometry unchanged with edited ink",
+    "Downloaded CSV has all 91 color rows",
+    "Production color editor and 124-palette library verified"
+  ],
+  "labelSourceSHA256": "dc42346a551343e0cf9ef5770399313038d629366f7b59b56e3c2d5ebaef5cda",
+  "features": {
+    "palettes": 124,
+    "singleColors": 216,
+    "colorCodeExportRows": 91,
+    "inkCountsByFlavor": {
+      "peach": 20,
+      "tropical": 25,
+      "mango": 24,
+      "guava": 18
+    },
+    "editing": "Background HSL, individual vector ink colors, whole-label HSL"
+  }
+}

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Steersman Brewery — Craft Beer & Hard Soda · Saigon</title>
+<meta name="description" content="Steersman Brewery — craft beer and hard sodas brewed in Saigon since 2019. Visit the taproom on Pham Viet Chanh." />
+<style>
+  @font-face { font-family:"Bronco"; src:url("assets/Bronco.ttf") format("truetype"); font-display:swap; }
+  :root{
+    --bg:#0E0D0B; --bg2:#14120E; --panel:#1A1713; --border:#332C22;
+    --cream:#F4ECD8; --muted:#B0A48C; --yellow:#F7C600; --ink:#161310;
+    --display:"Bronco","Arial Narrow",system-ui,sans-serif;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--cream);font-family:var(--sans);line-height:1.6;overflow-x:hidden}
+  h1,h2,h3,h4{font-family:var(--display);font-weight:400;letter-spacing:1px;margin:0;line-height:1}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+  .btn{display:inline-block;font-family:var(--display);font-size:19px;letter-spacing:1px;padding:12px 26px;border-radius:6px;cursor:pointer;border:2px solid var(--yellow);transition:.15s}
+  .btn.solid{background:var(--yellow);color:var(--ink)}
+  .btn.solid:hover{background:#ffd83a}
+  .btn.ghost{background:transparent;color:var(--cream)}
+  .btn.ghost:hover{background:var(--yellow);color:var(--ink)}
+  .eyebrow{font-family:var(--sans);text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:700;color:var(--yellow)}
+
+  /* age gate */
+  #gate{position:fixed;inset:0;z-index:100;background:radial-gradient(circle at 50% 30%,#1a1610,#0b0a08);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}
+  #gate .box{max-width:440px}
+  #gate img{height:70px;margin:0 auto 20px}
+  #gate h2{font-size:40px;margin-bottom:8px}
+  #gate p{color:var(--muted);margin:0 0 22px}
+  #gate .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  #gate .no{color:var(--muted);border-color:var(--border)}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:40;background:rgba(14,13,11,.82);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+  nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+  nav img{height:34px}
+  nav .links{display:flex;gap:22px;margin-left:auto;font-size:14px;text-transform:uppercase;letter-spacing:1.5px}
+  nav .links a{color:var(--muted)} nav .links a:hover{color:var(--cream)}
+  nav .cta{margin-left:8px}
+  @media(max-width:760px){nav .links{display:none}}
+
+  /* hero */
+  .hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden;
+    background:
+      radial-gradient(1200px 600px at 78% 12%,rgba(247,198,0,.12),transparent 60%),
+      radial-gradient(900px 500px at 10% 90%,rgba(46,155,214,.10),transparent 60%),
+      repeating-linear-gradient(135deg,rgba(255,255,255,.015) 0 2px,transparent 2px 9px),
+      var(--bg)}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:center;padding-top:40px;padding-bottom:40px}
+  .hero h1{font-size:clamp(52px,9vw,120px);letter-spacing:2px}
+  .hero .tint{color:var(--yellow)}
+  .hero p.lead{font-size:19px;color:var(--cream);max-width:46ch;margin:18px 0 10px}
+  .hero .sub{color:var(--muted);margin-bottom:26px}
+  .hero .row{display:flex;gap:14px;flex-wrap:wrap}
+  .fleet{position:relative;height:440px}
+  .fleet img{position:absolute;height:360px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55));animation:bob 6s ease-in-out infinite}
+  .fleet img:nth-child(1){left:6%;top:30px;height:400px;z-index:3}
+  .fleet img:nth-child(2){left:40%;top:0;height:430px;z-index:2;animation-delay:.6s}
+  .fleet img:nth-child(3){left:2%;top:120px;height:300px;z-index:1;opacity:.9;animation-delay:1.2s}
+  .fleet img:nth-child(4){right:-2%;top:90px;height:330px;z-index:1;opacity:.9;animation-delay:1.8s}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.fleet{height:300px;margin-top:10px}.fleet img{height:250px!important}}
+
+  /* marquee */
+  .marquee{background:var(--yellow);color:var(--ink);font-family:var(--display);letter-spacing:2px;font-size:20px;padding:10px 0;white-space:nowrap;overflow:hidden}
+  .marquee div{display:inline-block;animation:scroll 26s linear infinite}
+  .marquee span{margin:0 26px}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  section.block{padding:84px 0}
+  .head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:34px;flex-wrap:wrap}
+  .head h2{font-size:clamp(34px,5vw,60px)}
+  .head p{color:var(--muted);max-width:52ch;margin:6px 0 0}
+
+  /* filter */
+  .filter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+  .filter button{background:transparent;border:1px solid var(--border);color:var(--muted);font-family:var(--sans);font-size:13px;letter-spacing:1px;text-transform:uppercase;padding:8px 15px;border-radius:999px;cursor:pointer}
+  .filter button.on{background:var(--yellow);color:var(--ink);border-color:var(--yellow);font-weight:700}
+
+  /* drink grid */
+  .drinks{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  @media(max-width:960px){.drinks{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.drinks{grid-template-columns:1fr}}
+  .drink{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:16px;position:relative;overflow:hidden;transition:.18s}
+  .drink:hover{transform:translateY(-4px);border-color:var(--accent)}
+  .drink .glow{position:absolute;inset:-40% 30% auto -20%;height:220px;background:radial-gradient(closest-side,var(--accent),transparent);opacity:.16;pointer-events:none}
+  .drink .shot{height:190px;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+  .drink .shot img{height:190px;object-fit:contain;filter:drop-shadow(0 14px 18px rgba(0,0,0,.5))}
+  .drink .noimg{height:190px;border-radius:12px;display:flex;align-items:flex-end;padding:14px;font-family:var(--display);font-size:26px;color:#0009;background:linear-gradient(160deg,var(--accent),#0000)}
+  .drink h3{font-size:24px;margin-bottom:2px}
+  .drink .style{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:1px}
+  .chips{display:flex;gap:6px;margin:10px 0}
+  .chip{font-size:11px;font-weight:700;letter-spacing:.5px;border:1px solid var(--border);border-radius:6px;padding:3px 8px;color:var(--cream)}
+  .chip.acc{background:var(--accent);color:#0009;border-color:transparent}
+  .drink .tag{color:var(--muted);font-size:13px;min-height:38px}
+  .prices{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;border-top:1px dashed var(--border);padding-top:8px}
+  .prices b{font-family:var(--display);font-size:18px;color:var(--yellow)}
+  .prices .p small{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:1px}
+  .exclusive{position:absolute;top:12px;right:12px;background:var(--ink);color:var(--yellow);border:1px solid var(--yellow);font-size:10px;font-weight:700;letter-spacing:1px;padding:3px 8px;border-radius:999px;text-transform:uppercase;z-index:2}
+
+  /* taproom */
+  .tap{background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+  .tapgrid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  @media(max-width:820px){.tapgrid{grid-template-columns:1fr}}
+  .hours{width:100%;border-collapse:collapse}
+  .hours td{padding:9px 0;border-bottom:1px solid var(--border);font-size:15px}
+  .hours td:last-child{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+  .hours tr.now td{color:var(--yellow)}
+  .info li{margin:8px 0;list-style:none;padding-left:26px;position:relative}
+  .info li:before{content:"⚓";position:absolute;left:0;color:var(--yellow)}
+  .info ul{padding:0;margin:14px 0 0}
+
+  /* events */
+  .cards{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}
+  @media(max-width:820px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--border);border-left:4px solid var(--yellow);border-radius:14px;padding:22px}
+  .card .when{color:var(--yellow);font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:13px}
+  .card h3{font-size:30px;margin:6px 0}
+
+  /* story / awards */
+  .awards{display:flex;gap:14px;flex-wrap:wrap;margin-top:20px}
+  .award{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:14px 16px;min-width:210px}
+  .award .medal{font-family:var(--display);font-size:20px;color:var(--yellow)}
+
+  /* wholesale */
+  .whole{background:
+      radial-gradient(700px 400px at 85% 20%,rgba(247,198,0,.14),transparent 60%),var(--bg2);
+    border-top:1px solid var(--border)}
+  .whole .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+  @media(max-width:820px){.whole .wrap{grid-template-columns:1fr}}
+
+  footer{background:#0a0908;border-top:1px solid var(--border);padding:50px 0 40px;color:var(--muted);font-size:14px}
+  footer .grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:24px}
+  @media(max-width:760px){footer .grid{grid-template-columns:1fr}}
+  footer h4{font-family:var(--sans);text-transform:uppercase;letter-spacing:2px;font-size:12px;color:var(--cream);margin-bottom:10px}
+  footer a{color:var(--muted)} footer a:hover{color:var(--yellow)}
+  footer img{height:40px;margin-bottom:12px}
+  .rd{margin-top:26px;padding-top:18px;border-top:1px solid var(--border);font-size:12px;color:#7c735f;text-align:center}
+</style>
+</head>
+<body>
+
+<!-- AGE GATE -->
+<div id="gate">
+  <div class="box">
+    <img src="assets/logo-steersman.png" alt="Steersman" />
+    <h2>ARE YOU 18 OR OLDER?</h2>
+    <p>You must be of legal drinking age to enter Steersman Brewery.</p>
+    <div class="row">
+      <button class="btn solid" onclick="enter()">I'm 18 or older</button>
+      <a class="btn ghost no" href="https://www.google.com">Leave</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="wrap">
+    <a href="#top"><img src="assets/logo-steersman.png" alt="Steersman Brewery" /></a>
+    <div class="links">
+      <a href="#drinks">Drinks</a>
+      <a href="#taproom">Taproom</a>
+      <a href="#events">Events</a>
+      <a href="#story">About</a>
+      <a href="#wholesale">Wholesale</a>
+    </div>
+    <a class="btn solid cta" href="#taproom" style="font-size:15px;padding:9px 18px">Visit Taproom</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Craft Beer &amp; Hard Soda · Saigon</div>
+      <h1>BREWED TO<br><span class="tint">STEER BY.</span></h1>
+      <p class="lead">Independent craft beer and hard sodas, poured straight from the tanks on Pham Viet Chanh. Brewed in Saigon since 2019.</p>
+      <p class="sub">Four craft beers. Four hard sodas. Taproom exclusives you won't find anywhere else.</p>
+      <div class="row">
+        <a class="btn solid" href="#taproom">Visit the Taproom</a>
+        <a class="btn ghost" href="#wholesale">Wholesale</a>
+      </div>
+    </div>
+    <div class="fleet" id="fleet"></div>
+  </div>
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee"><div id="mq"></div></div>
+
+<!-- DRINKS -->
+<section class="block" id="drinks">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">The Lineup</div><h2>WHAT'S ON</h2></div>
+      <p>Prices in thousand VND. ABV &amp; IBU per the current menu. Taproom exclusives are only poured at the bar.</p>
+    </div>
+    <div class="filter" id="filter"></div>
+    <div class="drinks" id="grid"></div>
+  </div>
+</section>
+
+<!-- TAPROOM -->
+<section class="block tap" id="taproom">
+  <div class="wrap tapgrid">
+    <div>
+      <div class="eyebrow">Visit Us</div>
+      <h2 style="font-size:clamp(34px,5vw,56px);margin:6px 0 14px">THE TAPROOM</h2>
+      <p style="color:var(--muted);max-width:46ch">Steersman started as a dorm-room project in 2019. Today the taproom is where it all comes together — beer poured straight from the tanks, hard sodas over ice, and a crew that loves to talk brewing.</p>
+      <ul class="info">
+        <li>Fresh-from-the-tank pours</li>
+        <li>Full craft beer &amp; hard soda lineup</li>
+        <li>Taproom-exclusive brews</li>
+        <li>Cash &amp; QR bank transfer</li>
+      </ul>
+      <p style="margin-top:18px">
+        <b style="color:var(--cream)">84 Pham Viet Chanh</b>, Thanh My Tay, Ho Chi Minh City<br>
+        <a href="tel:+84767601869" style="color:var(--yellow)">+84 76 760 1869</a> ·
+        <a href="https://www.google.com/maps/search/?api=1&query=Steersman+Brewery+84+Pham+Viet+Chanh+Ho+Chi+Minh+City" style="color:var(--yellow)">Get directions →</a>
+      </p>
+    </div>
+    <div>
+      <div class="card" style="border-left-color:var(--yellow)">
+        <div class="eyebrow">Opening Hours</div>
+        <table class="hours" id="hours"></table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="block" id="events">
+  <div class="wrap">
+    <div class="head"><div><div class="eyebrow">On Now &amp; Coming Up</div><h2>EVENTS</h2></div></div>
+    <div class="cards">
+      <div class="card">
+        <div class="when">Fri–Sat · Jul 4–5, 2026</div>
+        <h3>BBQ &amp; Brews Fest</h3>
+        <p style="color:var(--muted)">Two days of low-and-slow BBQ, the full beer &amp; hard-soda lineup on tap (including taproom exclusives), and live music both nights. Free entry — come hungry.</p>
+        <a class="btn ghost" href="#taproom" style="font-size:15px;padding:9px 18px;margin-top:6px">Plan your visit</a>
+      </div>
+      <div class="card" style="border-left-color:#57B947">
+        <div class="when" style="color:#8fe07f">Every Thursday</div>
+        <h3>Thirsty Thursday</h3>
+        <p style="color:var(--muted)">20% off all 900ml growlers to take home. Fill up before the weekend.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="block tap" id="story">
+  <div class="wrap">
+    <div class="head"><div><div class="eyebrow">Since 2019</div><h2>OUR STORY</h2></div></div>
+    <p style="max-width:64ch;color:var(--cream);font-size:18px">What began as a dorm-room experiment in 2019 grew into an independent Saigon brewery. We brew craft beer and hard sodas we actually want to drink — balanced, fresh, and built for the heat — and we pour them straight from the tanks at our taproom.</p>
+    <div class="awards">
+      <div class="award"><div class="medal">🥈 Silver</div>Dark Horse — Asia Beer Championship 2022 &amp; 2023</div>
+      <div class="award"><div class="medal">🏅 Chairman's Selection</div>Flying Bees — Asia Beer Championship 2022</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHOLESALE -->
+<section class="block whole" id="wholesale">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">For Venues</div>
+      <h2 style="font-size:clamp(34px,5vw,56px);margin:6px 0 12px">POUR STEERSMAN</h2>
+      <p style="color:var(--muted);max-width:48ch">Bars, restaurants and bottle shops — put fresh Steersman on your menu. Kegs and cans, delivered across Saigon, Da Nang and Hanoi.</p>
+    </div>
+    <div style="text-align:center">
+      <a class="btn solid" href="mailto:sales@steersman-brewery.com?subject=Wholesale%20enquiry" style="font-size:22px">Become a stockist</a>
+      <p style="color:var(--muted);margin-top:12px;font-size:14px">or email <a href="mailto:sales@steersman-brewery.com" style="color:var(--yellow)">sales@steersman-brewery.com</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap grid">
+    <div>
+      <img src="assets/logo-steersman.png" alt="Steersman" />
+      <p>Independent craft beer &amp; hard soda, brewed in Saigon since 2019.</p>
+    </div>
+    <div>
+      <h4>Visit</h4>
+      84 Pham Viet Chanh<br>Thanh My Tay, Ho Chi Minh City<br>
+      <a href="tel:+84767601869">+84 76 760 1869</a>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <a href="https://www.instagram.com/steersmanbrewery/">Instagram</a><br>
+      <a href="mailto:info@steersman-brewery.com">info@steersman-brewery.com</a><br>
+      <a href="mailto:sales@steersman-brewery.com">Wholesale</a>
+    </div>
+  </div>
+  <div class="wrap rd">Please drink responsibly. Not for sale to persons under 18. © 2026 Steersman Brewery.</div>
+</footer>
+
+<script>
+const DRINKS = [
+  {slug:"flying-bees",name:"Flying Bees",style:"Honey Ale",cat:"beer",abv:4.9,ibu:13,prices:[55,85,220],img:"assets/flying-bees.png",accent:"#F7C600",tag:"Brewed with premium honey — a gentle malt sweetness and a delicious honey finish.",excl:false},
+  {slug:"dark-horse",name:"Dark Horse",style:"Brown Ale",cat:"beer",abv:5.5,ibu:25,prices:[55,85,220],img:"assets/dark-horse.png",accent:"#EE7A30",tag:"Toffee and coffee, balanced with a dry finish. Two-time Silver medallist.",excl:false},
+  {slug:"hoppy-monster",name:"Hoppy Monster",style:"Session IPA",cat:"beer",abv:6.0,ibu:45,prices:[60,95,245],img:"assets/hoppy-monster.png",accent:"#57B947",tag:"A monster of hops — citrus, grapefruit and tropical fruit, still easy to chase.",excl:false},
+  {slug:"space-pirate",name:"Space Pirate",style:"Galaxy Hopped Lager",cat:"beer",abv:4.2,ibu:20,prices:[60,95,245],img:"assets/space-pirate.png",accent:"#8E5CC4",tag:"A crisp lager under galaxy-hop sails — tropical aroma with peach notes.",excl:false},
+  {slug:"easy-voyage",name:"Easy Voyage",style:"Pilsner",cat:"beer",abv:5.0,ibu:16,prices:[40,50,130],img:null,accent:"#E9CE6B",tag:"Our crisp, clean house pilsner. Refreshing and highly sessionable.",excl:true},
+  {slug:"mango",name:"Mango",style:"Hard Soda",cat:"soda",abv:5.0,ibu:null,prices:[50,75,195],img:"assets/mango.png",accent:"#D8392F",tag:"Fresh ripe mango with a lime kick. Juicy and fizzy.",excl:false},
+  {slug:"pink-guava",name:"Pink Guava",style:"Hard Soda",cat:"soda",abv:5.0,ibu:null,prices:[50,75,195],img:"assets/pink-guava.png",accent:"#E8557E",tag:"Pink guava with a bubble-gum lift. Gentle and well carbonated.",excl:false},
+  {slug:"tropical-punch",name:"Tropical Punch",style:"Hard Soda",cat:"soda",abv:6.9,ibu:null,prices:[55,85,220],img:"assets/tropical-punch.png",accent:"#2E9BD6",tag:"Lychee and tropical fruit, dialled up. Refreshing and light-bodied.",excl:false},
+  {slug:"peach",name:"Peach",style:"Hard Soda",cat:"soda",abv:5.5,ibu:null,prices:[50,75,195],img:"assets/peach.png",accent:"#F2934F",tag:"Sun-ripe peach, soft and easy. Perfect for lazy afternoons.",excl:false},
+  {slug:"yuzu-lemon",name:"Yuzu Lemon",style:"Hard Soda",cat:"soda",abv:7.9,ibu:null,prices:[55,85,220],img:null,accent:"#E4D24A",tag:"Bright yuzu and fresh lemon with a clean tart edge. Taproom only.",excl:true},
+  {slug:"hop-water",name:"Hop Water",style:"Seltzer · Non-Alcoholic",cat:"na",abv:0,ibu:null,prices:[null,30,null],img:null,accent:"#7FB7A6",tag:"Dry-hopped sparkling water. Zero alcohol, all aroma.",excl:true},
+];
+const SIZES = ["Glass","Pint","Growler"];
+
+// hero fleet
+const fleet = DRINKS.filter(d=>d.img).slice(0,4);
+document.getElementById("fleet").innerHTML = [fleet[1],fleet[0],fleet[2],fleet[3]].map(d=>`<img src="${d.img}" alt="${d.name}">`).join("");
+
+// marquee
+const mqItems = ["Fresh from the tank","4 Craft Beers","4 Hard Sodas","Taproom Exclusives","Brewed in Saigon since 2019","Cash & QR"];
+document.getElementById("mq").innerHTML = (mqItems.concat(mqItems)).map(t=>`<span>★ ${t}</span>`).join("");
+
+// drinks grid + filter
+function priceHtml(d){
+  return d.prices.map((p,i)=>p==null?"":`<div class="p"><b>${p}k</b><small>${SIZES[i]}</small></div>`).join("");
+}
+function card(d){
+  const shot = d.img ? `<div class="shot"><img src="${d.img}" alt="${d.name}"></div>`
+    : `<div class="noimg" style="--accent:${d.accent}">${d.name}</div>`;
+  return `<article class="drink" style="--accent:${d.accent}" data-cat="${d.cat}">
+    <span class="glow"></span>
+    ${d.excl?'<span class="exclusive">Taproom only</span>':''}
+    ${shot}
+    <h3>${d.name}</h3><div class="style">${d.style}</div>
+    <div class="chips">
+      <span class="chip acc">${d.abv.toFixed(1)}% ABV</span>
+      ${d.ibu!=null?`<span class="chip">${d.ibu} IBU</span>`:''}
+    </div>
+    <div class="tag">${d.tag}</div>
+    <div class="prices">${priceHtml(d)}</div>
+  </article>`;
+}
+const grid = document.getElementById("grid");
+function render(cat){ grid.innerHTML = DRINKS.filter(d=>cat==="all"||d.cat===cat).map(card).join(""); }
+const FILTERS = [["all","All"],["beer","Craft Beer"],["soda","Hard Soda"],["na","Non-Alcoholic"]];
+document.getElementById("filter").innerHTML = FILTERS.map(([k,l],i)=>`<button class="${i===0?'on':''}" data-k="${k}">${l}</button>`).join("");
+document.querySelectorAll("#filter button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("#filter button").forEach(x=>x.classList.remove("on"));
+  b.classList.add("on"); render(b.dataset.k);
+});
+render("all");
+
+// hours (highlight today, ICT)
+const HOURS=[["Monday","16:00 – 23:00"],["Tuesday","16:00 – 23:00"],["Wednesday","16:00 – 23:00"],["Thursday","16:00 – 23:00"],["Friday","16:00 – 00:00"],["Saturday","12:00 – 00:00"],["Sunday","12:00 – 22:00"]];
+const now=new Date(); const ictDay=(new Date(now.getTime()+(7*60+now.getTimezoneOffset())*60000)).getDay();
+const order=[1,2,3,4,5,6,0];
+document.getElementById("hours").innerHTML = HOURS.map((h,i)=>`<tr class="${order[i]===ictDay?'now':''}"><td>${h[0]}</td><td>${h[1]}</td></tr>`).join("");
+
+// age gate
+function enter(){ document.getElementById("gate").style.display="none"; try{localStorage.setItem("steersman_age","1")}catch(e){} }
+try{ if(localStorage.getItem("steersman_age")==="1") document.getElementById("gate").style.display="none"; }catch(e){}
+</script>
+</body>
+</html>

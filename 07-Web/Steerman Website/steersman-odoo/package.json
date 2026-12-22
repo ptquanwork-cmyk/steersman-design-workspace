@@ -1,0 +1,34 @@
+{
+  "name": "steersman-odoo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Steersman Brewery — lop tich hop Odoo (CRM, Brewery production, Inventory, POS, Purchasing, Accounting, Website, Portal, QR ordering, Staff dashboard, AI reporting, WhatsApp).",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "test:connection": "tsx src/scripts/test-connection.ts",
+    "explore": "tsx src/scripts/explore-models.ts",
+    "install:apps": "tsx src/scripts/install-apps.ts",
+    "inspect:products": "tsx src/scripts/inspect-products.ts",
+    "test:crm": "tsx src/scripts/test-crm-lead.ts",
+    "report": "tsx src/scripts/run-report.ts",
+    "seed:demo": "tsx src/scripts/seed-demo.ts",
+    "seed:accounting": "tsx src/scripts/seed-accounting.ts",
+    "seed:pos": "tsx src/scripts/seed-pos.ts",
+    "seed:teams": "tsx src/scripts/seed-teams.ts",
+    "seed:website": "tsx src/scripts/seed-website.ts",
+    "clear:demo": "tsx src/scripts/clear-demo.ts",
+    "seed:beer": "tsx src/scripts/seed-craft-beer.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.7",
+    "tsx": "^4.19.2",
+    "typescript": "5.7.3"
+  }
+}
