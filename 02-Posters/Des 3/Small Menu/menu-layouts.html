@@ -1,0 +1,1199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Steersmans A5 Menus</title>
+  <style>
+    @font-face {
+      font-family: Bronco;
+      src: url("./Bronco.ttf") format("truetype");
+      font-display: block;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: #24201c; }
+    body {
+      display: grid;
+      gap: 80px;
+      padding: 80px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .menu {
+      position: relative;
+      width: 1748px;
+      height: 2480px;
+      overflow: hidden;
+      isolation: isolate;
+      background-position: center;
+      background-size: cover;
+      color: #5a1f12;
+    }
+
+    .menu::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 20;
+      pointer-events: none;
+      box-shadow: inset 0 0 65px rgba(83, 31, 10, .11);
+      mix-blend-mode: multiply;
+    }
+
+    .logo {
+      position: absolute;
+      z-index: 4;
+      object-fit: contain;
+      filter: drop-shadow(0 6px 0 rgba(72, 27, 14, .14));
+    }
+
+    .bronco {
+      font-family: Bronco, Impact, sans-serif;
+      font-weight: 400;
+      letter-spacing: .01em;
+      line-height: .82;
+      text-transform: uppercase;
+    }
+
+    .product {
+      position: absolute;
+      z-index: 3;
+      object-fit: contain;
+      filter: drop-shadow(12px 18px 9px rgba(41, 17, 8, .28));
+    }
+
+    .copy {
+      position: absolute;
+      z-index: 5;
+    }
+
+    .item-name {
+      margin: 0;
+      font-size: 92px;
+      text-wrap: balance;
+    }
+
+    .serve {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 14px 30px 12px;
+      border-radius: 999px 999px 999px 28px;
+      background: #fff4d9;
+      color: #5a1f12;
+      font: 900 28px/1 Arial, Helvetica, sans-serif;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+      box-shadow: 0 7px 0 rgba(82, 27, 14, .22);
+    }
+
+    .price {
+      position: absolute;
+      z-index: 7;
+      display: grid;
+      place-items: center;
+      width: 194px;
+      height: 194px;
+      border-radius: 50%;
+      background: #ffd238;
+      border: 8px solid #fff3d5;
+      color: #741c21;
+      font: 400 67px/.9 Bronco, Impact, sans-serif;
+      transform: rotate(-7deg);
+      box-shadow: 0 10px 0 rgba(74, 25, 13, .22);
+    }
+
+    .light { color: #fff6df; }
+    .light .serve { background: #fff6df; color: #6c2119; }
+
+    .details {
+      position: absolute;
+      z-index: 6;
+      padding: 20px 24px 18px;
+      border: 3px solid rgba(92, 31, 18, .34);
+      border-radius: 22px 22px 22px 7px;
+      background: rgba(255, 244, 217, .96);
+      color: #562014;
+      box-shadow: 10px 11px 0 rgba(67, 22, 12, .22);
+    }
+
+    .spec {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 7px 13px 6px;
+      border-radius: 7px;
+      background: #9f2025;
+      color: #fff4d9;
+      font: 900 24px/1 Arial, Helvetica, sans-serif;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .detail-line {
+      margin: 5px 0 0;
+      font: 700 27px/1.18 Arial, Helvetica, sans-serif;
+    }
+
+    .detail-line b {
+      color: #9f2025;
+      font-size: 23px;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+
+    /* Variant 1 — compact professional A5 grid */
+    #menu-01 { background-image: url("./menu-bg-01-pro.png"); }
+    #menu-01 .logo { width: 245px; height: 245px; left: 85px; top: 76px; }
+    #menu-01 .header {
+      position: absolute;
+      z-index: 5;
+      left: 370px;
+      top: 88px;
+      width: 820px;
+      text-align: left;
+      color: #fff4da;
+    }
+    #menu-01 .header .brand { font-size: 126px; }
+    #menu-01 .header .title {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 30px 6px;
+      border-radius: 20px 20px 20px 7px;
+      background: #ffd238;
+      color: #8e1d23;
+      font-size: 102px;
+      line-height: .82;
+      box-shadow: 8px 9px 0 rgba(75, 21, 14, .24);
+    }
+    #menu-01 .menu-note {
+      position: absolute;
+      z-index: 5;
+      right: 92px;
+      top: 115px;
+      width: 420px;
+      padding: 24px 20px 19px;
+      border: 5px solid #ffd238;
+      border-radius: 19px;
+      background: #681d18;
+      color: #fff4da;
+      font: 400 44px/.92 Bronco, Impact, sans-serif;
+      text-align: center;
+      text-transform: uppercase;
+      transform: rotate(2deg);
+      box-shadow: 9px 10px 0 rgba(75, 21, 14, .22);
+    }
+    #menu-01 .copy { left: 600px; width: 720px; text-align: left; }
+    #menu-01 .copy .item-name { font-size: 86px; }
+    #menu-01 .details {
+      left: 600px;
+      width: 965px;
+      padding: 22px 27px 20px;
+      border-width: 4px;
+      box-shadow: 11px 12px 0 rgba(67, 22, 12, .23);
+    }
+    #menu-01 .detail-line { font-size: 28px; line-height: 1.2; }
+    #menu-01 .detail-line b { font-size: 24px; }
+    #menu-01 .spec { font-size: 25px; }
+    #menu-01 .price { right: 76px; width: 180px; height: 180px; font-size: 62px; }
+
+    #menu-01 .mango { left: 72px; top: 448px; width: 430px; height: 610px; }
+    #menu-01 .mango-copy { top: 484px; }
+    #menu-01 .mango-details { top: 770px; }
+    #menu-01 .mango-price { top: 470px; }
+
+    #menu-01 .peach { left: 72px; top: 1128px; width: 430px; height: 610px; }
+    #menu-01 .peach-copy { top: 1160px; }
+    #menu-01 .peach-details { top: 1445px; }
+    #menu-01 .peach-price { top: 1148px; }
+
+    #menu-01 .space { left: 72px; top: 1800px; width: 455px; height: 625px; }
+    #menu-01 .space-copy { top: 1830px; }
+    #menu-01 .space-copy .item-name { font-size: 82px; }
+    #menu-01 .space-details { top: 2110px; }
+    #menu-01 .space-price { top: 1818px; }
+
+    /* Variant 2 — asymmetric mosaic */
+    #menu-02 { background-image: url("./menu-bg-02.png"); }
+    #menu-02 .logo { left: 80px; top: 62px; width: 230px; height: 230px; }
+    #menu-02 .header {
+      position: absolute;
+      z-index: 5;
+      left: 355px;
+      top: 93px;
+      color: #bb1730;
+    }
+    #menu-02 .header .brand { font-size: 151px; }
+    #menu-02 .header .title {
+      margin-top: 8px;
+      font-size: 175px;
+      color: #6c2415;
+    }
+    #menu-02 .mango { left: 90px; top: 665px; width: 515px; height: 760px; }
+    #menu-02 .mango-copy { left: 575px; top: 720px; width: 650px; }
+    #menu-02 .mango-copy .item-name { font-size: 102px; }
+    #menu-02 .mango-price { left: 890px; top: 1155px; }
+
+    #menu-02 .peach { right: 58px; top: 690px; width: 340px; height: 525px; }
+    #menu-02 .peach-copy {
+      right: 76px;
+      top: 1230px;
+      width: 415px;
+      text-align: center;
+      color: #5a1f12;
+    }
+    #menu-02 .peach-copy .item-name { font-size: 57px; line-height: .9; }
+    #menu-02 .peach-copy .serve { margin-top: 18px; }
+    #menu-02 .peach-price {
+      right: 95px;
+      top: 1470px;
+      width: 154px;
+      height: 154px;
+      font-size: 53px;
+    }
+
+    #menu-02 .space { right: 100px; top: 1650px; width: 400px; height: 790px; }
+    #menu-02 .space-copy {
+      left: 690px;
+      top: 1910px;
+      width: 610px;
+      color: #632014;
+    }
+    #menu-02 .space-copy .item-name { font-size: 78px; }
+    #menu-02 .space-price { left: 720px; top: 2205px; }
+
+    /* Variant 3 — diagonal rhythm */
+    #menu-03 { background-image: url("./menu-bg-03.png"); }
+    #menu-03 .logo { left: 92px; top: 68px; width: 225px; height: 225px; }
+    #menu-03 .header {
+      position: absolute;
+      z-index: 5;
+      left: 355px;
+      top: 94px;
+      color: #bc1730;
+    }
+    #menu-03 .header .brand { font-size: 146px; }
+    #menu-03 .header .title {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 29px 4px;
+      border-radius: 24px 24px 24px 8px;
+      background: #bc1730;
+      color: #fff3d8;
+      font-size: 135px;
+    }
+    #menu-03 .header-note {
+      position: absolute;
+      z-index: 5;
+      right: 118px;
+      top: 128px;
+      padding: 19px 30px 14px;
+      border: 6px solid #ffd238;
+      border-radius: 22px 22px 22px 7px;
+      background: #662117;
+      color: #fff3d8;
+      font: 400 47px/.9 Bronco, Impact, sans-serif;
+      text-align: center;
+      text-transform: uppercase;
+      transform: rotate(3deg);
+      box-shadow: 10px 12px 0 rgba(92, 31, 18, .18);
+    }
+
+    #menu-03 .mango {
+      right: 152px;
+      top: 555px;
+      width: 370px;
+      height: 600px;
+      transform: rotate(4deg);
+    }
+    #menu-03 .mango-copy {
+      left: 220px;
+      top: 600px;
+      width: 760px;
+      color: #632014;
+      transform: rotate(-6deg);
+      transform-origin: left center;
+    }
+    #menu-03 .mango-copy .item-name { font-size: 84px; }
+    #menu-03 .mango-details {
+      left: 245px;
+      top: 840px;
+      width: 755px;
+      transform: rotate(-6deg);
+      transform-origin: left center;
+    }
+    #menu-03 .mango-price { left: 1005px; top: 980px; }
+
+    #menu-03 .peach {
+      left: 126px;
+      top: 1230px;
+      width: 385px;
+      height: 585px;
+      transform: rotate(-4deg);
+    }
+    #menu-03 .peach-copy {
+      left: 545px;
+      top: 1275px;
+      width: 850px;
+      transform: rotate(5deg);
+      transform-origin: left center;
+    }
+    #menu-03 .peach-copy .item-name { font-size: 86px; }
+    #menu-03 .peach-details {
+      left: 555px;
+      top: 1500px;
+      width: 760px;
+      transform: rotate(5deg);
+      transform-origin: left center;
+    }
+    #menu-03 .peach-price { right: 110px; top: 1640px; }
+
+    #menu-03 .space {
+      right: 118px;
+      top: 1785px;
+      width: 340px;
+      height: 680px;
+      transform: rotate(3deg);
+    }
+    #menu-03 .space-copy {
+      left: 180px;
+      top: 2010px;
+      width: 900px;
+      color: #5b2113;
+      transform: rotate(-4deg);
+      transform-origin: left center;
+    }
+    #menu-03 .space-copy .item-name { font-size: 80px; }
+    #menu-03 .space-details {
+      left: 190px;
+      top: 2250px;
+      width: 850px;
+      transform: rotate(-4deg);
+      transform-origin: left center;
+    }
+    #menu-03 .space-price { left: 1055px; top: 2250px; }
+
+    /* Variant 4 - cream editorial layout inspired by the supplied reference */
+    #menu-04 {
+      background: #f3f0e9;
+      color: #94102f;
+    }
+
+    #menu-04::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      opacity: .22;
+      background-image:
+        radial-gradient(circle at 15% 20%, rgba(78, 45, 32, .12) 0 1px, transparent 1.5px),
+        radial-gradient(circle at 82% 74%, rgba(78, 45, 32, .09) 0 1px, transparent 1.5px);
+      background-size: 13px 13px, 17px 17px;
+      mix-blend-mode: multiply;
+    }
+
+    #menu-04::after {
+      box-shadow: inset 0 0 45px rgba(92, 48, 33, .07);
+    }
+
+    #menu-04 .editorial-header {
+      position: absolute;
+      z-index: 5;
+      left: 92px;
+      top: 94px;
+      width: 950px;
+      color: #94102f;
+      transform: rotate(-1.4deg);
+      transform-origin: left top;
+    }
+
+    #menu-04 .editorial-brand {
+      margin: 0 0 18px 12px;
+      font: 400 78px/.9 Bronco, Impact, sans-serif;
+      letter-spacing: .025em;
+      text-transform: uppercase;
+    }
+
+    #menu-04 .editorial-title {
+      margin: 0;
+      font: 400 238px/.72 Bronco, Impact, sans-serif;
+      letter-spacing: -.01em;
+      text-transform: uppercase;
+    }
+
+    #menu-04 .editorial-category {
+      margin: 35px 0 0 8px;
+      font: 400 91px/.86 Bronco, Impact, sans-serif;
+      letter-spacing: .01em;
+      text-transform: uppercase;
+    }
+
+    #menu-04 .headline-marks,
+    #menu-04 .bounce-line {
+      position: absolute;
+      z-index: 1;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    #menu-04 .headline-marks {
+      z-index: 4;
+    }
+
+    #menu-04 .headline-marks path,
+    #menu-04 .bounce-line path {
+      fill: none;
+      stroke: #94102f;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    #menu-04 .headline-marks path { stroke-width: 15px; }
+    #menu-04 .bounce-line .arc { stroke-width: 22px; }
+    #menu-04 .bounce-line .mark { stroke-width: 13px; }
+
+    #menu-04 .product {
+      z-index: 3;
+      filter: drop-shadow(25px 34px 13px rgba(38, 25, 20, .28));
+    }
+
+    #menu-04 .mango {
+      left: 56px;
+      top: 1050px;
+      width: 460px;
+      height: 680px;
+      transform: rotate(-3deg);
+    }
+
+    #menu-04 .peach {
+      left: 570px;
+      top: 850px;
+      width: 450px;
+      height: 690px;
+      transform: rotate(1.5deg);
+    }
+
+    #menu-04 .space {
+      left: 1080px;
+      top: 520px;
+      width: 450px;
+      height: 900px;
+      transform: rotate(3deg);
+    }
+
+    #menu-04 .editorial-price {
+      position: absolute;
+      z-index: 6;
+      display: grid;
+      place-items: center;
+      width: 154px;
+      height: 144px;
+      border: 8px solid #94102f;
+      border-radius: 49% 44% 53% 46%;
+      background: #f3f0e9;
+      color: #94102f;
+      font: 400 58px/.9 Bronco, Impact, sans-serif;
+      box-shadow: 7px 8px 0 rgba(148, 16, 47, .11);
+    }
+
+    #menu-04 .mango-price {
+      left: 375px;
+      top: 1258px;
+      transform: rotate(-8deg);
+    }
+
+    #menu-04 .peach-price {
+      left: 900px;
+      top: 1010px;
+      transform: rotate(7deg);
+    }
+
+    #menu-04 .space-price {
+      left: 1410px;
+      top: 720px;
+      transform: rotate(-6deg);
+    }
+
+    #menu-04 .editorial-label {
+      position: absolute;
+      z-index: 5;
+      color: #94102f;
+    }
+
+    #menu-04 .mango-label {
+      left: 64px;
+      top: 1730px;
+      width: 485px;
+      transform: rotate(-1.5deg);
+    }
+
+    #menu-04 .peach-label {
+      left: 595px;
+      top: 1555px;
+      width: 500px;
+      transform: rotate(1deg);
+    }
+
+    #menu-04 .space-label {
+      left: 1110px;
+      top: 1435px;
+      width: 535px;
+      transform: rotate(-1deg);
+    }
+
+    #menu-04 .editorial-name {
+      margin: 0 0 8px;
+      font: 700 43px/1.05 "Segoe Print", "Comic Sans MS", sans-serif;
+      letter-spacing: -.02em;
+    }
+
+    #menu-04 .editorial-serve {
+      margin: 0 0 20px;
+      font: 700 28px/1.1 "Segoe Print", "Comic Sans MS", sans-serif;
+    }
+
+    #menu-04 .editorial-spec {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding-bottom: 5px;
+      border-bottom: 5px solid #94102f;
+      font: 900 25px/1 Arial, Helvetica, sans-serif;
+      letter-spacing: .04em;
+    }
+
+    #menu-04 .editorial-label p {
+      margin: 8px 0 0;
+      font: 700 27px/1.2 Arial, Helvetica, sans-serif;
+    }
+
+    #menu-04 .editorial-label b {
+      font-size: 21px;
+      letter-spacing: .055em;
+      text-transform: uppercase;
+    }
+
+    #menu-04 .editorial-logo {
+      position: absolute;
+      z-index: 5;
+      right: 80px;
+      bottom: 65px;
+      width: 235px;
+      height: 235px;
+      object-fit: contain;
+    }
+
+    #menu-04 .editorial-footer {
+      position: absolute;
+      z-index: 5;
+      left: 82px;
+      bottom: 90px;
+      color: #94102f;
+      font: 400 56px/.9 Bronco, Impact, sans-serif;
+      letter-spacing: .02em;
+      text-transform: uppercase;
+    }
+
+    /* Variant 5 - bright promotional poster based on Post.jpg */
+    #menu-05 {
+      background:
+        linear-gradient(180deg, #ffe78a 0%, #f9cc3d 53%, #fff9e8 53%, #ffffff 100%);
+      color: #17140c;
+    }
+
+    #menu-05::after {
+      box-shadow: inset 0 0 55px rgba(23, 20, 12, .11);
+    }
+
+    #menu-05 .promo-clouds {
+      position: absolute;
+      z-index: 0;
+      inset: 0 0 auto;
+      height: 1230px;
+      opacity: .72;
+      background:
+        radial-gradient(ellipse at 6% 31%, rgba(255,255,255,.92) 0 5%, transparent 14%),
+        radial-gradient(ellipse at 28% 39%, rgba(255,255,255,.72) 0 6%, transparent 16%),
+        radial-gradient(ellipse at 76% 20%, rgba(255,255,255,.72) 0 6%, transparent 17%),
+        radial-gradient(ellipse at 101% 39%, rgba(255,255,255,.9) 0 7%, transparent 18%);
+      filter: blur(3px);
+    }
+
+    #menu-05 .promo-kicker {
+      position: absolute;
+      z-index: 8;
+      left: 76px;
+      top: 66px;
+      padding: 13px 34px 12px;
+      border-radius: 999px;
+      background: #17140c;
+      color: #f9cc3d;
+      font: 900 29px/1 Arial, Helvetica, sans-serif;
+      letter-spacing: .035em;
+      text-transform: uppercase;
+    }
+
+    #menu-05 .promo-logo {
+      position: absolute;
+      z-index: 8;
+      right: 74px;
+      top: 51px;
+      width: 205px;
+      height: 205px;
+      object-fit: contain;
+      filter: drop-shadow(0 8px 8px rgba(23, 20, 12, .22));
+    }
+
+    #menu-05 .promo-header {
+      position: absolute;
+      z-index: 7;
+      left: 145px;
+      top: 205px;
+      width: 1410px;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    #menu-05 .promo-brand {
+      margin: 0 0 8px;
+      color: #17140c;
+      font: 900 88px/.9 Arial Black, Arial, sans-serif;
+      letter-spacing: -.025em;
+      text-shadow: 0 5px 0 #fff3ba, 0 10px 13px rgba(23, 20, 12, .24);
+    }
+
+    #menu-05 .promo-title {
+      margin: 0;
+      color: #fff9e8;
+      font: 900 285px/.72 Arial Black, Impact, sans-serif;
+      letter-spacing: -.04em;
+      -webkit-text-stroke: 9px #17140c;
+      paint-order: stroke fill;
+      text-shadow:
+        0 13px 0 #957314,
+        0 22px 15px rgba(23, 20, 12, .3);
+    }
+
+    #menu-05 .promo-subtitle {
+      display: inline-block;
+      margin: 45px 0 0;
+      padding: 12px 28px 10px;
+      border-radius: 8px;
+      background: #17140c;
+      color: #f9cc3d;
+      font: 900 31px/1 Arial, Helvetica, sans-serif;
+      letter-spacing: .12em;
+    }
+
+    #menu-05 .promo-event-badge {
+      position: absolute;
+      z-index: 8;
+      right: 210px;
+      top: 320px;
+      display: grid;
+      place-items: center;
+      width: 185px;
+      height: 185px;
+      border: 5px solid #fff9e8;
+      border-radius: 50%;
+      background: #17140c;
+      color: #f9cc3d;
+      font: 900 35px/.9 Arial, Helvetica, sans-serif;
+      text-align: center;
+      text-transform: uppercase;
+      transform: rotate(5deg);
+      box-shadow: 0 8px 12px rgba(23, 20, 12, .24);
+    }
+
+    #menu-05 .promo-wave {
+      position: absolute;
+      z-index: 2;
+      top: 465px;
+      width: 160px;
+      height: 180px;
+      opacity: .42;
+    }
+
+    #menu-05 .promo-wave.left { left: 0; }
+    #menu-05 .promo-wave.right { right: 0; transform: scaleX(-1); }
+    #menu-05 .promo-wave path {
+      fill: none;
+      stroke: #fff9e8;
+      stroke-width: 10px;
+      stroke-linecap: round;
+    }
+
+    #menu-05 .promo-plane {
+      position: absolute;
+      z-index: 1;
+      left: -180px;
+      width: 2100px;
+      transform: rotate(7deg);
+      box-shadow: 0 -10px 22px rgba(23, 20, 12, .09);
+    }
+
+    #menu-05 .plane-one {
+      top: 1030px;
+      height: 460px;
+      background: #fffdf5;
+    }
+
+    #menu-05 .plane-two {
+      top: 1360px;
+      height: 380px;
+      background: #f2df9c;
+    }
+
+    #menu-05 .promo-halo {
+      position: absolute;
+      z-index: 2;
+      border-radius: 50%;
+      opacity: .78;
+      filter: blur(.3px);
+    }
+
+    #menu-05 .mango-halo {
+      left: 115px;
+      top: 905px;
+      width: 390px;
+      height: 390px;
+      background: #f9cc3d;
+    }
+
+    #menu-05 .peach-halo {
+      left: 680px;
+      top: 790px;
+      width: 360px;
+      height: 360px;
+      background: #ffe48a;
+    }
+
+    #menu-05 .space-halo {
+      left: 1205px;
+      top: 915px;
+      width: 350px;
+      height: 350px;
+      background: #bd941b;
+    }
+
+    #menu-05 .promo-product {
+      position: absolute;
+      z-index: 4;
+      object-fit: contain;
+      filter: drop-shadow(20px 28px 13px rgba(23, 20, 12, .27));
+    }
+
+    #menu-05 .promo-mango {
+      left: 56px;
+      top: 760px;
+      width: 470px;
+      height: 720px;
+      transform: rotate(-2deg);
+    }
+
+    #menu-05 .promo-peach {
+      left: 620px;
+      top: 675px;
+      width: 480px;
+      height: 740px;
+      transform: rotate(2deg);
+    }
+
+    #menu-05 .promo-space {
+      left: 1140px;
+      top: 760px;
+      width: 430px;
+      height: 810px;
+      transform: rotate(-2deg);
+    }
+
+    #menu-05 .promo-price {
+      position: absolute;
+      z-index: 7;
+      display: grid;
+      place-items: center;
+      width: 172px;
+      height: 172px;
+      border: 6px solid #fff9e8;
+      border-radius: 50%;
+      background: #17140c;
+      color: #f9cc3d;
+      font: 900 56px/.9 Arial Black, Arial, sans-serif;
+      text-align: center;
+      box-shadow: 0 10px 13px rgba(23, 20, 12, .25);
+    }
+
+    #menu-05 .promo-mango-price {
+      left: 380px;
+      top: 865px;
+      transform: rotate(-5deg);
+    }
+
+    #menu-05 .promo-peach-price {
+      left: 980px;
+      top: 720px;
+      transform: rotate(6deg);
+    }
+
+    #menu-05 .promo-space-price {
+      left: 1450px;
+      top: 940px;
+      transform: rotate(-6deg);
+    }
+
+    #menu-05 .promo-label {
+      position: absolute;
+      z-index: 7;
+      color: #17140c;
+    }
+
+    #menu-05 .promo-mango-label {
+      left: 70px;
+      top: 1432px;
+      width: 470px;
+    }
+
+    #menu-05 .promo-peach-label {
+      left: 625px;
+      top: 1395px;
+      width: 500px;
+    }
+
+    #menu-05 .promo-space-label {
+      left: 1145px;
+      top: 1510px;
+      width: 500px;
+    }
+
+    #menu-05 .promo-label h2 {
+      margin: 0 0 7px;
+      font: 900 48px/.93 Arial Black, Arial, sans-serif;
+      letter-spacing: -.025em;
+      text-transform: uppercase;
+    }
+
+    #menu-05 .promo-label p {
+      margin: 0;
+      font: 900 27px/1 Arial, Helvetica, sans-serif;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+
+    #menu-05 .promo-details-grid {
+      position: absolute;
+      z-index: 8;
+      left: 72px;
+      right: 72px;
+      top: 1740px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 45px;
+      color: #17140c;
+    }
+
+    #menu-05 .promo-detail {
+      padding-top: 22px;
+      border-top: 10px solid #17140c;
+    }
+
+    #menu-05 .promo-spec {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 9px 15px 8px;
+      border-radius: 999px;
+      background: #17140c;
+      color: #f9cc3d;
+      font: 900 25px/1 Arial, Helvetica, sans-serif;
+      letter-spacing: .04em;
+    }
+
+    #menu-05 .promo-detail p {
+      margin: 9px 0 0;
+      font: 700 30px/1.22 Arial, Helvetica, sans-serif;
+    }
+
+    #menu-05 .promo-detail b {
+      color: #17140c;
+      font-size: 23px;
+      letter-spacing: .055em;
+      text-transform: uppercase;
+    }
+
+    #menu-05 .promo-footer {
+      position: absolute;
+      z-index: 9;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 142px;
+      padding: 0 76px;
+      background: #17140c;
+      color: #f9cc3d;
+      font: 900 32px/1 Arial, Helvetica, sans-serif;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <section class="menu" id="menu-01">
+    <img class="logo" src="./logo-steersman.png" alt="">
+    <div class="header bronco">
+      <div class="brand">Steersmans</div>
+      <div class="title">Menu</div>
+    </div>
+    <div class="menu-note">Hard Soda<br>&amp; Craft Lager</div>
+
+    <img class="product mango" src="./Products/Hard Sodas/Mango.png" alt="">
+    <div class="copy mango-copy light">
+      <h2 class="item-name bronco">Mango<br>Hard Soda</h2>
+      <div class="serve">On draft</div>
+    </div>
+    <div class="details mango-details">
+      <div class="spec">4.9% ABV &middot; 0 IBU</div>
+      <p class="detail-line"><b>Aroma:</b> Fresh mango with a hint of sour.</p>
+      <p class="detail-line"><b>Flavor:</b> Ripe mango with light lime sourness.</p>
+      <p class="detail-line"><b>Mouthfeel:</b> Juicy, fizzy, medium-sweet finish.</p>
+    </div>
+    <div class="price mango-price">85K</div>
+
+    <img class="product peach" src="./Products/Hard Sodas/Peach.png" alt="">
+    <div class="copy peach-copy light">
+      <h2 class="item-name bronco">Peach<br>Hard Soda</h2>
+      <div class="serve">Can</div>
+    </div>
+    <div class="details peach-details">
+      <div class="spec">5.5% ABV &middot; 0 IBU</div>
+      <p class="detail-line"><b>Aroma:</b> Banana blended with bright citrus.</p>
+      <p class="detail-line"><b>Flavor:</b> Gentle sweetness of peach.</p>
+      <p class="detail-line"><b>Mouthfeel:</b> Light-bodied and well-carbonated.</p>
+    </div>
+    <div class="price peach-price">90K</div>
+
+    <img class="product space" src="./Products/Craft Beer/Space Pirate.png" alt="">
+    <div class="copy space-copy light">
+      <h2 class="item-name bronco">Space Pirate<br>Lager</h2>
+      <div class="serve">Bottle</div>
+    </div>
+    <div class="details space-details">
+      <div class="spec">4.2% ABV &middot; 20 IBU</div>
+      <p class="detail-line"><b>Aroma:</b> Galaxy hops, tropical fruit and peach.</p>
+      <p class="detail-line"><b>Flavor:</b> Low malt, fruity hops, medium bitterness.</p>
+      <p class="detail-line"><b>Mouthfeel:</b> Smooth, light body; lively carbonation.</p>
+    </div>
+    <div class="price space-price">120K</div>
+  </section>
+
+  <section class="menu" id="menu-02">
+    <img class="logo" src="./logo-steersman.png" alt="">
+    <div class="header bronco">
+      <div class="brand">Steersmans</div>
+      <div class="title">Menu</div>
+    </div>
+
+    <img class="product mango" src="./Products/Hard Sodas/Mango.png" alt="">
+    <div class="copy mango-copy light">
+      <h2 class="item-name bronco">Mango<br>Hard Soda</h2>
+      <div class="serve">On draft</div>
+    </div>
+    <div class="price mango-price">85K</div>
+
+    <img class="product peach" src="./Products/Hard Sodas/Peach.png" alt="">
+    <div class="copy peach-copy">
+      <h2 class="item-name bronco">Peach<br>Hard Soda</h2>
+      <div class="serve">Can</div>
+    </div>
+    <div class="price peach-price">90K</div>
+
+    <img class="product space" src="./Products/Craft Beer/Space Pirate.png" alt="">
+    <div class="copy space-copy">
+      <h2 class="item-name bronco">Space Pirate<br>Lager</h2>
+      <div class="serve">Bottle</div>
+    </div>
+    <div class="price space-price">120K</div>
+  </section>
+
+  <section class="menu" id="menu-03">
+    <img class="logo" src="./logo-steersman.png" alt="">
+    <div class="header bronco">
+      <div class="brand">Steersmans</div>
+      <div class="title">Menu</div>
+    </div>
+    <div class="header-note">Hard Soda<br>&amp; Craft Lager</div>
+
+    <img class="product mango" src="./Products/Hard Sodas/Mango.png" alt="">
+    <div class="copy mango-copy">
+      <h2 class="item-name bronco">Mango<br>Hard Soda</h2>
+      <div class="serve">On draft</div>
+    </div>
+    <div class="details mango-details">
+      <div class="spec">4.9% ABV &middot; 0 IBU</div>
+      <p class="detail-line"><b>Aroma:</b> Fresh mango with a hint of sour.</p>
+      <p class="detail-line"><b>Flavor:</b> Ripe mango with light lime sourness.</p>
+      <p class="detail-line"><b>Mouthfeel:</b> Juicy, fizzy, medium-sweet finish.</p>
+    </div>
+    <div class="price mango-price">85K</div>
+
+    <img class="product peach" src="./Products/Hard Sodas/Peach.png" alt="">
+    <div class="copy peach-copy light">
+      <h2 class="item-name bronco">Peach<br>Hard Soda</h2>
+      <div class="serve">Can</div>
+    </div>
+    <div class="details peach-details">
+      <div class="spec">5.5% ABV &middot; 0 IBU</div>
+      <p class="detail-line"><b>Aroma:</b> Banana blended with bright citrus.</p>
+      <p class="detail-line"><b>Flavor:</b> Gentle sweetness of peach.</p>
+      <p class="detail-line"><b>Mouthfeel:</b> Light-bodied and well-carbonated.</p>
+    </div>
+    <div class="price peach-price">90K</div>
+
+    <img class="product space" src="./Products/Craft Beer/Space Pirate.png" alt="">
+    <div class="copy space-copy">
+      <h2 class="item-name bronco">Space Pirate<br>Lager</h2>
+      <div class="serve">Bottle</div>
+    </div>
+    <div class="details space-details">
+      <div class="spec">4.2% ABV &middot; 20 IBU</div>
+      <p class="detail-line"><b>Aroma:</b> Galaxy hops, tropical fruit and peach.</p>
+      <p class="detail-line"><b>Flavor:</b> Low malt, fruity hops, medium bitterness.</p>
+      <p class="detail-line"><b>Mouthfeel:</b> Smooth, light body; lively carbonation.</p>
+    </div>
+    <div class="price space-price">120K</div>
+  </section>
+
+  <section class="menu" id="menu-04">
+    <div class="editorial-header">
+      <p class="editorial-brand">Steersmans</p>
+      <h1 class="editorial-title">Menu</h1>
+      <p class="editorial-category">Hard Soda<br>&amp; Craft Lager</p>
+    </div>
+
+    <svg class="headline-marks" viewBox="0 0 1748 2480" aria-hidden="true">
+      <path d="M77 369 L36 347 M81 416 L27 421 M89 463 L48 491" />
+      <path d="M774 291 L816 260 M790 339 L844 334 M784 390 L827 416" />
+    </svg>
+
+    <svg class="bounce-line" viewBox="0 0 1748 2480" aria-hidden="true">
+      <path class="arc" d="M161 1100 C246 827 500 805 622 1016" />
+      <path class="arc" d="M735 862 C845 555 1111 513 1238 724" />
+      <path class="mark" d="M572 984 L550 942 M619 970 L621 922 M663 995 L697 960" />
+      <path class="mark" d="M1194 696 L1175 652 M1238 682 L1244 634 M1281 705 L1318 670" />
+    </svg>
+
+    <img class="product mango" src="./Products/Hard Sodas/Mango.png" alt="">
+    <div class="editorial-price mango-price">85K</div>
+    <div class="editorial-label mango-label">
+      <h2 class="editorial-name">Mango Hard Soda</h2>
+      <p class="editorial-serve">On draft</p>
+      <div class="editorial-spec">4.9% ABV &middot; 0 IBU</div>
+      <p><b>Aroma:</b> Fresh mango with a hint of sour.</p>
+      <p><b>Flavor:</b> Ripe mango with light lime sourness.</p>
+      <p><b>Mouthfeel:</b> Juicy, fizzy, medium-sweet finish.</p>
+    </div>
+
+    <img class="product peach" src="./Products/Hard Sodas/Peach.png" alt="">
+    <div class="editorial-price peach-price">90K</div>
+    <div class="editorial-label peach-label">
+      <h2 class="editorial-name">Peach Hard Soda</h2>
+      <p class="editorial-serve">Can</p>
+      <div class="editorial-spec">5.5% ABV &middot; 0 IBU</div>
+      <p><b>Aroma:</b> Banana blended with bright citrus.</p>
+      <p><b>Flavor:</b> Gentle sweetness of peach.</p>
+      <p><b>Mouthfeel:</b> Light-bodied and well-carbonated.</p>
+    </div>
+
+    <img class="product space" src="./Products/Craft Beer/Space Pirate.png" alt="">
+    <div class="editorial-price space-price">120K</div>
+    <div class="editorial-label space-label">
+      <h2 class="editorial-name">Space Pirate Lager</h2>
+      <p class="editorial-serve">Bottle</p>
+      <div class="editorial-spec">4.2% ABV &middot; 20 IBU</div>
+      <p><b>Aroma:</b> Galaxy hops, tropical fruit and peach.</p>
+      <p><b>Flavor:</b> Low malt, fruity hops, medium bitterness.</p>
+      <p><b>Mouthfeel:</b> Smooth, light body; lively carbonation.</p>
+    </div>
+
+    <div class="editorial-footer">On draft &middot; Can<br>&middot; Bottle</div>
+    <img class="editorial-logo" src="./logo-steersman.png" alt="">
+  </section>
+
+  <section class="menu" id="menu-05">
+    <div class="promo-clouds"></div>
+    <div class="promo-kicker">Hard Soda + Craft Lager</div>
+    <img class="promo-logo" src="./logo-steersman.png" alt="">
+
+    <header class="promo-header">
+      <p class="promo-brand">Steersmans</p>
+      <h1 class="promo-title">Menu</h1>
+      <p class="promo-subtitle">Mango &middot; Peach &middot; Space Pirate</p>
+    </header>
+    <div class="promo-event-badge">Small<br>Event</div>
+
+    <svg class="promo-wave left" viewBox="0 0 160 180" aria-hidden="true">
+      <path d="M-20 155 Q10 120 40 155 Q70 120 100 155 Q130 120 160 155" />
+      <path d="M-20 125 Q10 90 40 125 Q70 90 100 125 Q130 90 160 125" />
+      <path d="M-20 95 Q10 60 40 95 Q70 60 100 95 Q130 60 160 95" />
+    </svg>
+    <svg class="promo-wave right" viewBox="0 0 160 180" aria-hidden="true">
+      <path d="M-20 155 Q10 120 40 155 Q70 120 100 155 Q130 120 160 155" />
+      <path d="M-20 125 Q10 90 40 125 Q70 90 100 125 Q130 90 160 125" />
+      <path d="M-20 95 Q10 60 40 95 Q70 60 100 95 Q130 60 160 95" />
+    </svg>
+
+    <div class="promo-plane plane-one"></div>
+    <div class="promo-plane plane-two"></div>
+    <div class="promo-halo mango-halo"></div>
+    <div class="promo-halo peach-halo"></div>
+    <div class="promo-halo space-halo"></div>
+
+    <img class="promo-product promo-mango" src="./Products/Hard Sodas/Mango.png" alt="">
+    <div class="promo-price promo-mango-price">85K</div>
+    <div class="promo-label promo-mango-label">
+      <h2>Mango Hard Soda</h2>
+      <p>On draft</p>
+    </div>
+
+    <img class="promo-product promo-peach" src="./Products/Hard Sodas/Peach.png" alt="">
+    <div class="promo-price promo-peach-price">90K</div>
+    <div class="promo-label promo-peach-label">
+      <h2>Peach Hard Soda</h2>
+      <p>Can</p>
+    </div>
+
+    <img class="promo-product promo-space" src="./Products/Craft Beer/Space Pirate.png" alt="">
+    <div class="promo-price promo-space-price">120K</div>
+    <div class="promo-label promo-space-label">
+      <h2>Space Pirate Lager</h2>
+      <p>Bottle</p>
+    </div>
+
+    <div class="promo-details-grid">
+      <div class="promo-detail">
+        <div class="promo-spec">4.9% ABV &middot; 0 IBU</div>
+        <p><b>Aroma:</b> Fresh mango with a hint of sour.</p>
+        <p><b>Flavor:</b> Ripe mango with light lime sourness.</p>
+        <p><b>Mouthfeel:</b> Juicy, fizzy, medium-sweet finish.</p>
+      </div>
+      <div class="promo-detail">
+        <div class="promo-spec">5.5% ABV &middot; 0 IBU</div>
+        <p><b>Aroma:</b> Banana blended with bright citrus.</p>
+        <p><b>Flavor:</b> Gentle sweetness of peach.</p>
+        <p><b>Mouthfeel:</b> Light-bodied and well-carbonated.</p>
+      </div>
+      <div class="promo-detail">
+        <div class="promo-spec">4.2% ABV &middot; 20 IBU</div>
+        <p><b>Aroma:</b> Galaxy hops, tropical fruit and peach.</p>
+        <p><b>Flavor:</b> Low malt, fruity hops, medium bitterness.</p>
+        <p><b>Mouthfeel:</b> Smooth, light body; lively carbonation.</p>
+      </div>
+    </div>
+
+    <div class="promo-footer">
+      <span>Steersmans Menu</span>
+      <span>On draft &middot; Can &middot; Bottle</span>
+    </div>
+  </section>
+</body>
+</html>

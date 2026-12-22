@@ -1,0 +1,366 @@
+/* Source.png redesign: large products, architectural plinths, alternating editorial copy. */
+#page {
+  --category: #c6532d;
+  color: #21150e;
+  background-position: center;
+  background-size: cover;
+}
+
+#page.beer { --category: #754025; }
+
+#page::before {
+  background:
+    linear-gradient(180deg, rgba(255, 252, 237, .18), rgba(255, 246, 218, .03)),
+    radial-gradient(circle at 50% 18%, rgba(255,255,255,.3), transparent 45%);
+}
+
+#page .header {
+  left: 94px;
+  right: 94px;
+  top: 50px;
+  height: 450px;
+  z-index: 10;
+  grid-template-columns: 318px 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+#page .logo {
+  width: 300px;
+  height: 300px;
+  border: 5px solid #2b1a10;
+  box-shadow: 0 18px 34px rgba(74, 36, 14, .2);
+  filter: none;
+}
+
+#page .eyebrow {
+  display: block;
+  margin: 0;
+  color: #17100b;
+  font-family: "Bronco", Georgia, serif;
+  font-size: 112px;
+  line-height: .78;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 0 8px 0 rgba(255,255,255,.68);
+}
+
+#page h1 {
+  display: inline-block;
+  margin-top: 24px;
+  color: var(--category);
+  font-size: 76px;
+  line-height: .9;
+  letter-spacing: 2px;
+  text-shadow: 0 5px 0 rgba(255,255,255,.7);
+}
+
+#page .vi-title {
+  display: inline-block;
+  margin: 0 0 0 22px;
+  font-size: 34px;
+  line-height: 1;
+  letter-spacing: 2px;
+}
+
+#page .subline {
+  display: block;
+  margin-top: 17px;
+  color: #493021;
+  font-size: 28px;
+  letter-spacing: 1.8px;
+}
+
+#page .products {
+  left: 88px;
+  right: 88px;
+  top: 520px;
+  bottom: 170px;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+#page .product-card {
+  --stage: color-mix(in srgb, var(--product) 52%, #f1b04a);
+  position: relative;
+  flex: 1 1 0;
+  min-height: 0;
+  overflow: visible;
+  display: grid;
+  grid-template-columns: 42% 58%;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none;
+  isolation: isolate;
+}
+
+#page .product-card:nth-child(1) { z-index: 4; }
+#page .product-card:nth-child(2) { z-index: 3; }
+#page .product-card:nth-child(3) { z-index: 2; }
+#page .product-card:nth-child(4) { z-index: 1; }
+
+#page .product-card:nth-child(even) {
+  grid-template-columns: 58% 42%;
+}
+
+#page .product-card::before {
+  content: "";
+  display: block;
+  z-index: 0;
+  left: 12px;
+  bottom: 34px;
+  width: 48%;
+  height: 190px;
+  border: 0;
+  border-radius: 6px;
+  background:
+    linear-gradient(145deg, rgba(255,255,255,.26), transparent 38%),
+    var(--stage);
+  box-shadow:
+    0 26px 0 color-mix(in srgb, var(--stage) 78%, #6d321c),
+    0 42px 30px rgba(67, 34, 16, .22);
+}
+
+#page .product-card:nth-child(even)::before {
+  left: auto;
+  right: 12px;
+}
+
+#page .product-card::after { display: none; }
+
+#page .product-visual {
+  position: relative;
+  z-index: 5;
+  min-width: 0;
+  overflow: visible;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0;
+}
+
+#page .product-card:nth-child(even) .product-visual {
+  order: 2;
+}
+
+#page .product-visual img {
+  width: auto;
+  max-width: 680px;
+  height: 680px;
+  object-fit: contain;
+  object-position: center bottom;
+  transform: none;
+  filter:
+    drop-shadow(0 24px 16px rgba(45, 22, 8, .25))
+    drop-shadow(0 5px 2px rgba(45, 22, 8, .16));
+}
+
+#page.beer .product-visual img {
+  max-width: 720px;
+  height: 720px;
+}
+
+#page .copy {
+  position: relative;
+  z-index: 3;
+  min-width: 0;
+  overflow: hidden;
+  padding: 42px 50px 20px 72px;
+  background: linear-gradient(90deg, transparent 0, rgba(255,249,229,.58) 16%, rgba(255,249,229,.82) 100%);
+}
+
+#page .product-card:nth-child(even) .copy {
+  order: 1;
+  padding: 42px 72px 20px 50px;
+  background: linear-gradient(90deg, rgba(255,249,229,.82) 0, rgba(255,249,229,.58) 84%, transparent 100%);
+}
+
+#page .product-name {
+  margin: 0;
+  color: var(--product);
+  font-size: 65px;
+  line-height: .88;
+  letter-spacing: 1.8px;
+  text-shadow: 0 5px 0 rgba(255,255,255,.76);
+}
+
+#page .style-name {
+  margin-top: 12px;
+  color: #24160f;
+  font-size: 29px;
+  line-height: 1.12;
+  letter-spacing: 2px;
+}
+
+#page .stats {
+  position: relative;
+  margin: 17px 0 28px;
+  padding: 0 0 15px;
+  color: #17100b;
+  background: transparent;
+  border-bottom: 3px solid color-mix(in srgb, var(--product) 62%, #7d4c2e);
+  font-size: 35px;
+  letter-spacing: 2px;
+}
+
+#page .stats::after {
+  content: "";
+  position: absolute;
+  left: 98px;
+  bottom: -8px;
+  width: 13px;
+  height: 13px;
+  transform: rotate(45deg);
+  background: var(--product);
+}
+
+#page .notes {
+  gap: 11px;
+}
+
+#page .note {
+  color: #1c130e;
+  font-size: 30px;
+  line-height: 1.15;
+  letter-spacing: -.35px;
+  text-shadow: 0 2px 0 rgba(255,255,255,.58);
+}
+
+#page .note b {
+  color: var(--product);
+  font-size: 24px;
+  letter-spacing: 1.1px;
+}
+
+#page .footer {
+  left: 88px;
+  right: 88px;
+  bottom: 44px;
+  height: 90px;
+  z-index: 12;
+  color: #fff1c9;
+  background: #9b4d2e;
+  border: 0;
+  box-shadow:
+    inset 0 0 0 3px rgba(255,229,169,.64),
+    0 14px 30px rgba(64,30,14,.2);
+  font-size: 38px;
+}
+
+#page .footer span { color: #ffe071; }
+
+/* Concept 02 mirrors the flow, giving the opposite side first visual priority. */
+#page.variant-2 .product-card:nth-child(odd) {
+  grid-template-columns: 58% 42%;
+}
+
+#page.variant-2 .product-card:nth-child(odd) .product-visual {
+  order: 2;
+}
+
+#page.variant-2 .product-card:nth-child(odd) .copy {
+  order: 1;
+  padding: 42px 72px 20px 50px;
+  color: #21150e;
+  background: linear-gradient(90deg, rgba(255,249,229,.82) 0, rgba(255,249,229,.58) 84%, transparent 100%);
+}
+
+#page.variant-2 .product-card:nth-child(odd)::before {
+  left: auto;
+  right: 12px;
+}
+
+#page.variant-2 .product-card:nth-child(even) {
+  grid-template-columns: 42% 58%;
+}
+
+#page.variant-2 .product-card:nth-child(even) .product-visual {
+  order: 1;
+}
+
+#page.variant-2 .product-card:nth-child(even) .copy {
+  order: 2;
+  padding: 42px 50px 20px 72px;
+  color: #21150e;
+  background: linear-gradient(90deg, transparent 0, rgba(255,249,229,.58) 16%, rgba(255,249,229,.82) 100%);
+}
+
+#page.variant-2 .product-card:nth-child(even)::before {
+  left: 12px;
+  right: auto;
+}
+
+/* Concept 03 uses a paired-center rhythm: L / R / R / L. */
+#page.variant-3 .header {
+  left: 94px;
+  right: 94px;
+  top: 50px;
+  height: 450px;
+  grid-template-columns: 318px 1fr;
+}
+
+#page.variant-3 .logo {
+  width: 300px;
+  height: 300px;
+}
+
+#page.variant-3 h1 { font-size: 76px; }
+#page.variant-3 .eyebrow { font-size: 112px; letter-spacing: 2px; }
+#page.variant-3 .vi-title { font-size: 34px; }
+#page.variant-3 .subline { display: block; }
+
+#page.variant-3 .products {
+  top: 520px;
+  bottom: 170px;
+  gap: 0;
+}
+
+#page.variant-3 .product-card {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#page.variant-3 .product-card:nth-child(3) {
+  grid-template-columns: 58% 42%;
+}
+
+#page.variant-3 .product-card:nth-child(3) .product-visual {
+  order: 2;
+}
+
+#page.variant-3 .product-card:nth-child(3) .copy {
+  order: 1;
+  padding: 42px 72px 20px 50px;
+  background: linear-gradient(90deg, rgba(255,249,229,.82) 0, rgba(255,249,229,.58) 84%, transparent 100%);
+}
+
+#page.variant-3 .product-card:nth-child(3)::before {
+  left: auto;
+  right: 12px;
+}
+
+#page.variant-3 .product-card:nth-child(4) {
+  grid-template-columns: 42% 58%;
+}
+
+#page.variant-3 .product-card:nth-child(4) .product-visual {
+  order: 1;
+}
+
+#page.variant-3 .product-card:nth-child(4) .copy {
+  order: 2;
+  padding: 42px 50px 20px 72px;
+  background: linear-gradient(90deg, transparent 0, rgba(255,249,229,.58) 16%, rgba(255,249,229,.82) 100%);
+}
+
+#page.variant-3 .product-card:nth-child(4)::before {
+  left: 12px;
+  right: auto;
+}

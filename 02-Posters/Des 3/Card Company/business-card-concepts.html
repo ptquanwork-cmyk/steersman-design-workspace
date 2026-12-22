@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Steersman Business Card Concepts</title>
+  <style>
+    @font-face {
+      font-family: "Bronco";
+      src: url("./Bronco.ttf") format("truetype");
+      font-display: block;
+    }
+
+    * { box-sizing: border-box; }
+
+    html,
+    body {
+      margin: 0;
+      background: #0d0e0f;
+      color: #f6f0df;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .concept {
+      position: relative;
+      width: 2200px;
+      height: 1200px;
+      overflow: hidden;
+      padding: 82px 80px;
+      background:
+        radial-gradient(circle at 10% 20%, rgba(245, 198, 61, .08), transparent 24%),
+        radial-gradient(circle at 90% 80%, rgba(245, 198, 61, .06), transparent 25%),
+        #0d0e0f;
+    }
+
+    .concept::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: .16;
+      background-image: radial-gradient(rgba(255,255,255,.45) .7px, transparent .7px);
+      background-size: 6px 6px;
+      mix-blend-mode: soft-light;
+    }
+
+    .kicker {
+      position: relative;
+      z-index: 2;
+      color: #f5c63d;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: .32em;
+    }
+
+    h1 {
+      position: relative;
+      z-index: 2;
+      margin: 10px 0 56px;
+      font-family: "Bronco", Georgia, serif;
+      font-size: 62px;
+      font-weight: 400;
+      letter-spacing: .04em;
+      line-height: 1;
+    }
+
+    .cards {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      gap: 80px;
+    }
+
+    .card-wrap { width: 980px; }
+
+    .card {
+      position: relative;
+      width: 980px;
+      height: 560px;
+      overflow: hidden;
+      border-radius: 22px;
+      isolation: isolate;
+      box-shadow:
+        0 42px 70px rgba(0,0,0,.5),
+        0 8px 18px rgba(0,0,0,.38),
+        inset 0 0 0 1px rgba(255,255,255,.08);
+    }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      z-index: 20;
+      inset: 0;
+      pointer-events: none;
+      box-shadow: inset 0 0 0 1px rgba(0,0,0,.2);
+      border-radius: inherit;
+    }
+
+    .side-label {
+      margin-top: 26px;
+      color: rgba(246,240,223,.58);
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: .28em;
+      text-align: center;
+    }
+
+    .bg {
+      position: absolute;
+      z-index: -2;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .logo {
+      position: absolute;
+      object-fit: contain;
+    }
+
+    .bronco {
+      font-family: "Bronco", Georgia, serif;
+      font-weight: 400;
+    }
+
+    .smallcaps {
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .rule {
+      width: 88px;
+      height: 5px;
+      background: #f5c63d;
+      margin: 20px 0;
+    }
+
+    .contact {
+      display: grid;
+      gap: 13px;
+      font-size: 19px;
+      line-height: 1.3;
+      letter-spacing: .035em;
+    }
+
+    .contact .label {
+      display: inline-block;
+      min-width: 108px;
+      color: #f5c63d;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      vertical-align: 2px;
+    }
+
+    /* Concept 01 — dark photo cut, matching Style 1. */
+    .c1-front .logo {
+      left: 88px;
+      top: 46px;
+      width: 270px;
+      height: 270px;
+    }
+
+    .c1-front .tagline {
+      position: absolute;
+      left: 92px;
+      bottom: 118px;
+      width: 360px;
+      color: #f6f0df;
+      font-size: 36px;
+      line-height: 1.02;
+      letter-spacing: .035em;
+    }
+
+    .c1-front .micro {
+      position: absolute;
+      left: 94px;
+      bottom: 58px;
+      color: #f5c63d;
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: .15em;
+    }
+
+    .c1-back .info {
+      position: absolute;
+      left: 44px;
+      top: 40px;
+      width: 485px;
+      padding: 22px 24px 24px;
+      color: #f6f0df;
+      background: rgba(23,23,23,.9);
+      border: 1px solid rgba(245,198,61,.16);
+      border-radius: 16px;
+      text-shadow: 0 2px 10px rgba(0,0,0,.5);
+      box-shadow: 0 16px 34px rgba(0,0,0,.2);
+    }
+
+    .c1-back .name {
+      color: #f5c63d;
+      font-size: 40px;
+      line-height: 1;
+      letter-spacing: .035em;
+    }
+
+    .c1-back .descriptor {
+      margin-top: 9px;
+      color: rgba(246,240,223,.75);
+      font-size: 13px;
+      letter-spacing: .2em;
+    }
+
+    .c1-back .contact { font-size: 17px; }
+
+    .c1-back .mini-logo {
+      position: absolute;
+      left: 66px;
+      bottom: 28px;
+      width: 96px;
+      height: 96px;
+      object-fit: contain;
+    }
+
+    /* Concept 02 — open product-led composition, matching Style 2. */
+    .c2-front .logo {
+      left: 54px;
+      top: 38px;
+      width: 218px;
+      height: 218px;
+    }
+
+    .c2-front .lead {
+      position: absolute;
+      left: 72px;
+      top: 258px;
+      width: 370px;
+      color: #171717;
+      font-size: 43px;
+      line-height: .96;
+      letter-spacing: .02em;
+    }
+
+    .c2-front .sub {
+      position: absolute;
+      left: 78px;
+      bottom: 52px;
+      width: 430px;
+      color: #8a4a20;
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: .08em;
+      line-height: 1.45;
+    }
+
+    .hero-products {
+      position: absolute;
+      right: 10px;
+      bottom: -14px;
+      width: 520px;
+      height: 520px;
+    }
+
+    .hero-products::before {
+      content: "";
+      position: absolute;
+      right: 12px;
+      bottom: 36px;
+      width: 430px;
+      height: 430px;
+      border-radius: 50%;
+      background: rgba(245,198,61,.32);
+      border: 2px solid rgba(23,23,23,.08);
+    }
+
+    .hero-products img {
+      position: absolute;
+      bottom: 0;
+      object-fit: contain;
+      filter: brightness(1.04) contrast(.96) saturate(.9)
+        drop-shadow(0 18px 14px rgba(0,0,0,.24));
+    }
+
+    .hero-products .space {
+      left: 66px;
+      height: 432px;
+      transform: rotate(-5deg);
+      filter: brightness(1.12) contrast(.94) saturate(.9)
+        drop-shadow(0 18px 14px rgba(0,0,0,.24));
+    }
+
+    .hero-products .mango {
+      left: 214px;
+      height: 342px;
+      transform: rotate(2deg);
+      z-index: 3;
+    }
+
+    .hero-products .tropical {
+      right: 8px;
+      height: 330px;
+      transform: rotate(7deg);
+    }
+
+    .c2-back .info {
+      position: absolute;
+      z-index: 2;
+      left: 240px;
+      top: 34px;
+      width: 365px;
+      padding: 18px 20px 20px;
+      color: #171717;
+      background: rgba(246,240,223,.94);
+      border-radius: 14px;
+      box-shadow: 0 12px 30px rgba(23,23,23,.11);
+    }
+
+    .c2-back .name {
+      font-size: 31px;
+      line-height: 1;
+      letter-spacing: .03em;
+    }
+
+    .c2-back .descriptor {
+      margin-top: 9px;
+      color: #8a4a20;
+      font-size: 10px;
+      letter-spacing: .16em;
+    }
+
+    .c2-back .contact {
+      color: #282828;
+      font-size: 14px;
+    }
+
+    .c2-back .contact .label {
+      min-width: 72px;
+      color: #8a4a20;
+      font-size: 10px;
+    }
+
+    .round-photo {
+      position: absolute;
+      right: -50px;
+      top: 58px;
+      width: 450px;
+      height: 450px;
+      border: 12px solid #f5c63d;
+      border-radius: 50%;
+      object-fit: cover;
+      filter: brightness(1.03) saturate(.88) contrast(.98);
+      box-shadow: 0 22px 40px rgba(23,23,23,.25);
+    }
+
+    .c2-back .photo-dot {
+      position: absolute;
+      right: 366px;
+      bottom: 46px;
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      background: #171717;
+      border: 7px solid #f5c63d;
+    }
+
+    /* Concept 03 — all-product fan + full-yellow logo reverse. */
+    .c3-front {
+      background:
+        radial-gradient(circle at 78% 100%, rgba(245,198,61,.18), transparent 39%),
+        #171717;
+    }
+
+    .c3-front::before {
+      content: "";
+      position: absolute;
+      left: -120px;
+      right: -120px;
+      bottom: -380px;
+      height: 560px;
+      border-radius: 50%;
+      background: #f5c63d;
+      box-shadow: 0 -4px 0 rgba(246,240,223,.9);
+    }
+
+    .c3-front .info {
+      position: absolute;
+      z-index: 10;
+      left: 54px;
+      top: 48px;
+      width: 390px;
+    }
+
+    .c3-front .name {
+      color: #f5c63d;
+      font-size: 37px;
+      line-height: 1;
+      letter-spacing: .03em;
+    }
+
+    .c3-front .descriptor {
+      margin: 8px 0 18px;
+      color: rgba(246,240,223,.7);
+      font-size: 12px;
+      letter-spacing: .18em;
+    }
+
+    .c3-front .contact {
+      gap: 8px;
+      font-size: 14px;
+      line-height: 1.18;
+    }
+
+    .c3-front .contact .label {
+      min-width: 80px;
+      font-size: 10px;
+    }
+
+    .product-fan {
+      position: absolute;
+      z-index: 5;
+      right: 2px;
+      bottom: -12px;
+      width: 670px;
+      height: 430px;
+    }
+
+    .product-fan img {
+      position: absolute;
+      bottom: 0;
+      object-fit: contain;
+      transform-origin: 50% 100%;
+      filter: brightness(1.04) contrast(.96) saturate(.9)
+        drop-shadow(0 16px 12px rgba(0,0,0,.3));
+    }
+
+    .product-fan .dark,
+    .product-fan .flying,
+    .product-fan .hoppy,
+    .product-fan .space {
+      filter: brightness(1.12) contrast(.94) saturate(.9)
+        drop-shadow(0 16px 12px rgba(0,0,0,.3));
+    }
+
+    .product-fan .dark {
+      left: 0;
+      height: 255px;
+      transform: rotate(-5deg);
+    }
+
+    .product-fan .flying {
+      left: 68px;
+      height: 270px;
+      transform: rotate(-2deg);
+    }
+
+    .product-fan .hoppy {
+      left: 138px;
+      height: 285px;
+      transform: rotate(0deg);
+    }
+
+    .product-fan .space {
+      left: 210px;
+      height: 292px;
+      transform: rotate(2deg);
+      z-index: 6;
+    }
+
+    .product-fan .mango {
+      left: 300px;
+      height: 218px;
+      transform: rotate(-2deg);
+      z-index: 7;
+    }
+
+    .product-fan .peach {
+      left: 365px;
+      height: 218px;
+      transform: rotate(0deg);
+      z-index: 6;
+    }
+
+    .product-fan .guava {
+      left: 430px;
+      height: 215px;
+      transform: rotate(2deg);
+      z-index: 5;
+    }
+
+    .product-fan .tropical {
+      left: 495px;
+      height: 210px;
+      transform: rotate(4deg);
+      z-index: 4;
+    }
+
+    .c3-back .logo {
+      left: 290px;
+      top: 58px;
+      width: 400px;
+      height: 400px;
+    }
+
+    .c3-back .tagline {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      bottom: 46px;
+      color: #171717;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: .17em;
+      text-align: center;
+    }
+
+    .footer-note {
+      position: absolute;
+      z-index: 2;
+      left: 80px;
+      right: 80px;
+      bottom: 44px;
+      display: flex;
+      justify-content: space-between;
+      color: rgba(246,240,223,.35);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <section class="concept" id="concept-01">
+    <div class="kicker">CONCEPT 01</div>
+    <h1>Amber Cut</h1>
+    <div class="cards">
+      <div class="card-wrap">
+        <div class="card c1-front">
+          <img class="bg" src="./generated-bg-style-1.png" alt="">
+          <img class="logo" src="./logo-steersman.png" alt="Steersman Brewery">
+          <div class="tagline bronco">BREWED FOR<br>THE BOLD</div>
+          <div class="micro">CRAFT BEER · HARD SODA · SAIGON</div>
+        </div>
+        <div class="side-label">FRONT</div>
+      </div>
+      <div class="card-wrap">
+        <div class="card c1-back">
+          <img class="bg" src="./generated-bg-style-1.png" alt="">
+          <div class="info">
+            <div class="name bronco">STEERSMAN BREWERY</div>
+            <div class="descriptor smallcaps">Taproom · Craft Beer · Hard Soda</div>
+            <div class="rule"></div>
+            <div class="contact">
+              <div><span class="label">Visit</span>84 Pham Viet Chanh, Thanh My Tay Ward,<br>Ho Chi Minh City, Vietnam</div>
+              <div><span class="label">Email</span>info@steersman-brewery.com</div>
+              <div><span class="label">Web</span>steersmanbrewery.com</div>
+            </div>
+          </div>
+          <img class="mini-logo" src="./logo-steersman.png" alt="">
+        </div>
+        <div class="side-label">BACK</div>
+      </div>
+    </div>
+    <div class="footer-note"><span>Style 1 · Charcoal / Amber photo cut</span><span>Bronco display type</span></div>
+  </section>
+
+  <section class="concept" id="concept-02">
+    <div class="kicker">CONCEPT 02</div>
+    <h1>Fresh Pour</h1>
+    <div class="cards">
+      <div class="card-wrap">
+        <div class="card c2-front">
+          <img class="bg" src="./generated-bg-style-2.png" alt="">
+          <img class="logo" src="./logo-steersman.png" alt="Steersman Brewery">
+          <div class="lead bronco">CRAFTED<br>FOR SAIGON</div>
+          <div class="sub">BREWED IN VIETNAM · SHARED WITH GOOD COMPANY</div>
+          <div class="hero-products">
+            <img class="space" src="./Products/Craft Beer/Space Pirate.png" alt="">
+            <img class="mango" src="./Products/Hard Sodas/Mango.png" alt="">
+            <img class="tropical" src="./Products/Hard Sodas/Tropical Punch.png" alt="">
+          </div>
+        </div>
+        <div class="side-label">FRONT</div>
+      </div>
+      <div class="card-wrap">
+        <div class="card c2-back">
+          <img class="bg" src="./generated-bg-style-2.png" alt="">
+          <div class="info">
+            <div class="name bronco">STEERSMAN TAPROOM</div>
+            <div class="descriptor smallcaps">Craft Beer · Hard Soda · Good Company</div>
+            <div class="rule"></div>
+            <div class="contact">
+              <div><span class="label">Visit</span>84 Pham Viet Chanh, Thanh My Tay Ward,<br>Ho Chi Minh City, Vietnam</div>
+              <div><span class="label">Email</span>info@steersman-brewery.com</div>
+              <div><span class="label">Web</span>steersmanbrewery.com</div>
+            </div>
+          </div>
+          <img class="round-photo" src="./Photo/IMG_5513.JPG" alt="">
+          <div class="photo-dot"></div>
+        </div>
+        <div class="side-label">BACK</div>
+      </div>
+    </div>
+    <div class="footer-note"><span>Style 2 · Open product composition</span><span>Exact product photography</span></div>
+  </section>
+
+  <section class="concept" id="concept-03">
+    <div class="kicker">CONCEPT 03</div>
+    <h1>The Full Lineup</h1>
+    <div class="cards">
+      <div class="card-wrap">
+        <div class="card c3-front">
+          <div class="info">
+            <div class="name bronco">STEERSMAN BREWERY</div>
+            <div class="descriptor smallcaps">Independent · Brewed in Vietnam</div>
+            <div class="contact">
+              <div><span class="label">Taproom</span>84 Pham Viet Chanh, Thanh My Tay Ward,<br>Ho Chi Minh City, Vietnam</div>
+              <div><span class="label">Email</span>info@steersman-brewery.com</div>
+              <div><span class="label">Web</span>steersmanbrewery.com</div>
+            </div>
+          </div>
+          <div class="product-fan">
+            <img class="dark" src="./Products/Craft Beer/Dark Horse.png" alt="">
+            <img class="flying" src="./Products/Craft Beer/Flying Bees.png" alt="">
+            <img class="hoppy" src="./Products/Craft Beer/Hoppy Monster.png" alt="">
+            <img class="space" src="./Products/Craft Beer/Space Pirate.png" alt="">
+            <img class="mango" src="./Products/Hard Sodas/Mango.png" alt="">
+            <img class="peach" src="./Products/Hard Sodas/Peach.png" alt="">
+            <img class="guava" src="./Products/Hard Sodas/Pink Guava.png" alt="">
+            <img class="tropical" src="./Products/Hard Sodas/Tropical Punch.png" alt="">
+          </div>
+        </div>
+        <div class="side-label">FRONT · ALL PRODUCTS</div>
+      </div>
+      <div class="card-wrap">
+        <div class="card c3-back">
+          <img class="bg" src="./generated-bg-style-3.png" alt="">
+          <img class="logo" src="./logo-steersman.png" alt="Steersman Brewery">
+          <div class="tagline">CRAFT BEER · HARD SODA · GOOD COMPANY</div>
+        </div>
+        <div class="side-label">BACK · FULL YELLOW LOGO</div>
+      </div>
+    </div>
+    <div class="footer-note"><span>Hybrid · Full lineup + logo reverse</span><span>All 8 supplied products</span></div>
+  </section>
+</body>
+</html>

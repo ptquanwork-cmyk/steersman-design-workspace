@@ -1,0 +1,41 @@
+{
+  "feedback": [
+    "Enlarge upper supporting text",
+    "CTA left, prominent address 234 Tran Bach Dang right",
+    "PNG 1080x1350 and PNG A5"
+  ],
+  "header_sizes_before_after": {
+    "COUNTRY BBQ EXCLUSIVE": [
+      33,
+      60
+    ],
+    "CRAFT BEER × TEXAS-STYLE BBQ": [
+      34,
+      58
+    ]
+  },
+  "fonts": {
+    "display": "Kairos Pro Bold",
+    "information": "SVN-Gotham Book / Bold",
+    "currency_only": "Commissioner Bold (brand fonts lack U+20AB)"
+  },
+  "formats": {
+    "social": [
+      1080,
+      1350
+    ],
+    "A5": [
+      1748,
+      2480,
+      300
+    ],
+    "A5_trim_mm": [
+      148,
+      210
+    ],
+    "A5_bleed_mm": 3
+  },
+  "preserved": "Original logos, three approved bottle retouches, published Country BBQ dishes, colors and 129,000 VND price",
+  "photography_limit": "Existing 600px dishes and 1024x1536 retouched bottles retained; 300-DPI export does not restore missing source detail.",
+  "font_license": "Country BBQ should confirm its existing commercial Kairos/Gotham licenses. Only outlines are delivered."
+}

@@ -1,0 +1,318 @@
+{
+  "source_file": "Postcard/Source.png",
+  "canvas": {
+    "width_px": 2480,
+    "height_px": 3496,
+    "aspect_ratio": 0.7094,
+    "orientation": "portrait",
+    "print_character": "A4-like editorial poster"
+  },
+  "style_identity": {
+    "primary_style": "vintage craft-brewery editorial poster",
+    "secondary_influences": [
+      "nautical branding",
+      "retro product advertising",
+      "warm architectural still life",
+      "premium tasting-menu layout"
+    ],
+    "mood": [
+      "warm",
+      "handcrafted",
+      "bold",
+      "playful",
+      "premium",
+      "slightly weathered"
+    ],
+    "visual_keywords": [
+      "parchment",
+      "terracotta plinths",
+      "oversized product cutouts",
+      "asymmetrical collage",
+      "nautical watermark",
+      "condensation",
+      "screen-print patina",
+      "color-coded flavor accents"
+    ]
+  },
+  "color_palette": {
+    "background": [
+      {
+        "name": "aged parchment",
+        "hex": "#E6D3B5",
+        "usage": "main background"
+      },
+      {
+        "name": "warm ivory",
+        "hex": "#F1E2C8",
+        "usage": "open copy areas and highlights"
+      },
+      {
+        "name": "smoked edge brown",
+        "hex": "#75614E",
+        "usage": "weathered corners and subtle vignette"
+      }
+    ],
+    "architectural_blocks": [
+      {
+        "name": "terracotta",
+        "hex": "#A85E3E"
+      },
+      {
+        "name": "burnt coral",
+        "hex": "#C87555"
+      },
+      {
+        "name": "mustard ochre",
+        "hex": "#D6A33E"
+      },
+      {
+        "name": "dusty plum",
+        "hex": "#75556E"
+      }
+    ],
+    "brand_and_text": [
+      {
+        "name": "near black",
+        "hex": "#100D0B",
+        "usage": "brand title, statistics and body copy"
+      },
+      {
+        "name": "logo yellow",
+        "hex": "#F4C83C",
+        "usage": "logo and brand recognition"
+      }
+    ],
+    "product_accents": [
+      {
+        "name": "pirate violet",
+        "hex": "#7416E8"
+      },
+      {
+        "name": "bee orange",
+        "hex": "#E45A00"
+      },
+      {
+        "name": "peach yellow",
+        "hex": "#F3D900"
+      },
+      {
+        "name": "guava red",
+        "hex": "#B1120C"
+      }
+    ],
+    "color_behavior": "The neutral parchment and earth-tone blocks carry the composition; each product name borrows one saturated accent from its label."
+  },
+  "typography": {
+    "brand_title": {
+      "classification": "heavy geometric sans-serif",
+      "case": "uppercase",
+      "weight": "900",
+      "tracking": "wide",
+      "line_height": "0.85-0.95",
+      "color": "#100D0B",
+      "visual_role": "dominant anchor occupying roughly one third of the upper page"
+    },
+    "product_names": {
+      "classification": "bold condensed display or Bronco-style display",
+      "case": "uppercase",
+      "weight": "800-900",
+      "color_rule": "use the strongest accent color from the product label",
+      "line_height": "0.95-1.05"
+    },
+    "statistics": {
+      "classification": "heavy sans-serif",
+      "case": "uppercase where applicable",
+      "weight": "900",
+      "color": "#100D0B",
+      "format": "ABV | IBU"
+    },
+    "section_labels": {
+      "classification": "bold sans-serif",
+      "case": "uppercase",
+      "weight": "800",
+      "examples": [
+        "AROMA",
+        "FLAVOR",
+        "MOUTHFEEL"
+      ]
+    },
+    "body_copy": {
+      "classification": "clean neutral sans-serif",
+      "weight": "400",
+      "line_height": "1.25-1.4",
+      "color": "#15110E",
+      "alignment": "left"
+    },
+    "footer": {
+      "classification": "high-contrast serif",
+      "case": "uppercase",
+      "tracking": "very wide",
+      "color": "#C99151"
+    }
+  },
+  "composition": {
+    "layout_model": "asymmetrical editorial collage",
+    "grid": {
+      "base": "approximately 12 columns",
+      "behavior": "elements intentionally break the grid and overlap neighboring zones"
+    },
+    "reading_flow": [
+      "logo",
+      "large brewery title",
+      "top-right hero bottle and description",
+      "mid-left bottle and description",
+      "lower hard-soda cans",
+      "brand benefit list",
+      "footer slogan"
+    ],
+    "normalized_regions": [
+      {
+        "element": "logo",
+        "x": 0.24,
+        "y": 0.01,
+        "width": 0.16,
+        "height": 0.11
+      },
+      {
+        "element": "brand_title",
+        "x": 0.04,
+        "y": 0.12,
+        "width": 0.56,
+        "height": 0.13
+      },
+      {
+        "element": "primary_hero_product",
+        "x": 0.57,
+        "y": 0.02,
+        "width": 0.21,
+        "height": 0.45
+      },
+      {
+        "element": "primary_hero_copy",
+        "x": 0.79,
+        "y": 0.14,
+        "width": 0.19,
+        "height": 0.26
+      },
+      {
+        "element": "secondary_product",
+        "x": 0.1,
+        "y": 0.26,
+        "width": 0.2,
+        "height": 0.43
+      },
+      {
+        "element": "secondary_copy",
+        "x": 0.3,
+        "y": 0.34,
+        "width": 0.2,
+        "height": 0.28
+      },
+      {
+        "element": "lower_product_cluster",
+        "x": 0.27,
+        "y": 0.5,
+        "width": 0.52,
+        "height": 0.46
+      },
+      {
+        "element": "benefit_list",
+        "x": 0.77,
+        "y": 0.82,
+        "width": 0.2,
+        "height": 0.11
+      },
+      {
+        "element": "footer_slogan",
+        "x": 0.16,
+        "y": 0.965,
+        "width": 0.7,
+        "height": 0.025
+      }
+    ],
+    "balance": "Large products form a diagonal from upper-right to lower-center, counterbalanced by the oversized title and secondary bottle on the left.",
+    "negative_space": "Copy sits in narrow open columns between products and blocks rather than inside repeated cards."
+  },
+  "product_presentation": {
+    "scale": "large to oversized",
+    "cropping": "some products intentionally extend beyond nearby sections or the canvas edge",
+    "placement": "products sit on or overlap dimensional colored plinths",
+    "surface_detail": [
+      "visible condensation droplets",
+      "glossy label highlights",
+      "soft contact shadows",
+      "warm reflected light"
+    ],
+    "depth_strategy": [
+      "foreground products",
+      "midground architectural blocks",
+      "background paper texture and watermarks"
+    ],
+    "label_preservation": "Product labels remain the strongest colorful and illustrative element."
+  },
+  "information_hierarchy": {
+    "level_1": "Steersman Brewery brand title",
+    "level_2": "product image",
+    "level_3": "product name",
+    "level_4": "ABV and IBU",
+    "level_5": "aroma, flavor and mouthfeel descriptions",
+    "level_6": "brand benefits and footer slogan",
+    "divider_style": "thin accent-colored line with a small centered diamond"
+  },
+  "background_and_texture": {
+    "base_material": "aged cream paper or lightly stained plaster",
+    "grain": "fine tactile fibers with irregular tonal variation",
+    "edge_treatment": "soft smoky vignette concentrated in corners",
+    "watermarks": [
+      "oversized faded Steersman seal",
+      "ship wheel line art",
+      "barley and hop botanical drawings",
+      "thin nautical corner rules"
+    ],
+    "opacity_range": "approximately 5-15 percent",
+    "texture_rule": "Texture must remain subtle enough that black body copy stays readable."
+  },
+  "lighting_and_effects": {
+    "lighting": "warm directional studio light from upper-left",
+    "shadows": "soft but visibly dimensional beneath products and blocks",
+    "product_finish": "wet, cold and glossy",
+    "block_finish": "matte, slightly rough plaster",
+    "text_shadow": "subtle dark offset shadow only on the oversized brand title and selected display headings",
+    "overall_contrast": "high contrast products and typography against a low-contrast warm background"
+  },
+  "spacing_rules": {
+    "outer_safe_margin": "3-5 percent of canvas width",
+    "brand_to_product_gap": "small; overlap is allowed",
+    "copy_column_width": "18-22 percent of canvas width",
+    "description_spacing": "approximately one body-line between aroma, flavor and mouthfeel groups",
+    "alignment": "copy blocks align to nearby product edges or plinth edges",
+    "repetition": "repeat text hierarchy and divider treatment, not rectangular cards"
+  },
+  "reconstruction_rules": {
+    "must_keep": [
+      "warm parchment background",
+      "oversized product cutouts",
+      "asymmetrical staggered composition",
+      "terracotta, mustard and plum architectural plinths",
+      "nautical and botanical watermark graphics",
+      "color-coded product headings",
+      "bold ABV and IBU line",
+      "aroma, flavor and mouthfeel hierarchy",
+      "large Steersman logo and brewery title"
+    ],
+    "should_avoid": [
+      "uniform card grid",
+      "equal-sized product tiles",
+      "modern glassmorphism",
+      "cool gray or blue page background",
+      "heavy gradients",
+      "rounded UI cards",
+      "thin or delicate display typography",
+      "small catalog-style product images",
+      "perfectly centered symmetric composition"
+    ],
+    "brightness_adjustment": "For a brighter version, raise the parchment luminance and block saturation while keeping text near-black and preserving warm shadows.",
+    "layout_test": "At thumbnail size, the logo, brewery title and at least three product silhouettes must remain immediately recognizable."
+  },
+  "reconstruction_prompt": "Create a portrait vintage craft-brewery editorial poster inspired by Steersman Brewery: luminous aged parchment background, subtle faded ship-wheel and barley watermarks, oversized condensation-covered beer bottles and hard-soda cans, staggered asymmetrical collage, chunky mustard, terracotta, coral and dusty-plum plaster plinths, bold black uppercase brewery title, product names color-matched to their labels, heavy ABV and IBU statistics, clean aroma/flavor/mouthfeel copy columns, thin accent divider lines with small diamonds, warm upper-left studio lighting, soft contact shadows, tactile screen-print patina, premium but playful, no uniform card grid, no modern app-style UI."
+}

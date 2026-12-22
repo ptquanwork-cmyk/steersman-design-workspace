@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Steersman bilingual tasting postcard</title>
+  <style>
+    @font-face {
+      font-family: "Bronco";
+      src: url("../Bronco.ttf") format("truetype");
+      font-display: block;
+    }
+
+    :root {
+      --ink: #25170f;
+      --cream: #f5e7c7;
+      --gold: #f3c441;
+      --paper: rgba(250, 239, 211, .91);
+      --accent: #7c3323;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: #111; }
+    body { font-family: Arial, Helvetica, sans-serif; }
+
+    #page {
+      position: relative;
+      width: 2480px;
+      height: 3496px;
+      overflow: hidden;
+      color: var(--ink);
+      background: center / cover no-repeat;
+      isolation: isolate;
+    }
+
+    #page::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(53,24,9,.08));
+      pointer-events: none;
+    }
+
+    .header {
+      position: absolute;
+      z-index: 3;
+      left: 100px;
+      right: 100px;
+      top: 76px;
+      height: 390px;
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      align-items: center;
+      gap: 54px;
+    }
+
+    .logo {
+      width: 286px;
+      height: 286px;
+      border-radius: 50%;
+      object-fit: cover;
+      filter: drop-shadow(0 12px 14px rgba(39, 19, 7, .28));
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      font-size: 32px;
+      font-weight: 900;
+      letter-spacing: 8px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: "Bronco", Georgia, serif;
+      font-size: 126px;
+      line-height: .88;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      text-wrap: balance;
+    }
+
+    .vi-title {
+      margin-top: 18px;
+      font-size: 42px;
+      font-weight: 900;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .subline {
+      margin-top: 12px;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+    }
+
+    .products {
+      position: absolute;
+      z-index: 2;
+      left: 100px;
+      right: 100px;
+      top: 500px;
+      bottom: 190px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-rows: repeat(2, minmax(0, 1fr));
+      gap: 44px;
+    }
+
+    .product-card {
+      --product: var(--accent);
+      position: relative;
+      min-width: 0;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 40% 60%;
+      border: 4px solid rgba(68, 36, 20, .34);
+      border-radius: 18px;
+      background: var(--paper);
+      box-shadow: 0 20px 34px rgba(49, 23, 10, .18);
+    }
+
+    .product-card::before {
+      content: "";
+      position: absolute;
+      left: -88px;
+      bottom: -92px;
+      width: 590px;
+      height: 590px;
+      border-radius: 50%;
+      background: color-mix(in srgb, var(--product) 22%, transparent);
+      border: 3px solid color-mix(in srgb, var(--product) 42%, transparent);
+    }
+
+    .product-card::after {
+      content: "";
+      position: absolute;
+      left: 36px;
+      top: 34px;
+      width: 12px;
+      height: 118px;
+      background: var(--product);
+    }
+
+    .product-visual {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 112px 6px 36px 26px;
+      min-width: 0;
+    }
+
+    .product-visual img {
+      display: block;
+      width: 145%;
+      max-width: none;
+      height: 96%;
+      object-fit: contain;
+      object-position: center bottom;
+      filter: drop-shadow(0 22px 16px rgba(38, 18, 7, .30));
+    }
+
+    .copy {
+      position: relative;
+      z-index: 1;
+      min-width: 0;
+      overflow: hidden;
+      padding: 54px 42px 42px 12px;
+    }
+
+    .product-name {
+      margin: 0;
+      color: var(--product);
+      font-family: "Bronco", Impact, sans-serif;
+      font-size: 62px;
+      line-height: .92;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      text-shadow: 0 5px 0 rgba(255,255,255,.58);
+    }
+
+    .style-name {
+      margin-top: 12px;
+      font-size: 26px;
+      line-height: 1.15;
+      font-weight: 900;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+    }
+
+    .stats {
+      display: inline-block;
+      margin: 20px 0 20px;
+      padding: 10px 16px 8px;
+      color: #fff6df;
+      background: var(--ink);
+      font-size: 30px;
+      line-height: 1;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    .notes {
+      display: grid;
+      gap: 14px;
+    }
+
+    .note {
+      margin: 0;
+      font-size: 31px;
+      line-height: 1.18;
+      letter-spacing: -.25px;
+    }
+
+    .note b {
+      color: var(--product);
+      font-size: 25px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .footer {
+      position: absolute;
+      z-index: 4;
+      left: 100px;
+      right: 100px;
+      bottom: 54px;
+      height: 94px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+      color: #f7e7c0;
+      background: #2c190f;
+      border: 2px solid rgba(243, 196, 65, .7);
+      font-family: "Bronco", Georgia, serif;
+      font-size: 37px;
+      letter-spacing: 2.5px;
+      text-align: center;
+      text-transform: uppercase;
+      box-shadow: 0 12px 24px rgba(36, 18, 9, .25);
+    }
+
+    .footer span {
+      color: var(--gold);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 25px;
+      font-weight: 900;
+      letter-spacing: 1.6px;
+    }
+
+    /* Concept 01 — closest to the source: parchment, plinths, warm editorial cards. */
+    #page.variant-1 {
+      background-image: url("backgrounds/concept-01.png");
+    }
+
+    .variant-1 .product-card:nth-child(1),
+    .variant-1 .product-card:nth-child(4) {
+      transform: translateY(18px);
+    }
+
+    /* Concept 02 — four torn-paper tasting panels. */
+    #page.variant-2 {
+      background-image: url("backgrounds/concept-02.png");
+    }
+
+    .variant-2 .header {
+      top: 24px;
+      height: 188px;
+      grid-template-columns: 150px 1fr;
+      gap: 34px;
+      color: #f7e9c7;
+    }
+
+    .variant-2 .logo {
+      width: 144px;
+      height: 144px;
+    }
+
+    .variant-2 .eyebrow,
+    .variant-2 .subline { display: none; }
+
+    .variant-2 h1 {
+      display: inline;
+      font-size: 92px;
+      line-height: 1;
+    }
+
+    .variant-2 .vi-title {
+      display: inline;
+      margin-left: 28px;
+      color: #f3c441;
+      font-size: 34px;
+    }
+
+    .variant-2 .products {
+      top: 240px;
+      bottom: 202px;
+      gap: 22px;
+    }
+
+    .variant-2 .product-card {
+      border: 0;
+      border-radius: 0;
+      background: rgba(255, 248, 228, .35);
+      box-shadow: none;
+    }
+
+    .variant-2 .product-card:nth-child(2) { background: rgba(255, 226, 140, .24); }
+    .variant-2 .product-card:nth-child(3) { background: rgba(255, 222, 192, .22); }
+    .variant-2 .product-card:nth-child(4) {
+      --ink: #fff3d3;
+      color: #fff3d3;
+      background: rgba(48, 20, 38, .16);
+    }
+
+    .variant-2 .product-card:nth-child(4) .stats { color: #23140f; background: #f6e6bd; }
+    .variant-2 .product-card:nth-child(4) .product-name {
+      color: #f3c441;
+      text-shadow: 0 5px 0 rgba(38, 18, 30, .45);
+    }
+    .variant-2 .product-card:nth-child(4) .note b { color: #f3c441; }
+    .variant-2 .product-card::before { opacity: .45; }
+
+    /* Concept 03 — deco curves and halo zones. */
+    #page.variant-3 {
+      background-image: url("backgrounds/concept-03.png");
+    }
+
+    .variant-3 .header {
+      left: 860px;
+      right: 160px;
+      top: 46px;
+      height: 340px;
+      grid-template-columns: 240px 1fr;
+      gap: 32px;
+    }
+
+    .variant-3 .logo {
+      width: 220px;
+      height: 220px;
+    }
+
+    .variant-3 h1 { font-size: 96px; }
+    .variant-3 .eyebrow { font-size: 25px; letter-spacing: 5px; }
+    .variant-3 .vi-title { font-size: 34px; }
+    .variant-3 .subline { display: none; }
+
+    .variant-3 .products {
+      top: 426px;
+      bottom: 200px;
+      gap: 58px 46px;
+    }
+
+    .variant-3 .product-card {
+      border-color: rgba(117, 41, 24, .44);
+      border-radius: 280px 24px 24px 280px;
+      background: rgba(249, 231, 192, .88);
+      box-shadow: 0 20px 32px rgba(48, 18, 7, .22);
+    }
+
+    .variant-3 .product-card:nth-child(even) {
+      border-radius: 24px 280px 280px 24px;
+    }
+
+    .variant-3 .product-card:nth-child(even) .product-visual { order: 2; }
+    .variant-3 .product-card:nth-child(even) .copy {
+      order: 1;
+      padding-left: 44px;
+      padding-right: 8px;
+    }
+
+    .variant-3 .product-card:nth-child(even) {
+      grid-template-columns: 60% 40%;
+    }
+
+    .variant-3 .product-card:nth-child(even)::before {
+      left: auto;
+      right: -88px;
+    }
+
+    .variant-3 .product-card:nth-child(even)::after {
+      left: auto;
+      right: 36px;
+    }
+  </style>
+  <link rel="stylesheet" href="source-redesign.css">
+</head>
+<body>
+  <main id="page">
+    <header class="header">
+      <img class="logo" src="../logo-steersman.png" alt="Steersman Brewery">
+      <div>
+        <p class="eyebrow">Steersman Brewery</p>
+        <h1 id="title"></h1>
+        <div class="vi-title" id="vi-title"></div>
+        <div class="subline" id="subline"></div>
+      </div>
+    </header>
+    <section class="products" id="products"></section>
+    <footer class="footer" id="footer"></footer>
+  </main>
+
+  <script>
+    const soda = {
+      title: "Hard Soda",
+      viTitle: "Soda trái cây có cồn",
+      subline: "4 fruit-forward flavors · 4 hương vị trái cây",
+      footer: 'Start with a flavor <span>· Bắt đầu từ vị bạn thích ·</span>',
+      products: [
+        {
+          name: "Pink Guava",
+          style: "Hard Soda · Soda Ổi Hồng",
+          stats: "5% ABV · 0 IBU",
+          color: "#a91e19",
+          image: "../Products/Hard%20Sodas/Pink%20Guava.png",
+          notes: [
+            ["Aroma / Hương", "Fresh pink guava, bubble-gum sweetness. · Ổi hồng tươi, ngọt như kẹo cao su."],
+            ["Flavor / Vị", "Gentle pink-guava sweetness. · Vị ổi hồng ngọt dịu."],
+            ["Mouthfeel / Cảm giác", "Light body, lively carbonation. · Thân nhẹ, ga sảng khoái."]
+          ]
+        },
+        {
+          name: "Peach",
+          style: "Hard Soda · Soda Đào",
+          stats: "5.5% ABV · 0 IBU",
+          color: "#dc8f00",
+          image: "../Products/Hard%20Sodas/Peach.png",
+          notes: [
+            ["Aroma / Hương", "Banana blended with bright citrus. · Chuối chín hòa cùng cam chanh."],
+            ["Flavor / Vị", "Gentle peach sweetness. · Vị đào ngọt dịu."],
+            ["Mouthfeel / Cảm giác", "Light body, lively carbonation. · Thân nhẹ, ga sảng khoái."]
+          ]
+        },
+        {
+          name: "Tropical Punch",
+          style: "Hard Soda · Soda Trái Cây Nhiệt Đới",
+          stats: "6.9% ABV · 0 IBU",
+          color: "#bd5a21",
+          image: "../Products/Hard%20Sodas/Tropical%20Punch.png",
+          notes: [
+            ["Aroma / Hương", "Fresh lychee, tropical sweetness. · Vải tươi, thoảng trái cây nhiệt đới."],
+            ["Flavor / Vị", "Gentle lychee, subtle tartness. · Vải ngọt nhẹ, chua thanh."],
+            ["Mouthfeel / Cảm giác", "Refreshing and light-bodied. · Nhẹ và tươi mát."]
+          ]
+        },
+        {
+          name: "Mango",
+          style: "Hard Soda · Soda Xoài",
+          stats: "4.9% ABV · 0 IBU",
+          color: "#8e2350",
+          image: "../Products/Hard%20Sodas/Mango.png",
+          notes: [
+            ["Aroma / Hương", "Fresh mango with a tart hint. · Xoài tươi, thoảng vị chua."],
+            ["Flavor / Vị", "Ripe mango with a touch of lime. · Xoài chín, điểm chút chanh."],
+            ["Mouthfeel / Cảm giác", "Juicy, fizzy, medium-sweet finish. · Mọng nước, ga vui, hậu ngọt vừa."]
+          ]
+        }
+      ]
+    };
+
+    const beer = {
+      title: "Craft Beer",
+      viTitle: "Bia thủ công",
+      subline: "Small-batch character · Cá tính trong từng mẻ ủ",
+      footer: 'Tell us what you like <span>· Cho chúng tôi biết gu của bạn ·</span>',
+      products: [
+        {
+          name: "Flying Bees",
+          style: "Honey Ale · Ale Mật Ong",
+          stats: "4.9% ABV · 13 IBU",
+          color: "#dd6500",
+          image: "../Products/Craft%20Beer/Flying%20Bees.png",
+          notes: [
+            ["Aroma / Hương", "Honey, lightly fruity. · Mật ong, thoảng hương trái cây."],
+            ["Flavor / Vị", "Gentle malt, delicious honey finish. · Malt ngọt dịu, kết vị mật ong."],
+            ["Mouthfeel / Cảm giác", "Low bitterness, light body, medium carbonation. · Ít đắng, thân nhẹ, ga vừa."]
+          ]
+        },
+        {
+          name: "Dark Horse",
+          style: "Brown Ale · Ale Nâu",
+          stats: "5.5% ABV · 45 IBU",
+          color: "#6c321f",
+          image: "../Products/Craft%20Beer/Dark%20Horse.png",
+          notes: [
+            ["Aroma / Hương", "Caramel malt, fruity hops. · Malt caramel, hoa bia trái cây."],
+            ["Flavor / Vị", "Toffee and coffee balanced by malt. · Toffee, cà phê cân bằng cùng malt."],
+            ["Mouthfeel / Cảm giác", "Dry finish, medium-low bitterness and body. · Hậu khô, đắng nhẹ-vừa, thân vừa."]
+          ]
+        },
+        {
+          name: "Hoppy Monster",
+          style: "Session IPA · IPA Dễ Uống",
+          stats: "6% ABV · 25 IBU",
+          color: "#337f4b",
+          image: "../Products/Craft%20Beer/Hoppy%20Monster.png",
+          notes: [
+            ["Aroma / Hương", "Citrus, grapefruit, floral, lime and tropical fruit. · Citrus, bưởi, hoa, chanh, trái cây nhiệt đới."],
+            ["Flavor / Vị", "Hop-forward, medium bitterness, clean dry finish. · Đậm hoa bia, đắng vừa, hậu sạch khô."],
+            ["Mouthfeel / Cảm giác", "Smooth medium-light body, lively carbonation. · Thân nhẹ-vừa, mượt, ga cao vừa."]
+          ]
+        },
+        {
+          name: "Space Pirate",
+          style: "Galaxy-Hopped Lager · Lager Hoa Bia Galaxy",
+          stats: "4.2% ABV · 20 IBU",
+          color: "#7024a7",
+          image: "../Products/Craft%20Beer/Space%20Pirate.png",
+          notes: [
+            ["Aroma / Hương", "Galaxy hop, tropical fruit and peach. · Hoa bia Galaxy, trái cây nhiệt đới, thoảng đào."],
+            ["Flavor / Vị", "Low malt, fruity, medium hop bitterness. · Malt nhẹ, vị trái cây, đắng hoa bia vừa."],
+            ["Mouthfeel / Cảm giác", "Smooth, light-bodied, lively carbonation. · Mượt, thân nhẹ, ga cao vừa."]
+          ]
+        }
+      ]
+    };
+
+    const params = new URLSearchParams(location.search);
+    const variant = Math.min(3, Math.max(1, Number(params.get("variant")) || 1));
+    const category = params.get("category") === "beer" ? beer : soda;
+    const page = document.getElementById("page");
+
+    page.className = `variant-${variant} ${category === beer ? "beer" : "soda"}`;
+    document.getElementById("title").textContent = category.title;
+    document.getElementById("vi-title").textContent = category.viTitle;
+    document.getElementById("subline").textContent = category.subline;
+    document.getElementById("footer").innerHTML = category.footer;
+    document.getElementById("products").innerHTML = category.products.map(product => `
+      <article class="product-card" style="--product:${product.color}">
+        <div class="product-visual"><img src="${product.image}" alt="${product.name}"></div>
+        <div class="copy">
+          <h2 class="product-name">${product.name}</h2>
+          <div class="style-name">${product.style}</div>
+          <div class="stats">${product.stats}</div>
+          <div class="notes">
+            ${product.notes.map(([label, text]) => `<p class="note"><b>${label}</b><br>${text}</p>`).join("")}
+          </div>
+        </div>
+      </article>
+    `).join("");
+  </script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+{
+  "source": {
+    "file": "Post.jpg",
+    "format": "portrait promotional poster",
+    "aspect_ratio": "4:5",
+    "design_category": "high-energy retail beverage promotion"
+  },
+  "visual_direction": {
+    "keywords": [
+      "bright",
+      "youthful",
+      "promotional",
+      "layered",
+      "high-contrast",
+      "product-forward"
+    ],
+    "energy": "high",
+    "density": "medium-high",
+    "alignment": "centered headline with asymmetric product staging"
+  },
+  "palette": {
+    "sky_blue": "#6DD0EA",
+    "cyan": "#129CC9",
+    "deep_blue": "#006A98",
+    "shadow_blue": "#164F69",
+    "promotion_green": "#05A84E",
+    "paper_white": "#F8FAF8",
+    "soft_gray": "#D8DCDD",
+    "ink": "#1B252B"
+  },
+  "background": {
+    "base": "vertical sky-blue gradient",
+    "atmosphere": [
+      "soft white cloud forms",
+      "subtle radial highlights",
+      "small repeating wave motifs"
+    ],
+    "foreground_planes": [
+      "large white diagonal band",
+      "secondary pale-gray diagonal band",
+      "clean white information footer"
+    ]
+  },
+  "typography": {
+    "headline": {
+      "style": "very bold condensed sans serif",
+      "case": "uppercase",
+      "fill": "white",
+      "outline": "cyan-blue",
+      "effects": [
+        "dark blue offset extrusion",
+        "soft drop shadow"
+      ],
+      "hierarchy": "dominates the upper third"
+    },
+    "supporting_copy": {
+      "style": "clean geometric sans serif",
+      "weights": [
+        "regular",
+        "bold"
+      ],
+      "usage": "short labels, product variants and conditions"
+    },
+    "product_labels": {
+      "style": "compact bilingual label blocks",
+      "treatment": "bold local-language name above lighter English descriptor"
+    }
+  },
+  "composition": {
+    "top_bar": "small location pill at left, brand lockup at right",
+    "headline_zone": "centered stacked headline with a small circular urgency badge",
+    "product_zone": "cutout products staggered across diagonal white planes",
+    "product_rhythm": "alternating vertical positions create a zig-zag scan path",
+    "footer_zone": "small-print information aligned to the lower edge"
+  },
+  "product_treatment": {
+    "image_style": "clean transparent cutouts",
+    "scale": "large, overlapping the background planes",
+    "depth": [
+      "soft cast shadow",
+      "foreground overlap",
+      "small ingredient accents"
+    ],
+    "badges": "green circular callouts with white high-contrast text"
+  },
+  "shape_language": {
+    "primary": [
+      "circles",
+      "rounded pills",
+      "diagonal polygons"
+    ],
+    "corners": "mostly rounded",
+    "motion": "implied upward movement through diagonals and staggered products"
+  },
+  "adaptation_for_steersmans_menu": {
+    "page_size": "A5 portrait",
+    "final_brand_palette": {
+      "logo_yellow": "#F9CC3D",
+      "light_yellow": "#FFE78A",
+      "ink_black": "#17140C",
+      "warm_shadow": "#957314",
+      "paper_white": "#FFF9E8"
+    },
+    "preserve": [
+      "official Steersmans logo",
+      "official product artwork",
+      "menu item names",
+      "serve formats",
+      "prices",
+      "ABV and IBU",
+      "all supplied descriptions"
+    ],
+    "mapping": {
+      "retail_brand_bar": "Steersmans logo and menu category",
+      "promotional_headline": "STEERSMANS MENU",
+      "urgency_badges": "individual price badges",
+      "five_cup_parade": "three Steersmans products in a staggered diagonal arrangement",
+      "diagonal_planes": "white and pale-gray menu information bands",
+      "terms_footer": "three concise product description columns"
+    },
+    "constraints": [
+      "do not reuse FamilyMart or FamiCafe branding",
+      "do not invent offers, availability claims or product facts",
+      "keep body copy legible at A5 print size",
+      "use supplied product images without redrawing labels",
+      "decorative colors must follow the yellow-black Steersmans logo palette"
+    ]
+  }
+}
