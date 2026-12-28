@@ -75,14 +75,18 @@ HEAD = dict(cy=33.0, rx=24.0, ry=26.0, bottom=53.0)   # option 5 (client-approve
 FULL = dict(top=9.0, w=44.0)                # option 6: FULL Jack logo (head + its hat badge), no top logo, fills navy cap<->ribbon
 KICKER = {3: "CAP’N JACK’S"}               # client 2026-12-05: small line above GEORDIE, same size as BROWN ALE
 RIB_K = dict(cy=57.0, h=19.6)              # taller ribbon for the kicker; bottom edge stays at 66.8 so the red band is untouched
+DATES = {3: dict(lift=4.0, jack_w=42.5, top=75.2, mid=79.1)}   # client 2026-12-28: blank space for production + expiry date in the foot of the oval; ribbons move up, tagline on 1 line
 REF_EXACT = {5, 6}                             # Wayne: "exact the same like the left one, just change beer name" -> ref fisherman, navy cap, logo on top
 
 def label(opt):
     hero_txt, band_txt = TEXT[opt]
     kick = KICKER.get(opt)
     RIB = dict(globals()["RIB"], **(RIB_K if kick else {}))
+    dt = DATES.get(opt)
+    lift = dt["lift"] if dt else 0.0
+    RIB["cy"] -= lift
     yt, yb = RIB["cy"] - RIB["h"] / 2, RIB["cy"] + RIB["h"] / 2
-    ady = -1.5 if kick else 0.0          # lift ABV/IBU clear of the taller ribbon
+    ady = (-1.5 if kick else 0.0) - lift          # lift ABV/IBU clear of the taller ribbon
     o = [f'<defs>'
          f'<clipPath id="die"><path d="{se(0.6)}"/></clipPath>'
          f'<clipPath id="field"><path d="{se(2.8)}"/></clipPath>'
@@ -103,7 +107,7 @@ def label(opt):
         else:          # whole Jack logo, his own hat badge is the only logo
             head, badge = jack(CX, FULL["top"], FULL["w"], tones)
     else:
-        head, badge = jack(CX, JACK_TOP, JACK_W, tones)
+        head, badge = jack(CX, JACK_TOP, dt["jack_w"] if dt else JACK_W, tones)
 
     # border: cream rim, navy ring, cream field
     o.append(f'<path fill="{CREAM}" d="{se(0)}"/><path fill="{NAVY}" d="{se(0.6)}"/><path fill="{CREAM}" d="{se(2.8)}"/>')
@@ -118,15 +122,16 @@ def label(opt):
     else:
         o.append(f'<path {kl} d="{se(3.7)}"/>')     # thin navy keyline inside the ring
     # ABV / IBU in the small side blocks beside the beard (where the ref has fine print)
-    for x, small, big in ((8.3, "ABV", "5.5%"), (W - 8.3, "IBU", "25")):
+    ax = 9.4 if dt else 8.3              # higher up the oval is narrower: move in so the patch clears the keyline
+    for x, small, big in ((ax, "ABV", "5.5%"), (W - ax, "IBU", "25")):
         # ponytail: fixed y, above the widest part of the beard and clear of the tilted ribbon (~50 mm at right)
-        o.append(f'<rect x="{x - 3.7}" y="{35.4 + ady}" width="7.4" height="9.2" fill="{CREAM}"/>')
+        o.append(f'<rect x="{x - 3.7}" y="{35.4 + ady}" width="7.4" height="{10.4 if dt else 9.2}" fill="{CREAM}"/>')
         o.append(f'<path stroke="{RED}" stroke-width="0.35" d="M{x - 2.3},{35.9 + ady}h4.6M{x - 2.3},{44.0 + ady}h4.6"/>')
         o.append(TAG.text(small, 1.5, x, 38.5 + ady, track=0.35, fill=NAVY)[0])
         o.append(HERO.text(big, 2.7, x, 42.6 + ady, track=0.15, fill=NAVY)[0])
 
     # red band (drawn first: its folded tails tuck under the navy ribbon)
-    rb = RED_B; rt, rbt = rb["cy"] - rb["h"] / 2, rb["cy"] + rb["h"] / 2
+    rb = dict(RED_B, cy=RED_B["cy"] - lift); rt, rbt = rb["cy"] - rb["h"] / 2, rb["cy"] + rb["h"] / 2
     dark = mix(RED, "#000000", 0.38)
     tails = (f'<path fill="{RED}" d="M{rb["x0"] + 2},{rt + 1.4} L{rb["x0"] - 3.6},{rt + 1.4} L{rb["x0"] - 2.1},{(rt + rbt) / 2 + 0.7} '
              f'L{rb["x0"] - 3.6},{rbt + 1.4} L{rb["x0"] + 2},{rbt + 1.4}Z"/>'
@@ -154,11 +159,19 @@ def label(opt):
     htxt = HERO.text(hero_txt, hcap, CX, hy, track=0.25 if opt == 4 else 0.5, maxw=54, fill=CREAM)[0]
     o.append(rot(htxt, RIB["ang"], CX, RIB["cy"]))
 
-    # tagline: A PROPER / PUB ALE with red dashes
-    t, w = TAG.text("A PROPER", 2.7, CX, 78.6, track=0.45, fill=NAVY); o.append(t)
-    for sg in (-1, 1):
-        o.append(f'<path stroke="{RED}" stroke-width="0.5" d="M{CX + sg * (w / 2 + 2.6):.2f},77.25h{sg * 6.0}"/>')
-    o.append(TAG.text("PUB ALE", 2.7, CX, 82.1, track=0.45, fill=NAVY)[0])
+    if dt:
+        # tagline on 1 line, then a white panel (oval foot) left blank for the date stamp / inkjet coder
+        o.append(TAG.text("A PROPER PUB ALE", 2.3, CX, dt["top"] - 1.3, track=0.4, fill=NAVY)[0])
+        o.append(f'<clipPath id="foot"><rect x="0" y="{dt["top"]}" width="{W}" height="20"/></clipPath>'
+                 f'<g clip-path="url(#foot)"><path fill="{build.WHITE}" d="{se(3.7)}"/><path {kl} d="{se(3.7)}"/>'
+                 f'<path stroke="{NAVY}" stroke-width="0.64" d="M0,{dt["top"]}H{W}" clip-path="url(#inner)"/></g>')
+        for txt, y in (("NSX / PROD:", dt["mid"] - 1.1), ("HSD / EXP:", dt["mid"] + 2.2)):
+            o.append(TAG.text(txt, 1.25, CX - 2.6, y, anchor="end", track=0.12, fill=NAVY)[0])
+    else:   # tagline: A PROPER / PUB ALE with red dashes
+        t, w = TAG.text("A PROPER", 2.7, CX, 78.6, track=0.45, fill=NAVY); o.append(t)
+        for sg in (-1, 1):
+            o.append(f'<path stroke="{RED}" stroke-width="0.5" d="M{CX + sg * (w / 2 + 2.6):.2f},77.25h{sg * 6.0}"/>')
+        o.append(TAG.text("PUB ALE", 2.7, CX, 82.1, track=0.45, fill=NAVY)[0])
 
     o.append(badge)
     return build.SVG + "".join(o) + "</svg>"

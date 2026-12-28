@@ -49,7 +49,7 @@ for i, (cx, r) in zip(OPTS, BOTTLES):
 img = Image.fromarray((P * 255).round().astype(np.uint8))
 d = ImageDraw.Draw(img)
 f = ImageFont.truetype(str(HERE / "assets/Poppins-SemiBold.ttf"), 22 * UP)
-for i, (cx, _) in zip(OPTS, BOTTLES):
+for i, (cx, _) in zip(OPTS if len(OPTS) > 1 else [], BOTTLES):     # the chosen label needs no OPTION caption
     d.text((cx * UP, 985 * UP), f"OPTION {i}", font=f, fill=(70, 45, 25), anchor="mm")
 if OPTS == [3]: img = img.crop((536, 0, 1696, 2048))     # single option: left bottle only
 name = "UJ-Geordie-Brown-Ale-Mockup" + ("" if OPTS == [1, 2] else "-Option" + "-".join(map(str, OPTS))) + ".png"

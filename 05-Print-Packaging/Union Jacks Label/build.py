@@ -85,7 +85,7 @@ LPX = J["logo_px"]                     # where that logo sits on the 744 px sket
 
 def logo(cx, top, width):
     h = width * LBB[3] / LBB[2]
-    s = re.sub(r'width="[^"]*" height="[^"]*"', f'x="{cx - width / 2:.3f}" y="{top:.3f}" width="{width:.3f}" height="{h:.3f}"', LOGO, 1)
+    s = re.sub(r'width="[^"]*" height="[^"]*"', f'x="{cx - width / 2:.3f}" y="{top:.3f}" width="{width:.3f}" height="{h:.3f}" overflow="visible"', LOGO, 1)   # visible: the outer navy/white outline is a stroke outside the bbox
     return s, h
 
 def portrait(cx, logo_cy, bottom, tones):
