@@ -27,15 +27,68 @@ Toàn bộ thiết kế, hình ảnh, tài liệu và web của Steersman Brewer
 
 ## Tải về máy
 
-Repo khoảng 11 GB sau khi tải. Cần file nào thì mở trên GitHub và bấm Download là nhanh nhất. Muốn lấy một danh mục:
+Chọn 1 trong 3 cách. Cả repo hơn 11 GB, nên thường chỉ cần cách 1 hoặc 2.
 
-```bash
+### Cách 1: tải 1 file (không cần cài gì)
+
+1. Tìm design trong các bảng bên dưới, bấm vào link ở cột **Mở trước**. Cần file khác thì bấm tên dự án để mở folder.
+2. Ở trang của file, bấm nút **Download raw file** (mũi tên xuống, góc phải phía trên file).
+
+File PDF nặng có thể không xem trước được trên GitHub, nhưng vẫn tải về bình thường.
+
+### Cách 2: tải 1 folder (nên dùng)
+
+Làm 1 lần: cài [Git for Windows](https://git-scm.com/download/win), bấm Next hết. Máy Mac thì cài [Git](https://git-scm.com/download/mac) và [Git LFS](https://git-lfs.com).
+
+Mở **PowerShell** (Mac: **Terminal**), dán lần lượt từng dòng:
+
+```powershell
+cd ~/Downloads
 git lfs install
 git config --global core.longpaths true
 git clone --filter=blob:none --sparse https://github.com/ptquanwork-cmyk/steersman-design-workspace.git
 cd steersman-design-workspace
-git sparse-checkout set "03-Menus" "01-Elements"
+git sparse-checkout set "03-Menus"
 ```
+
+Folder nằm ở `Downloads/steersman-design-workspace`. Dòng cuối chọn folder cần tải:
+
+- Nhiều nhóm: `git sparse-checkout set "03-Menus" "01-Elements"`
+- Chỉ 1 dự án: `git sparse-checkout set "03-Menus/OTA Clubhouse Menu"`
+
+| Folder | Dung lượng |
+|---|---|
+| 01-Elements | 0.8 GB |
+| 02-Posters | 4.6 GB |
+| 03-Menus | 0.3 GB |
+| 04-Brochures-Prices | 0.9 GB |
+| 05-Print-Packaging | 0.9 GB |
+| 06-Social-Events | 3.4 GB |
+| 07-Web | 0.2 GB |
+| 08-Docs | 0.03 GB |
+| 09-References | 0.3 GB |
+
+### Cách 3: tải toàn bộ
+
+Làm như cách 2, nhưng thay dòng cuối bằng `git sparse-checkout disable`. Máy cần trống khoảng 20 GB.
+
+Không nên dùng nút **Code > Download ZIP**: file hơn 10 GB, đứt mạng là phải tải lại từ đầu, và 4 file lớn (3 menu 10/2026, 1 proposal cocktail) có thể chỉ là file rỗng vài trăm byte.
+
+### Lấy bản mới nhất về sau
+
+Mở PowerShell trong folder đã tải rồi chạy:
+
+```powershell
+git pull
+```
+
+Muốn sửa design thì copy file ra folder khác rồi sửa, để `git pull` không bị báo xung đột.
+
+### Lỗi hay gặp
+
+- **`git` is not recognized**: chưa cài Git, hoặc cài xong chưa đóng mở lại PowerShell.
+- **Repository not found** hoặc trang báo 404: repo đang để private. Gửi username GitHub cho chủ repo (`ptquanwork-cmyk`) để được mời, chấp nhận lời mời trong email rồi thử lại.
+- **Mở file chỉ thấy vài dòng chữ `version https://git-lfs...`**: chạy `git lfs install` rồi `git lfs pull`.
 
 ## Chạy lại script
 
@@ -95,6 +148,11 @@ git sparse-checkout set "03-Menus" "01-Elements"
 |---|---|---|---|
 | [Menu bia Amorano A5](03-Menus/Amorano%20Menu) | 2 mặt, để bàn, gợi ý món kèm | [Steersman-x-Amorano-Beer-Menu-A5-148x210mm.pdf](03-Menus/Amorano%20Menu/output/Steersman-x-Amorano-Beer-Menu-A5-148x210mm.pdf) |  |
 | [Menu KHUI](03-Menus/KHUI%20Menu) | Menu A3 và 2 table talker A5 | [KHUI-Menu-A3-297x420mm.pdf](03-Menus/KHUI%20Menu/output/KHUI-Menu-A3-297x420mm.pdf) |  |
+| [Menu hard soda Last Hope A4 và A5](03-Menus/Last%20Hope%20Menu) | 4 hard soda lon nhãn mới, giá 90,000đ, EN và VI | [Steersman-x-Last-Hope-Hard-Soda-Menu-A5-148x210mm-VI.pdf](03-Menus/Last%20Hope%20Menu/output/Steersman-x-Last-Hope-Hard-Soda-Menu-A5-148x210mm-VI.pdf) |  |
+| [Menu hard soda OTA Clubhouse A5](03-Menus/OTA%20Clubhouse%20Menu) | Nền đen cam theo logo OTA, Tropical 95,000đ, còn lại 90,000đ, EN và VI | [Steersman-x-OTA-Clubhouse-Hard-Soda-Menu-A5-148x210mm-VI.pdf](03-Menus/OTA%20Clubhouse%20Menu/output/Steersman-x-OTA-Clubhouse-Hard-Soda-Menu-A5-148x210mm-VI.pdf) |  |
+| [Menu hard soda A4](03-Menus/Hard%20Soda%20Menu) | 4 hard soda lon nhãn mới, để trống giá, EN và VI | [Steersman-Hard-Soda-Menu-A4-210x297mm-VI.pdf](03-Menus/Hard%20Soda%20Menu/output/Steersman-Hard-Soda-Menu-A4-210x297mm-VI.pdf) |  |
+| [Table talker Cap'n Jack's Geordie Brown Ale A5](03-Menus/Union%20Jacks%20Table%20Talker) | White-label cho Union Jack's, không có logo Steersman. Bản chai và bản draft, trang 1 EN, trang 2 VI | [Capn-Jacks-Geordie-Brown-Ale-Table-Talker-A5-148x210mm.pdf](03-Menus/Union%20Jacks%20Table%20Talker/output/Capn-Jacks-Geordie-Brown-Ale-Table-Talker-A5-148x210mm.pdf) |  |
+| [Tem dán menu A6 Garden](03-Menus/A6%20Garden%20Menu%20Sticker) | Tem trắng 175x13 mm theo font menu của quán: Peach và Pink Guava, giá để trống | [Steersman-x-A6-Garden-Sticker-White-Peach-175x13mm.pdf](03-Menus/A6%20Garden%20Menu%20Sticker/output/Steersman-x-A6-Garden-Sticker-White-Peach-175x13mm.pdf) |  |
 | [Menu hard soda Mã Beer](03-Menus/Ma%20Beer%20Menu) | A4 và A5, EN và VI | [Ma-Beer-Hard-Soda-VI-A5-148x210mm.pdf](03-Menus/Ma%20Beer%20Menu/output/Ma-Beer-Hard-Soda-VI-A5-148x210mm.pdf) |  |
 | [Standee bàn AJO](03-Menus/AJO%20Table%20Stand) | A2, A4, A5 | [AJO-Table-Stand-On-Tap-A5-148x210mm.pdf](03-Menus/AJO%20Table%20Stand/AJO-Table-Stand-On-Tap-A5-148x210mm.pdf) |  |
 | [Menu cũ](03-Menus/Old%20Menus) | Ảnh menu cũ và menu event | [Menu Event.pdf](03-Menus/Old%20Menus/Menu%20Event.pdf) |  |
@@ -119,7 +177,7 @@ git sparse-checkout set "03-Menus" "01-Elements"
 | [Decal bọc tủ bia (kegerator)](05-Print-Packaging/Kegerator%20Wrap) | Dải 2440x970 mm quấn 4 mặt, có web xem 3D | [PDF](05-Print-Packaging/Kegerator%20Wrap/PDF) | [Web](https://steersman-kegerator-wrap.vercel.app) |
 | [Decal tủ lạnh](05-Print-Packaging/Steersman-Fridge-Decal-2026-11-06) | 2 concept: The Helm và The Crew | [A2-01-Hop-den_550x270.pdf](05-Print-Packaging/Steersman-Fridge-Decal-2026-11-06/A-The-Helm-v2/A2-01-Hop-den_550x270.pdf) |  |
 | [Neck hanger và shelf wobbler](05-Print-Packaging/Neck%20Hanger) | Thẻ treo cổ chai, wobbler tròn 100x115 mm | [Steersman-Shelf-Wobblers-100x115mm.pdf](05-Print-Packaging/Neck%20Hanger/output-wobbler/Steersman-Shelf-Wobblers-100x115mm.pdf) |  |
-| [Nhãn chai Geordie Brown Ale](05-Print-Packaging/Union%20Jacks%20Label) | White-label Union Jacks. Khách chọn option 3, 68x93.5 mm | [UJ-Geordie-Brown-Ale-Label-Option3-RefMatch-68x93.5mm.pdf](05-Print-Packaging/Union%20Jacks%20Label/UJ-Geordie-Brown-Ale-Option3-CapnJacks-68x93.5mm/UJ-Geordie-Brown-Ale-Label-Option3-RefMatch-68x93.5mm.pdf) |  |
+| [Nhãn chai Geordie Brown Ale](05-Print-Packaging/Union%20Jacks%20Label) | White-label Union Jacks. Option 3, 68x93.5 mm, có ô trống in NSX / HSD. Table talker trong folder này là v1 cũ. Bản mới ở 03-Menus/Union Jacks Table Talker | [UJ-Geordie-Brown-Ale-Label-with-Dates-68x93.5mm.pdf](05-Print-Packaging/Union%20Jacks%20Label/UJ-Label-with-Dates-and-Table-Talker/Label%2068x93.5mm/UJ-Geordie-Brown-Ale-Label-with-Dates-68x93.5mm.pdf) |  |
 | [Nhãn lon hard soda](05-Print-Packaging/Steersman-Hard-Soda-Can-Labels-2026-11-08) | 204x88 mm, vector và PNG 600 dpi | [Steersman-Hard-Soda-Can-Labels-204x88mm-vector.pdf](05-Print-Packaging/Steersman-Hard-Soda-Can-Labels-2026-11-08/Steersman-Hard-Soda-Can-Labels-204x88mm-vector.pdf) |  |
 | [Sticker tròn craft beer](05-Print-Packaging/Steersman-Craft-Beer-Fish-Eye-2026-10-25) | 80 mm, 4 loại bia | [Preview.jpg](05-Print-Packaging/Steersman-Craft-Beer-Fish-Eye-2026-10-25/Preview.jpg) |  |
 | [Vòng cổ keg Hoppy Monster](05-Print-Packaging/Keg%20Collar%20Hoppy%20Monster) | Nhãn vòng cổ keg có lịch ngày | [Logo (5).png](05-Print-Packaging/Keg%20Collar%20Hoppy%20Monster/Logo%20%285%29.png) |  |
